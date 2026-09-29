@@ -1,0 +1,93 @@
+"use client";
+
+import { useRef } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useGSAP } from "@gsap/react";
+import { CaseCard } from "@/components/brand/CaseCard";
+import { Container } from "@/components/layout/Container";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { casesSection, featuredCase } from "@/content/cases";
+
+gsap.registerPlugin(useGSAP, ScrollTrigger);
+
+export function Cases() {
+  const root = useRef<HTMLElement>(null);
+
+  useGSAP(
+    () => {
+      const mm = gsap.matchMedia();
+
+      mm.add(
+        { screen: "screen", reduceMotion: "(prefers-reduced-motion: reduce)" },
+        (context) => {
+          if (context.conditions?.reduceMotion) {
+            gsap.set("[data-case-field]", { autoAlpha: 1, y: 0 });
+            gsap.set("[data-case-stamp]", { autoAlpha: 1, scale: 1, rotate: 0 });
+            gsap.set("[data-case-card]", { autoAlpha: 1, y: 0 });
+            return;
+          }
+
+          gsap.fromTo(
+            "[data-case-card]",
+            { autoAlpha: 0, y: 48 },
+            {
+              autoAlpha: 1,
+              y: 0,
+              duration: 0.9,
+              ease: "power3.out",
+              scrollTrigger: { trigger: root.current, start: "top 78%" },
+            },
+          );
+
+          gsap.fromTo(
+            "[data-case-field]",
+            { autoAlpha: 0, y: 20 },
+            {
+              autoAlpha: 1,
+              y: 0,
+              duration: 0.7,
+              ease: "power3.out",
+              stagger: 0.1,
+              scrollTrigger: { trigger: "[data-case-card]", start: "top 72%" },
+            },
+          );
+
+          gsap.fromTo(
+            "[data-case-stamp]",
+            { autoAlpha: 0, scale: 1.2, rotate: -12 },
+            {
+              autoAlpha: 1,
+              scale: 1,
+              rotate: 0,
+              duration: 0.65,
+              ease: "back.out(2.2)",
+              scrollTrigger: { trigger: "[data-case-card]", start: "top 60%" },
+            },
+          );
+        },
+        root.current ?? undefined,
+      );
+    },
+    { scope: root },
+  );
+
+  return (
+    <section
+      ref={root}
+      id="cases"
+      className="relative scroll-mt-28 overflow-hidden py-24 sm:py-32"
+    >
+      <Container>
+        <SectionHeading
+          eyebrow={casesSection.eyebrow}
+          title={casesSection.title}
+          lede={casesSection.lede}
+        />
+        <div className="mt-16 sm:mt-20">
+          <CaseCard file={featuredCase} />
+        </div>
+      </Container>
+    </section>
+  );
+}

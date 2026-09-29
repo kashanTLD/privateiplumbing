@@ -1,0 +1,31 @@
+"use client";
+
+import { useRef } from "react";
+import { HeroBackdrop } from "@/components/sections/hero/HeroBackdrop";
+import { HeroEvidence } from "@/components/sections/hero/HeroEvidence";
+import { HeroFileMeta } from "@/components/sections/hero/HeroFileMeta";
+import { HeroSupport } from "@/components/sections/hero/HeroSupport";
+import { HeroTitle } from "@/components/sections/hero/HeroTitle";
+import { useHeroMotion } from "@/components/sections/useHeroMotion";
+
+export function Hero() {
+  const root = useRef<HTMLElement>(null);
+  const video = useRef<HTMLVideoElement>(null);
+
+  useHeroMotion({ root, video });
+
+  return (
+    <section ref={root} className="relative h-svh overflow-hidden bg-ink">
+      <HeroBackdrop videoRef={video} />
+      <HeroFileMeta />
+      <HeroEvidence />
+      <div
+        data-hero-copy
+        className="relative z-10 flex h-full flex-col justify-end px-5 pt-24 pb-8 sm:px-8 sm:pb-10 lg:px-12 lg:pr-48"
+      >
+        <HeroTitle />
+        <HeroSupport />
+      </div>
+    </section>
+  );
+}
