@@ -23,10 +23,13 @@ export function Cases() {
         (context) => {
           if (context.conditions?.reduceMotion) {
             gsap.set("[data-case-field]", { autoAlpha: 1, y: 0 });
+            gsap.set("[data-case-evidence]", { autoAlpha: 1, x: 0 });
             gsap.set("[data-case-stamp]", { autoAlpha: 1, scale: 1, rotate: 0 });
             gsap.set("[data-case-card]", { autoAlpha: 1, y: 0 });
             return;
           }
+
+          const card = root.current?.querySelector<HTMLElement>("[data-case-card]");
 
           gsap.fromTo(
             "[data-case-card]",
@@ -49,20 +52,34 @@ export function Cases() {
               duration: 0.7,
               ease: "power3.out",
               stagger: 0.1,
-              scrollTrigger: { trigger: "[data-case-card]", start: "top 72%" },
+              scrollTrigger: { trigger: card, start: "top 72%" },
+            },
+          );
+
+          gsap.fromTo(
+            "[data-case-evidence]",
+            { autoAlpha: 0, x: 10 },
+            {
+              autoAlpha: 1,
+              x: 0,
+              duration: 0.45,
+              ease: "power3.out",
+              stagger: 0.06,
+              scrollTrigger: { trigger: card, start: "top 68%" },
             },
           );
 
           gsap.fromTo(
             "[data-case-stamp]",
-            { autoAlpha: 0, scale: 1.2, rotate: -12 },
+            { autoAlpha: 0, scale: 1.25, rotate: -14 },
             {
               autoAlpha: 1,
               scale: 1,
               rotate: 0,
               duration: 0.65,
+              delay: 0.2,
               ease: "back.out(2.2)",
-              scrollTrigger: { trigger: "[data-case-card]", start: "top 60%" },
+              scrollTrigger: { trigger: card, start: "top 60%" },
             },
           );
         },

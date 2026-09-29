@@ -10,7 +10,7 @@ export function CaseCard({ file }: { file: CaseFile }) {
   return (
     <article
       data-case-card
-      className="relative bg-panel px-6 py-10 text-paper will-change-transform sm:px-12 sm:py-14"
+      className="relative bg-panel px-6 py-10 text-paper shadow-[inset_0_0_0_1px_transparent] transition-shadow duration-500 will-change-transform hover:shadow-[inset_0_0_0_1px_rgb(198_161_91/0.55)] sm:px-12 sm:py-14"
     >
       <DossierCorners className="inset-3 text-gold" />
       <p data-case-field className={label}>
@@ -37,7 +37,9 @@ export function CaseCard({ file }: { file: CaseFile }) {
           <dd className="mt-2">
             <ul className="space-y-1.5 leading-relaxed text-muted">
               {file.evidence.map((item) => (
-                <li key={item}>{item}</li>
+                <li key={item} data-case-evidence>
+                  {item}
+                </li>
               ))}
             </ul>
           </dd>

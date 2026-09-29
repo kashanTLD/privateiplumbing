@@ -6,6 +6,16 @@ const display =
 export function HeroTitle() {
   return (
     <div data-hero-stage className="relative">
+      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+        <span
+          data-hero-spot
+          className="absolute top-0 left-0 size-110 -translate-x-1/2 -translate-y-1/2 opacity-0 will-change-transform"
+          style={{
+            background:
+              "radial-gradient(circle closest-side, rgb(198 161 91 / 0.35) 0%, rgb(198 161 91 / 0.12) 42%, transparent 72%)",
+          }}
+        />
+      </div>
       <div
         data-hero-echo
         aria-hidden

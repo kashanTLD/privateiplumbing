@@ -11,6 +11,9 @@ import { why } from "@/content/why";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
+const paper = "#f4efe6";
+const gold = "#c6a15b";
+
 export function WhyChooseUs() {
   const root = useRef<HTMLElement>(null);
 
@@ -27,6 +30,9 @@ export function WhyChooseUs() {
             gsap.set("[data-why-row]", { autoAlpha: 1, y: 0 });
             gsap.set("[data-why-progress]", { scaleY: 1 });
             gsap.set("[data-why-ghost]", { autoAlpha: 0.08 });
+            gsap.set("[data-why-marker] path, [data-why-marker] circle", {
+              strokeDashoffset: 0,
+            });
             return;
           }
 
@@ -49,19 +55,6 @@ export function WhyChooseUs() {
           }
 
           gsap.fromTo(
-            "[data-why-row]",
-            { autoAlpha: 0, y: 28 },
-            {
-              autoAlpha: 1,
-              y: 0,
-              duration: 0.75,
-              ease: "power3.out",
-              stagger: 0.12,
-              scrollTrigger: { trigger: track, start: "top 78%" },
-            },
-          );
-
-          gsap.fromTo(
             "[data-why-ghost]",
             { yPercent: 12 },
             {
@@ -75,6 +68,56 @@ export function WhyChooseUs() {
               },
             },
           );
+
+          gsap.utils.toArray<HTMLElement>("[data-why-row]", root.current).forEach((row) => {
+            const marker = row.querySelector<SVGElement>("[data-why-marker]");
+            const step = row.querySelector<HTMLElement>("[data-why-step]");
+            const strokes = marker
+              ? gsap.utils.toArray<SVGGeometryElement>("path, circle[stroke]", marker)
+              : [];
+
+            strokes.forEach((el) => {
+              const length = el.getTotalLength();
+              gsap.set(el, { strokeDasharray: length, strokeDashoffset: length });
+            });
+
+            gsap.set(row, { borderLeftColor: "transparent" });
+
+            const tl = gsap.timeline({
+              scrollTrigger: { trigger: row, start: "top 82%" },
+            });
+
+            tl.fromTo(
+              row,
+              { autoAlpha: 0, y: 28 },
+              { autoAlpha: 1, y: 0, duration: 0.75, ease: "power3.out" },
+              0,
+            );
+
+            if (strokes.length) {
+              tl.to(
+                strokes,
+                { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.04 },
+                0.15,
+              );
+            }
+
+            tl.fromTo(
+              row,
+              { borderLeftColor: gold },
+              { borderLeftColor: "transparent", duration: 0.5, ease: "power2.out" },
+              0.2,
+            );
+
+            if (step) {
+              tl.fromTo(
+                step,
+                { color: paper },
+                { color: gold, duration: 0.2, ease: "power2.out" },
+                0.25,
+              );
+            }
+          });
         },
         root.current ?? undefined,
       );
@@ -114,7 +157,7 @@ export function WhyChooseUs() {
             <li
               key={point.step}
               data-why-row
-              className="relative py-8 pl-10 sm:pl-14"
+              className="relative border-l-2 border-transparent py-8 pl-10 sm:pl-14"
             >
               <span
                 aria-hidden
@@ -123,12 +166,18 @@ export function WhyChooseUs() {
                 <span className="block size-2 rounded-full bg-gold" />
               </span>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-baseline sm:gap-8">
-                <span className="font-mono text-[0.68rem] tracking-[0.22em] text-gold uppercase">
+                <span
+                  data-why-step
+                  className="font-mono text-[0.68rem] tracking-[0.22em] text-gold uppercase"
+                >
                   {point.step}
                 </span>
                 <div>
                   <h3 className="flex items-center gap-2 font-display text-3xl leading-none font-extrabold tracking-wide text-paper uppercase sm:text-4xl">
-                    <EvidenceMarker className="size-4 shrink-0 text-gold" />
+                    <EvidenceMarker
+                      data-why-marker
+                      className="size-4 shrink-0 text-gold"
+                    />
                     {point.title}
                   </h3>
                   <p className="mt-3 max-w-xl leading-relaxed text-muted">{point.text}</p>

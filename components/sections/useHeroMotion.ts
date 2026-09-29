@@ -18,7 +18,7 @@ type HeroRefs = {
 type ContextSafe = <T extends (...args: never[]) => unknown>(fn: T) => T;
 
 const revealTargets =
-  "[data-hero-slogan], [data-hero-lede], [data-hero-action], [data-hero-evidence], [data-hero-meta]";
+  "[data-hero-slogan], [data-hero-lede], [data-hero-action], [data-hero-meta]";
 
 export function useHeroMotion({ root, video }: HeroRefs) {
   useGSAP(
@@ -44,6 +44,14 @@ export function useHeroMotion({ root, video }: HeroRefs) {
           if (reduceMotion) {
             gsap.set("[data-hero-reveal]", { autoAlpha: 1, y: 0, yPercent: 0 });
             gsap.set("[data-hero-rule]", { scaleX: 1 });
+            gsap.set("[data-hero-evidence]", { autoAlpha: 1 });
+            gsap.set("[data-hero-evidence-index], [data-hero-evidence-label]", {
+              autoAlpha: 1,
+              x: 0,
+              scale: 1,
+            });
+            gsap.set("[data-hero-status]", { autoAlpha: 1 });
+            gsap.set("[data-hero-echo]", { autoAlpha: 0 });
             if (videoEl) {
               videoEl.pause();
               videoEl.preload = "metadata";
@@ -59,6 +67,13 @@ export function useHeroMotion({ root, video }: HeroRefs) {
           gsap.set("[data-hero-rule]", { scaleX: 0, transformOrigin: "left center" });
           gsap.set(revealTargets, { autoAlpha: 0, y: 16 });
           gsap.set("[data-hero-video]", { scaleX: 1.06, scaleY: 1.06 });
+          gsap.set("[data-hero-echo]", { autoAlpha: 0 });
+          gsap.set("[data-hero-evidence]", { autoAlpha: 1 });
+          gsap.set("[data-hero-evidence-index]", { autoAlpha: 0, scale: 0.6 });
+          gsap.set("[data-hero-evidence-label]", { autoAlpha: 0, x: 12 });
+          gsap.set("[data-hero-status]", { autoAlpha: 0.35 });
+          gsap.set("[data-hero-shade-deep]", { autoAlpha: 0 });
+          gsap.set("[data-hero-frame]", { autoAlpha: 0.7 });
 
           // Pin immediately so later sections measure start/end with this spacer.
           bindVideoPlayback(rootEl, videoEl);
@@ -82,11 +97,14 @@ export function useHeroMotion({ root, video }: HeroRefs) {
                 const intro = bindIntro(split.lines, paths);
                 intro.eventCallback("onComplete", () => {
                   if (cancelled || context.isReverted) return;
+                  gsap.set("[data-hero-echo]", { autoAlpha: 0 });
                   ScrollTrigger.refresh();
                   if (!finePointer) return;
                   context.add(() => {
                     const hover = bindTitleHover(rootEl, split.chars, contextSafe);
                     if (hover) cleanups.push(hover);
+                    const parallax = bindIdleParallax(rootEl, contextSafe);
+                    if (parallax) cleanups.push(parallax);
                   });
                 });
                 ScrollTrigger.sort();
@@ -195,6 +213,15 @@ function bindIntro(lines: HTMLElement[][], paths: SVGPathElement[]) {
     );
   });
 
+  // Brief stamped outline flash under the title as chars land.
+  timeline.fromTo(
+    "[data-hero-echo]",
+    { autoAlpha: 0 },
+    { autoAlpha: 0.35, duration: 0.25, ease: "power2.out" },
+    0.55,
+  );
+  timeline.to("[data-hero-echo]", { autoAlpha: 0, duration: 0.25, ease: "power2.in" }, 0.8);
+
   timeline.fromTo(
     revealTargets,
     { y: 16, autoAlpha: 0 },
@@ -202,31 +229,131 @@ function bindIntro(lines: HTMLElement[][], paths: SVGPathElement[]) {
     0.85,
   );
 
+  // Status "Open" pulse once the meta row is in.
+  timeline.fromTo(
+    "[data-hero-status]",
+    { autoAlpha: 0.35 },
+    {
+      autoAlpha: 1,
+      duration: 0.3,
+      ease: "power2.inOut",
+      yoyo: true,
+      repeat: 1,
+      repeatDelay: 0.1,
+    },
+    1.05,
+  );
+  timeline.to("[data-hero-status]", { autoAlpha: 1, duration: 0.2, ease: "power2.out" }, 1.75);
+
+  // Evidence chips stamp in as logged clues.
+  const chips = gsap.utils.toArray<HTMLElement>("[data-hero-evidence]");
+  chips.forEach((chip, index) => {
+    const at = 0.95 + index * 0.1;
+    const marker = chip.querySelector("[data-hero-evidence-index]");
+    const label = chip.querySelector("[data-hero-evidence-label]");
+    if (marker) {
+      timeline.fromTo(
+        marker,
+        { autoAlpha: 0, scale: 0.6 },
+        { autoAlpha: 1, scale: 1, duration: 0.4, ease: "back.out(2)" },
+        at,
+      );
+    }
+    if (label) {
+      timeline.fromTo(
+        label,
+        { autoAlpha: 0, x: 12 },
+        { autoAlpha: 1, x: 0, duration: 0.4, ease: "power3.out" },
+        at + 0.04,
+      );
+    }
+  });
+
   timeline.set("[data-hero-mask]", { overflow: "visible" }, 1.32);
 
   return timeline;
 }
 
-function bindTitleHover(rootEl: HTMLElement, chars: HTMLElement[], contextSafe: ContextSafe) {
-  const title = rootEl.querySelector<HTMLElement>("[data-hero-title]");
-  if (!title || !chars.length) return;
+function bindIdleParallax(rootEl: HTMLElement, contextSafe: ContextSafe) {
+  const parallax = rootEl.querySelector<HTMLElement>("[data-hero-parallax]");
+  const shade = rootEl.querySelector<HTMLElement>("[data-hero-shade]");
+  if (!parallax) return;
 
   const ease = "power3.out";
+  const videoX = gsap.quickTo(parallax, "x", { duration: 0.6, ease });
+  const videoY = gsap.quickTo(parallax, "y", { duration: 0.6, ease });
+  const shadeX = shade ? gsap.quickTo(shade, "x", { duration: 0.6, ease }) : null;
+  const shadeY = shade ? gsap.quickTo(shade, "y", { duration: 0.6, ease }) : null;
+
+  let frame = 0;
+  let nextX = 0;
+  let nextY = 0;
+
+  const apply = () => {
+    frame = 0;
+    const rect = rootEl.getBoundingClientRect();
+    const nx = ((nextX - rect.left) / rect.width) * 2 - 1;
+    const ny = ((nextY - rect.top) / rect.height) * 2 - 1;
+    videoX(nx * 12);
+    videoY(ny * 12);
+    shadeX?.(nx * -6);
+    shadeY?.(ny * -6);
+  };
+
+  const onMove = contextSafe((event: PointerEvent) => {
+    nextX = event.clientX;
+    nextY = event.clientY;
+    if (!frame) frame = requestAnimationFrame(apply);
+  });
+
+  const onLeave = contextSafe(() => {
+    videoX(0);
+    videoY(0);
+    shadeX?.(0);
+    shadeY?.(0);
+  });
+
+  rootEl.addEventListener("pointermove", onMove);
+  rootEl.addEventListener("pointerleave", onLeave);
+
+  return () => {
+    cancelAnimationFrame(frame);
+    rootEl.removeEventListener("pointermove", onMove);
+    rootEl.removeEventListener("pointerleave", onLeave);
+    gsap.set(parallax, { x: 0, y: 0 });
+    if (shade) gsap.set(shade, { x: 0, y: 0 });
+  };
+}
+
+function bindTitleHover(rootEl: HTMLElement, chars: HTMLElement[], contextSafe: ContextSafe) {
+  const stage = rootEl.querySelector<HTMLElement>("[data-hero-stage]");
+  const title = rootEl.querySelector<HTMLElement>("[data-hero-title]");
+  const spot = rootEl.querySelector<HTMLElement>("[data-hero-spot]");
+  if (!stage || !title || !chars.length) return;
+
+  const ease = "power3.out";
+  const mix = gsap.utils.interpolate(paper, gold);
   const yTo = chars.map((char) => gsap.quickTo(char, "y", { duration: 0.32, ease }));
   const scaleXTo = chars.map((char) => gsap.quickTo(char, "scaleX", { duration: 0.32, ease }));
   const scaleYTo = chars.map((char) => gsap.quickTo(char, "scaleY", { duration: 0.32, ease }));
   const local = chars.map(() => ({ x: 0, y: 0 }));
   const tint = chars.map(() => paper);
   const resting = chars.map(() => true);
-  const radius = 140;
+  const radius = 210;
   let origin = { left: 0, top: 0 };
   let activeIndex = -1;
   let frame = 0;
   let nextX = 0;
   let nextY = 0;
 
+  const spotXTo = spot ? gsap.quickTo(spot, "x", { duration: 0.28, ease }) : null;
+  const spotYTo = spot ? gsap.quickTo(spot, "y", { duration: 0.28, ease }) : null;
+  const spotOpacityTo = spot ? gsap.quickTo(spot, "opacity", { duration: 0.28, ease }) : null;
+
+  if (spot) gsap.set(spot, { opacity: 0, x: 0, y: 0 });
+
   const measure = () => {
-    const rect = title.getBoundingClientRect();
+    const rect = stage.getBoundingClientRect();
     origin = { left: rect.left, top: rect.top };
     chars.forEach((char, index) => {
       const box = char.getBoundingClientRect();
@@ -244,11 +371,11 @@ function bindTitleHover(rootEl: HTMLElement, chars: HTMLElement[], contextSafe: 
   const paint = (index: number, bloom: number) => {
     if (bloom === 0 && resting[index]) return;
     resting[index] = bloom === 0;
-    yTo[index]?.(-10 * bloom);
-    const scale = 1 + 0.05 * bloom;
+    yTo[index]?.(-6 * bloom);
+    const scale = 1 + 0.02 * bloom;
     scaleXTo[index]?.(scale);
     scaleYTo[index]?.(scale);
-    const color = bloom > 0.4 ? gold : paper;
+    const color = mix(bloom);
     const char = chars[index];
     if (char && tint[index] !== color) {
       tint[index] = color;
@@ -262,6 +389,7 @@ function bindTitleHover(rootEl: HTMLElement, chars: HTMLElement[], contextSafe: 
     const py = nextY - origin.top;
     let nearest = 0;
     let nearestDist = Number.POSITIVE_INFINITY;
+    let peak = 0;
 
     chars.forEach((_, index) => {
       const dist = Math.hypot(px - local[index].x, py - local[index].y);
@@ -269,10 +397,15 @@ function bindTitleHover(rootEl: HTMLElement, chars: HTMLElement[], contextSafe: 
         nearestDist = dist;
         nearest = index;
       }
-      paint(index, dist < radius ? 1 - dist / radius : 0);
+      const bloom = dist < radius ? 1 - dist / radius : 0;
+      if (bloom > peak) peak = bloom;
+      paint(index, bloom);
     });
 
     activeIndex = nearest;
+    spotXTo?.(px);
+    spotYTo?.(py);
+    spotOpacityTo?.(0.35 * peak);
   };
 
   const onMove = contextSafe((event: PointerEvent) => {
@@ -298,6 +431,9 @@ function bindTitleHover(rootEl: HTMLElement, chars: HTMLElement[], contextSafe: 
       stagger: { each: 0.012, from },
       overwrite: true,
     });
+    if (spot) {
+      gsap.to(spot, { opacity: 0, duration: 0.35, ease: "power3.out", overwrite: true });
+    }
   });
 
   const onResize = () => {
@@ -320,75 +456,83 @@ function bindTitleHover(rootEl: HTMLElement, chars: HTMLElement[], contextSafe: 
 }
 
 function bindPinnedScroll(rootEl: HTMLElement) {
-  const titleLines = gsap.utils.toArray<HTMLElement>("[data-hero-line]", rootEl);
   const timeline = gsap.timeline({
     defaults: { ease: "none", immediateRender: false },
     scrollTrigger: {
       trigger: rootEl,
       start: "top top",
-      end: "+=140%",
+      end: "+=120%",
       scrub: 0.7,
       pin: true,
       invalidateOnRefresh: true,
     },
   });
 
-  timeline.fromTo(
-    "[data-hero-video]",
-    { scaleX: 1, scaleY: 1, yPercent: 0 },
-    { scaleX: 1.08, scaleY: 1.08, yPercent: 6, duration: 0.55, immediateRender: false },
-    0.2,
-  );
-
-  if (titleLines[0]) {
-    timeline.fromTo(
-      titleLines[0],
-      { xPercent: 0 },
-      { xPercent: -6, duration: 0.6, immediateRender: false },
-      0.25,
-    );
-  }
-
-  if (titleLines[1]) {
-    timeline.fromTo(
-      titleLines[1],
-      { xPercent: 0 },
-      { xPercent: 8, duration: 0.6, immediateRender: false },
-      0.25,
-    );
-  }
-
   timeline
     .fromTo(
-      "[data-hero-title]",
-      { yPercent: 0 },
-      { yPercent: -12, duration: 0.6, immediateRender: false },
+      "[data-hero-support], [data-hero-evidence]",
+      { autoAlpha: 1, y: 0 },
+      { autoAlpha: 0, y: 12, duration: 0.25, immediateRender: false },
+      0.1,
+    )
+    .fromTo(
+      "[data-hero-aperture]",
+      { clipPath: "inset(0% 0% 0% 0%)" },
+      { clipPath: "inset(10% 7% 16% 7%)", duration: 0.65, immediateRender: false },
+      0.2,
+    )
+    .fromTo(
+      "[data-hero-video]",
+      { scaleX: 1, scaleY: 1, yPercent: 0 },
+      { scaleX: 1.08, scaleY: 1.08, yPercent: 2, duration: 0.7, immediateRender: false },
+      0.2,
+    )
+    .fromTo(
+      "[data-hero-frame]",
+      { autoAlpha: 0.7 },
+      { autoAlpha: 1, duration: 0.6, immediateRender: false },
+      0.2,
+    )
+    .fromTo(
+      "[data-hero-shade-deep]",
+      { autoAlpha: 0 },
+      { autoAlpha: 0.25, duration: 0.55, immediateRender: false },
       0.25,
     )
     .fromTo(
-      "[data-hero-echo]",
-      { autoAlpha: 0, x: 0, y: 0, skewX: 0 },
+      "[data-hero-stage]",
+      { yPercent: 0, scale: 1 },
       {
-        autoAlpha: 0.8,
-        x: 22,
-        y: 10,
-        skewX: -4,
-        transformOrigin: "0% 100%",
-        duration: 0.6,
+        yPercent: -28,
+        scale: 0.88,
+        transformOrigin: "left top",
+        duration: 0.5,
         immediateRender: false,
       },
       0.25,
     )
     .fromTo(
-      "[data-hero-meta], [data-hero-support], [data-hero-evidence]",
-      { autoAlpha: 1, y: 0 },
-      { autoAlpha: 0, y: 14, duration: 0.3, immediateRender: false },
-      0.15,
+      "[data-hero-meta]",
+      { y: 0 },
+      { y: -8, duration: 0.45, immediateRender: false },
+      0.25,
+    )
+    .fromTo(
+      "[data-hero-echo]",
+      { autoAlpha: 0 },
+      { autoAlpha: 0.25, duration: 0.5, immediateRender: false },
+      0.25,
+    )
+    .fromTo(
+      "[data-hero-meta]",
+      { autoAlpha: 1 },
+      { autoAlpha: 0, duration: 0.15, immediateRender: false },
+      0.85,
     )
     .fromTo(
       "[data-hero-wash]",
       { autoAlpha: 0 },
-      { autoAlpha: 0.7, duration: 0.3, immediateRender: false },
-      0.7,
+      { autoAlpha: 0.45, duration: 0.25, immediateRender: false },
+      0.75,
     );
 }

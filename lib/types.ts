@@ -1,8 +1,15 @@
 export type Service = {
+  slug: string;
   name: string;
   summary: string;
   image: string;
   caseTitle?: string;
+  /** Signs and clues that often open this case. */
+  evidence: readonly string[];
+  /** How we investigate and diagnose. */
+  investigation: string;
+  /** How the case is typically closed. */
+  solution: string;
 };
 
 export type CaseFile = {
@@ -23,7 +30,11 @@ export type WhyPoint = {
 };
 
 export type ServiceArea = {
+  slug: string;
   name: string;
+  summary: string;
+  lat: number;
+  lng: number;
 };
 
 export type DetailField = {

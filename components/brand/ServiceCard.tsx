@@ -1,5 +1,7 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { Service } from "@/lib/types";
+import { getServiceHref } from "@/lib/serviceRoutes";
 
 const sizes = "(max-width: 640px) 78vw, (max-width: 1024px) 52vw, 28vw";
 
@@ -13,12 +15,17 @@ export function ServiceCard({
   priority?: boolean;
 }) {
   const number = String(index + 1).padStart(2, "0");
+  const href = getServiceHref(service);
 
   return (
     <article
       data-card
       className="group relative h-[58vh] w-[78vw] shrink-0 snap-center overflow-hidden bg-panel sm:w-[52vw] lg:h-[62vh] lg:w-[28vw]"
     >
+      <Link href={href} className="absolute inset-0 z-10" aria-label={`View ${service.name}`}>
+        <span className="sr-only">{service.name}</span>
+      </Link>
+
       <div data-card-photo className="absolute inset-y-0 left-[-10%] h-full w-[120%] overflow-hidden">
         <Image
           src={service.image}

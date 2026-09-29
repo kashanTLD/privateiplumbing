@@ -48,7 +48,11 @@ export function useServicesRail({ root, viewport, track, counter, count }: RailR
               invalidateOnRefresh: true,
               onUpdate: (self) => {
                 if (!counter.current) return;
-                const index = Math.min(count, Math.floor(self.progress * count) + 1);
+                // Map progress across card centers so the final card lands on the last index.
+                const index =
+                  count <= 1
+                    ? 1
+                    : Math.min(count, Math.round(self.progress * (count - 1)) + 1);
                 counter.current.textContent = String(index).padStart(2, "0");
               },
             },

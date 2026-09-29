@@ -49,7 +49,7 @@ export function Services() {
 
         <div
           ref={track}
-          className="relative flex h-full items-center gap-6 px-5 pb-16 will-change-transform sm:gap-8 sm:px-8 lg:gap-8 lg:px-12 lg:perspective-distant lg:transform-3d"
+          className="relative flex h-full items-center gap-6 pr-[max(1.25rem,calc((100%-78vw)/2))] pb-16 pl-5 will-change-transform sm:gap-8 sm:pr-[max(2rem,calc((100%-52vw)/2))] sm:pl-8 lg:gap-8 lg:pr-[max(3rem,calc((100%-28vw)/2))] lg:pl-12 lg:perspective-distant lg:transform-3d"
         >
           {services.map((service, index) => (
             <ServiceCard
@@ -59,6 +59,12 @@ export function Services() {
               priority={index < 2}
             />
           ))}
+           <ServiceCard
+              key={closingService.name}
+              service={closingService}
+              index={services.length}
+              priority={services.length < 2}
+            />
         </div>
 
         <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center gap-6 bg-linear-to-t from-ink via-ink/80 to-transparent px-5 py-5 sm:px-8 lg:px-12">

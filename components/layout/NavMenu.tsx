@@ -55,16 +55,10 @@ export function NavMenu() {
           0.18 * scale,
         )
         .fromTo(
-          "[data-menu-header]",
-          { autoAlpha: 0, y: -12 },
-          { autoAlpha: 1, y: 0, duration: 0.4 * scale, ease: "power3.out" },
-          0.28 * scale,
-        )
-        .fromTo(
           "[data-menu-line]",
           { yPercent: 118 },
           { yPercent: 0, duration: 0.55 * scale, stagger: 0.05 * scale, ease: "power3.out" },
-          0.3 * scale,
+          0.28 * scale,
         )
         .fromTo(
           "[data-menu-meta]",
@@ -123,7 +117,19 @@ export function NavMenu() {
     setOpen(false);
 
     const [path, hash] = href.split("#");
-    if (!hash || (path !== "/" && path !== "") || window.location.pathname !== "/") return;
+    const onHome = window.location.pathname === "/";
+
+    if (onHome && (!path || path === "/") && !hash) {
+      event.preventDefault();
+      const lenis = getSmoothScroll();
+      lenis?.start();
+      if (lenis) lenis.scrollTo(0);
+      else window.scrollTo({ top: 0 });
+      window.history.replaceState(null, "", "/");
+      return;
+    }
+
+    if (!hash || (path !== "/" && path !== "") || !onHome) return;
 
     const target = document.getElementById(hash);
     if (!target) return;
@@ -228,7 +234,6 @@ export function NavMenu() {
                 />
 
                 <div className="relative flex h-full flex-col px-6 pt-24 pb-8 sm:px-8 sm:pb-10">
-                 
                   <nav aria-label="Primary" className="flex-1">
                     <ul>
                       {nav.map((item, index) => (

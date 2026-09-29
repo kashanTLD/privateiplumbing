@@ -1,0 +1,64 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { ServiceDetailPage } from "@/components/services/ServiceDetailPage";
+import { JsonLd } from "@/components/seo/JsonLd";
+import {
+  breadcrumbJsonLd,
+  buildServiceMetadata,
+  serviceJsonLd,
+} from "@/lib/seo";
+import {
+  getServiceAreas,
+  getServiceBySlug,
+  getServices,
+  getServiceStaticParams,
+} from "@/lib/serviceRoutes";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return getServiceStaticParams();
+}
+
+export async function generateMetadata({
+  params,
+}: PageProps<"/services/[service]">): Promise<Metadata> {
+  const { service: serviceSlug } = await params;
+  const service = getServiceBySlug(serviceSlug);
+
+  if (!service) {
+    return { title: "Service" };
+  }
+
+  return buildServiceMetadata(service);
+}
+
+export default async function ServicePage({
+  params,
+}: PageProps<"/services/[service]">) {
+  const { service: serviceSlug } = await params;
+  const service = getServiceBySlug(serviceSlug);
+
+  if (!service) {
+    notFound();
+  }
+
+  const areas = getServiceAreas();
+  const siblings = getServices().filter((entry) => entry.slug !== service.slug);
+
+  return (
+    <>
+      <JsonLd
+        data={[
+          serviceJsonLd(service),
+          breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Services", path: "/services" },
+            { name: service.name, path: `/services/${service.slug}` },
+          ]),
+        ]}
+      />
+      <ServiceDetailPage service={service} areas={areas} siblings={siblings} />
+    </>
+  );
+}

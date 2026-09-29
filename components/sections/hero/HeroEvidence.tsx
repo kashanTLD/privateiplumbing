@@ -7,10 +7,14 @@ export function HeroEvidence() {
         <li
           key={item}
           data-hero-evidence
-          data-hero-reveal
-          className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase"
+          className="flex items-baseline gap-2 font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase"
         >
-          {String(index + 1).padStart(2, "0")} {item}
+          <span data-hero-evidence-index className="inline-block will-change-transform">
+            {String(index + 1).padStart(2, "0")}
+          </span>
+          <span data-hero-evidence-label className="inline-block will-change-transform">
+            {item}
+          </span>
         </li>
       ))}
     </ol>

@@ -1,0 +1,229 @@
+import type { Metadata } from "next";
+import { site } from "@/content/site";
+import type { Service, ServiceArea } from "@/lib/types";
+
+export function getSiteUrl(): string {
+  const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (fromEnv) return fromEnv.replace(/\/$/, "");
+
+  const vercelProduction = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
+  if (vercelProduction) return `https://${vercelProduction.replace(/\/$/, "")}`;
+
+  const vercelUrl = process.env.VERCEL_URL?.trim();
+  if (vercelUrl) return `https://${vercelUrl.replace(/\/$/, "")}`;
+
+  return site.url.replace(/\/$/, "");
+}
+
+export function absoluteUrl(path = "/"): string {
+  const base = getSiteUrl();
+  if (!path || path === "/") return base;
+  return `${base}${path.startsWith("/") ? path : `/${path}`}`;
+}
+
+type PageMetaInput = {
+  title?: string;
+  description: string;
+  path?: string;
+  image?: string;
+  keywords?: readonly string[];
+  noIndex?: boolean;
+};
+
+export function buildPageMetadata({
+  title,
+  description,
+  path = "/",
+  image = site.logo,
+  keywords,
+  noIndex = false,
+}: PageMetaInput): Metadata {
+  const url = absoluteUrl(path);
+  const ogImage = image.startsWith("http") ? image : absoluteUrl(image);
+  const fullTitle = title
+    ? `${title} · ${site.name}`
+    : `${site.name} · ${site.slogan}`;
+
+  return {
+    title: title ?? { absolute: fullTitle },
+    description,
+    keywords: keywords ? [...keywords] : [...site.keywords],
+    alternates: {
+      canonical: url,
+    },
+    openGraph: {
+      type: "website",
+      locale: site.locale,
+      url,
+      siteName: site.name,
+      title: fullTitle,
+      description,
+      images: [
+        {
+          url: ogImage,
+          alt: `${site.name} logo`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: fullTitle,
+      description,
+      images: [ogImage],
+    },
+    robots: noIndex
+      ? { index: false, follow: false }
+      : {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+          },
+        },
+  };
+}
+
+export function buildServiceMetadata(service: Service): Metadata {
+  return buildPageMetadata({
+    title: service.name,
+    description: `${service.summary} Serving ${site.serviceArea}.`,
+    path: `/services/${service.slug}`,
+    image: service.image,
+    keywords: [
+      service.name,
+      `${service.name} Seattle`,
+      `${service.name} plumber`,
+      site.name,
+      ...site.keywords,
+    ],
+  });
+}
+
+export function buildServiceAreaMetadata(
+  service: Service,
+  area: ServiceArea,
+): Metadata {
+  return buildPageMetadata({
+    title: `${service.name} in ${area.name}`,
+    description: `${service.summary} ${area.summary}`,
+    path: `/services/${service.slug}/${area.slug}`,
+    image: service.image,
+    keywords: [
+      `${service.name} ${area.name}`,
+      `${area.name} plumber`,
+      service.name,
+      area.name,
+      site.name,
+    ],
+  });
+}
+
+export function localBusinessJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": ["Plumber", "LocalBusiness", "HomeAndConstructionBusiness"],
+    "@id": `${absoluteUrl()}/#business`,
+    name: site.name,
+    description: site.description,
+    slogan: site.slogan,
+    url: absoluteUrl(),
+    telephone: site.phoneE164,
+    image: absoluteUrl(site.logo),
+    logo: absoluteUrl(site.logo),
+    priceRange: "$$",
+    areaServed: {
+      "@type": "GeoCircle",
+      geoMidpoint: {
+        "@type": "GeoCoordinates",
+        latitude: site.location.lat,
+        longitude: site.location.lng,
+      },
+      name: site.serviceArea,
+    },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: site.location.addressLocality,
+      addressRegion: site.location.addressRegion,
+      postalCode: site.location.postalCode,
+      addressCountry: site.location.addressCountry,
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: site.location.lat,
+      longitude: site.location.lng,
+    },
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+      ],
+      opens: "07:00",
+      closes: "19:00",
+    },
+  };
+}
+
+export function websiteJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${absoluteUrl()}/#website`,
+    name: site.name,
+    url: absoluteUrl(),
+    description: site.description,
+    publisher: {
+      "@id": `${absoluteUrl()}/#business`,
+    },
+    inLanguage: "en-US",
+  };
+}
+
+export function serviceJsonLd(
+  service: Service,
+  options?: { area?: ServiceArea },
+) {
+  const area = options?.area;
+  const path = area
+    ? `/services/${service.slug}/${area.slug}`
+    : `/services/${service.slug}`;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: area ? `${service.name} in ${area.name}` : service.name,
+    description: area
+      ? `${service.summary} ${area.summary}`
+      : service.summary,
+    image: absoluteUrl(service.image),
+    url: absoluteUrl(path),
+    provider: {
+      "@id": `${absoluteUrl()}/#business`,
+    },
+    areaServed: area?.name ?? site.serviceArea,
+    serviceType: "Residential plumbing",
+  };
+}
+
+export function breadcrumbJsonLd(
+  items: { name: string; path: string }[],
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: absoluteUrl(item.path),
+    })),
+  };
+}

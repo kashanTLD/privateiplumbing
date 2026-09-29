@@ -88,7 +88,6 @@ export function Close() {
   return (
     <section
       ref={root}
-      id="contact"
       className="relative scroll-mt-28 overflow-hidden py-28 sm:py-40"
     >
       <div
@@ -103,7 +102,7 @@ export function Close() {
       <Container className="relative">
         <div className="mx-auto max-w-4xl text-center">
           <div data-close-item>
-            <Eyebrow>Contact</Eyebrow>
+            <Eyebrow>Direct line</Eyebrow>
           </div>
           <h2
             data-close-title
