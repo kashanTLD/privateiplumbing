@@ -1,0 +1,132 @@
+import type { ServiceAreaPageContent } from "@/lib/types";
+
+/** Content for `/services/water-pressure/north-king` */
+export const page: ServiceAreaPageContent = {
+  title: "Water pressure in North King",
+  eyebrow: "Open file · North King",
+  summary: "High or low water pressure is a clue, not always the cause. We trace the pressure problem back to its source. In North King, that means a local case file — north King County homes with plumbing evidence that needs tracing — leaks, heaters, valves, and more.",
+  caseTitle: "The Case of the Disappearing Water Pressure",
+  servingNote: "Serving North King as part of Seattle & the Pacific Northwest.",
+  evidenceHeading: "Clues we see in North King",
+  evidence: [
+    "Weak flow at multiple fixtures",
+    "Pressure that spikes then drops",
+    "Hammering or banging in the lines",
+    "Regulator or PRV symptoms",
+    "Pressure that changes by time of day",
+  ],
+  investigationHeading: "Local case work",
+  investigation: "We measure, isolate, and compare — fixture by fixture when needed — to determine whether the issue is a regulator, restriction, supply condition, or something farther upstream. Homes in North King are handled with the same thorough diagnosis — no shortcuts because of zip code.",
+  solutionHeading: "Closing the file",
+  solution: "The fix matches the diagnosis: adjustment, repair, or replacement that restores safe, usable pressure. North King clients get a clear account of what we found and what we fixed.",
+  sections: [
+    {
+      id: "local-file",
+      eyebrow: "Local file",
+      heading: "Water pressure across North King",
+      paragraphs: [
+        "North King is part of our Seattle & the Pacific Northwest jurisdiction. When water pressure symptoms show up in North King County homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
+        "North King County homes with plumbing evidence that needs tracing — leaks, heaters, valves, and more. That local context helps us ask better questions, but it never replaces a proper investigation of your water pressure problem.",
+      ],
+      image: "/images/services/water-pressure.jpg",
+      imageAlt: "Water pressure work in North King",
+    },
+    {
+      id: "what-to-expect",
+      eyebrow: "On site",
+      heading: "What to expect for water pressure in North King",
+      paragraphs: [
+        "On a North King visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We measure, isolate, and compare — fixture by fixture when needed — to determine whether the issue is a regulator, restriction, supply condition, or something farther upstream.",
+        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+      ],
+    },
+    {
+      id: "how-we-close",
+      eyebrow: "Case close",
+      heading: "How we close water pressure cases in North King",
+      paragraphs: [
+        "The fix matches the diagnosis: adjustment, repair, or replacement that restores safe, usable pressure.",
+        "For North King County homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+      ],
+      image: "/images/services/drains.jpg",
+      imageAlt: "Residential plumbing investigation in North King",
+    },
+  ],
+  faqs: {
+    eyebrow: "Local questions",
+    title: "Water pressure FAQs · North King",
+    lede: "Straight answers for North King County homes dealing with water pressure.",
+    items: [
+      {
+        id: "01",
+        question: "Do you handle water pressure in North King?",
+        answer: "Yes. North King is inside our service area. We investigate and repair water pressure for North King County homes across Seattle & the Pacific Northwest.",
+      },
+      {
+        id: "02",
+        question: "How fast can you respond in North King?",
+        answer: "Urgent water damage and active leaks get priority. Other water pressure cases in North King are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+      },
+      {
+        id: "03",
+        question: "What should I prepare before the visit?",
+        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water pressure, that early evidence helps us work the North King case faster.",
+      },
+      {
+        id: "04",
+        question: "Is the approach different from other plumbers?",
+        answer: "We diagnose before we repair. In North King, water pressure calls still follow evidence → investigation → solution — not guess-and-replace.",
+      },
+    ],
+  },
+  whyChooseUs: {
+    eyebrow: "The difference",
+    title: "Why open a water pressure case with us in North King",
+    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for North King County homes.",
+    points: [
+      {
+        step: "01",
+        title: "Diagnosis before repair",
+        text: "We name the water pressure problem before the wrench turns. North King homes deserve a clear cause, not a hopeful swap.",
+      },
+      {
+        step: "02",
+        title: "Real cause, not guesswork",
+        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water pressure case is identified.",
+      },
+      {
+        step: "03",
+        title: "Documented local work",
+        text: "Scope, findings, and the fix — left clear for North King County homes so you know what was found and what was done.",
+      },
+      {
+        step: "04",
+        title: "North King residential focus",
+        text: "We work North King County homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+      },
+    ],
+  },
+  ctaPrimary: {
+    eyebrow: "Open the file",
+    heading: "Need water pressure help in North King?",
+    text: "Tell us what you are seeing. We will investigate water pressure issues for North King County homes and recommend the right fix.",
+    primaryLabel: "Request Service",
+    primaryHref: "/#contact",
+    secondaryLabel: "(206) 555-0134",
+    secondaryHref: "tel:+12065550134",
+  },
+  ctaSecondary: {
+    eyebrow: "Direct line",
+    heading: "Ready to close the North King case?",
+    text: "Request service or call. We take water pressure cases across Seattle & the Pacific Northwest, including North King.",
+    primaryLabel: "Request Service",
+    primaryHref: "/#contact",
+    secondaryLabel: "(206) 555-0134",
+    secondaryHref: "tel:+12065550134",
+  },
+  nearbyEyebrow: "Same case · other jurisdictions",
+  nearbyTitle: "Water pressure nearby",
+  backLabel: "← All water pressure areas",
+  metaTitle: "Water pressure in North King",
+  metaDescription: "Water pressure in North King. High or low water pressure is a clue, not always the cause. We trace the pressure problem back to its source. North King County ho",
+};

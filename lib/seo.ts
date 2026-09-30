@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "@/content/site";
-import type { Service, ServiceArea } from "@/lib/types";
+import type { Service, ServiceArea, ServiceAreaPageContent } from "@/lib/types";
+import { getServiceAreaHref, getServiceHref } from "@/lib/serviceRoutes";
 
 export function getSiteUrl(): string {
   const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.trim();
@@ -91,7 +92,7 @@ export function buildServiceMetadata(service: Service): Metadata {
   return buildPageMetadata({
     title: service.name,
     description: `${service.summary} Serving ${site.serviceArea}.`,
-    path: `/services/${service.slug}`,
+    path: getServiceHref(service),
     image: service.image,
     keywords: [
       service.name,
@@ -106,11 +107,12 @@ export function buildServiceMetadata(service: Service): Metadata {
 export function buildServiceAreaMetadata(
   service: Service,
   area: ServiceArea,
+  content: ServiceAreaPageContent,
 ): Metadata {
   return buildPageMetadata({
-    title: `${service.name} in ${area.name}`,
-    description: `${service.summary} ${area.summary}`,
-    path: `/services/${service.slug}/${area.slug}`,
+    title: content.metaTitle,
+    description: content.metaDescription,
+    path: getServiceAreaHref(service, area),
     image: service.image,
     keywords: [
       `${service.name} ${area.name}`,
@@ -192,9 +194,7 @@ export function serviceJsonLd(
   options?: { area?: ServiceArea },
 ) {
   const area = options?.area;
-  const path = area
-    ? `/services/${service.slug}/${area.slug}`
-    : `/services/${service.slug}`;
+  const path = area ? getServiceAreaHref(service, area) : getServiceHref(service);
 
   return {
     "@context": "https://schema.org",

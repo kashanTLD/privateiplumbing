@@ -41,11 +41,6 @@ export function HeroTitle() {
           </span>
         ))}
       </h1>
-      <span
-        data-hero-rule
-        aria-hidden
-        className="mt-5 block h-px w-full max-w-xs origin-left bg-gold sm:max-w-sm"
-      />
     </div>
   );
 }

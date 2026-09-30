@@ -37,6 +37,65 @@ export type ServiceArea = {
   lng: number;
 };
 
+/** Long-form block on a service×area page (heading + 1–2 paragraphs, optional image). */
+export type ServiceAreaContentSection = {
+  id: string;
+  eyebrow?: string;
+  heading: string;
+  paragraphs: readonly string[];
+  image?: string;
+  imageAlt?: string;
+};
+
+/** Mid-page or closing CTA block for a service×area page. */
+export type ServiceAreaCta = {
+  eyebrow?: string;
+  heading: string;
+  text: string;
+  primaryLabel: string;
+  primaryHref: string;
+  secondaryLabel?: string;
+  secondaryHref?: string;
+};
+
+/** Unique copy for `/services/{service}/{area}` pages. */
+export type ServiceAreaPageContent = {
+  title: string;
+  eyebrow: string;
+  summary: string;
+  caseTitle?: string;
+  servingNote: string;
+  evidenceHeading: string;
+  evidence: readonly string[];
+  investigationHeading: string;
+  investigation: string;
+  solutionHeading: string;
+  solution: string;
+  /** At least three editorial sections with optional imagery. */
+  sections: readonly ServiceAreaContentSection[];
+  faqs: {
+    eyebrow: string;
+    title: string;
+    lede?: string;
+    items: readonly FaqItem[];
+  };
+  whyChooseUs: {
+    eyebrow: string;
+    title: string;
+    lede?: string;
+    points: readonly WhyPoint[];
+  };
+  /** First CTA — typically after the case triad. */
+  ctaPrimary: ServiceAreaCta;
+  /** Second CTA — typically before nearby areas / end of page. */
+  ctaSecondary: ServiceAreaCta;
+  nearbyEyebrow: string;
+  nearbyTitle: string;
+  backLabel: string;
+  metaTitle: string;
+  metaDescription: string;
+};
+
 export type DetailField = {
   label: string;
   text: string;
