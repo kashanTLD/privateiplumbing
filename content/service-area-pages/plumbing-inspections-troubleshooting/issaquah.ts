@@ -1,0 +1,131 @@
+import type { ServiceAreaPageContent } from "@/lib/types";
+
+/** Content for `/services/plumbing-inspections-troubleshooting/issaquah` */
+export const page: ServiceAreaPageContent = {
+  title: "Plumbing inspections & troubleshooting in Issaquah",
+  eyebrow: "Open file · Issaquah",
+  summary: "Plumbing inspections & troubleshooting cases in Issaquah: When something feels wrong but the cause is unclear, we inspect the system, gather evidence, and explain what we find. Issaquah WA homes dealing with pressure, leaks, heaters, and remodel plumbing that needs a straight diagnosis.",
+  servingNote: "Serving Issaquah as part of Seattle & the Pacific Northwest.",
+  evidenceHeading: "Clues we see in Issaquah",
+  evidence: [
+    "Unexplained noises, odors, or performance changes",
+    "Pre-purchase or pre-remodel plumbing concerns",
+    "Symptoms that do not match a single fixture",
+    "Prior work that never fully resolved the issue",
+    "Need for a clear written assessment",
+  ],
+  investigationHeading: "Local case work",
+  investigation: "We walk the system methodically — supply, drain, fixtures, and related equipment — and document what the evidence shows. For Issaquah homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  solutionHeading: "Closing the file",
+  solution: "You leave with a clear diagnosis and recommended next steps, whether that is a simple repair or a larger scope of work. That close applies to Issaquah files as well.",
+  sections: [
+    {
+      id: "local-file",
+      eyebrow: "Local file",
+      heading: "Plumbing inspections & troubleshooting across Issaquah",
+      paragraphs: [
+        "Issaquah is part of our Seattle & the Pacific Northwest jurisdiction. When plumbing inspections & troubleshooting symptoms show up in Issaquah homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
+        "Issaquah WA homes dealing with pressure, leaks, heaters, and remodel plumbing that needs a straight diagnosis. That local context helps us ask better questions, but it never replaces a proper investigation of your plumbing inspections & troubleshooting problem.",
+      ],
+      image: "/images/services/plumbing-inspections-troubleshooting.jpg",
+      imageAlt: "Plumbing inspections & troubleshooting work in Issaquah",
+    },
+    {
+      id: "what-to-expect",
+      eyebrow: "On site",
+      heading: "What to expect for plumbing inspections & troubleshooting in Issaquah",
+      paragraphs: [
+        "On a Issaquah visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We walk the system methodically — supply, drain, fixtures, and related equipment — and document what the evidence shows.",
+        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+      ],
+    },
+    {
+      id: "how-we-close",
+      eyebrow: "Case close",
+      heading: "How we close plumbing inspections & troubleshooting cases in Issaquah",
+      paragraphs: [
+        "You leave with a clear diagnosis and recommended next steps, whether that is a simple repair or a larger scope of work.",
+        "For Issaquah homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+      ],
+      image: "/images/services/plumbing-inspections-troubleshooting.jpg",
+      imageAlt: "Residential plumbing investigation in Issaquah",
+    },
+  ],
+  faqs: {
+    eyebrow: "Local questions",
+    title: "Plumbing inspections & troubleshooting FAQs · Issaquah",
+    lede: "Straight answers for Issaquah homes dealing with plumbing inspections & troubleshooting.",
+    items: [
+      {
+        id: "01",
+        question: "Do you handle plumbing inspections & troubleshooting in Issaquah?",
+        answer: "Yes. Issaquah is inside our service area. We investigate and complete plumbing inspections & troubleshooting work for Issaquah homes across Seattle & the Pacific Northwest.",
+      },
+      {
+        id: "02",
+        question: "How fast can you respond in Issaquah?",
+        answer: "Urgent water damage and active leaks get priority. Other plumbing inspections & troubleshooting cases in Issaquah are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+      },
+      {
+        id: "03",
+        question: "What should I prepare before the visit?",
+        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For plumbing inspections & troubleshooting, that early evidence helps us work the Issaquah case faster.",
+      },
+      {
+        id: "04",
+        question: "Is the approach different from other plumbers?",
+        answer: "We diagnose before we repair. In Issaquah, plumbing inspections & troubleshooting calls still follow evidence → investigation → solution — not guess-and-replace.",
+      },
+    ],
+  },
+  whyChooseUs: {
+    eyebrow: "The difference",
+    title: "Why open a plumbing inspections & troubleshooting case with us in Issaquah",
+    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Issaquah homes.",
+    points: [
+      {
+        step: "01",
+        title: "Diagnosis before repair",
+        text: "We name the plumbing inspections & troubleshooting problem before the wrench turns. Issaquah homes deserve a clear cause, not a hopeful swap.",
+      },
+      {
+        step: "02",
+        title: "Real cause, not guesswork",
+        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the plumbing inspections & troubleshooting case is identified.",
+      },
+      {
+        step: "03",
+        title: "Documented local work",
+        text: "Scope, findings, and the fix — left clear for Issaquah homes so you know what was found and what was done.",
+      },
+      {
+        step: "04",
+        title: "Issaquah residential focus",
+        text: "We work Issaquah homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+      },
+    ],
+  },
+  ctaPrimary: {
+    eyebrow: "Open the file",
+    heading: "Need plumbing inspections & troubleshooting help in Issaquah?",
+    text: "Tell us what you are seeing. We will investigate plumbing inspections & troubleshooting issues for Issaquah homes and recommend the right fix.",
+    primaryLabel: "Request Service",
+    primaryHref: "/#contact",
+    secondaryLabel: "(206) 555-0134",
+    secondaryHref: "tel:+12065550134",
+  },
+  ctaSecondary: {
+    eyebrow: "Direct line",
+    heading: "Ready to close the Issaquah case?",
+    text: "Request service or call. We take plumbing inspections & troubleshooting cases across Seattle & the Pacific Northwest, including Issaquah.",
+    primaryLabel: "Request Service",
+    primaryHref: "/#contact",
+    secondaryLabel: "(206) 555-0134",
+    secondaryHref: "tel:+12065550134",
+  },
+  nearbyEyebrow: "Same case · other jurisdictions",
+  nearbyTitle: "Plumbing inspections & troubleshooting nearby",
+  backLabel: "← All plumbing inspections & troubleshooting areas",
+  metaTitle: "Plumbing inspections & troubleshooting in Issaquah",
+  metaDescription: "Plumbing inspections & troubleshooting in Issaquah. When something feels wrong but the cause is unclear, we inspect the system, gather evidence, and explain what we find. Serving Issaquah and Seattle & the Pacific Northwest.",
+};

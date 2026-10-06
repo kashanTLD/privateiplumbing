@@ -1,0 +1,131 @@
+import type { ServiceAreaPageContent } from "@/lib/types";
+
+/** Content for `/services/drain-repair-replacement/kenmore` */
+export const page: ServiceAreaPageContent = {
+  title: "Drain repair & replacement in Kenmore",
+  eyebrow: "Open file · Kenmore",
+  summary: "Drain repair & replacement cases in Kenmore: Failed traps, corroded drain arms, and broken waste lines are repaired or replaced so fixtures drain without leaks. Kenmore WA residential plumbing investigations when the symptom is clear but the cause still needs to be found.",
+  servingNote: "Serving Kenmore as part of Seattle & the Pacific Northwest.",
+  evidenceHeading: "Clues we see in Kenmore",
+  evidence: [
+    "Leaks under sinks at trap or arm",
+    "Corroded metal drain assemblies",
+    "Broken or separated waste fittings",
+    "Odors from failed trap seals",
+    "Recurring clogs at a damaged section",
+  ],
+  investigationHeading: "Local case work",
+  investigation: "We open the drain path, identify the failed fitting or run, and determine the shortest reliable repair versus replacement. For Kenmore homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  solutionHeading: "Closing the file",
+  solution: "Drain assemblies are repaired or replaced and tested with water so leaks and odors stop at the source. That close applies to Kenmore files as well.",
+  sections: [
+    {
+      id: "local-file",
+      eyebrow: "Local file",
+      heading: "Drain repair & replacement across Kenmore",
+      paragraphs: [
+        "Kenmore is part of our Seattle & the Pacific Northwest jurisdiction. When drain repair & replacement symptoms show up in Kenmore homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
+        "Kenmore WA residential plumbing investigations when the symptom is clear but the cause still needs to be found. That local context helps us ask better questions, but it never replaces a proper investigation of your drain repair & replacement problem.",
+      ],
+      image: "/images/services/drain-repair-replacement.jpg",
+      imageAlt: "Drain repair & replacement work in Kenmore",
+    },
+    {
+      id: "what-to-expect",
+      eyebrow: "On site",
+      heading: "What to expect for drain repair & replacement in Kenmore",
+      paragraphs: [
+        "On a Kenmore visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We open the drain path, identify the failed fitting or run, and determine the shortest reliable repair versus replacement.",
+        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+      ],
+    },
+    {
+      id: "how-we-close",
+      eyebrow: "Case close",
+      heading: "How we close drain repair & replacement cases in Kenmore",
+      paragraphs: [
+        "Drain assemblies are repaired or replaced and tested with water so leaks and odors stop at the source.",
+        "For Kenmore homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+      ],
+      image: "/images/services/drain-repair-replacement.jpg",
+      imageAlt: "Residential plumbing investigation in Kenmore",
+    },
+  ],
+  faqs: {
+    eyebrow: "Local questions",
+    title: "Drain repair & replacement FAQs · Kenmore",
+    lede: "Straight answers for Kenmore homes dealing with drain repair & replacement.",
+    items: [
+      {
+        id: "01",
+        question: "Do you handle drain repair & replacement in Kenmore?",
+        answer: "Yes. Kenmore is inside our service area. We investigate and complete drain repair & replacement work for Kenmore homes across Seattle & the Pacific Northwest.",
+      },
+      {
+        id: "02",
+        question: "How fast can you respond in Kenmore?",
+        answer: "Urgent water damage and active leaks get priority. Other drain repair & replacement cases in Kenmore are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+      },
+      {
+        id: "03",
+        question: "What should I prepare before the visit?",
+        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For drain repair & replacement, that early evidence helps us work the Kenmore case faster.",
+      },
+      {
+        id: "04",
+        question: "Is the approach different from other plumbers?",
+        answer: "We diagnose before we repair. In Kenmore, drain repair & replacement calls still follow evidence → investigation → solution — not guess-and-replace.",
+      },
+    ],
+  },
+  whyChooseUs: {
+    eyebrow: "The difference",
+    title: "Why open a drain repair & replacement case with us in Kenmore",
+    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Kenmore homes.",
+    points: [
+      {
+        step: "01",
+        title: "Diagnosis before repair",
+        text: "We name the drain repair & replacement problem before the wrench turns. Kenmore homes deserve a clear cause, not a hopeful swap.",
+      },
+      {
+        step: "02",
+        title: "Real cause, not guesswork",
+        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the drain repair & replacement case is identified.",
+      },
+      {
+        step: "03",
+        title: "Documented local work",
+        text: "Scope, findings, and the fix — left clear for Kenmore homes so you know what was found and what was done.",
+      },
+      {
+        step: "04",
+        title: "Kenmore residential focus",
+        text: "We work Kenmore homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+      },
+    ],
+  },
+  ctaPrimary: {
+    eyebrow: "Open the file",
+    heading: "Need drain repair & replacement help in Kenmore?",
+    text: "Tell us what you are seeing. We will investigate drain repair & replacement issues for Kenmore homes and recommend the right fix.",
+    primaryLabel: "Request Service",
+    primaryHref: "/#contact",
+    secondaryLabel: "(206) 555-0134",
+    secondaryHref: "tel:+12065550134",
+  },
+  ctaSecondary: {
+    eyebrow: "Direct line",
+    heading: "Ready to close the Kenmore case?",
+    text: "Request service or call. We take drain repair & replacement cases across Seattle & the Pacific Northwest, including Kenmore.",
+    primaryLabel: "Request Service",
+    primaryHref: "/#contact",
+    secondaryLabel: "(206) 555-0134",
+    secondaryHref: "tel:+12065550134",
+  },
+  nearbyEyebrow: "Same case · other jurisdictions",
+  nearbyTitle: "Drain repair & replacement nearby",
+  backLabel: "← All drain repair & replacement areas",
+  metaTitle: "Drain repair & replacement in Kenmore",
+  metaDescription: "Drain repair & replacement in Kenmore. Failed traps, corroded drain arms, and broken waste lines are repaired or replaced so fixtures drain without leaks. Serving Kenmore and Seattle & the Pacific Northwest.",
+};

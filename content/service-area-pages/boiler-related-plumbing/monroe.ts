@@ -1,0 +1,131 @@
+import type { ServiceAreaPageContent } from "@/lib/types";
+
+/** Content for `/services/boiler-related-plumbing/monroe` */
+export const page: ServiceAreaPageContent = {
+  title: "Boiler-related plumbing in Monroe",
+  eyebrow: "Open file · Monroe",
+  summary: "Boiler-related plumbing cases in Monroe: Near-boiler piping, feeds, relief valves, and closely related connections are investigated when the hydronic plant misbehaves. Monroe WA plumbing cases from service lines to water heaters — followed from evidence through solution.",
+  servingNote: "Serving Monroe as part of Seattle & the Pacific Northwest.",
+  evidenceHeading: "Clues we see in Monroe",
+  evidence: [
+    "Leaks at near-boiler piping",
+    "Relief valve discharge",
+    "Feed-water or pressure issues",
+    "Failed isolation or purge valves",
+    "Corrosion on boiler connections",
+  ],
+  investigationHeading: "Local case work",
+  investigation: "We focus on the plumbing connected to the boiler — valves, feeds, expansion, and relief path — to find what failed. For Monroe homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  solutionHeading: "Closing the file",
+  solution: "Boiler-related plumbing is repaired or replaced so the plant can operate safely and hold pressure correctly. That close applies to Monroe files as well.",
+  sections: [
+    {
+      id: "local-file",
+      eyebrow: "Local file",
+      heading: "Boiler-related plumbing across Monroe",
+      paragraphs: [
+        "Monroe is part of our Seattle & the Pacific Northwest jurisdiction. When boiler-related plumbing symptoms show up in Monroe homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
+        "Monroe WA plumbing cases from service lines to water heaters — followed from evidence through solution. That local context helps us ask better questions, but it never replaces a proper investigation of your boiler-related plumbing problem.",
+      ],
+      image: "/images/services/boiler-related-plumbing.jpg",
+      imageAlt: "Boiler-related plumbing work in Monroe",
+    },
+    {
+      id: "what-to-expect",
+      eyebrow: "On site",
+      heading: "What to expect for boiler-related plumbing in Monroe",
+      paragraphs: [
+        "On a Monroe visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We focus on the plumbing connected to the boiler — valves, feeds, expansion, and relief path — to find what failed.",
+        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+      ],
+    },
+    {
+      id: "how-we-close",
+      eyebrow: "Case close",
+      heading: "How we close boiler-related plumbing cases in Monroe",
+      paragraphs: [
+        "Boiler-related plumbing is repaired or replaced so the plant can operate safely and hold pressure correctly.",
+        "For Monroe homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+      ],
+      image: "/images/services/boiler-related-plumbing.jpg",
+      imageAlt: "Residential plumbing investigation in Monroe",
+    },
+  ],
+  faqs: {
+    eyebrow: "Local questions",
+    title: "Boiler-related plumbing FAQs · Monroe",
+    lede: "Straight answers for Monroe homes dealing with boiler-related plumbing.",
+    items: [
+      {
+        id: "01",
+        question: "Do you handle boiler-related plumbing in Monroe?",
+        answer: "Yes. Monroe is inside our service area. We investigate and complete boiler-related plumbing work for Monroe homes across Seattle & the Pacific Northwest.",
+      },
+      {
+        id: "02",
+        question: "How fast can you respond in Monroe?",
+        answer: "Urgent water damage and active leaks get priority. Other boiler-related plumbing cases in Monroe are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+      },
+      {
+        id: "03",
+        question: "What should I prepare before the visit?",
+        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For boiler-related plumbing, that early evidence helps us work the Monroe case faster.",
+      },
+      {
+        id: "04",
+        question: "Is the approach different from other plumbers?",
+        answer: "We diagnose before we repair. In Monroe, boiler-related plumbing calls still follow evidence → investigation → solution — not guess-and-replace.",
+      },
+    ],
+  },
+  whyChooseUs: {
+    eyebrow: "The difference",
+    title: "Why open a boiler-related plumbing case with us in Monroe",
+    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Monroe homes.",
+    points: [
+      {
+        step: "01",
+        title: "Diagnosis before repair",
+        text: "We name the boiler-related plumbing problem before the wrench turns. Monroe homes deserve a clear cause, not a hopeful swap.",
+      },
+      {
+        step: "02",
+        title: "Real cause, not guesswork",
+        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the boiler-related plumbing case is identified.",
+      },
+      {
+        step: "03",
+        title: "Documented local work",
+        text: "Scope, findings, and the fix — left clear for Monroe homes so you know what was found and what was done.",
+      },
+      {
+        step: "04",
+        title: "Monroe residential focus",
+        text: "We work Monroe homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+      },
+    ],
+  },
+  ctaPrimary: {
+    eyebrow: "Open the file",
+    heading: "Need boiler-related plumbing help in Monroe?",
+    text: "Tell us what you are seeing. We will investigate boiler-related plumbing issues for Monroe homes and recommend the right fix.",
+    primaryLabel: "Request Service",
+    primaryHref: "/#contact",
+    secondaryLabel: "(206) 555-0134",
+    secondaryHref: "tel:+12065550134",
+  },
+  ctaSecondary: {
+    eyebrow: "Direct line",
+    heading: "Ready to close the Monroe case?",
+    text: "Request service or call. We take boiler-related plumbing cases across Seattle & the Pacific Northwest, including Monroe.",
+    primaryLabel: "Request Service",
+    primaryHref: "/#contact",
+    secondaryLabel: "(206) 555-0134",
+    secondaryHref: "tel:+12065550134",
+  },
+  nearbyEyebrow: "Same case · other jurisdictions",
+  nearbyTitle: "Boiler-related plumbing nearby",
+  backLabel: "← All boiler-related plumbing areas",
+  metaTitle: "Boiler-related plumbing in Monroe",
+  metaDescription: "Boiler-related plumbing in Monroe. Near-boiler piping, feeds, relief valves, and closely related connections are investigated when the hydronic plant misbehaves. Serving Monroe and Seattle & the Pacific Northwest.",
+};
