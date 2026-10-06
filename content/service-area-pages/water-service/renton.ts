@@ -47,7 +47,7 @@ export const page: ServiceAreaPageContent = {
         "Repair or replacement is scoped to the actual failure so the home’s water supply is restored correctly.",
         "For Renton households, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/hidden-leaks.jpg",
+      image: "/images/services/water-service.jpg",
       imageAlt: "Residential plumbing investigation in Renton",
     },
   ],

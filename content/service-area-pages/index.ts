@@ -1,6 +1,7 @@
 import { areas } from "@/content/areas";
 import { services } from "@/content/services";
 import type { ServiceAreaPageContent } from "@/lib/types";
+import { buildServiceAreaPage } from "./buildPage";
 import { waterHeatersPages } from "./water-heaters";
 import { hiddenLeaksPages } from "./hidden-leaks";
 import { waterServicePages } from "./water-service";
@@ -23,10 +24,11 @@ export const serviceAreaPageUi = {
 } as const;
 
 /**
- * Merged page copy for every `/services/{service}/{area}` route.
+ * Hand-written page copy for the original service×area matrix.
  * Edit a single page at `content/service-area-pages/{service}/{area}.ts`.
+ * Entries for areas no longer in `content/areas.ts` are ignored.
  */
-export const serviceAreaPages = {
+const handwrittenServiceAreaPages = {
   ...waterHeatersPages,
   ...hiddenLeaksPages,
   ...waterServicePages,
@@ -39,6 +41,47 @@ export const serviceAreaPages = {
   ...codeCorrectionsPages,
   ...unusualProblemsPages,
 } as Record<ServiceAreaPageKey, ServiceAreaPageContent>;
+
+function isActiveServiceAreaKey(key: string): boolean {
+  const [serviceSlug, areaSlug] = key.split("/");
+  return (
+    services.some((service) => service.slug === serviceSlug) &&
+    areas.list.some((area) => area.slug === areaSlug)
+  );
+}
+
+/**
+ * Fills any service×area combination that does not yet have a hand-written
+ * page, using the same structure and voice as the existing templates.
+ */
+function buildServiceAreaPageRegistry(): Record<
+  ServiceAreaPageKey,
+  ServiceAreaPageContent
+> {
+  const pages: Record<string, ServiceAreaPageContent> = {};
+
+  for (const [key, content] of Object.entries(handwrittenServiceAreaPages)) {
+    if (isActiveServiceAreaKey(key)) {
+      pages[key] = content;
+    }
+  }
+
+  for (const service of services) {
+    for (const area of areas.list) {
+      const key = getServiceAreaPageKey(service.slug, area.slug);
+      if (!(key in pages)) {
+        pages[key] = buildServiceAreaPage(service, area);
+      }
+    }
+  }
+
+  return pages as Record<ServiceAreaPageKey, ServiceAreaPageContent>;
+}
+
+/**
+ * Merged page copy for every `/services/{service}/{area}` route.
+ */
+export const serviceAreaPages = buildServiceAreaPageRegistry();
 
 export function getServiceAreaPageKey(
   serviceSlug: string,

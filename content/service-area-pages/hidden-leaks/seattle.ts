@@ -47,7 +47,7 @@ export const page: ServiceAreaPageContent = {
         "Once the source is confirmed, we repair or replace the failed section and help you understand what the evidence showed.",
         "For Seattle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/drains.jpg",
+      image: "/images/services/hidden-leaks.jpg",
       imageAlt: "Residential plumbing investigation in Seattle",
     },
   ],

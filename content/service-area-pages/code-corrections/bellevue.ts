@@ -54,7 +54,7 @@ export const page: ServiceAreaPageContent = {
         "Bring the permit history, inspection reports, correction lists, and any emails or photos from the inspector or general contractor. We walk the affected areas, compare the list to the installed work, and identify what must change versus what is already acceptable.",
         "You leave with a clear scope: which corrections we recommend, in what order, and what still depends on other trades or a follow-up inspection. Major work does not start until the diagnosis and path are plain — especially when a sale date or final inspection is on the calendar.",
       ],
-      image: "/images/services/valves.jpg",
+      image: "/images/services/code-corrections.jpg",
       imageAlt: "Inspecting residential plumbing for Bellevue code compliance",
     },
     {
@@ -74,7 +74,7 @@ export const page: ServiceAreaPageContent = {
         "Bellevue real estate and insurance files sometimes require plumbing corrections before closing or coverage. Deadlines are real; guesswork is not. We focus on the contingency language and the inspector’s notes so the work addresses what was required — not a vague “bring everything up to new-construction standard” unless that is truly the case.",
         "A clean explanation of what was corrected helps buyers, sellers, and lenders. Documented, compliant work is how those files close without last-minute surprises.",
       ],
-      image: "/images/services/water-service.jpg",
+      image: "/images/services/code-corrections.jpg",
       imageAlt: "Residential plumbing corrections tied to Bellevue property requirements",
     },
     {
@@ -103,7 +103,7 @@ export const page: ServiceAreaPageContent = {
         "Corrections are completed so the affected plumbing meets the requirements of the job. Temporary patches that will fail the next visit are not a close.",
         "For Bellevue residences that means compliant work you can stand behind at inspection, a plain-language account of what changed, and a system left in proper working order. The file ends when the corrections are done and the path to sign-off is clear.",
       ],
-      image: "/images/services/repipes.jpg",
+      image: "/images/services/code-corrections.jpg",
       imageAlt: "Completing plumbing corrections on a Bellevue residence",
     },
   ],

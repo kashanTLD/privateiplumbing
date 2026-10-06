@@ -47,7 +47,7 @@ export const page: ServiceAreaPageContent = {
         "When repiping is the right call, we plan and execute the work to restore a reliable distribution system.",
         "For Tacoma homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/valves.jpg",
+      image: "/images/services/repipes.jpg",
       imageAlt: "Residential plumbing investigation in Tacoma",
     },
   ],

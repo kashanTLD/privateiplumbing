@@ -47,7 +47,7 @@ export const page: ServiceAreaPageContent = {
         "The repair follows the diagnosis — even when the problem does not fit a standard brochure category.",
         "For North King County homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/repipes.jpg",
+      image: "/images/services/unusual-problems.jpg",
       imageAlt: "Residential plumbing investigation in North King",
     },
   ],

@@ -47,7 +47,7 @@ export const page: ServiceAreaPageContent = {
         "Clearing, repair, or further investigation is chosen based on the evidence so the drainage problem does not simply reopen the next week.",
         "For North King County homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/valves.jpg",
+      image: "/images/services/drains.jpg",
       imageAlt: "Residential plumbing investigation in North King",
     },
   ],

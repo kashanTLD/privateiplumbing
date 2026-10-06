@@ -47,7 +47,7 @@ export const page: ServiceAreaPageContent = {
         "Corrections are completed so the affected plumbing meets requirements and the file can close with the inspector — and with you.",
         "For South King County homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/hidden-leaks.jpg",
+      image: "/images/services/code-corrections.jpg",
       imageAlt: "Residential plumbing investigation in South King",
     },
   ],

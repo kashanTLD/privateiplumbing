@@ -47,7 +47,7 @@ export const page: ServiceAreaPageContent = {
         "Piping is installed or corrected to meet the requirements of the appliance and the jurisdiction — then tested and left ready for use.",
         "For Eastside communities, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/water-pressure.jpg",
+      image: "/images/services/gas-piping.jpg",
       imageAlt: "Residential plumbing investigation in Eastside",
     },
   ],

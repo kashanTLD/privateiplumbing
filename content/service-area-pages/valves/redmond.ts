@@ -47,7 +47,7 @@ export const page: ServiceAreaPageContent = {
         "Failed valves are repaired or replaced so you can shut the system down when you need to — and so the leak stops at the source.",
         "For Redmond homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/drains.jpg",
+      image: "/images/services/valves.jpg",
       imageAlt: "Residential plumbing investigation in Redmond",
     },
   ],

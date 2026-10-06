@@ -104,13 +104,14 @@ export function ServiceDetailPage({
 
         <section className="mt-20 border-t border-gold/20 pt-14 sm:mt-24 sm:pt-16">
           <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
-            Jurisdiction
+            Service areas
           </p>
           <h2 className="mt-3 font-display text-4xl leading-[0.9] font-extrabold tracking-[-0.02em] text-paper uppercase sm:text-5xl">
             {service.name} by area
           </h2>
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted">
-            We take this case across {site.serviceArea}. Choose your area for a local file.
+            We take this case across Seattle, the Eastside, and Snohomish County.
+            Choose your city for a local file.
           </p>
           <div className="mt-10">
             <ServiceAreaGrid service={service} areas={areas} />

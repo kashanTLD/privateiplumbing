@@ -96,12 +96,15 @@ export function ServiceAreas() {
             >
               {areas.list.map((area) => (
                 <li
-                  key={area.name}
+                  key={area.slug}
                   data-areas-tag
-                  className="flex items-center gap-2 bg-panel px-3 py-3 font-mono text-[0.72rem] tracking-[0.16em] text-paper uppercase"
+                  className="flex min-h-12 items-center gap-2 bg-panel px-3 py-3 font-mono text-[0.68rem] leading-snug tracking-[0.12em] text-paper uppercase sm:text-[0.72rem] sm:tracking-[0.16em]"
                 >
                   <EvidenceMarker className="size-3.5 shrink-0 text-gold" />
-                  {area.name}
+                  <span>
+                    {area.name}
+                    <span className="text-muted"> WA</span>
+                  </span>
                 </li>
               ))}
             </ul>

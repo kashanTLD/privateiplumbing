@@ -48,7 +48,7 @@ export const page: ServiceAreaPageContent = {
         "The fix matches the diagnosis: adjustment, repair, or replacement that restores safe, usable pressure.",
         "For Everett residences, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/hidden-leaks.jpg",
+      image: "/images/services/water-pressure.jpg",
       imageAlt: "Residential plumbing investigation in Everett",
     },
   ],

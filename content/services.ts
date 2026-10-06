@@ -1,3 +1,4 @@
+import { additionalServices } from "./additionalServices";
 import type { Service } from "@/lib/types";
 
 export const servicesIndex = {
@@ -8,7 +9,7 @@ export const servicesIndex = {
     "Not sure which file your problem belongs in? Tell us what you are seeing — we will open the case.",
 } as const;
 
-export const services: Service[] = [
+const coreServices: Service[] = [
   {
     slug: "water-heaters",
     name: "Water heaters",
@@ -209,6 +210,9 @@ export const services: Service[] = [
       "The repair follows the diagnosis — even when the problem does not fit a standard brochure category.",
   },
 ];
+
+/** Core case types plus the extended residential catalog. */
+export const services: Service[] = [...coreServices, ...additionalServices];
 
 export const closingService: Service = {
   slug: "not-listed",

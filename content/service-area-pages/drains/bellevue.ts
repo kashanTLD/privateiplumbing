@@ -54,7 +54,7 @@ export const page: ServiceAreaPageContent = {
         "We start with what you have already noticed: when it began, which rooms are affected, whether it returns after store-bought clearers, and any recent landscaping, heavy cooking, or plumbing work nearby. Then we inspect accessible cleanouts, fixtures, and the pattern of flow — separating a surface clog from a deeper restriction.",
         "When the evidence calls for it, we go further: mechanical clearing sized to the problem, assessment of grease or root conditions, and recommendations for repair or follow-up if the line’s condition will not hold a temporary fix. You leave knowing what we found and what we recommend next — not a vague “we snaked it.”",
       ],
-      image: "/images/services/hidden-leaks.jpg",
+      image: "/images/services/drains.jpg",
       imageAlt: "Tracing drainage symptoms in a Bellevue residence",
     },
     {
@@ -74,7 +74,7 @@ export const page: ServiceAreaPageContent = {
         "Kitchen drains in Bellevue often carry grease and food solids that coat the pipe over time. Bathroom lines collect hair and soap. Laundry stands can add lint and residue. Each leaves a different fingerprint — and clearing one without understanding the others can push debris into a worse spot.",
         "When the main lateral is involved, backups can show up at the lowest fixtures first. We prioritize protecting the home from sewage backup while we work the diagnosis, then choose clearing or repair based on what the line will actually support.",
       ],
-      image: "/images/services/valves.jpg",
+      image: "/images/services/drains.jpg",
       imageAlt: "Residential drain and plumbing system components",
     },
     {
@@ -94,7 +94,7 @@ export const page: ServiceAreaPageContent = {
         "Clearing, repair, or further investigation is chosen from the evidence so the drainage problem does not simply reopen the next week. Temporary relief without a cause is not a close.",
         "For Bellevue residences that means restored drainage you can trust, plain-language findings, and a path forward if the line needs more than a single clear. The file ends when the cause is understood and the system is left working.",
       ],
-      image: "/images/services/repipes.jpg",
+      image: "/images/services/drains.jpg",
       imageAlt: "Completing residential plumbing work in Bellevue",
     },
   ],

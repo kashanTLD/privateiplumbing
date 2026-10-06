@@ -47,7 +47,7 @@ export const page: ServiceAreaPageContent = {
         "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
         "For Redmond homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/drains.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "Residential plumbing investigation in Redmond",
     },
   ],

@@ -47,7 +47,7 @@ export const page: ServiceAreaPageContent = {
         "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork.",
         "For Renton households, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/hidden-leaks.jpg",
+      image: "/images/services/tankless-systems.jpg",
       imageAlt: "Residential plumbing investigation in Renton",
     },
   ],
