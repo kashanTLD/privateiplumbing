@@ -1,7 +1,7 @@
 import { hero } from "@/content/hero";
 
 const display =
-  "font-display text-[clamp(3.25rem,13.5vw,10.5rem)] leading-[0.8] font-extrabold tracking-[-0.035em] uppercase [font-kerning:none]";
+  "hero-display font-display leading-[0.82] font-extrabold tracking-[-0.035em] uppercase [font-kerning:none]";
 
 export function HeroTitle() {
   return (
@@ -34,7 +34,7 @@ export function HeroTitle() {
         {hero.lines.map((line) => (
           <span key={line} className="block">
             <span data-hero-mask className="block">
-              <span data-hero-line data-hero-reveal className="block whitespace-nowrap">
+              <span data-hero-line data-hero-reveal className="block max-w-full whitespace-nowrap">
                 {line}
               </span>
             </span>

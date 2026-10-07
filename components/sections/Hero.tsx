@@ -15,13 +15,13 @@ export function Hero() {
   useHeroMotion({ root, video });
 
   return (
-    <section ref={root} className="relative h-svh overflow-hidden bg-ink">
+    <section ref={root} className="relative min-h-svh overflow-x-clip bg-ink">
       <HeroBackdrop videoRef={video} />
       <HeroFileMeta />
       <HeroEvidence />
       <div
         data-hero-copy
-        className="relative z-10 flex h-full flex-col justify-end px-5 pt-24 pb-8 sm:px-8 sm:pb-10 lg:px-12 lg:pr-48"
+        className="@container relative z-10 flex min-h-svh flex-col justify-end px-5 pt-28 pb-8 sm:px-8 sm:pt-32 sm:pb-10 lg:px-12 lg:pr-48"
       >
         <HeroTitle />
         <HeroSupport />

@@ -5,7 +5,7 @@ import { site } from "@/content/site";
 
 export function HeroSupport() {
   return (
-    <div data-hero-support className="mt-6 flex max-w-xl flex-col gap-6">
+    <div data-hero-support className="mt-5 flex max-w-xl flex-col gap-4 sm:mt-6 sm:gap-6">
       <div data-hero-slogan data-hero-reveal>
         <Slogan className="text-2xl sm:text-3xl lg:text-4xl" />
       </div>
