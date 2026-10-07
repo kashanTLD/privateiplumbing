@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Kenmore visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We identify whether the flapper, fill valve, flush valve, or supply is the failed component before recommending parts or replacement.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/kitchen-remodel-plumbing.jpg",
+      imageAlt: "On-site toilet repair investigation in Kenmore",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Failed toilet components are repaired or replaced so the fixture stops wasting water and flushes correctly.",
         "For Kenmore homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/toilet-repair.jpg",
-      imageAlt: "Residential plumbing investigation in Kenmore",
+      image: "/images/services/utility-sink-installation.jpg",
+      imageAlt: "Closing a toilet repair case in Kenmore",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Kenmore homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for toilet repair in Kenmore",
+    paragraphs: ["If toilet repair clues are stacking up in Kenmore, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/pex-a-repiping.jpg",
+    imageAlt: "Toilet repair service call in Kenmore",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Toilet repair in Kenmore & nearby",
+    paragraphs: ["We take toilet repair cases for Kenmore homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for toilet repair in Kenmore",
+    paragraphs: ["Private I Plumbing investigates toilet repair problems in Kenmore before the wrench turns. Evidence first, then diagnosis, then the fix — so Kenmore homes get a clear cause and a repair that holds."],
+    image: "/images/services/sewer-drain-camera-inspections.jpg",
+    imageAlt: "Why choose Private I Plumbing for toilet repair in Kenmore",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

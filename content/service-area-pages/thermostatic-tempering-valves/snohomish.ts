@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Snohomish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check valve operation, setpoints, and connections to confirm whether the tempering valve needs service or replacement.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/dishwasher-installation-plumbing.jpg",
+      imageAlt: "On-site thermostatic / tempering valves investigation in Snohomish",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Failed tempering valves are replaced and set correctly so outlet temperatures stay safe and consistent.",
         "For Snohomish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/thermostatic-tempering-valves.jpg",
-      imageAlt: "Residential plumbing investigation in Snohomish",
+      image: "/images/services/laundry-boxes-drain-pans.jpg",
+      imageAlt: "Closing a thermostatic / tempering valves case in Snohomish",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Snohomish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for thermostatic / tempering valves in Snohomish",
+    paragraphs: ["If thermostatic / tempering valves clues are stacking up in Snohomish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/faucet-installation-replacement.jpg",
+    imageAlt: "Thermostatic / tempering valves service call in Snohomish",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Thermostatic / tempering valves in Snohomish & nearby",
+    paragraphs: ["We take thermostatic / tempering valves cases for Snohomish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for thermostatic / tempering valves in Snohomish",
+    paragraphs: ["Private I Plumbing investigates thermostatic / tempering valves problems in Snohomish before the wrench turns. Evidence first, then diagnosis, then the fix — so Snohomish homes get a clear cause and a repair that holds."],
+    image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+    imageAlt: "Why choose Private I Plumbing for thermostatic / tempering valves in Snohomish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

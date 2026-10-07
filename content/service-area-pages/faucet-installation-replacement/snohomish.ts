@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Snohomish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We verify hole configuration, supply shutoffs, and drain clearance so the new faucet fits and seals correctly.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/expansion-tanks.jpg",
+      imageAlt: "On-site faucet installation & replacement investigation in Snohomish",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The faucet is installed, connected, and tested — no drips, correct flow, clean finish under the sink.",
         "For Snohomish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/faucet-installation-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Snohomish",
+      image: "/images/services/plumbing-inspections-troubleshooting.jpg",
+      imageAlt: "Closing a faucet installation & replacement case in Snohomish",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Snohomish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for faucet installation & replacement in Snohomish",
+    paragraphs: ["If faucet installation & replacement clues are stacking up in Snohomish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+    imageAlt: "Faucet installation & replacement service call in Snohomish",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Faucet installation & replacement in Snohomish & nearby",
+    paragraphs: ["We take faucet installation & replacement cases for Snohomish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for faucet installation & replacement in Snohomish",
+    paragraphs: ["Private I Plumbing investigates faucet installation & replacement problems in Snohomish before the wrench turns. Evidence first, then diagnosis, then the fix — so Snohomish homes get a clear cause and a repair that holds."],
+    image: "/images/services/laundry-boxes-drain-pans.jpg",
+    imageAlt: "Why choose Private I Plumbing for faucet installation & replacement in Snohomish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

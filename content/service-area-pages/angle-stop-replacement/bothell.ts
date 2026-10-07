@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Bothell visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check the stop, supply line, and fixture connection to confirm the stop is the failure — not the fixture above it.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/thermostatic-tempering-valves.jpg",
+      imageAlt: "On-site angle-stop replacement investigation in Bothell",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Failed angle stops are replaced with reliable shutoffs and new supply connections as needed.",
         "For Bothell homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/angle-stop-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Bothell",
+      image: "/images/services/bidet-installation.jpg",
+      imageAlt: "Closing a angle-stop replacement case in Bothell",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Bothell homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for angle-stop replacement in Bothell",
+    paragraphs: ["If angle-stop replacement clues are stacking up in Bothell, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/waste-and-vent-piping.jpg",
+    imageAlt: "Angle-stop replacement service call in Bothell",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Angle-stop replacement in Bothell & nearby",
+    paragraphs: ["We take angle-stop replacement cases for Bothell homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for angle-stop replacement in Bothell",
+    paragraphs: ["Private I Plumbing investigates angle-stop replacement problems in Bothell before the wrench turns. Evidence first, then diagnosis, then the fix — so Bothell homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-service-repair.jpg",
+    imageAlt: "Why choose Private I Plumbing for angle-stop replacement in Bothell",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

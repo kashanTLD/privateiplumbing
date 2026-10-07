@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mountlake Terrace visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We focus on the plumbing connected to the boiler — valves, feeds, expansion, and relief path — to find what failed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-pressure-diagnosis-repair.jpg",
+      imageAlt: "On-site boiler-related plumbing investigation in Mountlake Terrace",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Boiler-related plumbing is repaired or replaced so the plant can operate safely and hold pressure correctly.",
         "For Mountlake Terrace homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/boiler-related-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Mountlake Terrace",
+      image: "/images/services/faucet-installation-replacement.jpg",
+      imageAlt: "Closing a boiler-related plumbing case in Mountlake Terrace",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for boiler-related plumbing in Mountlake Terrace",
+    paragraphs: ["If boiler-related plumbing clues are stacking up in Mountlake Terrace, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/backflow-dcva-installation-replacement.jpg",
+    imageAlt: "Boiler-related plumbing service call in Mountlake Terrace",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Boiler-related plumbing in Mountlake Terrace & nearby",
+    paragraphs: ["We take boiler-related plumbing cases for Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for boiler-related plumbing in Mountlake Terrace",
+    paragraphs: ["Private I Plumbing investigates boiler-related plumbing problems in Mountlake Terrace before the wrench turns. Evidence first, then diagnosis, then the fix — so Mountlake Terrace homes get a clear cause and a repair that holds."],
+    image: "/images/services/dishwasher-installation-plumbing.jpg",
+    imageAlt: "Why choose Private I Plumbing for boiler-related plumbing in Mountlake Terrace",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

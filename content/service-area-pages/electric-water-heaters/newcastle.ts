@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We test power, elements, thermostats, and tank integrity to isolate the failed part of the electric water heater case.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+      imageAlt: "On-site electric water heaters investigation in Newcastle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Elements and controls are repaired when appropriate. The tank is replaced when leaks or age make further repair unreliable.",
         "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/electric-water-heaters.jpg",
-      imageAlt: "Residential plumbing investigation in Newcastle",
+      image: "/images/services/tankless-systems.jpg",
+      imageAlt: "Closing a electric water heaters case in Newcastle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for electric water heaters in Newcastle",
+    paragraphs: ["If electric water heaters clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-heaters.jpg",
+    imageAlt: "Electric water heaters service call in Newcastle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Electric water heaters in Newcastle & nearby",
+    paragraphs: ["We take electric water heaters cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for electric water heaters in Newcastle",
+    paragraphs: ["Private I Plumbing investigates electric water heaters problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
+    image: "/images/services/hot-water-recirculation.jpg",
+    imageAlt: "Why choose Private I Plumbing for electric water heaters in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

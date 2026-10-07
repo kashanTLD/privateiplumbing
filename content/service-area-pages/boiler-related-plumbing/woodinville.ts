@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Woodinville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We focus on the plumbing connected to the boiler — valves, feeds, expansion, and relief path — to find what failed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/gas-piping.jpg",
+      imageAlt: "On-site boiler-related plumbing investigation in Woodinville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Boiler-related plumbing is repaired or replaced so the plant can operate safely and hold pressure correctly.",
         "For Woodinville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/boiler-related-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Woodinville",
+      image: "/images/services/repipes.jpg",
+      imageAlt: "Closing a boiler-related plumbing case in Woodinville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Woodinville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for boiler-related plumbing in Woodinville",
+    paragraphs: ["If boiler-related plumbing clues are stacking up in Woodinville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/kitchen-plumbing.jpg",
+    imageAlt: "Boiler-related plumbing service call in Woodinville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Boiler-related plumbing in Woodinville & nearby",
+    paragraphs: ["We take boiler-related plumbing cases for Woodinville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for boiler-related plumbing in Woodinville",
+    paragraphs: ["Private I Plumbing investigates boiler-related plumbing problems in Woodinville before the wrench turns. Evidence first, then diagnosis, then the fix — so Woodinville homes get a clear cause and a repair that holds."],
+    image: "/images/services/permit-related-plumbing-work.jpg",
+    imageAlt: "Why choose Private I Plumbing for boiler-related plumbing in Woodinville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

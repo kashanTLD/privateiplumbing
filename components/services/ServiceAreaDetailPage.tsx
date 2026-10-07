@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { ServiceAreaFaqList } from "@/components/services/ServiceAreaFaqList";
+import { ServiceAreaFocusMap } from "@/components/services/ServiceAreaFocusMap";
 import { ServiceAreaGrid } from "@/components/services/ServiceAreaGrid";
 import { ServiceBreadcrumb } from "@/components/services/ServiceBreadcrumb";
 import { Button } from "@/components/ui/Button";
@@ -58,6 +59,65 @@ function ServiceAreaCtaBlock({
             {cta.secondaryLabel}
           </Button>
         ) : null}
+      </div>
+    </section>
+  );
+}
+
+function ServiceAreaMediaCopy({
+  eyebrow,
+  heading,
+  paragraphs,
+  image,
+  imageAlt,
+  imageOnRight = false,
+  largeHeading = false,
+}: {
+  eyebrow?: string;
+  heading: string;
+  paragraphs: readonly string[];
+  image: string;
+  imageAlt?: string;
+  imageOnRight?: boolean;
+  largeHeading?: boolean;
+}) {
+  return (
+    <section className="mt-20 grid items-center gap-10 border-t border-gold/20 pt-14 sm:mt-24 sm:pt-16 lg:grid-cols-2 lg:gap-16">
+      <div
+        className={`relative aspect-4/5 overflow-hidden bg-panel sm:aspect-5/4 ${
+          imageOnRight ? "lg:order-2" : ""
+        }`}
+      >
+        <Image
+          src={image}
+          alt={imageAlt ?? ""}
+          fill
+          sizes="(max-width: 1024px) 100vw, 50vw"
+          className="object-cover"
+        />
+      </div>
+      <div className={imageOnRight ? "lg:order-1" : undefined}>
+        {eyebrow ? (
+          <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
+            {eyebrow}
+          </p>
+        ) : null}
+        <h2
+          className={`mt-3 font-display leading-[0.9] font-extrabold tracking-[-0.02em] text-paper uppercase ${
+            largeHeading
+              ? "text-4xl sm:text-5xl"
+              : "text-3xl sm:text-4xl"
+          }`}
+        >
+          {heading}
+        </h2>
+        <div className="mt-6 space-y-4">
+          {paragraphs.map((paragraph) => (
+            <p key={paragraph} className="text-sm leading-relaxed text-muted sm:text-base">
+              {paragraph}
+            </p>
+          ))}
+        </div>
       </div>
     </section>
   );
@@ -212,6 +272,15 @@ export function ServiceAreaDetailPage({
           })}
         </div>
 
+        <ServiceAreaMediaCopy
+          heading={content.callNow.heading}
+          paragraphs={content.callNow.paragraphs}
+          image={content.callNow.image}
+          imageAlt={content.callNow.imageAlt}
+          imageOnRight
+          largeHeading
+        />
+
         <section className="mt-20 border-t border-gold/20 pt-14 sm:mt-24 sm:pt-16">
           <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
             {content.whyChooseUs.eyebrow}
@@ -246,6 +315,14 @@ export function ServiceAreaDetailPage({
           </ul>
         </section>
 
+        <ServiceAreaMediaCopy
+          heading={content.whyChooseUsSummary.heading}
+          paragraphs={content.whyChooseUsSummary.paragraphs}
+          image={content.whyChooseUsSummary.image}
+          imageAlt={content.whyChooseUsSummary.imageAlt}
+          largeHeading
+        />
+
         <section className="mt-20 border-t border-gold/20 pt-14 sm:mt-24 sm:pt-16">
           <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
             {content.faqs.eyebrow}
@@ -262,6 +339,34 @@ export function ServiceAreaDetailPage({
         </section>
 
         <ServiceAreaCtaBlock cta={content.ctaSecondary} emphasize />
+
+        <section className="mt-20 border-t border-gold/20 pt-14 sm:mt-24 sm:pt-16">
+          <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+            <div>
+              {content.ourServiceArea.eyebrow ? (
+                <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
+                  {content.ourServiceArea.eyebrow}
+                </p>
+              ) : null}
+              <h2 className="mt-3 font-display text-4xl leading-[0.9] font-extrabold tracking-[-0.02em] text-paper uppercase sm:text-5xl">
+                {content.ourServiceArea.heading}
+              </h2>
+              <div className="mt-5 space-y-4">
+                {content.ourServiceArea.paragraphs.map((paragraph) => (
+                  <p
+                    key={paragraph}
+                    className="text-sm leading-relaxed text-muted sm:text-base"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            </div>
+            <div>
+              <ServiceAreaFocusMap area={area} />
+            </div>
+          </div>
+        </section>
 
         <section className="mt-20 border-t border-gold/20 pt-14 sm:mt-24 sm:pt-16">
           <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">

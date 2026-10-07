@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mukilteo visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the flange seal, drain connections, and electrical reset path to separate a jam from a failed unit.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-pressure-diagnosis-repair.jpg",
+      imageAlt: "On-site garbage disposal installation & replacement investigation in Mukilteo",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The disposal is repaired when possible or replaced and sealed so the kitchen drain assembly works quietly and cleanly.",
         "For Mukilteo homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/garbage-disposal-installation-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Mukilteo",
+      image: "/images/services/expansion-tanks.jpg",
+      imageAlt: "Closing a garbage disposal installation & replacement case in Mukilteo",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mukilteo homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for garbage disposal installation & replacement in Mukilteo",
+    paragraphs: ["If garbage disposal installation & replacement clues are stacking up in Mukilteo, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/backflow-dcva-installation-replacement.jpg",
+    imageAlt: "Garbage disposal installation & replacement service call in Mukilteo",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Garbage disposal installation & replacement in Mukilteo & nearby",
+    paragraphs: ["We take garbage disposal installation & replacement cases for Mukilteo homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for garbage disposal installation & replacement in Mukilteo",
+    paragraphs: ["Private I Plumbing investigates garbage disposal installation & replacement problems in Mukilteo before the wrench turns. Evidence first, then diagnosis, then the fix — so Mukilteo homes get a clear cause and a repair that holds."],
+    image: "/images/services/copper-pipe-repair-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for garbage disposal installation & replacement in Mukilteo",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

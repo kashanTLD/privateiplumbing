@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Issaquah visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We measure static and dynamic pressure, check the expansion tank charge, and confirm whether the tank or related valves failed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/toilet-installation-replacement.jpg",
+      imageAlt: "On-site expansion tanks investigation in Issaquah",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Expansion tanks are sized, charged, and installed correctly so thermal expansion is absorbed safely.",
         "For Issaquah homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/expansion-tanks.jpg",
-      imageAlt: "Residential plumbing investigation in Issaquah",
+      image: "/images/services/bidet-installation.jpg",
+      imageAlt: "Closing a expansion tanks case in Issaquah",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Issaquah homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for expansion tanks in Issaquah",
+    paragraphs: ["If expansion tanks clues are stacking up in Issaquah, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
+    imageAlt: "Expansion tanks service call in Issaquah",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Expansion tanks in Issaquah & nearby",
+    paragraphs: ["We take expansion tanks cases for Issaquah homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for expansion tanks in Issaquah",
+    paragraphs: ["Private I Plumbing investigates expansion tanks problems in Issaquah before the wrench turns. Evidence first, then diagnosis, then the fix — so Issaquah homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-service-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for expansion tanks in Issaquah",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

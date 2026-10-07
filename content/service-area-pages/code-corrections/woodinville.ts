@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Woodinville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We review what was flagged, what the current requirements call for, and the cleanest path to compliant work without unnecessary scope.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/copper-pipe-repair-replacement.jpg",
+      imageAlt: "On-site code corrections investigation in Woodinville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Corrections are completed so the affected plumbing meets requirements and the file can close with the inspector — and with you.",
         "For Woodinville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/code-corrections.jpg",
-      imageAlt: "Residential plumbing investigation in Woodinville",
+      image: "/images/services/kitchen-remodel-plumbing.jpg",
+      imageAlt: "Closing a code corrections case in Woodinville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Woodinville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for code corrections in Woodinville",
+    paragraphs: ["If code corrections clues are stacking up in Woodinville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/expansion-tanks.jpg",
+    imageAlt: "Code corrections service call in Woodinville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Code corrections in Woodinville & nearby",
+    paragraphs: ["We take code corrections cases for Woodinville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for code corrections in Woodinville",
+    paragraphs: ["Private I Plumbing investigates code corrections problems in Woodinville before the wrench turns. Evidence first, then diagnosis, then the fix — so Woodinville homes get a clear cause and a repair that holds."],
+    image: "/images/services/gas-water-heaters.jpg",
+    imageAlt: "Why choose Private I Plumbing for code corrections in Woodinville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mill Creek visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm supply access, drain tie-in, and trap requirements so the utility sink installs cleanly.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/laundry-boxes-drain-pans.jpg",
+      imageAlt: "On-site utility-sink installation investigation in Mill Creek",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The utility sink is plumbed and tested for supply and drainage — ready for heavy household use.",
         "For Mill Creek homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/utility-sink-installation.jpg",
-      imageAlt: "Residential plumbing investigation in Mill Creek",
+      image: "/images/services/valves.jpg",
+      imageAlt: "Closing a utility-sink installation case in Mill Creek",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mill Creek homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for utility-sink installation in Mill Creek",
+    paragraphs: ["If utility-sink installation clues are stacking up in Mill Creek, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/plumbing-inspections-troubleshooting.jpg",
+    imageAlt: "Utility-sink installation service call in Mill Creek",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Utility-sink installation in Mill Creek & nearby",
+    paragraphs: ["We take utility-sink installation cases for Mill Creek homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for utility-sink installation in Mill Creek",
+    paragraphs: ["Private I Plumbing investigates utility-sink installation problems in Mill Creek before the wrench turns. Evidence first, then diagnosis, then the fix — so Mill Creek homes get a clear cause and a repair that holds."],
+    image: "/images/services/shower-valve-installation-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for utility-sink installation in Mill Creek",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

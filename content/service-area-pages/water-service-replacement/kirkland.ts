@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Kirkland visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm the service line is the source, assess routing and meter location, and scope a complete replacement path.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-service.jpg",
+      imageAlt: "On-site water service replacement investigation in Kirkland",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "A new service line is installed and connected correctly so the home has a dependable supply from meter to foundation.",
         "For Kirkland homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/water-service-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Kirkland",
+      image: "/images/services/gas-appliance-connections.jpg",
+      imageAlt: "Closing a water service replacement case in Kirkland",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Kirkland homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for water service replacement in Kirkland",
+    paragraphs: ["If water service replacement clues are stacking up in Kirkland, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-service-repair.jpg",
+    imageAlt: "Water service replacement service call in Kirkland",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Water service replacement in Kirkland & nearby",
+    paragraphs: ["We take water service replacement cases for Kirkland homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for water service replacement in Kirkland",
+    paragraphs: ["Private I Plumbing investigates water service replacement problems in Kirkland before the wrench turns. Evidence first, then diagnosis, then the fix — so Kirkland homes get a clear cause and a repair that holds."],
+    image: "/images/services/main-water-shutoff-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for water service replacement in Kirkland",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

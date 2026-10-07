@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mill Creek visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We verify shutoff, supply line, drain method, and electrical clearance so the dishwasher plumbing is correct before the unit is finished.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+      imageAlt: "On-site dishwasher installation & plumbing investigation in Mill Creek",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Dishwasher plumbing is connected and tested so the appliance fills, drains, and seals without leaks.",
         "For Mill Creek homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/dishwasher-installation-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Mill Creek",
+      image: "/images/services/shower-valve-installation-replacement.jpg",
+      imageAlt: "Closing a dishwasher installation & plumbing case in Mill Creek",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mill Creek homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for dishwasher installation & plumbing in Mill Creek",
+    paragraphs: ["If dishwasher installation & plumbing clues are stacking up in Mill Creek, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/laundry-boxes-drain-pans.jpg",
+    imageAlt: "Dishwasher installation & plumbing service call in Mill Creek",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Dishwasher installation & plumbing in Mill Creek & nearby",
+    paragraphs: ["We take dishwasher installation & plumbing cases for Mill Creek homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for dishwasher installation & plumbing in Mill Creek",
+    paragraphs: ["Private I Plumbing investigates dishwasher installation & plumbing problems in Mill Creek before the wrench turns. Evidence first, then diagnosis, then the fix — so Mill Creek homes get a clear cause and a repair that holds."],
+    image: "/images/services/plumbing-inspections-troubleshooting.jpg",
+    imageAlt: "Why choose Private I Plumbing for dishwasher installation & plumbing in Mill Creek",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

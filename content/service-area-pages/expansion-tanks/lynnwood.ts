@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Lynnwood visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We measure static and dynamic pressure, check the expansion tank charge, and confirm whether the tank or related valves failed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/pex-a-repiping.jpg",
+      imageAlt: "On-site expansion tanks investigation in Lynnwood",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Expansion tanks are sized, charged, and installed correctly so thermal expansion is absorbed safely.",
         "For Lynnwood homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/expansion-tanks.jpg",
-      imageAlt: "Residential plumbing investigation in Lynnwood",
+      image: "/images/services/water-line-leak-repair.jpg",
+      imageAlt: "Closing a expansion tanks case in Lynnwood",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Lynnwood homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for expansion tanks in Lynnwood",
+    paragraphs: ["If expansion tanks clues are stacking up in Lynnwood, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/sewer-drain-camera-inspections.jpg",
+    imageAlt: "Expansion tanks service call in Lynnwood",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Expansion tanks in Lynnwood & nearby",
+    paragraphs: ["We take expansion tanks cases for Lynnwood homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for expansion tanks in Lynnwood",
+    paragraphs: ["Private I Plumbing investigates expansion tanks problems in Lynnwood before the wrench turns. Evidence first, then diagnosis, then the fix — so Lynnwood homes get a clear cause and a repair that holds."],
+    image: "/images/services/unusual-problems.jpg",
+    imageAlt: "Why choose Private I Plumbing for expansion tanks in Lynnwood",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

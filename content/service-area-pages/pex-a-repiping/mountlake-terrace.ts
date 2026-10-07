@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mountlake Terrace visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We map the existing system, access points, and fixture layout to plan a PEX-A repipe that fits the home correctly.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/repipes.jpg",
+      imageAlt: "On-site pex-a repiping investigation in Mountlake Terrace",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "PEX-A lines are installed with proper fittings, supports, and transitions so the new system is clean, durable, and ready for service.",
         "For Mountlake Terrace homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/pex-a-repiping.jpg",
-      imageAlt: "Residential plumbing investigation in Mountlake Terrace",
+      image: "/images/services/hot-water-recirculation.jpg",
+      imageAlt: "Closing a pex-a repiping case in Mountlake Terrace",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for pEX-A repiping in Mountlake Terrace",
+    paragraphs: ["If pEX-A repiping clues are stacking up in Mountlake Terrace, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/copper-pipe-repair-replacement.jpg",
+    imageAlt: "PEX-A repiping service call in Mountlake Terrace",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "PEX-A repiping in Mountlake Terrace & nearby",
+    paragraphs: ["We take pEX-A repiping cases for Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for pEX-A repiping in Mountlake Terrace",
+    paragraphs: ["Private I Plumbing investigates pEX-A repiping problems in Mountlake Terrace before the wrench turns. Evidence first, then diagnosis, then the fix — so Mountlake Terrace homes get a clear cause and a repair that holds."],
+    image: "/images/services/whole-house-repiping.jpg",
+    imageAlt: "Why choose Private I Plumbing for pex-a repiping in Mountlake Terrace",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

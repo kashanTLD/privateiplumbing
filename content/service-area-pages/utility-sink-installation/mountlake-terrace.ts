@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mountlake Terrace visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm supply access, drain tie-in, and trap requirements so the utility sink installs cleanly.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/waste-and-vent-piping.jpg",
+      imageAlt: "On-site utility-sink installation investigation in Mountlake Terrace",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The utility sink is plumbed and tested for supply and drainage — ready for heavy household use.",
         "For Mountlake Terrace homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/utility-sink-installation.jpg",
-      imageAlt: "Residential plumbing investigation in Mountlake Terrace",
+      image: "/images/services/drain-cleaning.jpg",
+      imageAlt: "Closing a utility-sink installation case in Mountlake Terrace",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for utility-sink installation in Mountlake Terrace",
+    paragraphs: ["If utility-sink installation clues are stacking up in Mountlake Terrace, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-service-repair.jpg",
+    imageAlt: "Utility-sink installation service call in Mountlake Terrace",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Utility-sink installation in Mountlake Terrace & nearby",
+    paragraphs: ["We take utility-sink installation cases for Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for utility-sink installation in Mountlake Terrace",
+    paragraphs: ["Private I Plumbing investigates utility-sink installation problems in Mountlake Terrace before the wrench turns. Evidence first, then diagnosis, then the fix — so Mountlake Terrace homes get a clear cause and a repair that holds."],
+    image: "/images/services/bathroom-remodel-plumbing.jpg",
+    imageAlt: "Why choose Private I Plumbing for utility-sink installation in Mountlake Terrace",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Marysville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We identify which valve failed, why it failed, and whether adjacent piping or fixtures are part of the same case file.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/pressure-reducing-valves.jpg",
+      imageAlt: "On-site valves investigation in Marysville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Failed valves are repaired or replaced so you can shut the system down when you need to — and so the leak stops at the source.",
         "For Marysville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/valves.jpg",
-      imageAlt: "Residential plumbing investigation in Marysville",
+      image: "/images/services/tankless-systems.jpg",
+      imageAlt: "Closing a valves case in Marysville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Marysville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for valves in Marysville",
+    paragraphs: ["If valves clues are stacking up in Marysville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/angle-stop-replacement.jpg",
+    imageAlt: "Valves service call in Marysville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Valves in Marysville & nearby",
+    paragraphs: ["We take valves cases for Marysville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for valves in Marysville",
+    paragraphs: ["Private I Plumbing investigates valves problems in Marysville before the wrench turns. Evidence first, then diagnosis, then the fix — so Marysville homes get a clear cause and a repair that holds."],
+    image: "/images/services/fixture-supply-line-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for valves in Marysville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

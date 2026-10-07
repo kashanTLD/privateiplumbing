@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mill Creek visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We assess materials, access, failure pattern, and scope so you understand whether targeted repairs still make sense or a full repipe is the cleaner close.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/copper-pipe-repair-replacement.jpg",
+      imageAlt: "On-site whole-house repiping investigation in Mill Creek",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "When whole-house repiping is the right call, we plan and execute the work to restore a reliable distribution system.",
         "For Mill Creek homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/whole-house-repiping.jpg",
-      imageAlt: "Residential plumbing investigation in Mill Creek",
+      image: "/images/services/angle-stop-replacement.jpg",
+      imageAlt: "Closing a whole-house repiping case in Mill Creek",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mill Creek homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for whole-house repiping in Mill Creek",
+    paragraphs: ["If whole-house repiping clues are stacking up in Mill Creek, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/repipes.jpg",
+    imageAlt: "Whole-house repiping service call in Mill Creek",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Whole-house repiping in Mill Creek & nearby",
+    paragraphs: ["We take whole-house repiping cases for Mill Creek homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for whole-house repiping in Mill Creek",
+    paragraphs: ["Private I Plumbing investigates whole-house repiping problems in Mill Creek before the wrench turns. Evidence first, then diagnosis, then the fix — so Mill Creek homes get a clear cause and a repair that holds."],
+    image: "/images/services/pex-a-repiping.jpg",
+    imageAlt: "Why choose Private I Plumbing for whole-house repiping in Mill Creek",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

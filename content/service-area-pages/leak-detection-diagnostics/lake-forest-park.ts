@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Lake Forest Park visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We follow moisture patterns, pressure checks, and system clues until the origin is confirmed — not just the damage left behind.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-line-leak-repair.jpg",
+      imageAlt: "On-site leak detection & plumbing diagnostics investigation in Lake Forest Park",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Once the source is located, we outline the repair path and close the diagnostic file with clear findings.",
         "For Lake Forest Park homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/leak-detection-diagnostics.jpg",
-      imageAlt: "Residential plumbing investigation in Lake Forest Park",
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "Closing a leak detection & plumbing diagnostics case in Lake Forest Park",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Lake Forest Park homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for leak detection & plumbing diagnostics in Lake Forest Park",
+    paragraphs: ["If leak detection & plumbing diagnostics clues are stacking up in Lake Forest Park, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/sewer-drain-camera-inspections.jpg",
+    imageAlt: "Leak detection & plumbing diagnostics service call in Lake Forest Park",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Leak detection & plumbing diagnostics in Lake Forest Park & nearby",
+    paragraphs: ["We take leak detection & plumbing diagnostics cases for Lake Forest Park homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for leak detection & plumbing diagnostics in Lake Forest Park",
+    paragraphs: ["Private I Plumbing investigates leak detection & plumbing diagnostics problems in Lake Forest Park before the wrench turns. Evidence first, then diagnosis, then the fix — so Lake Forest Park homes get a clear cause and a repair that holds."],
+    image: "/images/services/hidden-leaks.jpg",
+    imageAlt: "Why choose Private I Plumbing for leak detection & plumbing diagnostics in Lake Forest Park",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

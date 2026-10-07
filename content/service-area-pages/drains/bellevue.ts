@@ -54,8 +54,8 @@ export const page: ServiceAreaPageContent = {
         "We start with what you have already noticed: when it began, which rooms are affected, whether it returns after store-bought clearers, and any recent landscaping, heavy cooking, or plumbing work nearby. Then we inspect accessible cleanouts, fixtures, and the pattern of flow — separating a surface clog from a deeper restriction.",
         "When the evidence calls for it, we go further: mechanical clearing sized to the problem, assessment of grease or root conditions, and recommendations for repair or follow-up if the line’s condition will not hold a temporary fix. You leave knowing what we found and what we recommend next — not a vague “we snaked it.”",
       ],
-      image: "/images/services/drains.jpg",
-      imageAlt: "Tracing drainage symptoms in a Bellevue residence",
+      image: "/images/services/drain-cleaning.jpg",
+      imageAlt: "On-site drains investigation in Bellevue",
     },
     {
       id: "bellevue-factors",
@@ -94,8 +94,8 @@ export const page: ServiceAreaPageContent = {
         "Clearing, repair, or further investigation is chosen from the evidence so the drainage problem does not simply reopen the next week. Temporary relief without a cause is not a close.",
         "For Bellevue residences that means restored drainage you can trust, plain-language findings, and a path forward if the line needs more than a single clear. The file ends when the cause is understood and the system is left working.",
       ],
-      image: "/images/services/drains.jpg",
-      imageAlt: "Completing residential plumbing work in Bellevue",
+      image: "/images/services/drain-repair-replacement.jpg",
+      imageAlt: "Closing a drains case in Bellevue",
     },
   ],
   faqs: {
@@ -189,6 +189,23 @@ export const page: ServiceAreaPageContent = {
         text: "Active backups get priority triage. Scheduled investigations get the time a proper Bellevue drain diagnosis needs.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for drains in Bellevue",
+    paragraphs: ["If drains clues are stacking up in Bellevue, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/sewer-drain-camera-inspections.jpg",
+    imageAlt: "Drains service call in Bellevue",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Drains in Bellevue & nearby",
+    paragraphs: ["We take drains cases for Bellevue homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for drains in Bellevue",
+    paragraphs: ["Private I Plumbing investigates drains problems in Bellevue before the wrench turns. Evidence first, then diagnosis, then the fix — so Bellevue homes get a clear cause and a repair that holds."],
+    image: "/images/services/hydro-jetting.jpg",
+    imageAlt: "Why choose Private I Plumbing for drains in Bellevue",
   },
   ctaPrimary: {
     eyebrow: "Open the Bellevue drain file",

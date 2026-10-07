@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We focus on the plumbing connected to the boiler — valves, feeds, expansion, and relief path — to find what failed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/plumbing-vent-alterations.jpg",
+      imageAlt: "On-site boiler-related plumbing investigation in Newcastle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Boiler-related plumbing is repaired or replaced so the plant can operate safely and hold pressure correctly.",
         "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/boiler-related-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Newcastle",
+      image: "/images/services/water-service-repair.jpg",
+      imageAlt: "Closing a boiler-related plumbing case in Newcastle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for boiler-related plumbing in Newcastle",
+    paragraphs: ["If boiler-related plumbing clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/thermostatic-tempering-valves.jpg",
+    imageAlt: "Boiler-related plumbing service call in Newcastle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Boiler-related plumbing in Newcastle & nearby",
+    paragraphs: ["We take boiler-related plumbing cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for boiler-related plumbing in Newcastle",
+    paragraphs: ["Private I Plumbing investigates boiler-related plumbing problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
+    image: "/images/services/waste-and-vent-piping.jpg",
+    imageAlt: "Why choose Private I Plumbing for boiler-related plumbing in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

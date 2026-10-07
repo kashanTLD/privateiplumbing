@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Monroe visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We review the load, routing, materials, and code requirements so gas work is sized and installed for the job at hand.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/natural-gas-line-installation-repair.jpg",
+      imageAlt: "On-site gas piping investigation in Monroe",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Piping is installed or corrected to meet the requirements of the appliance and the jurisdiction — then tested and left ready for use.",
         "For Monroe homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/gas-piping.jpg",
-      imageAlt: "Residential plumbing investigation in Monroe",
+      image: "/images/services/gas-appliance-connections.jpg",
+      imageAlt: "Closing a gas piping case in Monroe",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Monroe homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for gas piping in Monroe",
+    paragraphs: ["If gas piping clues are stacking up in Monroe, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/gas-water-heaters.jpg",
+    imageAlt: "Gas piping service call in Monroe",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Gas piping in Monroe & nearby",
+    paragraphs: ["We take gas piping cases for Monroe homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for gas piping in Monroe",
+    paragraphs: ["Private I Plumbing investigates gas piping problems in Monroe before the wrench turns. Evidence first, then diagnosis, then the fix — so Monroe homes get a clear cause and a repair that holds."],
+    image: "/images/services/cooktop-range-gas-connections.jpg",
+    imageAlt: "Why choose Private I Plumbing for gas piping in Monroe",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Lake Forest Park visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We identify which valve failed, why it failed, and whether adjacent piping or fixtures are part of the same case file.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/angle-stop-replacement.jpg",
+      imageAlt: "On-site valves investigation in Lake Forest Park",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Failed valves are repaired or replaced so you can shut the system down when you need to — and so the leak stops at the source.",
         "For Lake Forest Park homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/valves.jpg",
-      imageAlt: "Residential plumbing investigation in Lake Forest Park",
+      image: "/images/services/toilet-installation-replacement.jpg",
+      imageAlt: "Closing a valves case in Lake Forest Park",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Lake Forest Park homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for valves in Lake Forest Park",
+    paragraphs: ["If valves clues are stacking up in Lake Forest Park, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/fixture-supply-line-replacement.jpg",
+    imageAlt: "Valves service call in Lake Forest Park",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Valves in Lake Forest Park & nearby",
+    paragraphs: ["We take valves cases for Lake Forest Park homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for valves in Lake Forest Park",
+    paragraphs: ["Private I Plumbing investigates valves problems in Lake Forest Park before the wrench turns. Evidence first, then diagnosis, then the fix — so Lake Forest Park homes get a clear cause and a repair that holds."],
+    image: "/images/services/pressure-reducing-valves.jpg",
+    imageAlt: "Why choose Private I Plumbing for valves in Lake Forest Park",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

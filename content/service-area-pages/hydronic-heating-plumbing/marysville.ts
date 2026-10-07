@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Marysville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect circulation, valves, expansion, and piping to separate a plumbing failure from a control or heat-source issue.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/angle-stop-replacement.jpg",
+      imageAlt: "On-site hydronic heating plumbing investigation in Marysville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Hydronic plumbing repairs restore circulation and sealing so heat distribution works as designed.",
         "For Marysville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/hydronic-heating-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Marysville",
+      image: "/images/services/gas-piping.jpg",
+      imageAlt: "Closing a hydronic heating plumbing case in Marysville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Marysville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for hydronic heating plumbing in Marysville",
+    paragraphs: ["If hydronic heating plumbing clues are stacking up in Marysville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/cooktop-range-gas-connections.jpg",
+    imageAlt: "Hydronic heating plumbing service call in Marysville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Hydronic heating plumbing in Marysville & nearby",
+    paragraphs: ["We take hydronic heating plumbing cases for Marysville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for hydronic heating plumbing in Marysville",
+    paragraphs: ["Private I Plumbing investigates hydronic heating plumbing problems in Marysville before the wrench turns. Evidence first, then diagnosis, then the fix — so Marysville homes get a clear cause and a repair that holds."],
+    image: "/images/services/emergency-plumbing-repairs.jpg",
+    imageAlt: "Why choose Private I Plumbing for hydronic heating plumbing in Marysville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

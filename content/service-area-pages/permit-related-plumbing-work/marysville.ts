@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Marysville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We review the permitted scope, what was flagged, and what the jurisdiction expects before work begins.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/leak-detection-diagnostics.jpg",
+      imageAlt: "On-site permit-related plumbing work investigation in Marysville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Permit-related plumbing is completed and left ready for inspection so the file can close with the city — and with you.",
         "For Marysville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/permit-related-plumbing-work.jpg",
-      imageAlt: "Residential plumbing investigation in Marysville",
+      image: "/images/services/water-heater-maintenance-flushing.jpg",
+      imageAlt: "Closing a permit-related plumbing work case in Marysville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Marysville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for permit-related plumbing work in Marysville",
+    paragraphs: ["If permit-related plumbing work clues are stacking up in Marysville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/pressure-reducing-valves.jpg",
+    imageAlt: "Permit-related plumbing work service call in Marysville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Permit-related plumbing work in Marysville & nearby",
+    paragraphs: ["We take permit-related plumbing work cases for Marysville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for permit-related plumbing work in Marysville",
+    paragraphs: ["Private I Plumbing investigates permit-related plumbing work problems in Marysville before the wrench turns. Evidence first, then diagnosis, then the fix — so Marysville homes get a clear cause and a repair that holds."],
+    image: "/images/services/toilet-installation-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for permit-related plumbing work in Marysville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

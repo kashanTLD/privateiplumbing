@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check valve operation, setpoints, and connections to confirm whether the tempering valve needs service or replacement.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/whole-house-repiping.jpg",
+      imageAlt: "On-site thermostatic / tempering valves investigation in Newcastle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Failed tempering valves are replaced and set correctly so outlet temperatures stay safe and consistent.",
         "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/thermostatic-tempering-valves.jpg",
-      imageAlt: "Residential plumbing investigation in Newcastle",
+      image: "/images/services/gas-appliance-connections.jpg",
+      imageAlt: "Closing a thermostatic / tempering valves case in Newcastle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for thermostatic / tempering valves in Newcastle",
+    paragraphs: ["If thermostatic / tempering valves clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/code-corrections.jpg",
+    imageAlt: "Thermostatic / tempering valves service call in Newcastle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Thermostatic / tempering valves in Newcastle & nearby",
+    paragraphs: ["We take thermostatic / tempering valves cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for thermostatic / tempering valves in Newcastle",
+    paragraphs: ["Private I Plumbing investigates thermostatic / tempering valves problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
+    image: "/images/services/electric-water-heaters.jpg",
+    imageAlt: "Why choose Private I Plumbing for thermostatic / tempering valves in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

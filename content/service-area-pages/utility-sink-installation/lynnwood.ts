@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Lynnwood visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm supply access, drain tie-in, and trap requirements so the utility sink installs cleanly.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/bidet-installation.jpg",
+      imageAlt: "On-site utility-sink installation investigation in Lynnwood",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The utility sink is plumbed and tested for supply and drainage — ready for heavy household use.",
         "For Lynnwood homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/utility-sink-installation.jpg",
-      imageAlt: "Residential plumbing investigation in Lynnwood",
+      image: "/images/services/hot-water-recirculation.jpg",
+      imageAlt: "Closing a utility-sink installation case in Lynnwood",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Lynnwood homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for utility-sink installation in Lynnwood",
+    paragraphs: ["If utility-sink installation clues are stacking up in Lynnwood, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/drain-repair-replacement.jpg",
+    imageAlt: "Utility-sink installation service call in Lynnwood",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Utility-sink installation in Lynnwood & nearby",
+    paragraphs: ["We take utility-sink installation cases for Lynnwood homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for utility-sink installation in Lynnwood",
+    paragraphs: ["Private I Plumbing investigates utility-sink installation problems in Lynnwood before the wrench turns. Evidence first, then diagnosis, then the fix — so Lynnwood homes get a clear cause and a repair that holds."],
+    image: "/images/services/galvanized-pipe-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for utility-sink installation in Lynnwood",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

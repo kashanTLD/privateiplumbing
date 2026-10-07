@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Issaquah visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We focus on the plumbing connected to the boiler — valves, feeds, expansion, and relief path — to find what failed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/repipes.jpg",
+      imageAlt: "On-site boiler-related plumbing investigation in Issaquah",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Boiler-related plumbing is repaired or replaced so the plant can operate safely and hold pressure correctly.",
         "For Issaquah homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/boiler-related-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Issaquah",
+      image: "/images/services/whole-house-repiping.jpg",
+      imageAlt: "Closing a boiler-related plumbing case in Issaquah",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Issaquah homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for boiler-related plumbing in Issaquah",
+    paragraphs: ["If boiler-related plumbing clues are stacking up in Issaquah, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/tub-shower-plumbing.jpg",
+    imageAlt: "Boiler-related plumbing service call in Issaquah",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Boiler-related plumbing in Issaquah & nearby",
+    paragraphs: ["We take boiler-related plumbing cases for Issaquah homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for boiler-related plumbing in Issaquah",
+    paragraphs: ["Private I Plumbing investigates boiler-related plumbing problems in Issaquah before the wrench turns. Evidence first, then diagnosis, then the fix — so Issaquah homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-heaters.jpg",
+    imageAlt: "Why choose Private I Plumbing for boiler-related plumbing in Issaquah",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

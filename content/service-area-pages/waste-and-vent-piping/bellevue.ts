@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Bellevue visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We review fixture grouping, trap arms, and vent paths to find where the waste-and-vent system fails.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/kitchen-plumbing.jpg",
+      imageAlt: "On-site waste and vent piping investigation in Bellevue",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Waste and vent piping is corrected so fixtures drain quietly, traps hold, and odors stop.",
         "For Bellevue homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/waste-and-vent-piping.jpg",
-      imageAlt: "Residential plumbing investigation in Bellevue",
+      image: "/images/services/tub-shower-plumbing.jpg",
+      imageAlt: "Closing a waste and vent piping case in Bellevue",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Bellevue homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for waste and vent piping in Bellevue",
+    paragraphs: ["If waste and vent piping clues are stacking up in Bellevue, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/permit-related-plumbing-work.jpg",
+    imageAlt: "Waste and vent piping service call in Bellevue",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Waste and vent piping in Bellevue & nearby",
+    paragraphs: ["We take waste and vent piping cases for Bellevue homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for waste and vent piping in Bellevue",
+    paragraphs: ["Private I Plumbing investigates waste and vent piping problems in Bellevue before the wrench turns. Evidence first, then diagnosis, then the fix — so Bellevue homes get a clear cause and a repair that holds."],
+    image: "/images/services/repipes.jpg",
+    imageAlt: "Why choose Private I Plumbing for waste and vent piping in Bellevue",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

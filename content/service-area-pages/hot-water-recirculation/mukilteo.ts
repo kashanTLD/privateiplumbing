@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mukilteo visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We evaluate pump operation, controls, check valves, and loop layout to determine whether adjustment, repair, or a new recirculation setup is needed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/thermostatic-tempering-valves.jpg",
+      imageAlt: "On-site hot-water recirculation systems investigation in Mukilteo",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The recirculation system is repaired or installed so hot water arrives promptly without unnecessary waste.",
         "For Mukilteo homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/hot-water-recirculation.jpg",
-      imageAlt: "Residential plumbing investigation in Mukilteo",
+      image: "/images/services/faucet-installation-replacement.jpg",
+      imageAlt: "Closing a hot-water recirculation systems case in Mukilteo",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mukilteo homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for hot-water recirculation systems in Mukilteo",
+    paragraphs: ["If hot-water recirculation systems clues are stacking up in Mukilteo, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-heaters.jpg",
+    imageAlt: "Hot-water recirculation systems service call in Mukilteo",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Hot-water recirculation systems in Mukilteo & nearby",
+    paragraphs: ["We take hot-water recirculation systems cases for Mukilteo homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for hot-water recirculation systems in Mukilteo",
+    paragraphs: ["Private I Plumbing investigates hot-water recirculation systems problems in Mukilteo before the wrench turns. Evidence first, then diagnosis, then the fix — so Mukilteo homes get a clear cause and a repair that holds."],
+    image: "/images/services/tankless-systems.jpg",
+    imageAlt: "Why choose Private I Plumbing for hot-water recirculation systems in Mukilteo",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

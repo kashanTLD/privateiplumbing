@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Seattle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We verify hole configuration, supply shutoffs, and drain clearance so the new faucet fits and seals correctly.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/utility-sink-installation.jpg",
+      imageAlt: "On-site faucet installation & replacement investigation in Seattle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The faucet is installed, connected, and tested — no drips, correct flow, clean finish under the sink.",
         "For Seattle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/faucet-installation-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Seattle",
+      image: "/images/services/copper-pipe-repair-replacement.jpg",
+      imageAlt: "Closing a faucet installation & replacement case in Seattle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Seattle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for faucet installation & replacement in Seattle",
+    paragraphs: ["If faucet installation & replacement clues are stacking up in Seattle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-pressure-diagnosis-repair.jpg",
+    imageAlt: "Faucet installation & replacement service call in Seattle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Faucet installation & replacement in Seattle & nearby",
+    paragraphs: ["We take faucet installation & replacement cases for Seattle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for faucet installation & replacement in Seattle",
+    paragraphs: ["Private I Plumbing investigates faucet installation & replacement problems in Seattle before the wrench turns. Evidence first, then diagnosis, then the fix — so Seattle homes get a clear cause and a repair that holds."],
+    image: "/images/services/backflow-dcva-installation-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for faucet installation & replacement in Seattle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

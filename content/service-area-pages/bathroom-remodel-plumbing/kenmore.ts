@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Kenmore visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm drain elevations, supply routes, and valve locations against the remodel plan before walls close.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/drain-cleaning.jpg",
+      imageAlt: "On-site bathroom remodel plumbing investigation in Kenmore",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Bathroom remodel plumbing is completed from rough-in through fixture set so the finished bath works as designed.",
         "For Kenmore homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/bathroom-remodel-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Kenmore",
+      image: "/images/services/laundry-plumbing.jpg",
+      imageAlt: "Closing a bathroom remodel plumbing case in Kenmore",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Kenmore homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for bathroom remodel plumbing in Kenmore",
+    paragraphs: ["If bathroom remodel plumbing clues are stacking up in Kenmore, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/fixture-supply-line-replacement.jpg",
+    imageAlt: "Bathroom remodel plumbing service call in Kenmore",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Bathroom remodel plumbing in Kenmore & nearby",
+    paragraphs: ["We take bathroom remodel plumbing cases for Kenmore homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for bathroom remodel plumbing in Kenmore",
+    paragraphs: ["Private I Plumbing investigates bathroom remodel plumbing problems in Kenmore before the wrench turns. Evidence first, then diagnosis, then the fix — so Kenmore homes get a clear cause and a repair that holds."],
+    image: "/images/services/hidden-leaks.jpg",
+    imageAlt: "Why choose Private I Plumbing for bathroom remodel plumbing in Kenmore",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

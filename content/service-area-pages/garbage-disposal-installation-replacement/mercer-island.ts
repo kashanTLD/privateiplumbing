@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mercer Island visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the flange seal, drain connections, and electrical reset path to separate a jam from a failed unit.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/utility-sink-installation.jpg",
+      imageAlt: "On-site garbage disposal installation & replacement investigation in Mercer Island",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The disposal is repaired when possible or replaced and sealed so the kitchen drain assembly works quietly and cleanly.",
         "For Mercer Island homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/garbage-disposal-installation-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Mercer Island",
+      image: "/images/services/copper-pipe-repair-replacement.jpg",
+      imageAlt: "Closing a garbage disposal installation & replacement case in Mercer Island",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mercer Island homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for garbage disposal installation & replacement in Mercer Island",
+    paragraphs: ["If garbage disposal installation & replacement clues are stacking up in Mercer Island, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-pressure-diagnosis-repair.jpg",
+    imageAlt: "Garbage disposal installation & replacement service call in Mercer Island",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Garbage disposal installation & replacement in Mercer Island & nearby",
+    paragraphs: ["We take garbage disposal installation & replacement cases for Mercer Island homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for garbage disposal installation & replacement in Mercer Island",
+    paragraphs: ["Private I Plumbing investigates garbage disposal installation & replacement problems in Mercer Island before the wrench turns. Evidence first, then diagnosis, then the fix — so Mercer Island homes get a clear cause and a repair that holds."],
+    image: "/images/services/backflow-dcva-installation-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for garbage disposal installation & replacement in Mercer Island",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Marysville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We evaluate manifold valves, loop integrity, and supply temperatures to locate the radiant plumbing failure.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-pressure.jpg",
+      imageAlt: "On-site radiant-floor heating plumbing investigation in Marysville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Radiant loops and manifolds are repaired, purged, and balanced so floor heat returns evenly.",
         "For Marysville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/radiant-floor-heating-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Marysville",
+      image: "/images/services/faucet-installation-replacement.jpg",
+      imageAlt: "Closing a radiant-floor heating plumbing case in Marysville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Marysville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for radiant-floor heating plumbing in Marysville",
+    paragraphs: ["If radiant-floor heating plumbing clues are stacking up in Marysville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/bathroom-plumbing.jpg",
+    imageAlt: "Radiant-floor heating plumbing service call in Marysville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Radiant-floor heating plumbing in Marysville & nearby",
+    paragraphs: ["We take radiant-floor heating plumbing cases for Marysville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for radiant-floor heating plumbing in Marysville",
+    paragraphs: ["Private I Plumbing investigates radiant-floor heating plumbing problems in Marysville before the wrench turns. Evidence first, then diagnosis, then the fix — so Marysville homes get a clear cause and a repair that holds."],
+    image: "/images/services/dishwasher-installation-plumbing.jpg",
+    imageAlt: "Why choose Private I Plumbing for radiant-floor heating plumbing in Marysville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

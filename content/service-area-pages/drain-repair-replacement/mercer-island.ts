@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mercer Island visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We open the drain path, identify the failed fitting or run, and determine the shortest reliable repair versus replacement.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/drain-cleaning.jpg",
+      imageAlt: "On-site drain repair & replacement investigation in Mercer Island",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Drain assemblies are repaired or replaced and tested with water so leaks and odors stop at the source.",
         "For Mercer Island homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/drain-repair-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Mercer Island",
+      image: "/images/services/sewer-drain-camera-inspections.jpg",
+      imageAlt: "Closing a drain repair & replacement case in Mercer Island",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mercer Island homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for drain repair & replacement in Mercer Island",
+    paragraphs: ["If drain repair & replacement clues are stacking up in Mercer Island, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/waste-and-vent-piping.jpg",
+    imageAlt: "Drain repair & replacement service call in Mercer Island",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Drain repair & replacement in Mercer Island & nearby",
+    paragraphs: ["We take drain repair & replacement cases for Mercer Island homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for drain repair & replacement in Mercer Island",
+    paragraphs: ["Private I Plumbing investigates drain repair & replacement problems in Mercer Island before the wrench turns. Evidence first, then diagnosis, then the fix — so Mercer Island homes get a clear cause and a repair that holds."],
+    image: "/images/services/drains.jpg",
+    imageAlt: "Why choose Private I Plumbing for drain repair & replacement in Mercer Island",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

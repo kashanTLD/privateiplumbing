@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We look past the immediate clog to the pattern — location, frequency, and what returns after a temporary clear — to find what is actually restricting the line.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/drain-cleaning.jpg",
+      imageAlt: "On-site drains investigation in Newcastle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Clearing, repair, or further investigation is chosen based on the evidence so the drainage problem does not simply reopen the next week.",
         "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/drains.jpg",
-      imageAlt: "Residential plumbing investigation in Newcastle",
+      image: "/images/services/drain-repair-replacement.jpg",
+      imageAlt: "Closing a drains case in Newcastle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for drains in Newcastle",
+    paragraphs: ["If drains clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/sewer-drain-camera-inspections.jpg",
+    imageAlt: "Drains service call in Newcastle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Drains in Newcastle & nearby",
+    paragraphs: ["We take drains cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for drains in Newcastle",
+    paragraphs: ["Private I Plumbing investigates drains problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
+    image: "/images/services/hydro-jetting.jpg",
+    imageAlt: "Why choose Private I Plumbing for drains in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

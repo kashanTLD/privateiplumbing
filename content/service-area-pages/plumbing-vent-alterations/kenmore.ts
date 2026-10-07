@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Kenmore visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We evaluate existing vents, fixture loads, and available routes before altering or adding vent piping.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/hot-water-recirculation.jpg",
+      imageAlt: "On-site plumbing vent alterations investigation in Kenmore",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Vent alterations are completed so every affected fixture remains properly vented and code-ready.",
         "For Kenmore homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/plumbing-vent-alterations.jpg",
-      imageAlt: "Residential plumbing investigation in Kenmore",
+      image: "/images/services/toilet-installation-replacement.jpg",
+      imageAlt: "Closing a plumbing vent alterations case in Kenmore",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Kenmore homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for plumbing vent alterations in Kenmore",
+    paragraphs: ["If plumbing vent alterations clues are stacking up in Kenmore, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/leak-detection-diagnostics.jpg",
+    imageAlt: "Plumbing vent alterations service call in Kenmore",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Plumbing vent alterations in Kenmore & nearby",
+    paragraphs: ["We take plumbing vent alterations cases for Kenmore homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for plumbing vent alterations in Kenmore",
+    paragraphs: ["Private I Plumbing investigates plumbing vent alterations problems in Kenmore before the wrench turns. Evidence first, then diagnosis, then the fix — so Kenmore homes get a clear cause and a repair that holds."],
+    image: "/images/services/pressure-reducing-valves.jpg",
+    imageAlt: "Why choose Private I Plumbing for plumbing vent alterations in Kenmore",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

@@ -54,8 +54,8 @@ export const page: ServiceAreaPageContent = {
         "Bring the permit history, inspection reports, correction lists, and any emails or photos from the inspector or general contractor. We walk the affected areas, compare the list to the installed work, and identify what must change versus what is already acceptable.",
         "You leave with a clear scope: which corrections we recommend, in what order, and what still depends on other trades or a follow-up inspection. Major work does not start until the diagnosis and path are plain — especially when a sale date or final inspection is on the calendar.",
       ],
-      image: "/images/services/code-corrections.jpg",
-      imageAlt: "Inspecting residential plumbing for Bellevue code compliance",
+      image: "/images/services/bidet-installation.jpg",
+      imageAlt: "On-site code corrections investigation in Bellevue",
     },
     {
       id: "remodel-uncovered",
@@ -103,8 +103,8 @@ export const page: ServiceAreaPageContent = {
         "Corrections are completed so the affected plumbing meets the requirements of the job. Temporary patches that will fail the next visit are not a close.",
         "For Bellevue residences that means compliant work you can stand behind at inspection, a plain-language account of what changed, and a system left in proper working order. The file ends when the corrections are done and the path to sign-off is clear.",
       ],
-      image: "/images/services/code-corrections.jpg",
-      imageAlt: "Completing plumbing corrections on a Bellevue residence",
+      image: "/images/services/hydro-jetting.jpg",
+      imageAlt: "Closing a code corrections case in Bellevue",
     },
   ],
   faqs: {
@@ -198,6 +198,23 @@ export const page: ServiceAreaPageContent = {
         text: "Bellevue residences are part of our Seattle & Pacific Northwest jurisdiction. Local context, same case-file discipline.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for code corrections in Bellevue",
+    paragraphs: ["If code corrections clues are stacking up in Bellevue, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/drains.jpg",
+    imageAlt: "Code corrections service call in Bellevue",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Code corrections in Bellevue & nearby",
+    paragraphs: ["We take code corrections cases for Bellevue homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for code corrections in Bellevue",
+    paragraphs: ["Private I Plumbing investigates code corrections problems in Bellevue before the wrench turns. Evidence first, then diagnosis, then the fix — so Bellevue homes get a clear cause and a repair that holds."],
+    image: "/images/services/garbage-disposal-installation-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for code corrections in Bellevue",
   },
   ctaPrimary: {
     eyebrow: "Open the Bellevue code file",

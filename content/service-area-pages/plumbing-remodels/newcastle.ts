@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We review plans, existing conditions, and fixture selections to build a remodel plumbing scope that fits the home and the schedule.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/bathroom-remodel-plumbing.jpg",
+      imageAlt: "On-site plumbing remodels investigation in Newcastle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Rough-in through trim is completed so the remodeled spaces have reliable supply, drain, and fixture connections.",
         "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/plumbing-remodels.jpg",
-      imageAlt: "Residential plumbing investigation in Newcastle",
+      image: "/images/services/utility-sink-installation.jpg",
+      imageAlt: "Closing a plumbing remodels case in Newcastle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for plumbing remodels in Newcastle",
+    paragraphs: ["If plumbing remodels clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/kitchen-remodel-plumbing.jpg",
+    imageAlt: "Plumbing remodels service call in Newcastle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Plumbing remodels in Newcastle & nearby",
+    paragraphs: ["We take plumbing remodels cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for plumbing remodels in Newcastle",
+    paragraphs: ["Private I Plumbing investigates plumbing remodels problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
+    image: "/images/services/plumbing-inspections-troubleshooting.jpg",
+    imageAlt: "Why choose Private I Plumbing for plumbing remodels in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

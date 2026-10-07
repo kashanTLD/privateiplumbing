@@ -85,6 +85,26 @@ export type ServiceAreaPageContent = {
     lede?: string;
     points: readonly WhyPoint[];
   };
+  /** Heading + paragraphs — rendered immediately after the Case close section. */
+  callNow: {
+    heading: string;
+    paragraphs: readonly string[];
+    image: string;
+    imageAlt?: string;
+  };
+  /** Local coverage block — rendered after Direct line with a focused jurisdiction map. */
+  ourServiceArea: {
+    eyebrow?: string;
+    heading: string;
+    paragraphs: readonly string[];
+  };
+  /** Heading + paragraphs — rendered after The difference / before FAQs. */
+  whyChooseUsSummary: {
+    heading: string;
+    paragraphs: readonly string[];
+    image: string;
+    imageAlt?: string;
+  };
   /** First CTA — typically after the case triad. */
   ctaPrimary: ServiceAreaCta;
   /** Second CTA — typically before nearby areas / end of page. */

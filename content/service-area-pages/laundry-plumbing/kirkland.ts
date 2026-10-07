@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Kirkland visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check supply valves, drain capacity, and box condition to identify the laundry plumbing failure.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/radiant-floor-heating-plumbing.jpg",
+      imageAlt: "On-site laundry plumbing investigation in Kirkland",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Laundry supply and drain connections are repaired or replaced so washing machines can run without water damage risk.",
         "For Kirkland homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/laundry-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Kirkland",
+      image: "/images/services/water-service.jpg",
+      imageAlt: "Closing a laundry plumbing case in Kirkland",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Kirkland homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for laundry plumbing in Kirkland",
+    paragraphs: ["If laundry plumbing clues are stacking up in Kirkland, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/toilet-repair.jpg",
+    imageAlt: "Laundry plumbing service call in Kirkland",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Laundry plumbing in Kirkland & nearby",
+    paragraphs: ["We take laundry plumbing cases for Kirkland homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for laundry plumbing in Kirkland",
+    paragraphs: ["Private I Plumbing investigates laundry plumbing problems in Kirkland before the wrench turns. Evidence first, then diagnosis, then the fix — so Kirkland homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-heater-repair-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for laundry plumbing in Kirkland",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

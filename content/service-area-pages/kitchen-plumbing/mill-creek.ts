@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mill Creek visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect supply, drain, vent, and appliance connections together so the kitchen plumbing case is solved as a system, not a single fitting.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/dishwasher-installation-plumbing.jpg",
+      imageAlt: "On-site kitchen plumbing investigation in Mill Creek",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Kitchen plumbing is repaired, replaced, or rough-installed so sinks and appliances work cleanly and reliably.",
         "For Mill Creek homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/kitchen-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Mill Creek",
+      image: "/images/services/garbage-disposal-installation-replacement.jpg",
+      imageAlt: "Closing a kitchen plumbing case in Mill Creek",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mill Creek homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for kitchen plumbing in Mill Creek",
+    paragraphs: ["If kitchen plumbing clues are stacking up in Mill Creek, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/faucet-installation-replacement.jpg",
+    imageAlt: "Kitchen plumbing service call in Mill Creek",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Kitchen plumbing in Mill Creek & nearby",
+    paragraphs: ["We take kitchen plumbing cases for Mill Creek homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for kitchen plumbing in Mill Creek",
+    paragraphs: ["Private I Plumbing investigates kitchen plumbing problems in Mill Creek before the wrench turns. Evidence first, then diagnosis, then the fix — so Mill Creek homes get a clear cause and a repair that holds."],
+    image: "/images/services/kitchen-remodel-plumbing.jpg",
+    imageAlt: "Why choose Private I Plumbing for kitchen plumbing in Mill Creek",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

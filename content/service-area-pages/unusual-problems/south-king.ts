@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a South King visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We start with what you are seeing, gather evidence without forcing a familiar label, and work the case until the cause is clear.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/sewer-drain-camera-inspections.jpg",
+      imageAlt: "On-site unusual problems investigation in South King",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The repair follows the diagnosis — even when the problem does not fit a standard brochure category.",
         "For South King County homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/unusual-problems.jpg",
-      imageAlt: "Residential plumbing investigation in South King",
+      image: "/images/services/backflow-dcva-installation-replacement.jpg",
+      imageAlt: "Closing a unusual problems case in South King",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work South King County homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for unusual problems in South King",
+    paragraphs: ["If unusual problems clues are stacking up in South King, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/utility-sink-installation.jpg",
+    imageAlt: "Unusual problems service call in South King",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Unusual problems in South King & nearby",
+    paragraphs: ["We take unusual problems cases for South King homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for unusual problems in South King",
+    paragraphs: ["Private I Plumbing investigates unusual problems problems in South King before the wrench turns. Evidence first, then diagnosis, then the fix — so South King homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-pressure-diagnosis-repair.jpg",
+    imageAlt: "Why choose Private I Plumbing for unusual problems in South King",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

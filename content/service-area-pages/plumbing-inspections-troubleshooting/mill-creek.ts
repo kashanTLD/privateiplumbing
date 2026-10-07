@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mill Creek visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We walk the system methodically — supply, drain, fixtures, and related equipment — and document what the evidence shows.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/faucet-installation-replacement.jpg",
+      imageAlt: "On-site plumbing inspections & troubleshooting investigation in Mill Creek",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "You leave with a clear diagnosis and recommended next steps, whether that is a simple repair or a larger scope of work.",
         "For Mill Creek homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/plumbing-inspections-troubleshooting.jpg",
-      imageAlt: "Residential plumbing investigation in Mill Creek",
+      image: "/images/services/plumbing-remodels.jpg",
+      imageAlt: "Closing a plumbing inspections & troubleshooting case in Mill Creek",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mill Creek homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for plumbing inspections & troubleshooting in Mill Creek",
+    paragraphs: ["If plumbing inspections & troubleshooting clues are stacking up in Mill Creek, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+    imageAlt: "Plumbing inspections & troubleshooting service call in Mill Creek",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Plumbing inspections & troubleshooting in Mill Creek & nearby",
+    paragraphs: ["We take plumbing inspections & troubleshooting cases for Mill Creek homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for plumbing inspections & troubleshooting in Mill Creek",
+    paragraphs: ["Private I Plumbing investigates plumbing inspections & troubleshooting problems in Mill Creek before the wrench turns. Evidence first, then diagnosis, then the fix — so Mill Creek homes get a clear cause and a repair that holds."],
+    image: "/images/services/laundry-boxes-drain-pans.jpg",
+    imageAlt: "Why choose Private I Plumbing for plumbing inspections & troubleshooting in Mill Creek",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

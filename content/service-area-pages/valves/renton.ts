@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Renton visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We identify which valve failed, why it failed, and whether adjacent piping or fixtures are part of the same case file.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/fixture-supply-line-replacement.jpg",
+      imageAlt: "On-site valves investigation in Renton",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Failed valves are repaired or replaced so you can shut the system down when you need to — and so the leak stops at the source.",
         "For Renton households, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/valves.jpg",
-      imageAlt: "Residential plumbing investigation in Renton",
+      image: "/images/services/sewer-drain-camera-inspections.jpg",
+      imageAlt: "Closing a valves case in Renton",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Renton households as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for valves in Renton",
+    paragraphs: ["If valves clues are stacking up in Renton, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/pressure-reducing-valves.jpg",
+    imageAlt: "Valves service call in Renton",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Valves in Renton & nearby",
+    paragraphs: ["We take valves cases for Renton homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for valves in Renton",
+    paragraphs: ["Private I Plumbing investigates valves problems in Renton before the wrench turns. Evidence first, then diagnosis, then the fix — so Renton homes get a clear cause and a repair that holds."],
+    image: "/images/services/angle-stop-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for valves in Renton",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

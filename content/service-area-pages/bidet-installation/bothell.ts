@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Bothell visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm supply access, shutoff needs, and mounting compatibility before the bidet is connected.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/backflow-dcva-installation-replacement.jpg",
+      imageAlt: "On-site bidet installation investigation in Bothell",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The bidet is installed with a reliable supply connection and tested for leaks and function.",
         "For Bothell homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/bidet-installation.jpg",
-      imageAlt: "Residential plumbing investigation in Bothell",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+      imageAlt: "Closing a bidet installation case in Bothell",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Bothell homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for bidet installation in Bothell",
+    paragraphs: ["If bidet installation clues are stacking up in Bothell, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/dishwasher-installation-plumbing.jpg",
+    imageAlt: "Bidet installation service call in Bothell",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Bidet installation in Bothell & nearby",
+    paragraphs: ["We take bidet installation cases for Bothell homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for bidet installation in Bothell",
+    paragraphs: ["Private I Plumbing investigates bidet installation problems in Bothell before the wrench turns. Evidence first, then diagnosis, then the fix — so Bothell homes get a clear cause and a repair that holds."],
+    image: "/images/services/faucet-installation-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for bidet installation in Bothell",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

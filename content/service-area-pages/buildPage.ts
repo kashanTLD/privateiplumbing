@@ -1,4 +1,5 @@
 import { site } from "@/content/site";
+import { getServiceAreaSectionImages } from "@/lib/serviceAreaImages";
 import type { Service, ServiceArea, ServiceAreaPageContent } from "@/lib/types";
 
 /**
@@ -12,6 +13,13 @@ export function buildServiceAreaPage(
   const name = service.name;
   const nameLower = name.charAt(0).toLowerCase() + name.slice(1);
   const region = site.serviceArea;
+  const images = getServiceAreaSectionImages(
+    service.slug,
+    area.slug,
+    name,
+    area.name,
+    service.image,
+  );
 
   return {
     title: `${name} in ${area.name}`,
@@ -45,6 +53,8 @@ export function buildServiceAreaPage(
           `On a ${area.name} visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. ${service.investigation}`,
           "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
         ],
+        image: images.onSite.image,
+        imageAlt: images.onSite.imageAlt,
       },
       {
         id: "how-we-close",
@@ -54,8 +64,8 @@ export function buildServiceAreaPage(
           service.solution,
           `For ${area.name} homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.`,
         ],
-        image: service.image,
-        imageAlt: `Residential plumbing investigation in ${area.name}`,
+        image: images.caseClose.image,
+        imageAlt: images.caseClose.imageAlt,
       },
     ],
     faqs: {
@@ -111,6 +121,29 @@ export function buildServiceAreaPage(
           text: `We work ${area.name} homes as part of ${region}. Residential plumbing, handled like a case file.`,
         },
       ],
+    },
+    callNow: {
+      heading: `Call now for ${nameLower} in ${area.name}`,
+      paragraphs: [
+        `If ${nameLower} clues are stacking up in ${area.name}, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix.`,
+      ],
+      image: images.callNow.image,
+      imageAlt: images.callNow.imageAlt,
+    },
+    ourServiceArea: {
+      eyebrow: "Our service area",
+      heading: `${name} in ${area.name} & nearby`,
+      paragraphs: [
+        `We take ${nameLower} cases for ${area.name} homes as part of ${region}. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis.`,
+      ],
+    },
+    whyChooseUsSummary: {
+      heading: `Why choose us for ${nameLower} in ${area.name}`,
+      paragraphs: [
+        `Private I Plumbing investigates ${nameLower} problems in ${area.name} before the wrench turns. Evidence first, then diagnosis, then the fix — so ${area.name} homes get a clear cause and a repair that holds.`,
+      ],
+      image: images.whyChooseUs.image,
+      imageAlt: images.whyChooseUs.imageAlt,
     },
     ctaPrimary: {
       eyebrow: "Open the file",

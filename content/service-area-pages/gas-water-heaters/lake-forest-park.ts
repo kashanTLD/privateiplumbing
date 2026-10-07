@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Lake Forest Park visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/gas-piping.jpg",
+      imageAlt: "On-site gas water heaters investigation in Lake Forest Park",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water.",
         "For Lake Forest Park homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
-      imageAlt: "Residential plumbing investigation in Lake Forest Park",
+      image: "/images/services/gas-appliance-connections.jpg",
+      imageAlt: "Closing a gas water heaters case in Lake Forest Park",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Lake Forest Park homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for gas water heaters in Lake Forest Park",
+    paragraphs: ["If gas water heaters clues are stacking up in Lake Forest Park, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-heaters.jpg",
+    imageAlt: "Gas water heaters service call in Lake Forest Park",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Gas water heaters in Lake Forest Park & nearby",
+    paragraphs: ["We take gas water heaters cases for Lake Forest Park homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for gas water heaters in Lake Forest Park",
+    paragraphs: ["Private I Plumbing investigates gas water heaters problems in Lake Forest Park before the wrench turns. Evidence first, then diagnosis, then the fix — so Lake Forest Park homes get a clear cause and a repair that holds."],
+    image: "/images/services/tankless-systems.jpg",
+    imageAlt: "Why choose Private I Plumbing for gas water heaters in Lake Forest Park",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

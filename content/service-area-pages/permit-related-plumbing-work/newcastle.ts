@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We review the permitted scope, what was flagged, and what the jurisdiction expects before work begins.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-pressure-diagnosis-repair.jpg",
+      imageAlt: "On-site permit-related plumbing work investigation in Newcastle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Permit-related plumbing is completed and left ready for inspection so the file can close with the city — and with you.",
         "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/permit-related-plumbing-work.jpg",
-      imageAlt: "Residential plumbing investigation in Newcastle",
+      image: "/images/services/expansion-tanks.jpg",
+      imageAlt: "Closing a permit-related plumbing work case in Newcastle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for permit-related plumbing work in Newcastle",
+    paragraphs: ["If permit-related plumbing work clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/backflow-dcva-installation-replacement.jpg",
+    imageAlt: "Permit-related plumbing work service call in Newcastle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Permit-related plumbing work in Newcastle & nearby",
+    paragraphs: ["We take permit-related plumbing work cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for permit-related plumbing work in Newcastle",
+    paragraphs: ["Private I Plumbing investigates permit-related plumbing work problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
+    image: "/images/services/copper-pipe-repair-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for permit-related plumbing work in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We identify which valve failed, why it failed, and whether adjacent piping or fixtures are part of the same case file.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/fixture-supply-line-replacement.jpg",
+      imageAlt: "On-site valves investigation in Newcastle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Failed valves are repaired or replaced so you can shut the system down when you need to — and so the leak stops at the source.",
         "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/valves.jpg",
-      imageAlt: "Residential plumbing investigation in Newcastle",
+      image: "/images/services/garbage-disposal-installation-replacement.jpg",
+      imageAlt: "Closing a valves case in Newcastle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for valves in Newcastle",
+    paragraphs: ["If valves clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/pressure-reducing-valves.jpg",
+    imageAlt: "Valves service call in Newcastle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Valves in Newcastle & nearby",
+    paragraphs: ["We take valves cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for valves in Newcastle",
+    paragraphs: ["Private I Plumbing investigates valves problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
+    image: "/images/services/angle-stop-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for valves in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

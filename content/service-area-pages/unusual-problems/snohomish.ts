@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Snohomish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We start with what you are seeing, gather evidence without forcing a familiar label, and work the case until the cause is clear.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/gas-appliance-connections.jpg",
+      imageAlt: "On-site unusual problems investigation in Snohomish",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The repair follows the diagnosis — even when the problem does not fit a standard brochure category.",
         "For Snohomish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/unusual-problems.jpg",
-      imageAlt: "Residential plumbing investigation in Snohomish",
+      image: "/images/services/radiant-floor-heating-plumbing.jpg",
+      imageAlt: "Closing a unusual problems case in Snohomish",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Snohomish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for unusual problems in Snohomish",
+    paragraphs: ["If unusual problems clues are stacking up in Snohomish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/hydronic-heating-plumbing.jpg",
+    imageAlt: "Unusual problems service call in Snohomish",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Unusual problems in Snohomish & nearby",
+    paragraphs: ["We take unusual problems cases for Snohomish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for unusual problems in Snohomish",
+    paragraphs: ["Private I Plumbing investigates unusual problems problems in Snohomish before the wrench turns. Evidence first, then diagnosis, then the fix — so Snohomish homes get a clear cause and a repair that holds."],
+    image: "/images/services/natural-gas-line-installation-repair.jpg",
+    imageAlt: "Why choose Private I Plumbing for unusual problems in Snohomish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

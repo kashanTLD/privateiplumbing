@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Redmond visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We identify the valve type, condition, and access, and confirm whether adjacent piping must be addressed with the replacement.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/kitchen-remodel-plumbing.jpg",
+      imageAlt: "On-site main water shutoff replacement investigation in Redmond",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The main shutoff is replaced with a reliable valve so the home can be isolated when it matters.",
         "For Redmond homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/main-water-shutoff-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Redmond",
+      image: "/images/services/utility-sink-installation.jpg",
+      imageAlt: "Closing a main water shutoff replacement case in Redmond",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Redmond homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for main water shutoff replacement in Redmond",
+    paragraphs: ["If main water shutoff replacement clues are stacking up in Redmond, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/plumbing-inspections-troubleshooting.jpg",
+    imageAlt: "Main water shutoff replacement service call in Redmond",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Main water shutoff replacement in Redmond & nearby",
+    paragraphs: ["We take main water shutoff replacement cases for Redmond homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for main water shutoff replacement in Redmond",
+    paragraphs: ["Private I Plumbing investigates main water shutoff replacement problems in Redmond before the wrench turns. Evidence first, then diagnosis, then the fix — so Redmond homes get a clear cause and a repair that holds."],
+    image: "/images/services/shower-valve-installation-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for main water shutoff replacement in Redmond",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

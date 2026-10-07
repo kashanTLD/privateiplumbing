@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Issaquah visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We locate the failure, assess surrounding copper condition, and determine whether a localized repair or longer replacement run is warranted.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/galvanized-pipe-replacement.jpg",
+      imageAlt: "On-site copper pipe repair & replacement investigation in Issaquah",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Damaged copper is repaired or replaced with proper joints so the leak stops and the line is restored.",
         "For Issaquah homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/copper-pipe-repair-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Issaquah",
+      image: "/images/services/kitchen-plumbing.jpg",
+      imageAlt: "Closing a copper pipe repair & replacement case in Issaquah",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Issaquah homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for copper pipe repair & replacement in Issaquah",
+    paragraphs: ["If copper pipe repair & replacement clues are stacking up in Issaquah, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/repipes.jpg",
+    imageAlt: "Copper pipe repair & replacement service call in Issaquah",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Copper pipe repair & replacement in Issaquah & nearby",
+    paragraphs: ["We take copper pipe repair & replacement cases for Issaquah homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for copper pipe repair & replacement in Issaquah",
+    paragraphs: ["Private I Plumbing investigates copper pipe repair & replacement problems in Issaquah before the wrench turns. Evidence first, then diagnosis, then the fix — so Issaquah homes get a clear cause and a repair that holds."],
+    image: "/images/services/pex-a-repiping.jpg",
+    imageAlt: "Why choose Private I Plumbing for copper pipe repair & replacement in Issaquah",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

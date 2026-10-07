@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Bothell visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We verify shutoff, supply line, drain method, and electrical clearance so the dishwasher plumbing is correct before the unit is finished.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/leak-detection-diagnostics.jpg",
+      imageAlt: "On-site dishwasher installation & plumbing investigation in Bothell",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Dishwasher plumbing is connected and tested so the appliance fills, drains, and seals without leaks.",
         "For Bothell homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/dishwasher-installation-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Bothell",
+      image: "/images/services/waste-and-vent-piping.jpg",
+      imageAlt: "Closing a dishwasher installation & plumbing case in Bothell",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Bothell homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for dishwasher installation & plumbing in Bothell",
+    paragraphs: ["If dishwasher installation & plumbing clues are stacking up in Bothell, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/plumbing-vent-alterations.jpg",
+    imageAlt: "Dishwasher installation & plumbing service call in Bothell",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Dishwasher installation & plumbing in Bothell & nearby",
+    paragraphs: ["We take dishwasher installation & plumbing cases for Bothell homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for dishwasher installation & plumbing in Bothell",
+    paragraphs: ["Private I Plumbing investigates dishwasher installation & plumbing problems in Bothell before the wrench turns. Evidence first, then diagnosis, then the fix — so Bothell homes get a clear cause and a repair that holds."],
+    image: "/images/services/thermostatic-tempering-valves.jpg",
+    imageAlt: "Why choose Private I Plumbing for dishwasher installation & plumbing in Bothell",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

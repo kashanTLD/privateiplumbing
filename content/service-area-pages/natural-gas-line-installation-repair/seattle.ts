@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Seattle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We review load, routing, materials, and shutoffs so gas work is sized and installed for the job at hand.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/gas-appliance-connections.jpg",
+      imageAlt: "On-site natural-gas line installation & repair investigation in Seattle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Gas lines are installed or repaired, then tested, so appliances have a safe, correct fuel supply.",
         "For Seattle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/natural-gas-line-installation-repair.jpg",
-      imageAlt: "Residential plumbing investigation in Seattle",
+      image: "/images/services/laundry-plumbing.jpg",
+      imageAlt: "Closing a natural-gas line installation & repair case in Seattle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Seattle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for natural-gas line installation & repair in Seattle",
+    paragraphs: ["If natural-gas line installation & repair clues are stacking up in Seattle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/cooktop-range-gas-connections.jpg",
+    imageAlt: "Natural-gas line installation & repair service call in Seattle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Natural-gas line installation & repair in Seattle & nearby",
+    paragraphs: ["We take natural-gas line installation & repair cases for Seattle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for natural-gas line installation & repair in Seattle",
+    paragraphs: ["Private I Plumbing investigates natural-gas line installation & repair problems in Seattle before the wrench turns. Evidence first, then diagnosis, then the fix — so Seattle homes get a clear cause and a repair that holds."],
+    image: "/images/services/gas-piping.jpg",
+    imageAlt: "Why choose Private I Plumbing for natural-gas line installation & repair in Seattle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

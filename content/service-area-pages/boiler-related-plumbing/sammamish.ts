@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Sammamish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We focus on the plumbing connected to the boiler — valves, feeds, expansion, and relief path — to find what failed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/pressure-reducing-valves.jpg",
+      imageAlt: "On-site boiler-related plumbing investigation in Sammamish",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Boiler-related plumbing is repaired or replaced so the plant can operate safely and hold pressure correctly.",
         "For Sammamish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/boiler-related-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Sammamish",
+      image: "/images/services/water-service-replacement.jpg",
+      imageAlt: "Closing a boiler-related plumbing case in Sammamish",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Sammamish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for boiler-related plumbing in Sammamish",
+    paragraphs: ["If boiler-related plumbing clues are stacking up in Sammamish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/toilet-installation-replacement.jpg",
+    imageAlt: "Boiler-related plumbing service call in Sammamish",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Boiler-related plumbing in Sammamish & nearby",
+    paragraphs: ["We take boiler-related plumbing cases for Sammamish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for boiler-related plumbing in Sammamish",
+    paragraphs: ["Private I Plumbing investigates boiler-related plumbing problems in Sammamish before the wrench turns. Evidence first, then diagnosis, then the fix — so Sammamish homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
+    imageAlt: "Why choose Private I Plumbing for boiler-related plumbing in Sammamish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

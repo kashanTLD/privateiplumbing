@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Shoreline visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We map the existing system, access points, and fixture layout to plan a PEX-A repipe that fits the home correctly.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/whole-house-repiping.jpg",
+      imageAlt: "On-site pex-a repiping investigation in Shoreline",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "PEX-A lines are installed with proper fittings, supports, and transitions so the new system is clean, durable, and ready for service.",
         "For Shoreline homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/pex-a-repiping.jpg",
-      imageAlt: "Residential plumbing investigation in Shoreline",
+      image: "/images/services/tankless-systems.jpg",
+      imageAlt: "Closing a pex-a repiping case in Shoreline",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Shoreline homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for pEX-A repiping in Shoreline",
+    paragraphs: ["If pEX-A repiping clues are stacking up in Shoreline, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/repipes.jpg",
+    imageAlt: "PEX-A repiping service call in Shoreline",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "PEX-A repiping in Shoreline & nearby",
+    paragraphs: ["We take pEX-A repiping cases for Shoreline homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for pEX-A repiping in Shoreline",
+    paragraphs: ["Private I Plumbing investigates pEX-A repiping problems in Shoreline before the wrench turns. Evidence first, then diagnosis, then the fix — so Shoreline homes get a clear cause and a repair that holds."],
+    image: "/images/services/copper-pipe-repair-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for pex-a repiping in Shoreline",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

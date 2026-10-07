@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Woodinville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We look past the immediate clog to location, frequency, and what returns after a temporary clear.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/drains.jpg",
+      imageAlt: "On-site drain cleaning investigation in Woodinville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Lines are cleared thoroughly. When the pattern points to a larger issue, we recommend the next investigative step.",
         "For Woodinville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/drain-cleaning.jpg",
-      imageAlt: "Residential plumbing investigation in Woodinville",
+      image: "/images/services/code-corrections.jpg",
+      imageAlt: "Closing a drain cleaning case in Woodinville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Woodinville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for drain cleaning in Woodinville",
+    paragraphs: ["If drain cleaning clues are stacking up in Woodinville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/hydro-jetting.jpg",
+    imageAlt: "Drain cleaning service call in Woodinville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Drain cleaning in Woodinville & nearby",
+    paragraphs: ["We take drain cleaning cases for Woodinville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for drain cleaning in Woodinville",
+    paragraphs: ["Private I Plumbing investigates drain cleaning problems in Woodinville before the wrench turns. Evidence first, then diagnosis, then the fix — so Woodinville homes get a clear cause and a repair that holds."],
+    image: "/images/services/drain-repair-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for drain cleaning in Woodinville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

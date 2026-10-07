@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mercer Island visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect stops, connectors, and line condition to determine the correct length and fitting style for replacement.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/hidden-leaks.jpg",
+      imageAlt: "On-site fixture supply-line replacement investigation in Mercer Island",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "New supply lines are installed and leak-tested so fixtures have a secure connection from stop to inlet.",
         "For Mercer Island homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/fixture-supply-line-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Mercer Island",
+      image: "/images/services/tankless-systems.jpg",
+      imageAlt: "Closing a fixture supply-line replacement case in Mercer Island",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mercer Island homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for fixture supply-line replacement in Mercer Island",
+    paragraphs: ["If fixture supply-line replacement clues are stacking up in Mercer Island, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/laundry-plumbing.jpg",
+    imageAlt: "Fixture supply-line replacement service call in Mercer Island",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Fixture supply-line replacement in Mercer Island & nearby",
+    paragraphs: ["We take fixture supply-line replacement cases for Mercer Island homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for fixture supply-line replacement in Mercer Island",
+    paragraphs: ["Private I Plumbing investigates fixture supply-line replacement problems in Mercer Island before the wrench turns. Evidence first, then diagnosis, then the fix — so Mercer Island homes get a clear cause and a repair that holds."],
+    image: "/images/services/plumbing-remodels.jpg",
+    imageAlt: "Why choose Private I Plumbing for fixture supply-line replacement in Mercer Island",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

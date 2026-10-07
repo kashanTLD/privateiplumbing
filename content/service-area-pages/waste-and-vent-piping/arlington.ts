@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Arlington visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We review fixture grouping, trap arms, and vent paths to find where the waste-and-vent system fails.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/backflow-dcva-installation-replacement.jpg",
+      imageAlt: "On-site waste and vent piping investigation in Arlington",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Waste and vent piping is corrected so fixtures drain quietly, traps hold, and odors stop.",
         "For Arlington homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/waste-and-vent-piping.jpg",
-      imageAlt: "Residential plumbing investigation in Arlington",
+      image: "/images/services/gas-water-heaters.jpg",
+      imageAlt: "Closing a waste and vent piping case in Arlington",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Arlington homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for waste and vent piping in Arlington",
+    paragraphs: ["If waste and vent piping clues are stacking up in Arlington, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/copper-pipe-repair-replacement.jpg",
+    imageAlt: "Waste and vent piping service call in Arlington",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Waste and vent piping in Arlington & nearby",
+    paragraphs: ["We take waste and vent piping cases for Arlington homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for waste and vent piping in Arlington",
+    paragraphs: ["Private I Plumbing investigates waste and vent piping problems in Arlington before the wrench turns. Evidence first, then diagnosis, then the fix — so Arlington homes get a clear cause and a repair that holds."],
+    image: "/images/services/expansion-tanks.jpg",
+    imageAlt: "Why choose Private I Plumbing for waste and vent piping in Arlington",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Redmond visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We verify shutoff, supply line, drain method, and electrical clearance so the dishwasher plumbing is correct before the unit is finished.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/pressure-reducing-valves.jpg",
+      imageAlt: "On-site dishwasher installation & plumbing investigation in Redmond",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Dishwasher plumbing is connected and tested so the appliance fills, drains, and seals without leaks.",
         "For Redmond homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/dishwasher-installation-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Redmond",
+      image: "/images/services/water-service-replacement.jpg",
+      imageAlt: "Closing a dishwasher installation & plumbing case in Redmond",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Redmond homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for dishwasher installation & plumbing in Redmond",
+    paragraphs: ["If dishwasher installation & plumbing clues are stacking up in Redmond, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/toilet-installation-replacement.jpg",
+    imageAlt: "Dishwasher installation & plumbing service call in Redmond",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Dishwasher installation & plumbing in Redmond & nearby",
+    paragraphs: ["We take dishwasher installation & plumbing cases for Redmond homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for dishwasher installation & plumbing in Redmond",
+    paragraphs: ["Private I Plumbing investigates dishwasher installation & plumbing problems in Redmond before the wrench turns. Evidence first, then diagnosis, then the fix — so Redmond homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
+    imageAlt: "Why choose Private I Plumbing for dishwasher installation & plumbing in Redmond",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

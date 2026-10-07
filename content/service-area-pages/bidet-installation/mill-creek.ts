@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mill Creek visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm supply access, shutoff needs, and mounting compatibility before the bidet is connected.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/kitchen-remodel-plumbing.jpg",
+      imageAlt: "On-site bidet installation investigation in Mill Creek",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The bidet is installed with a reliable supply connection and tested for leaks and function.",
         "For Mill Creek homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/bidet-installation.jpg",
-      imageAlt: "Residential plumbing investigation in Mill Creek",
+      image: "/images/services/unusual-problems.jpg",
+      imageAlt: "Closing a bidet installation case in Mill Creek",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mill Creek homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for bidet installation in Mill Creek",
+    paragraphs: ["If bidet installation clues are stacking up in Mill Creek, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/pex-a-repiping.jpg",
+    imageAlt: "Bidet installation service call in Mill Creek",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Bidet installation in Mill Creek & nearby",
+    paragraphs: ["We take bidet installation cases for Mill Creek homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for bidet installation in Mill Creek",
+    paragraphs: ["Private I Plumbing investigates bidet installation problems in Mill Creek before the wrench turns. Evidence first, then diagnosis, then the fix — so Mill Creek homes get a clear cause and a repair that holds."],
+    image: "/images/services/sewer-drain-camera-inspections.jpg",
+    imageAlt: "Why choose Private I Plumbing for bidet installation in Mill Creek",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

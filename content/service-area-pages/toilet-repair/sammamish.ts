@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Sammamish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We identify whether the flapper, fill valve, flush valve, or supply is the failed component before recommending parts or replacement.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/dishwasher-installation-plumbing.jpg",
+      imageAlt: "On-site toilet repair investigation in Sammamish",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Failed toilet components are repaired or replaced so the fixture stops wasting water and flushes correctly.",
         "For Sammamish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/toilet-repair.jpg",
-      imageAlt: "Residential plumbing investigation in Sammamish",
+      image: "/images/services/laundry-boxes-drain-pans.jpg",
+      imageAlt: "Closing a toilet repair case in Sammamish",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Sammamish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for toilet repair in Sammamish",
+    paragraphs: ["If toilet repair clues are stacking up in Sammamish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/faucet-installation-replacement.jpg",
+    imageAlt: "Toilet repair service call in Sammamish",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Toilet repair in Sammamish & nearby",
+    paragraphs: ["We take toilet repair cases for Sammamish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for toilet repair in Sammamish",
+    paragraphs: ["Private I Plumbing investigates toilet repair problems in Sammamish before the wrench turns. Evidence first, then diagnosis, then the fix — so Sammamish homes get a clear cause and a repair that holds."],
+    image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+    imageAlt: "Why choose Private I Plumbing for toilet repair in Sammamish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

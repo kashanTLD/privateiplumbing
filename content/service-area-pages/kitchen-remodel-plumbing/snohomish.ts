@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Snohomish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We map supply, drain, and vent needs against the new kitchen layout so rough-in happens in the right places the first time.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/copper-pipe-repair-replacement.jpg",
+      imageAlt: "On-site kitchen remodel plumbing investigation in Snohomish",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Kitchen remodel plumbing is roughed and trimmed so every appliance and sink connection is ready when the room is finished.",
         "For Snohomish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/kitchen-remodel-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Snohomish",
+      image: "/images/services/laundry-boxes-drain-pans.jpg",
+      imageAlt: "Closing a kitchen remodel plumbing case in Snohomish",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Snohomish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for kitchen remodel plumbing in Snohomish",
+    paragraphs: ["If kitchen remodel plumbing clues are stacking up in Snohomish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/expansion-tanks.jpg",
+    imageAlt: "Kitchen remodel plumbing service call in Snohomish",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Kitchen remodel plumbing in Snohomish & nearby",
+    paragraphs: ["We take kitchen remodel plumbing cases for Snohomish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for kitchen remodel plumbing in Snohomish",
+    paragraphs: ["Private I Plumbing investigates kitchen remodel plumbing problems in Snohomish before the wrench turns. Evidence first, then diagnosis, then the fix — so Snohomish homes get a clear cause and a repair that holds."],
+    image: "/images/services/gas-water-heaters.jpg",
+    imageAlt: "Why choose Private I Plumbing for kitchen remodel plumbing in Snohomish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

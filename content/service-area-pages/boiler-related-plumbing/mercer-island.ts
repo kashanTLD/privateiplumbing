@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mercer Island visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We focus on the plumbing connected to the boiler — valves, feeds, expansion, and relief path — to find what failed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/galvanized-pipe-replacement.jpg",
+      imageAlt: "On-site boiler-related plumbing investigation in Mercer Island",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Boiler-related plumbing is repaired or replaced so the plant can operate safely and hold pressure correctly.",
         "For Mercer Island homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/boiler-related-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Mercer Island",
+      image: "/images/services/plumbing-vent-alterations.jpg",
+      imageAlt: "Closing a boiler-related plumbing case in Mercer Island",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mercer Island homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for boiler-related plumbing in Mercer Island",
+    paragraphs: ["If boiler-related plumbing clues are stacking up in Mercer Island, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/hot-water-recirculation.jpg",
+    imageAlt: "Boiler-related plumbing service call in Mercer Island",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Boiler-related plumbing in Mercer Island & nearby",
+    paragraphs: ["We take boiler-related plumbing cases for Mercer Island homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for boiler-related plumbing in Mercer Island",
+    paragraphs: ["Private I Plumbing investigates boiler-related plumbing problems in Mercer Island before the wrench turns. Evidence first, then diagnosis, then the fix — so Mercer Island homes get a clear cause and a repair that holds."],
+    image: "/images/services/leak-detection-diagnostics.jpg",
+    imageAlt: "Why choose Private I Plumbing for boiler-related plumbing in Mercer Island",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

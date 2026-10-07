@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Woodinville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We isolate whether the failure is on the service line, locate the damage, and determine if a repair section is viable.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-service.jpg",
+      imageAlt: "On-site water service repair investigation in Woodinville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The damaged section is repaired and tested so the home’s water supply is restored without unnecessary full replacement.",
         "For Woodinville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/water-service-repair.jpg",
-      imageAlt: "Residential plumbing investigation in Woodinville",
+      image: "/images/services/utility-sink-installation.jpg",
+      imageAlt: "Closing a water service repair case in Woodinville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Woodinville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for water service repair in Woodinville",
+    paragraphs: ["If water service repair clues are stacking up in Woodinville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-service-replacement.jpg",
+    imageAlt: "Water service repair service call in Woodinville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Water service repair in Woodinville & nearby",
+    paragraphs: ["We take water service repair cases for Woodinville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for water service repair in Woodinville",
+    paragraphs: ["Private I Plumbing investigates water service repair problems in Woodinville before the wrench turns. Evidence first, then diagnosis, then the fix — so Woodinville homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-line-leak-repair.jpg",
+    imageAlt: "Why choose Private I Plumbing for water service repair in Woodinville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

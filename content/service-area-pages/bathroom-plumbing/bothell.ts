@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Bothell visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We trace bathroom symptoms through supply, drain, and fixture assemblies to find the true source.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/shower-valve-installation-replacement.jpg",
+      imageAlt: "On-site bathroom plumbing investigation in Bothell",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Repairs and replacements restore bathroom fixtures and piping so the room works as intended.",
         "For Bothell homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/bathroom-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Bothell",
+      image: "/images/services/tub-shower-plumbing.jpg",
+      imageAlt: "Closing a bathroom plumbing case in Bothell",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Bothell homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for bathroom plumbing in Bothell",
+    paragraphs: ["If bathroom plumbing clues are stacking up in Bothell, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/bidet-installation.jpg",
+    imageAlt: "Bathroom plumbing service call in Bothell",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Bathroom plumbing in Bothell & nearby",
+    paragraphs: ["We take bathroom plumbing cases for Bothell homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for bathroom plumbing in Bothell",
+    paragraphs: ["Private I Plumbing investigates bathroom plumbing problems in Bothell before the wrench turns. Evidence first, then diagnosis, then the fix — so Bothell homes get a clear cause and a repair that holds."],
+    image: "/images/services/toilet-installation-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for bathroom plumbing in Bothell",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

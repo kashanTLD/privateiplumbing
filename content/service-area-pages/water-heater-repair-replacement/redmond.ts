@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Redmond visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the tank, valves, anode, heating path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/gas-water-heaters.jpg",
+      imageAlt: "On-site water heater repair & replacement investigation in Redmond",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
         "For Redmond homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/water-heater-repair-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Redmond",
+      image: "/images/services/electric-water-heaters.jpg",
+      imageAlt: "Closing a water heater repair & replacement case in Redmond",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Redmond homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for water heater repair & replacement in Redmond",
+    paragraphs: ["If water heater repair & replacement clues are stacking up in Redmond, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/tankless-systems.jpg",
+    imageAlt: "Water heater repair & replacement service call in Redmond",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Water heater repair & replacement in Redmond & nearby",
+    paragraphs: ["We take water heater repair & replacement cases for Redmond homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for water heater repair & replacement in Redmond",
+    paragraphs: ["Private I Plumbing investigates water heater repair & replacement problems in Redmond before the wrench turns. Evidence first, then diagnosis, then the fix — so Redmond homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-heaters.jpg",
+    imageAlt: "Why choose Private I Plumbing for water heater repair & replacement in Redmond",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

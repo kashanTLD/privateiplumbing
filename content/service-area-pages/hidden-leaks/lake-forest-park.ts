@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Lake Forest Park visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We follow the trail — moisture patterns, pressure checks, and system clues — until the origin of the leak is identified, not just the damage it left behind.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/emergency-plumbing-repairs.jpg",
+      imageAlt: "On-site hidden leaks investigation in Lake Forest Park",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Once the source is confirmed, we repair or replace the failed section and help you understand what the evidence showed.",
         "For Lake Forest Park homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/hidden-leaks.jpg",
-      imageAlt: "Residential plumbing investigation in Lake Forest Park",
+      image: "/images/services/water-service-repair.jpg",
+      imageAlt: "Closing a hidden leaks case in Lake Forest Park",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Lake Forest Park homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for hidden leaks in Lake Forest Park",
+    paragraphs: ["If hidden leaks clues are stacking up in Lake Forest Park, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-line-leak-repair.jpg",
+    imageAlt: "Hidden leaks service call in Lake Forest Park",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Hidden leaks in Lake Forest Park & nearby",
+    paragraphs: ["We take hidden leaks cases for Lake Forest Park homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for hidden leaks in Lake Forest Park",
+    paragraphs: ["Private I Plumbing investigates hidden leaks problems in Lake Forest Park before the wrench turns. Evidence first, then diagnosis, then the fix — so Lake Forest Park homes get a clear cause and a repair that holds."],
+    image: "/images/services/leak-detection-diagnostics.jpg",
+    imageAlt: "Why choose Private I Plumbing for hidden leaks in Lake Forest Park",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

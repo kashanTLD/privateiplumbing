@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Redmond visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check the flange, supply, and rough-in so the replacement toilet is sized and set for a lasting seal.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+      imageAlt: "On-site toilet installation & replacement investigation in Redmond",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The toilet is installed with proper wax or seal, supply connection, and secure mounting — ready for daily use.",
         "For Redmond homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/toilet-installation-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Redmond",
+      image: "/images/services/shower-valve-installation-replacement.jpg",
+      imageAlt: "Closing a toilet installation & replacement case in Redmond",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Redmond homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for toilet installation & replacement in Redmond",
+    paragraphs: ["If toilet installation & replacement clues are stacking up in Redmond, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/laundry-boxes-drain-pans.jpg",
+    imageAlt: "Toilet installation & replacement service call in Redmond",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Toilet installation & replacement in Redmond & nearby",
+    paragraphs: ["We take toilet installation & replacement cases for Redmond homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for toilet installation & replacement in Redmond",
+    paragraphs: ["Private I Plumbing investigates toilet installation & replacement problems in Redmond before the wrench turns. Evidence first, then diagnosis, then the fix — so Redmond homes get a clear cause and a repair that holds."],
+    image: "/images/services/plumbing-inspections-troubleshooting.jpg",
+    imageAlt: "Why choose Private I Plumbing for toilet installation & replacement in Redmond",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Monroe visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm supply access, drain tie-in, and trap requirements so the utility sink installs cleanly.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/natural-gas-line-installation-repair.jpg",
+      imageAlt: "On-site utility-sink installation investigation in Monroe",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The utility sink is plumbed and tested for supply and drainage — ready for heavy household use.",
         "For Monroe homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/utility-sink-installation.jpg",
-      imageAlt: "Residential plumbing investigation in Monroe",
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "Closing a utility-sink installation case in Monroe",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Monroe homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for utility-sink installation in Monroe",
+    paragraphs: ["If utility-sink installation clues are stacking up in Monroe, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/radiant-floor-heating-plumbing.jpg",
+    imageAlt: "Utility-sink installation service call in Monroe",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Utility-sink installation in Monroe & nearby",
+    paragraphs: ["We take utility-sink installation cases for Monroe homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for utility-sink installation in Monroe",
+    paragraphs: ["Private I Plumbing investigates utility-sink installation problems in Monroe before the wrench turns. Evidence first, then diagnosis, then the fix — so Monroe homes get a clear cause and a repair that holds."],
+    image: "/images/services/toilet-repair.jpg",
+    imageAlt: "Why choose Private I Plumbing for utility-sink installation in Monroe",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

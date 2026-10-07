@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Sammamish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/expansion-tanks.jpg",
+      imageAlt: "On-site tankless systems investigation in Sammamish",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork.",
         "For Sammamish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/tankless-systems.jpg",
-      imageAlt: "Residential plumbing investigation in Sammamish",
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "Closing a tankless systems case in Sammamish",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Sammamish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for tankless systems in Sammamish",
+    paragraphs: ["If tankless systems clues are stacking up in Sammamish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/hot-water-recirculation.jpg",
+    imageAlt: "Tankless systems service call in Sammamish",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Tankless systems in Sammamish & nearby",
+    paragraphs: ["We take tankless systems cases for Sammamish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for tankless systems in Sammamish",
+    paragraphs: ["Private I Plumbing investigates tankless systems problems in Sammamish before the wrench turns. Evidence first, then diagnosis, then the fix — so Sammamish homes get a clear cause and a repair that holds."],
+    image: "/images/services/gas-water-heaters.jpg",
+    imageAlt: "Why choose Private I Plumbing for tankless systems in Sammamish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

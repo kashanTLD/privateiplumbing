@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Kirkland visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm gas capacity, shutoff placement, and clearances so the cooktop or range connection is correct before the kitchen is finished.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/code-corrections.jpg",
+      imageAlt: "On-site cooktop / range gas connections investigation in Kirkland",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Cooktop and range gas connections are completed and tested for a clean, code-ready kitchen fuel supply.",
         "For Kirkland homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/cooktop-range-gas-connections.jpg",
-      imageAlt: "Residential plumbing investigation in Kirkland",
+      image: "/images/services/kitchen-plumbing.jpg",
+      imageAlt: "Closing a cooktop / range gas connections case in Kirkland",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Kirkland homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for cooktop / range gas connections in Kirkland",
+    paragraphs: ["If cooktop / range gas connections clues are stacking up in Kirkland, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/emergency-plumbing-repairs.jpg",
+    imageAlt: "Cooktop / range gas connections service call in Kirkland",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Cooktop / range gas connections in Kirkland & nearby",
+    paragraphs: ["We take cooktop / range gas connections cases for Kirkland homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for cooktop / range gas connections in Kirkland",
+    paragraphs: ["Private I Plumbing investigates cooktop / range gas connections problems in Kirkland before the wrench turns. Evidence first, then diagnosis, then the fix — so Kirkland homes get a clear cause and a repair that holds."],
+    image: "/images/services/gas-piping.jpg",
+    imageAlt: "Why choose Private I Plumbing for cooktop / range gas connections in Kirkland",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

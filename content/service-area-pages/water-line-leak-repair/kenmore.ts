@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Kenmore visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We isolate the circuit, locate the failed joint or pipe section, and assess whether a spot repair or longer replacement is needed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/sewer-drain-camera-inspections.jpg",
+      imageAlt: "On-site water-line leak repair investigation in Kenmore",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The leaking water line is repaired or replaced and tested so the supply is sealed and restored.",
         "For Kenmore homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/water-line-leak-repair.jpg",
-      imageAlt: "Residential plumbing investigation in Kenmore",
+      image: "/images/services/backflow-dcva-installation-replacement.jpg",
+      imageAlt: "Closing a water-line leak repair case in Kenmore",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Kenmore homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for water-line leak repair in Kenmore",
+    paragraphs: ["If water-line leak repair clues are stacking up in Kenmore, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/unusual-problems.jpg",
+    imageAlt: "Water-line leak repair service call in Kenmore",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Water-line leak repair in Kenmore & nearby",
+    paragraphs: ["We take water-line leak repair cases for Kenmore homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for water-line leak repair in Kenmore",
+    paragraphs: ["Private I Plumbing investigates water-line leak repair problems in Kenmore before the wrench turns. Evidence first, then diagnosis, then the fix — so Kenmore homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-pressure-diagnosis-repair.jpg",
+    imageAlt: "Why choose Private I Plumbing for water-line leak repair in Kenmore",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

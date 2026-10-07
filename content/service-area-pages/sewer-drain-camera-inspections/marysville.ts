@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Marysville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We run the camera through the accessible line, document conditions, and locate defects relative to cleanouts and the property.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/leak-detection-diagnostics.jpg",
+      imageAlt: "On-site sewer / drain camera inspections investigation in Marysville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "You receive clear findings — what the camera showed and what repair or cleaning path makes sense next.",
         "For Marysville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/sewer-drain-camera-inspections.jpg",
-      imageAlt: "Residential plumbing investigation in Marysville",
+      image: "/images/services/radiant-floor-heating-plumbing.jpg",
+      imageAlt: "Closing a sewer / drain camera inspections case in Marysville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Marysville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for sewer / drain camera inspections in Marysville",
+    paragraphs: ["If sewer / drain camera inspections clues are stacking up in Marysville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/drains.jpg",
+    imageAlt: "Sewer / drain camera inspections service call in Marysville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Sewer / drain camera inspections in Marysville & nearby",
+    paragraphs: ["We take sewer / drain camera inspections cases for Marysville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for sewer / drain camera inspections in Marysville",
+    paragraphs: ["Private I Plumbing investigates sewer / drain camera inspections problems in Marysville before the wrench turns. Evidence first, then diagnosis, then the fix — so Marysville homes get a clear cause and a repair that holds."],
+    image: "/images/services/hydro-jetting.jpg",
+    imageAlt: "Why choose Private I Plumbing for sewer / drain camera inspections in Marysville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

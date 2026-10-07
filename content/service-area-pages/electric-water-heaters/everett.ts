@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Everett visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We test power, elements, thermostats, and tank integrity to isolate the failed part of the electric water heater case.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "On-site electric water heaters investigation in Everett",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Elements and controls are repaired when appropriate. The tank is replaced when leaks or age make further repair unreliable.",
         "For Everett homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/electric-water-heaters.jpg",
-      imageAlt: "Residential plumbing investigation in Everett",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+      imageAlt: "Closing a electric water heaters case in Everett",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Everett homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for electric water heaters in Everett",
+    paragraphs: ["If electric water heaters clues are stacking up in Everett, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/hot-water-recirculation.jpg",
+    imageAlt: "Electric water heaters service call in Everett",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Electric water heaters in Everett & nearby",
+    paragraphs: ["We take electric water heaters cases for Everett homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for electric water heaters in Everett",
+    paragraphs: ["Private I Plumbing investigates electric water heaters problems in Everett before the wrench turns. Evidence first, then diagnosis, then the fix — so Everett homes get a clear cause and a repair that holds."],
+    image: "/images/services/tankless-systems.jpg",
+    imageAlt: "Why choose Private I Plumbing for electric water heaters in Everett",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

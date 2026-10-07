@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Seattle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We look past the immediate clog to location, frequency, and what returns after a temporary clear.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/hydro-jetting.jpg",
+      imageAlt: "On-site drain cleaning investigation in Seattle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Lines are cleared thoroughly. When the pattern points to a larger issue, we recommend the next investigative step.",
         "For Seattle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/drain-cleaning.jpg",
-      imageAlt: "Residential plumbing investigation in Seattle",
+      image: "/images/services/emergency-plumbing-repairs.jpg",
+      imageAlt: "Closing a drain cleaning case in Seattle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Seattle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for drain cleaning in Seattle",
+    paragraphs: ["If drain cleaning clues are stacking up in Seattle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/drain-repair-replacement.jpg",
+    imageAlt: "Drain cleaning service call in Seattle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Drain cleaning in Seattle & nearby",
+    paragraphs: ["We take drain cleaning cases for Seattle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for drain cleaning in Seattle",
+    paragraphs: ["Private I Plumbing investigates drain cleaning problems in Seattle before the wrench turns. Evidence first, then diagnosis, then the fix — so Seattle homes get a clear cause and a repair that holds."],
+    image: "/images/services/drains.jpg",
+    imageAlt: "Why choose Private I Plumbing for drain cleaning in Seattle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Marysville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We review valve condition, box mounting, and whether a pan drain can be routed correctly for the location.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/expansion-tanks.jpg",
+      imageAlt: "On-site laundry boxes & drain pans investigation in Marysville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Laundry boxes and drain pans are installed so supply shutoffs work and incidental leaks have somewhere safe to go.",
         "For Marysville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/laundry-boxes-drain-pans.jpg",
-      imageAlt: "Residential plumbing investigation in Marysville",
+      image: "/images/services/plumbing-inspections-troubleshooting.jpg",
+      imageAlt: "Closing a laundry boxes & drain pans case in Marysville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Marysville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for laundry boxes & drain pans in Marysville",
+    paragraphs: ["If laundry boxes & drain pans clues are stacking up in Marysville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/gas-water-heaters.jpg",
+    imageAlt: "Laundry boxes & drain pans service call in Marysville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Laundry boxes & drain pans in Marysville & nearby",
+    paragraphs: ["We take laundry boxes & drain pans cases for Marysville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for laundry boxes & drain pans in Marysville",
+    paragraphs: ["Private I Plumbing investigates laundry boxes & drain pans problems in Marysville before the wrench turns. Evidence first, then diagnosis, then the fix — so Marysville homes get a clear cause and a repair that holds."],
+    image: "/images/services/kitchen-remodel-plumbing.jpg",
+    imageAlt: "Why choose Private I Plumbing for laundry boxes & drain pans in Marysville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

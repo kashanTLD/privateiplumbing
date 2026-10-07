@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Monroe visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check the flange, supply, and rough-in so the replacement toilet is sized and set for a lasting seal.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/utility-sink-installation.jpg",
+      imageAlt: "On-site toilet installation & replacement investigation in Monroe",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The toilet is installed with proper wax or seal, supply connection, and secure mounting — ready for daily use.",
         "For Monroe homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/toilet-installation-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Monroe",
+      image: "/images/services/copper-pipe-repair-replacement.jpg",
+      imageAlt: "Closing a toilet installation & replacement case in Monroe",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Monroe homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for toilet installation & replacement in Monroe",
+    paragraphs: ["If toilet installation & replacement clues are stacking up in Monroe, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-pressure-diagnosis-repair.jpg",
+    imageAlt: "Toilet installation & replacement service call in Monroe",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Toilet installation & replacement in Monroe & nearby",
+    paragraphs: ["We take toilet installation & replacement cases for Monroe homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for toilet installation & replacement in Monroe",
+    paragraphs: ["Private I Plumbing investigates toilet installation & replacement problems in Monroe before the wrench turns. Evidence first, then diagnosis, then the fix — so Monroe homes get a clear cause and a repair that holds."],
+    image: "/images/services/backflow-dcva-installation-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for toilet installation & replacement in Monroe",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

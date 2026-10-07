@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Woodinville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We verify hole configuration, supply shutoffs, and drain clearance so the new faucet fits and seals correctly.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/expansion-tanks.jpg",
+      imageAlt: "On-site faucet installation & replacement investigation in Woodinville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The faucet is installed, connected, and tested — no drips, correct flow, clean finish under the sink.",
         "For Woodinville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/faucet-installation-replacement.jpg",
-      imageAlt: "Residential plumbing investigation in Woodinville",
+      image: "/images/services/plumbing-inspections-troubleshooting.jpg",
+      imageAlt: "Closing a faucet installation & replacement case in Woodinville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Woodinville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for faucet installation & replacement in Woodinville",
+    paragraphs: ["If faucet installation & replacement clues are stacking up in Woodinville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+    imageAlt: "Faucet installation & replacement service call in Woodinville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Faucet installation & replacement in Woodinville & nearby",
+    paragraphs: ["We take faucet installation & replacement cases for Woodinville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for faucet installation & replacement in Woodinville",
+    paragraphs: ["Private I Plumbing investigates faucet installation & replacement problems in Woodinville before the wrench turns. Evidence first, then diagnosis, then the fix — so Woodinville homes get a clear cause and a repair that holds."],
+    image: "/images/services/laundry-boxes-drain-pans.jpg",
+    imageAlt: "Why choose Private I Plumbing for faucet installation & replacement in Woodinville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

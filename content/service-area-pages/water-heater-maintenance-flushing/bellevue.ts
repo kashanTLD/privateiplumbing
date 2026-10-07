@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Bellevue visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We assess sediment load, anode condition, valves, and overall tank health before recommending flush, parts service, or replacement.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "On-site water heater maintenance & flushing investigation in Bellevue",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Flushing, anode service, and valve checks restore efficiency and extend service life when the tank is still sound.",
         "For Bellevue homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/water-heater-maintenance-flushing.jpg",
-      imageAlt: "Residential plumbing investigation in Bellevue",
+      image: "/images/services/copper-pipe-repair-replacement.jpg",
+      imageAlt: "Closing a water heater maintenance & flushing case in Bellevue",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Bellevue homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for water heater maintenance & flushing in Bellevue",
+    paragraphs: ["If water heater maintenance & flushing clues are stacking up in Bellevue, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-heater-repair-replacement.jpg",
+    imageAlt: "Water heater maintenance & flushing service call in Bellevue",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Water heater maintenance & flushing in Bellevue & nearby",
+    paragraphs: ["We take water heater maintenance & flushing cases for Bellevue homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for water heater maintenance & flushing in Bellevue",
+    paragraphs: ["Private I Plumbing investigates water heater maintenance & flushing problems in Bellevue before the wrench turns. Evidence first, then diagnosis, then the fix — so Bellevue homes get a clear cause and a repair that holds."],
+    image: "/images/services/expansion-tanks.jpg",
+    imageAlt: "Why choose Private I Plumbing for water heater maintenance & flushing in Bellevue",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

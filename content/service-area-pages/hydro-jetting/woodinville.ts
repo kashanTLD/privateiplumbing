@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Woodinville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm the line can accept jetting, review camera or clog history, and select the right approach for the material and diameter.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/sewer-drain-camera-inspections.jpg",
+      imageAlt: "On-site hydro jetting investigation in Woodinville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Hydro jetting clears the restriction so flow is restored. Follow-up inspection confirms the line is clean when needed.",
         "For Woodinville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/hydro-jetting.jpg",
-      imageAlt: "Residential plumbing investigation in Woodinville",
+      image: "/images/services/bathroom-plumbing.jpg",
+      imageAlt: "Closing a hydro jetting case in Woodinville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Woodinville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for hydro jetting in Woodinville",
+    paragraphs: ["If hydro jetting clues are stacking up in Woodinville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/drain-cleaning.jpg",
+    imageAlt: "Hydro jetting service call in Woodinville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Hydro jetting in Woodinville & nearby",
+    paragraphs: ["We take hydro jetting cases for Woodinville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for hydro jetting in Woodinville",
+    paragraphs: ["Private I Plumbing investigates hydro jetting problems in Woodinville before the wrench turns. Evidence first, then diagnosis, then the fix — so Woodinville homes get a clear cause and a repair that holds."],
+    image: "/images/services/drains.jpg",
+    imageAlt: "Why choose Private I Plumbing for hydro jetting in Woodinville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

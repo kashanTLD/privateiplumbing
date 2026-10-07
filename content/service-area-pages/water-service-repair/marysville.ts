@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Marysville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We isolate whether the failure is on the service line, locate the damage, and determine if a repair section is viable.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-service-replacement.jpg",
+      imageAlt: "On-site water service repair investigation in Marysville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The damaged section is repaired and tested so the home’s water supply is restored without unnecessary full replacement.",
         "For Marysville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/water-service-repair.jpg",
-      imageAlt: "Residential plumbing investigation in Marysville",
+      image: "/images/services/waste-and-vent-piping.jpg",
+      imageAlt: "Closing a water service repair case in Marysville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Marysville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for water service repair in Marysville",
+    paragraphs: ["If water service repair clues are stacking up in Marysville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-line-leak-repair.jpg",
+    imageAlt: "Water service repair service call in Marysville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Water service repair in Marysville & nearby",
+    paragraphs: ["We take water service repair cases for Marysville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for water service repair in Marysville",
+    paragraphs: ["Private I Plumbing investigates water service repair problems in Marysville before the wrench turns. Evidence first, then diagnosis, then the fix — so Marysville homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-service.jpg",
+    imageAlt: "Why choose Private I Plumbing for water service repair in Marysville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

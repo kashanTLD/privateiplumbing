@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mukilteo visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We verify appliance rating, shutoff location, and connector type before making the final connection.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/gas-piping.jpg",
+      imageAlt: "On-site gas appliance connections investigation in Mukilteo",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The appliance is connected, secured, and leak-tested so it is ready for safe operation.",
         "For Mukilteo homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/gas-appliance-connections.jpg",
-      imageAlt: "Residential plumbing investigation in Mukilteo",
+      image: "/images/services/tankless-systems.jpg",
+      imageAlt: "Closing a gas appliance connections case in Mukilteo",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mukilteo homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for gas appliance connections in Mukilteo",
+    paragraphs: ["If gas appliance connections clues are stacking up in Mukilteo, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/cooktop-range-gas-connections.jpg",
+    imageAlt: "Gas appliance connections service call in Mukilteo",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Gas appliance connections in Mukilteo & nearby",
+    paragraphs: ["We take gas appliance connections cases for Mukilteo homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for gas appliance connections in Mukilteo",
+    paragraphs: ["Private I Plumbing investigates gas appliance connections problems in Mukilteo before the wrench turns. Evidence first, then diagnosis, then the fix — so Mukilteo homes get a clear cause and a repair that holds."],
+    image: "/images/services/natural-gas-line-installation-repair.jpg",
+    imageAlt: "Why choose Private I Plumbing for gas appliance connections in Mukilteo",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

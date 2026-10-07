@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Everett visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm the line can accept jetting, review camera or clog history, and select the right approach for the material and diameter.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/drain-cleaning.jpg",
+      imageAlt: "On-site hydro jetting investigation in Everett",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Hydro jetting clears the restriction so flow is restored. Follow-up inspection confirms the line is clean when needed.",
         "For Everett homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/hydro-jetting.jpg",
-      imageAlt: "Residential plumbing investigation in Everett",
+      image: "/images/services/dishwasher-installation-plumbing.jpg",
+      imageAlt: "Closing a hydro jetting case in Everett",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Everett homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for hydro jetting in Everett",
+    paragraphs: ["If hydro jetting clues are stacking up in Everett, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/drains.jpg",
+    imageAlt: "Hydro jetting service call in Everett",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Hydro jetting in Everett & nearby",
+    paragraphs: ["We take hydro jetting cases for Everett homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for hydro jetting in Everett",
+    paragraphs: ["Private I Plumbing investigates hydro jetting problems in Everett before the wrench turns. Evidence first, then diagnosis, then the fix — so Everett homes get a clear cause and a repair that holds."],
+    image: "/images/services/sewer-drain-camera-inspections.jpg",
+    imageAlt: "Why choose Private I Plumbing for hydro jetting in Everett",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

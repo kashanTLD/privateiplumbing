@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mercer Island visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We measure inlet and outlet pressure, inspect the PRV, and determine whether adjustment, rebuild, or full replacement is required.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-pressure.jpg",
+      imageAlt: "On-site pressure-reducing valves (prvs) investigation in Mercer Island",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The PRV is set or replaced so household pressure stays in a safe, usable range.",
         "For Mercer Island homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/pressure-reducing-valves.jpg",
-      imageAlt: "Residential plumbing investigation in Mercer Island",
+      image: "/images/services/radiant-floor-heating-plumbing.jpg",
+      imageAlt: "Closing a pressure-reducing valves (prvs) case in Mercer Island",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mercer Island homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for pressure-reducing valves (PRVs) in Mercer Island",
+    paragraphs: ["If pressure-reducing valves (PRVs) clues are stacking up in Mercer Island, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/valves.jpg",
+    imageAlt: "Pressure-reducing valves (PRVs) service call in Mercer Island",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Pressure-reducing valves (PRVs) in Mercer Island & nearby",
+    paragraphs: ["We take pressure-reducing valves (PRVs) cases for Mercer Island homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for pressure-reducing valves (PRVs) in Mercer Island",
+    paragraphs: ["Private I Plumbing investigates pressure-reducing valves (PRVs) problems in Mercer Island before the wrench turns. Evidence first, then diagnosis, then the fix — so Mercer Island homes get a clear cause and a repair that holds."],
+    image: "/images/services/main-water-shutoff-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for pressure-reducing valves (prvs) in Mercer Island",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

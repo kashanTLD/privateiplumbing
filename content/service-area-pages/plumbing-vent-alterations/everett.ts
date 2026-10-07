@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Everett visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We evaluate existing vents, fixture loads, and available routes before altering or adding vent piping.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/garbage-disposal-installation-replacement.jpg",
+      imageAlt: "On-site plumbing vent alterations investigation in Everett",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Vent alterations are completed so every affected fixture remains properly vented and code-ready.",
         "For Everett homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/plumbing-vent-alterations.jpg",
-      imageAlt: "Residential plumbing investigation in Everett",
+      image: "/images/services/radiant-floor-heating-plumbing.jpg",
+      imageAlt: "Closing a plumbing vent alterations case in Everett",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Everett homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for plumbing vent alterations in Everett",
+    paragraphs: ["If plumbing vent alterations clues are stacking up in Everett, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/hydro-jetting.jpg",
+    imageAlt: "Plumbing vent alterations service call in Everett",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Plumbing vent alterations in Everett & nearby",
+    paragraphs: ["We take plumbing vent alterations cases for Everett homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for plumbing vent alterations in Everett",
+    paragraphs: ["Private I Plumbing investigates plumbing vent alterations problems in Everett before the wrench turns. Evidence first, then diagnosis, then the fix — so Everett homes get a clear cause and a repair that holds."],
+    image: "/images/services/main-water-shutoff-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for plumbing vent alterations in Everett",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

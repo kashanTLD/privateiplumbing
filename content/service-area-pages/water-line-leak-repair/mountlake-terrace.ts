@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mountlake Terrace visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We isolate the circuit, locate the failed joint or pipe section, and assess whether a spot repair or longer replacement is needed.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/main-water-shutoff-replacement.jpg",
+      imageAlt: "On-site water-line leak repair investigation in Mountlake Terrace",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The leaking water line is repaired or replaced and tested so the supply is sealed and restored.",
         "For Mountlake Terrace homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/water-line-leak-repair.jpg",
-      imageAlt: "Residential plumbing investigation in Mountlake Terrace",
+      image: "/images/services/water-heater-maintenance-flushing.jpg",
+      imageAlt: "Closing a water-line leak repair case in Mountlake Terrace",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for water-line leak repair in Mountlake Terrace",
+    paragraphs: ["If water-line leak repair clues are stacking up in Mountlake Terrace, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/pressure-reducing-valves.jpg",
+    imageAlt: "Water-line leak repair service call in Mountlake Terrace",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Water-line leak repair in Mountlake Terrace & nearby",
+    paragraphs: ["We take water-line leak repair cases for Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for water-line leak repair in Mountlake Terrace",
+    paragraphs: ["Private I Plumbing investigates water-line leak repair problems in Mountlake Terrace before the wrench turns. Evidence first, then diagnosis, then the fix — so Mountlake Terrace homes get a clear cause and a repair that holds."],
+    image: "/images/services/toilet-installation-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for water-line leak repair in Mountlake Terrace",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

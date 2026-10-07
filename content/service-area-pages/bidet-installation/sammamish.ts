@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Sammamish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm supply access, shutoff needs, and mounting compatibility before the bidet is connected.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/plumbing-vent-alterations.jpg",
+      imageAlt: "On-site bidet installation investigation in Sammamish",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The bidet is installed with a reliable supply connection and tested for leaks and function.",
         "For Sammamish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/bidet-installation.jpg",
-      imageAlt: "Residential plumbing investigation in Sammamish",
+      image: "/images/services/water-service-repair.jpg",
+      imageAlt: "Closing a bidet installation case in Sammamish",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Sammamish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for bidet installation in Sammamish",
+    paragraphs: ["If bidet installation clues are stacking up in Sammamish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/thermostatic-tempering-valves.jpg",
+    imageAlt: "Bidet installation service call in Sammamish",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Bidet installation in Sammamish & nearby",
+    paragraphs: ["We take bidet installation cases for Sammamish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for bidet installation in Sammamish",
+    paragraphs: ["Private I Plumbing investigates bidet installation problems in Sammamish before the wrench turns. Evidence first, then diagnosis, then the fix — so Sammamish homes get a clear cause and a repair that holds."],
+    image: "/images/services/waste-and-vent-piping.jpg",
+    imageAlt: "Why choose Private I Plumbing for bidet installation in Sammamish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

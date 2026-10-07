@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mercer Island visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We confirm supply access, shutoff needs, and mounting compatibility before the bidet is connected.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/permit-related-plumbing-work.jpg",
+      imageAlt: "On-site bidet installation investigation in Mercer Island",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "The bidet is installed with a reliable supply connection and tested for leaks and function.",
         "For Mercer Island homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/bidet-installation.jpg",
-      imageAlt: "Residential plumbing investigation in Mercer Island",
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "Closing a bidet installation case in Mercer Island",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mercer Island homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for bidet installation in Mercer Island",
+    paragraphs: ["If bidet installation clues are stacking up in Mercer Island, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/repipes.jpg",
+    imageAlt: "Bidet installation service call in Mercer Island",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Bidet installation in Mercer Island & nearby",
+    paragraphs: ["We take bidet installation cases for Mercer Island homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for bidet installation in Mercer Island",
+    paragraphs: ["Private I Plumbing investigates bidet installation problems in Mercer Island before the wrench turns. Evidence first, then diagnosis, then the fix — so Mercer Island homes get a clear cause and a repair that holds."],
+    image: "/images/services/tub-shower-plumbing.jpg",
+    imageAlt: "Why choose Private I Plumbing for bidet installation in Mercer Island",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

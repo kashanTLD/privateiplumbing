@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We map supply, drain, and vent needs against the new kitchen layout so rough-in happens in the right places the first time.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-service.jpg",
+      imageAlt: "On-site kitchen remodel plumbing investigation in Newcastle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Kitchen remodel plumbing is roughed and trimmed so every appliance and sink connection is ready when the room is finished.",
         "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/kitchen-remodel-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Newcastle",
+      image: "/images/services/garbage-disposal-installation-replacement.jpg",
+      imageAlt: "Closing a kitchen remodel plumbing case in Newcastle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for kitchen remodel plumbing in Newcastle",
+    paragraphs: ["If kitchen remodel plumbing clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/boiler-related-plumbing.jpg",
+    imageAlt: "Kitchen remodel plumbing service call in Newcastle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Kitchen remodel plumbing in Newcastle & nearby",
+    paragraphs: ["We take kitchen remodel plumbing cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for kitchen remodel plumbing in Newcastle",
+    paragraphs: ["Private I Plumbing investigates kitchen remodel plumbing problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
+    image: "/images/services/drains.jpg",
+    imageAlt: "Why choose Private I Plumbing for kitchen remodel plumbing in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Bellevue visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We assess materials, access, failure pattern, and scope so you understand whether targeted repairs still make sense or a full repipe is the cleaner close.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/repipes.jpg",
+      imageAlt: "On-site whole-house repiping investigation in Bellevue",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "When whole-house repiping is the right call, we plan and execute the work to restore a reliable distribution system.",
         "For Bellevue homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/whole-house-repiping.jpg",
-      imageAlt: "Residential plumbing investigation in Bellevue",
+      image: "/images/services/water-line-leak-repair.jpg",
+      imageAlt: "Closing a whole-house repiping case in Bellevue",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Bellevue homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for whole-house repiping in Bellevue",
+    paragraphs: ["If whole-house repiping clues are stacking up in Bellevue, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/pex-a-repiping.jpg",
+    imageAlt: "Whole-house repiping service call in Bellevue",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Whole-house repiping in Bellevue & nearby",
+    paragraphs: ["We take whole-house repiping cases for Bellevue homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for whole-house repiping in Bellevue",
+    paragraphs: ["Private I Plumbing investigates whole-house repiping problems in Bellevue before the wrench turns. Evidence first, then diagnosis, then the fix — so Bellevue homes get a clear cause and a repair that holds."],
+    image: "/images/services/copper-pipe-repair-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for whole-house repiping in Bellevue",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

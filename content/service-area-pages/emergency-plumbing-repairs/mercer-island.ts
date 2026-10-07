@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Mercer Island visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We stabilize the scene first — shutoffs, containment, and safety — then identify the failed component so the emergency repair addresses the real cause.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-line-leak-repair.jpg",
+      imageAlt: "On-site emergency plumbing repairs investigation in Mercer Island",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Urgent repairs stop the damage. Follow-up work completes a lasting fix once the system is under control.",
         "For Mercer Island homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/emergency-plumbing-repairs.jpg",
-      imageAlt: "Residential plumbing investigation in Mercer Island",
+      image: "/images/services/tankless-systems.jpg",
+      imageAlt: "Closing a emergency plumbing repairs case in Mercer Island",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Mercer Island homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for emergency plumbing repairs in Mercer Island",
+    paragraphs: ["If emergency plumbing repairs clues are stacking up in Mercer Island, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/drain-cleaning.jpg",
+    imageAlt: "Emergency plumbing repairs service call in Mercer Island",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Emergency plumbing repairs in Mercer Island & nearby",
+    paragraphs: ["We take emergency plumbing repairs cases for Mercer Island homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for emergency plumbing repairs in Mercer Island",
+    paragraphs: ["Private I Plumbing investigates emergency plumbing repairs problems in Mercer Island before the wrench turns. Evidence first, then diagnosis, then the fix — so Mercer Island homes get a clear cause and a repair that holds."],
+    image: "/images/services/hidden-leaks.jpg",
+    imageAlt: "Why choose Private I Plumbing for emergency plumbing repairs in Mercer Island",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

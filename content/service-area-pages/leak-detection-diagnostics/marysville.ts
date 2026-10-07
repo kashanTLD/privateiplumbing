@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Marysville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We follow moisture patterns, pressure checks, and system clues until the origin is confirmed — not just the damage left behind.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/sewer-drain-camera-inspections.jpg",
+      imageAlt: "On-site leak detection & plumbing diagnostics investigation in Marysville",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Once the source is located, we outline the repair path and close the diagnostic file with clear findings.",
         "For Marysville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/leak-detection-diagnostics.jpg",
-      imageAlt: "Residential plumbing investigation in Marysville",
+      image: "/images/services/water-heater-maintenance-flushing.jpg",
+      imageAlt: "Closing a leak detection & plumbing diagnostics case in Marysville",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Marysville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for leak detection & plumbing diagnostics in Marysville",
+    paragraphs: ["If leak detection & plumbing diagnostics clues are stacking up in Marysville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/hidden-leaks.jpg",
+    imageAlt: "Leak detection & plumbing diagnostics service call in Marysville",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Leak detection & plumbing diagnostics in Marysville & nearby",
+    paragraphs: ["We take leak detection & plumbing diagnostics cases for Marysville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for leak detection & plumbing diagnostics in Marysville",
+    paragraphs: ["Private I Plumbing investigates leak detection & plumbing diagnostics problems in Marysville before the wrench turns. Evidence first, then diagnosis, then the fix — so Marysville homes get a clear cause and a repair that holds."],
+    image: "/images/services/water-line-leak-repair.jpg",
+    imageAlt: "Why choose Private I Plumbing for leak detection & plumbing diagnostics in Marysville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

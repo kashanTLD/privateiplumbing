@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Redmond visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We isolate whether the failure is valve, drain, overflow, or supply piping before opening finishes unnecessarily.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-heater-maintenance-flushing.jpg",
+      imageAlt: "On-site tub / shower plumbing investigation in Redmond",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Tub and shower plumbing is repaired or re-roughed so the bathing fixture seals and drains correctly.",
         "For Redmond homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/tub-shower-plumbing.jpg",
-      imageAlt: "Residential plumbing investigation in Redmond",
+      image: "/images/services/drain-repair-replacement.jpg",
+      imageAlt: "Closing a tub / shower plumbing case in Redmond",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Redmond homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for tub / shower plumbing in Redmond",
+    paragraphs: ["If tub / shower plumbing clues are stacking up in Redmond, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/water-service-replacement.jpg",
+    imageAlt: "Tub / shower plumbing service call in Redmond",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Tub / shower plumbing in Redmond & nearby",
+    paragraphs: ["We take tub / shower plumbing cases for Redmond homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for tub / shower plumbing in Redmond",
+    paragraphs: ["Private I Plumbing investigates tub / shower plumbing problems in Redmond before the wrench turns. Evidence first, then diagnosis, then the fix — so Redmond homes get a clear cause and a repair that holds."],
+    image: "/images/services/bidet-installation.jpg",
+    imageAlt: "Why choose Private I Plumbing for tub / shower plumbing in Redmond",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

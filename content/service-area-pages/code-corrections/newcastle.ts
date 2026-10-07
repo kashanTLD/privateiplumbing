@@ -38,6 +38,8 @@ export const page: ServiceAreaPageContent = {
         "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We review what was flagged, what the current requirements call for, and the cleanest path to compliant work without unnecessary scope.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/drain-cleaning.jpg",
+      imageAlt: "On-site code corrections investigation in Newcastle",
     },
     {
       id: "how-we-close",
@@ -47,8 +49,8 @@ export const page: ServiceAreaPageContent = {
         "Corrections are completed so the affected plumbing meets requirements and the file can close with the inspector — and with you.",
         "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/code-corrections.jpg",
-      imageAlt: "Residential plumbing investigation in Newcastle",
+      image: "/images/services/laundry-plumbing.jpg",
+      imageAlt: "Closing a code corrections case in Newcastle",
     },
   ],
   faqs: {
@@ -104,6 +106,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for code corrections in Newcastle",
+    paragraphs: ["If code corrections clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/fixture-supply-line-replacement.jpg",
+    imageAlt: "Code corrections service call in Newcastle",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Code corrections in Newcastle & nearby",
+    paragraphs: ["We take code corrections cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for code corrections in Newcastle",
+    paragraphs: ["Private I Plumbing investigates code corrections problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
+    image: "/images/services/hidden-leaks.jpg",
+    imageAlt: "Why choose Private I Plumbing for code corrections in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",

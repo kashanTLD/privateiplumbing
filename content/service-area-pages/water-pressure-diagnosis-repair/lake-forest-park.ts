@@ -39,6 +39,8 @@ export const page: ServiceAreaPageContent = {
         "On a Lake Forest Park visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We measure, isolate, and compare — fixture by fixture when needed — to determine whether the issue is a regulator, restriction, supply condition, or something farther upstream.",
         "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
       ],
+      image: "/images/services/water-pressure.jpg",
+      imageAlt: "On-site water-pressure diagnosis & repair investigation in Lake Forest Park",
     },
     {
       id: "how-we-close",
@@ -48,8 +50,8 @@ export const page: ServiceAreaPageContent = {
         "The fix matches the diagnosis: adjustment, repair, or replacement that restores safe, usable pressure.",
         "For Lake Forest Park homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
       ],
-      image: "/images/services/water-pressure-diagnosis-repair.jpg",
-      imageAlt: "Residential plumbing investigation in Lake Forest Park",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+      imageAlt: "Closing a water-pressure diagnosis & repair case in Lake Forest Park",
     },
   ],
   faqs: {
@@ -105,6 +107,23 @@ export const page: ServiceAreaPageContent = {
         text: "We work Lake Forest Park homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
       },
     ],
+  },
+  callNow: {
+    heading: "Call now for water-pressure diagnosis & repair in Lake Forest Park",
+    paragraphs: ["If water-pressure diagnosis & repair clues are stacking up in Lake Forest Park, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    image: "/images/services/pressure-reducing-valves.jpg",
+    imageAlt: "Water-pressure diagnosis & repair service call in Lake Forest Park",
+  },
+  ourServiceArea: {
+    eyebrow: "Our service area",
+    heading: "Water-pressure diagnosis & repair in Lake Forest Park & nearby",
+    paragraphs: ["We take water-pressure diagnosis & repair cases for Lake Forest Park homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+  },
+  whyChooseUsSummary: {
+    heading: "Why choose us for water-pressure diagnosis & repair in Lake Forest Park",
+    paragraphs: ["Private I Plumbing investigates water-pressure diagnosis & repair problems in Lake Forest Park before the wrench turns. Evidence first, then diagnosis, then the fix — so Lake Forest Park homes get a clear cause and a repair that holds."],
+    image: "/images/services/valves.jpg",
+    imageAlt: "Why choose Private I Plumbing for water-pressure diagnosis & repair in Lake Forest Park",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
