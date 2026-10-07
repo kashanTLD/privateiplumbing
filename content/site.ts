@@ -79,7 +79,7 @@ export const site = {
     "plumbing inspection and troubleshooting",
     "plumbing permit work",
   ],
-  logo: "/images/logo.webp",
+  logo: "/images/brand-logo.png",
   themeColor: "#090909",
   backgroundColor: "#090909",
   /** Primary base of operations — Seattle metro HQ. */

@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "weekly",
       priority: 1,
-      images: [absoluteUrl("/images/logo.webp")],
+      images: [absoluteUrl("/images/brand-logo.png")],
     },
     {
       url: absoluteUrl("/services"),

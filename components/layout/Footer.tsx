@@ -51,7 +51,7 @@ export function Footer() {
             <div className="lg:col-span-5">
               <Link href="/" className={`inline-flex items-center gap-4 ${focus}`}>
                 <Image
-                  src="/images/logo.webp"
+                  src={site.logo}
                   alt="Private I Plumbing"
                   width={1080}
                   height={1080}

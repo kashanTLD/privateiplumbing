@@ -1,15 +1,17 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
-import Link from "next/link";
-import { Container } from "./Container";
+import { usePathname } from "next/navigation";
+import { HeaderLogo } from "@/components/brand/HeaderLogo";
 import { NavMenu } from "./NavMenu";
 
-const focus =
-  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold";
-
+/**
+ * Top dossier frame uses `inset-5` (1.25rem). Logo stays fully below that line
+ * and flush with the left frame edge — same origin as “Residential plumbing”.
+ */
 export function Header() {
+  const pathname = usePathname();
+  const isHome = pathname === "/";
   const [solid, setSolid] = useState(false);
 
   useEffect(() => {
@@ -21,24 +23,16 @@ export function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-70 transition-background-color duration-300 ${
+      className={`pointer-events-none fixed inset-x-0 top-0 z-70 overflow-visible transition-background-color duration-300 ${
         solid ? "bg-ink/85" : "bg-transparent"
       }`}
     >
-      <Container className="flex h-20 items-center justify-between gap-4">
-        <Link href="/" className={`relative z-70 inline-flex items-center ${focus}`}>
-          <Image
-            src="/images/logo.webp"
-            alt="Private I Plumbing"
-            width={1080}
-            height={1080}
-            priority
-            sizes="56px"
-            className="h-12 w-12 object-contain sm:h-14 sm:w-14"
-          />
-        </Link>
-        <NavMenu />
-      </Container>
+      <div className="relative flex h-20 w-full items-end justify-between gap-4 px-5 pb-1 sm:px-8 lg:px-12">
+        {isHome ? null : <HeaderLogo variant="header" />}
+        <div className="pointer-events-auto mb-1 ml-auto flex shrink-0 items-center">
+          <NavMenu />
+        </div>
+      </div>
     </header>
   );
 }

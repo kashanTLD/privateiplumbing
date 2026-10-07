@@ -61,9 +61,9 @@ export const metadata: Metadata = {
     canonical: absoluteUrl("/"),
   },
   icons: {
-    icon: [{ url: site.logo, type: "image/webp" }],
-    shortcut: [{ url: site.logo, type: "image/webp" }],
-    apple: [{ url: site.logo, type: "image/webp" }],
+    icon: [{ url: site.logo, type: "image/png" }],
+    shortcut: [{ url: site.logo, type: "image/png" }],
+    apple: [{ url: site.logo, type: "image/png" }],
   },
   manifest: "/manifest.webmanifest",
   openGraph: {
