@@ -9,7 +9,7 @@ export const size = {
 export const contentType = "image/png";
 
 export default async function Icon() {
-  const file = await readFile(join(process.cwd(), "public/images/brand-logo.png"));
+  const file = await readFile(join(process.cwd(), "public/images/favicon.png"));
   return new Response(file, {
     headers: {
       "Content-Type": "image/png",
