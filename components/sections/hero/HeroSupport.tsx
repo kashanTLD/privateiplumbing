@@ -5,9 +5,9 @@ import { site } from "@/content/site";
 
 export function HeroSupport() {
   return (
-    <div data-hero-support className="mt-5 flex max-w-xl flex-col gap-4 sm:mt-6 sm:gap-6">
+    <div data-hero-support className="mt-4 flex max-w-xl flex-col gap-4 sm:mt-5 sm:gap-5">
       <div data-hero-slogan data-hero-reveal>
-        <Slogan className="text-2xl sm:text-3xl lg:text-4xl" />
+        <Slogan className="text-lg sm:text-xl lg:text-2xl" />
       </div>
       <div data-hero-lede data-hero-reveal>
         <p className="max-w-xl text-base leading-relaxed text-paper/85 sm:text-lg">{hero.lede}</p>

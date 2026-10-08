@@ -76,14 +76,21 @@ body {
 }
 
 .hero-display {
-  /* Width, height, and the hero column — so the title stays under the header. */
-  font-size: clamp(2.65rem, min(13.5vw, 13.5svh, 15cqi), 10.5rem);
+  /* Single-line “Private I Plumbing” — size to the available hero column width. */
+  font-size: clamp(1.65rem, 5.6vw + 0.35rem, 5.75rem);
   max-width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .hero-display {
+    /* Account for lg:pr-48 evidence rail. */
+    font-size: clamp(2.75rem, 4.6vw + 0.5rem, 5.75rem);
+  }
 }
 
 @media (max-height: 820px) {
   .hero-display {
-    font-size: clamp(2.35rem, min(11vw, 11svh, 14cqi), 7.5rem);
+    font-size: clamp(1.55rem, min(5.2vw + 0.25rem, 9.5svh), 4.75rem);
   }
 
   [data-hero-support] {
@@ -94,7 +101,7 @@ body {
 
 @media (max-width: 640px) {
   .hero-display {
-    font-size: clamp(2.7rem, min(15vw, 12svh), 4.6rem);
+    font-size: clamp(1.45rem, 6.8vw, 2.35rem);
   }
 }
 

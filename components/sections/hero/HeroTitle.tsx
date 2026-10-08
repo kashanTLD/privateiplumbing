@@ -29,18 +29,25 @@ export function HeroTitle() {
       </div>
       <h1
         data-hero-title
-        className={`relative max-w-full ${display} text-paper will-change-transform [text-rendering:optimizeSpeed]`}
+        className={`relative w-full max-w-full ${display} text-paper will-change-transform [text-rendering:optimizeSpeed]`}
       >
         {hero.lines.map((line) => (
           <span key={line} className="block">
-            <span data-hero-mask className="block">
-              <span data-hero-line data-hero-reveal className="block max-w-full whitespace-nowrap">
+            <span data-hero-mask className="block overflow-hidden">
+              <span data-hero-line data-hero-reveal className="block whitespace-nowrap">
                 {line}
               </span>
             </span>
           </span>
         ))}
       </h1>
+      <p
+        data-hero-primary-slogan
+        data-hero-reveal
+        className="relative mt-4 max-w-xl font-serif text-[clamp(1.35rem,3.2vw,2.15rem)] leading-snug text-gold italic sm:mt-5"
+      >
+        {hero.primarySlogan}
+      </p>
     </div>
   );
 }

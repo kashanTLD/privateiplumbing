@@ -18,7 +18,7 @@ type HeroRefs = {
 type ContextSafe = <T extends (...args: never[]) => unknown>(fn: T) => T;
 
 const revealTargets =
-  "[data-hero-slogan], [data-hero-lede], [data-hero-action], [data-hero-meta]";
+  "[data-hero-primary-slogan], [data-hero-slogan], [data-hero-lede], [data-hero-action], [data-hero-meta]";
 
 export function useHeroMotion({ root, video }: HeroRefs) {
   useGSAP(
