@@ -2,30 +2,26 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heaters/kenmore` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heaters in Kenmore",
+  title:"Certified & Professional #1 Water Heater Leak Repair or Replacement Services Contractor Kenmore WA",
   eyebrow: "Open file · Kenmore",
-  summary: "Water heaters cases in Kenmore: Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Kenmore WA residential plumbing investigations when the symptom is clear but the cause still needs to be found.",
+  summary:"A water heater can give off warning signs before the real failure becomes obvious. Private I Plumbing investigates leaks, corrosion, temperature problems, and unusual sounds in Kenmore homes. We trace the evidence, identify the cause, and determine whether professional repair or replacement is the right solution for your residential property.",
   servingNote: "Serving Kenmore as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Kenmore",
   evidence: [
-    "Water at the base of the tank",
-    "Rust or corrosion on fittings",
-    "Inconsistent or no hot water",
-    "Rumbling, popping, or unusual noise",
-    "Age and prior repair history",
+   "Wet areas, dripping fittings, rusty components, fluctuating temperatures, and unexpected heater noises can point to different issues. We examine these signs closely to understand what your system is revealing.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We inspect the tank, valves, anode, venting or combustion path, and supply connections to separate a failed component from a unit that has reached the end of reliable service. For Kenmore homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:"Our Kenmore investigations begin with the water heater itself and extend to relevant connections, valves, and lines. This helps us determine what caused the trouble and what should happen next.",
   solutionHeading: "Closing the file",
-  solution: "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case. That close applies to Kenmore files as well.",
+  solution:"After confirming the source, Private I Plumbing completes the appropriate repair or replacement, verifies the system's performance, and explains the result before closing the Kenmore case.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heaters across Kenmore",
+      heading:"Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Repairing Services Contractor Kenmore WA?",
       paragraphs: [
-        "Kenmore is part of our Seattle & the Pacific Northwest jurisdiction. When water heaters symptoms show up in Kenmore homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Kenmore WA residential plumbing investigations when the symptom is clear but the cause still needs to be found. That local context helps us ask better questions, but it never replaces a proper investigation of your water heaters problem.",
+        "When a water heater begins leaking or stops performing properly, identifying the actual source is important. Private I Plumbing provides residential water heater repair or replacement services throughout Kenmore WA with a careful investigation process. Our team handles problems involving leaking tanks, blocked or damaged water heater lines, worn connections, faulty valves, corrosion, and other equipment concerns. We inspect the system before recommending work so the solution is based on evidence rather than assumptions.",
+        "Homeowners can also rely on professional maintenance services to identify developing issues before they become disruptive. Whether your water heater is located in a bathroom, kitchen, utility space, or another part of your residence, we examine the relevant components and explain our findings. If repair can restore dependable performance, we focus on the affected area. If replacement is more practical, we explain the reason and help determine the next step. Private I Plumbing delivers professional residential plumber services and dependable water heater repairing solutions for Kenmore homeowners.",
       ],
       image: "/images/services/water-heaters.jpg",
       imageAlt: "Water heaters work in Kenmore",
@@ -33,10 +29,10 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heaters in Kenmore",
+      heading:"Hire Now Most Trusted Residential Leaked Water Heater Install or Replace Services Contractor Kenmore WA",
       paragraphs: [
-        "On a Kenmore visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the tank, valves, anode, venting or combustion path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "The right water heater solution begins with understanding what caused the original problem. Private I Plumbing investigates Kenmore properties before recommending repair, installation, or replacement. Our team checks for leaking or blocked water heater lines, deteriorated connections, faulty valves, corrosion, and other signs that may explain the system's condition. We then determine whether the existing equipment can be restored or whether replacement would offer greater reliability. Our skilled plumber services focus on residential properties and practical outcomes.",
+        "When installation is necessary, we consider the home's hot-water requirements and existing plumbing setup. When repair is possible, we address the component responsible for the issue rather than replacing equipment unnecessarily. We keep homeowners informed throughout the process and explain the reasoning behind our recommendations. Private I Plumbing follows the evidence from the initial clue through the final inspection, helping Kenmore homeowners receive appropriate water heater service and dependable performance without unnecessary guesswork.",
       ],
       image: "/images/services/hot-water-recirculation.jpg",
       imageAlt: "On-site water heaters investigation in Kenmore",
@@ -44,10 +40,10 @@ export const page: ServiceAreaPageContent = {
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heaters cases in Kenmore",
+      heading:"Need to Hire a Certified or Trusted Water Heater Install or Repairing Services Contractor or Company Kenmore WA?",
       paragraphs: [
-        "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
-        "For Kenmore homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A water heater does not always fail without warning. Sometimes the clues appear as lukewarm water, unusual sounds, visible rust, moisture, or longer heating times. Private I Plumbing investigates these signs for residential customers in Kenmore. Our skilled and professional plumbing services specialists inspect the heater, tank, fittings, valves, connected lines, and surrounding areas to determine what may be causing the problem. When a repair is appropriate, we focus on correcting the identified issue.",
+        "When the equipment has reached the point where replacement is more sensible, we explain the evidence behind that recommendation. Our trusted water heater repair or replacement services are designed to give homeowners useful information before work begins. We understand how important reliable hot water is for everyday household routines. Whether you need service for a bathroom system, kitchen setup, or whole-home water heater, Private I Plumbing provides careful diagnosis and professional workmanship to help Kenmore homeowners reach a clear, practical solution.",
       ],
       image: "/images/services/thermostatic-tempering-valves.jpg",
       imageAlt: "Closing a water heaters case in Kenmore",
@@ -108,8 +104,11 @@ export const page: ServiceAreaPageContent = {
     ],
   },
   callNow: {
-    heading: "Call now for water heaters in Kenmore",
-    paragraphs: ["If water heaters clues are stacking up in Kenmore, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    heading:"Call Now or Book Now Trusted Local No.1 Water Heater Leaked Repair Services Contractor Kenmore WA",
+    paragraphs:[
+      "A water heater leak can become more disruptive when its source remains unknown. Private I Plumbing provides experienced and affordable water heater leak repair or replacement services for Kenmore homeowners. Our investigation starts by examining where moisture is appearing and which components could be responsible. We inspect the tank, valves, fittings, connections, and nearby lines to establish the likely source. Once we understand the evidence, we explain whether repair or replacement makes the most sense.",
+      "We believe homeowners deserve to understand the reason behind recommended work. That means no blind replacement and no temporary solution when a deeper issue needs attention. If your water heater is leaking, underperforming, or showing visible deterioration, call or book Private I Plumbing. Our team will investigate the evidence, determine the cause, and work toward a reliable solution that fits your Kenmore home's needs.",
+    ],
     image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
     imageAlt: "Water heaters service call in Kenmore",
   },
@@ -126,8 +125,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heaters help in Kenmore?",
-    text: "Tell us what you are seeing. We will investigate water heaters issues for Kenmore homes and recommend the right fix.",
+    heading:"Need a Leaked Water Heater Repair or Replace in Kenmore WA?",
+    text:"Your water heater should not leave you wondering what went wrong. Contact Private I Plumbing to investigate the evidence and find the appropriate repair or replacement solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
