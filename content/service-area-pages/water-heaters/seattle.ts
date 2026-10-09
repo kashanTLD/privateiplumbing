@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Seattle WA",
+    "Professional Residential Water Heater Leak Repair & Installation Contractor in Seattle, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Seattle WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Looking for residential water heater installation or leak repair in Seattle, WA? Private I Plumbing provides reliable plumbing services for your home. Contact us today to schedule an appointment!",
 };

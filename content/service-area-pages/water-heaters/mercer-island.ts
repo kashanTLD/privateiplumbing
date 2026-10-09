@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Mercer Island WA",
+    "Hire Now Residential Water Heater Leak Repair & Installation Services in Mercer Island, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Mercer Island WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Need water heater leak repair or installation in Mercer Island, WA? Private I Plumbing offers professional residential plumbing services to meet your hot water needs. Contact us today for booking!",
 };

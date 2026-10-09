@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Shoreline WA",
+    "Hire Now Residential Water Heater Leak Repair & Replacement in Shoreline, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Shoreline WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Need residential water heater leak repair or replacement in Shoreline, WA? Private I Plumbing offers dependable plumbing services at affordable rates. Contact us today to arrange your service!",
 };

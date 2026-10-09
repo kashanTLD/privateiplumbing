@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Monroe WA",
+    "Residential Water Heater Leak Repair & Replacement Services in Monroe, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Monroe WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Need water heater repair or replacement in Monroe, WA? Private I Plumbing helps identify leaks, faulty connections, and heating issues, providing residential water heater installation and repair solutions. Contact us today to schedule your service!",
 };

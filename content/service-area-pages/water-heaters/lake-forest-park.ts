@@ -161,6 +161,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Lake Forest Park",
-  metaDescription: "Water heaters in Lake Forest Park. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Serving Lake Forest Park and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Residential Water Heater Installation, Repair & Replacement Services in Lake Forest Park, WA | Private I Plumbing",
+  metaDescription:
+    "Looking for residential water heater services in Lake Forest Park, WA? Private I Plumbing helps with water heater leaks, repairs, and new installations. Book your plumbing service today!",
 };

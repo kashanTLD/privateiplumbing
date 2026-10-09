@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Redmond WA",
+    "Residential Water Heater Leak Repair, Installation & Replacement Contractor in Redmond, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Redmond WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Searching for a water heater contractor in Redmond, WA? Private I Plumbing provides residential water heater leak repair, installation, and replacement services. Call today to arrange your appointment!",
 };

@@ -180,7 +180,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Snohomish WA",
+    "Residential Water Heater Installation, Leak Repair & Replacement Contractor in Snohomish, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Snohomish WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Searching for residential water heater services in Snohomish, WA? Private I Plumbing provides professional leak repair, installation, and replacement solutions. Book your plumbing service today!",
 };

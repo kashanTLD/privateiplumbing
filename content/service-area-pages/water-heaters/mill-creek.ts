@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Mill Creek WA",
+    "Residential Water Heater Repair, Installation & Replacement Contractor in Mill Creek, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Mill Creek WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Looking for a residential water heater contractor in Mill Creek, WA? Private I Plumbing provides dependable repairs, leak fixes, and installation services. Schedule your plumbing service with us today!",
 };

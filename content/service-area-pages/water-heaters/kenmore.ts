@@ -160,6 +160,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Kenmore",
-  metaDescription: "Water heaters in Kenmore. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Serving Kenmore and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Professional Residential Water Heater Repair & Installation Contractor in Kenmore, WA | Private I Plumbing",
+  metaDescription:
+    "Looking for a reliable water heater contractor in Kenmore, WA? Private I Plumbing provides residential water heater repairs, leak fixes, and installation services. Contact us today for an appointment!",
 };

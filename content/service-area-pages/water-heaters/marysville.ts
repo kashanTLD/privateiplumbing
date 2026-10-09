@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Marysville WA",
+    "Affordable Residential Water Heater Repair & Installation in Marysville, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Marysville WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Searching for affordable residential water heater repair in Marysville, WA? Private I Plumbing provides reliable leak repair, installation, and replacement solutions. Call today to schedule an appointment!",
 };

@@ -180,7 +180,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Mountlake Terrace WA",
+    "Hire Now Residential Water Heater Leak Repair & Installation in Mountlake Terrace, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Mountlake Terrace WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Need residential water heater leak repair or installation in Mountlake Terrace, WA? Private I Plumbing offers reliable plumbing solutions for your home. Contact us today to book an appointment!",
 };

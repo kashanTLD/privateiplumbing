@@ -160,6 +160,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Kirkland",
-  metaDescription: "Water heaters in Kirkland. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Kirkland residentia",
+  metaTitle:
+    "Hire Now Residential Water Heater Leak Repair & Replacement in Kirkland, WA | Private I Plumbing",
+  metaDescription:
+    "Need water heater leak repair or replacement in Kirkland, WA? Private I Plumbing offers professional residential plumbing solutions at affordable rates. Contact us today to schedule your service!",
 };

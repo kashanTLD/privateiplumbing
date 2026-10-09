@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Newcastle WA",
+    "Hire Now Affordable Residential Water Heater Leak Repair & Installation in Newcastle, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Newcastle WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Need affordable water heater leak repair or installation in Newcastle, WA? Private I Plumbing provides residential plumbing services for common water heater problems. Contact us today for booking!",
 };

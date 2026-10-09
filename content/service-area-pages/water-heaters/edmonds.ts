@@ -158,6 +158,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Edmonds",
-  metaDescription: "Water heaters in Edmonds. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Serving Edmonds and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Water Heater Repair & Installation Services in Edmonds, WA | Private I Plumbing",
+  metaDescription:
+    "Need water heater repair or installation in Edmonds, WA? Private I Plumbing offers dependable residential plumbing solutions for leaks, faulty heaters, and new installations. Call today to book your service!",
 };

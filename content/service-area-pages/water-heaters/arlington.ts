@@ -160,6 +160,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Arlington",
-  metaDescription: "Water heaters in Arlington. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Serving Arlington and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Water Heater Leak Repair & Installation in Arlington, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential water heater leak repair or installation in Arlington, WA? Private I Plumbing offers professional and affordable plumbing services. Contact us today to schedule your service!",
 };

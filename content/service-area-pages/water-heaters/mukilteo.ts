@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Mukilteo WA",
+    "Professional Residential Water Heater Repair & Installation Contractor in Mukilteo, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Mukilteo WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Looking for professional water heater repair in Mukilteo, WA? Private I Plumbing offers residential leak repair, installation, and replacement services. Get in touch today to schedule your service!",
 };

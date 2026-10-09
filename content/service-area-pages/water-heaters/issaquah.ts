@@ -160,6 +160,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Issaquah",
-  metaDescription: "Water heaters in Issaquah. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Serving Issaquah and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Water Heater Installation & Leak Repair in Issaquah, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential water heater installation or leak repair in Issaquah, WA? Private I Plumbing offers professional plumbing services to help restore your hot water supply. Book your service today!",
 };

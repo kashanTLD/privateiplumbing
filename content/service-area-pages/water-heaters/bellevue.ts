@@ -157,6 +157,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Bellevue",
-  metaDescription: "Water heaters in Bellevue. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Bellevue homes with",
+  metaTitle:
+    "Residential Water Heater Repair, Installation & Replacement Contractor in Bellevue, WA | Private I Plumbing",
+  metaDescription:
+    "Looking for a residential water heater contractor in Bellevue, WA? Private I Plumbing provides reliable leak repair, installation, and replacement services. Book your plumbing service today!",
 };

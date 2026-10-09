@@ -159,6 +159,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Everett",
-  metaDescription: "Water heaters in Everett. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Everett service area",
+  metaTitle:
+    "Affordable Residential Water Heater Leak Repair & Replacement Contractor in Everett, WA | Private I Plumbing",
+  metaDescription:
+    "Searching for an affordable water heater contractor in Everett, WA? Private I Plumbing provides residential leak repair, installation, and replacement services. Contact our team to schedule an appointment!",
 };

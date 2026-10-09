@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
   metaTitle:
-    "Water Heater Leak Repair or Replacement Services Contractor Sammamish WA",
+    "Hire Now Residential Water Heater Repair & Installation Services in Sammamish, WA | Private I Plumbing",
   metaDescription:
-    "Professional water heater leak repair, replacement, and installation in Sammamish WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
+    "Need residential water heater repair or installation in Sammamish, WA? Private I Plumbing offers professional plumbing solutions for leaks and hot water issues. Contact us today to book your service!",
 };

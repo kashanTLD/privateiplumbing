@@ -155,6 +155,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Bothell",
-  metaDescription: "Water heaters in Bothell. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Serving Bothell and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Water Heater Leak Repair & Installation in Bothell, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential water heater leak repair or installation in Bothell, WA? Private I Plumbing provides professional and affordable plumbing services. Contact us today to schedule your service!",
 };
