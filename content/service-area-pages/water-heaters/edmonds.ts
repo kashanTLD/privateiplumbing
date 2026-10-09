@@ -130,7 +130,10 @@ export const page: ServiceAreaPageContent = {
   },
   whyChooseUsSummary: {
     heading: "Why Choose Private I Plumbing for Your Properties Water Heater Repair or Replace Services Contractor Edmonds WA?",
-    paragraphs: ["Private I Plumbing treats every water heater problem as a case worth investigating. For Edmonds homeowners, that means looking beyond the obvious symptom to understand why the system is leaking, losing performance, making unusual sounds, or developing corrosion. Our skilled and professional team provides residential water heater repair, replacement, and maintenance services based on what the inspection reveals. We do not assume every problem requires the same solution. A faulty valve or connection may need targeted repair, while serious tank damage or repeated failures may point toward replacement."],
+    paragraphs:[
+      "Private I Plumbing treats every water heater problem as a case worth investigating. For Edmonds homeowners, that means looking beyond the obvious symptom to understand why the system is leaking, losing performance, making unusual sounds, or developing corrosion. Our skilled and professional team provides residential water heater repair, replacement, and maintenance services based on what the inspection reveals. We do not assume every problem requires the same solution. A faulty valve or connection may need targeted repair, while serious tank damage or repeated failures may point toward replacement.",
+      "We explain those findings clearly so you can make an informed decision for your property. Our approach combines careful diagnosis, professional workmanship, and practical recommendations. When you contact Private I Plumbing, you get more than a conventional plumbing response—you get an investigation designed to uncover the real cause. Every leak tells a story. We follow the evidence until your Edmonds water heater case reaches a clear and dependable resolution.",
+    ],
     image: "/images/services/tankless-systems.jpg",
     imageAlt: "Why choose Private I Plumbing for water heaters in Edmonds",
   },

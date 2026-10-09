@@ -3,6 +3,11 @@
 import { useState } from "react";
 import type { FaqItem } from "@/lib/types";
 
+/** Drop leading "1. " / "2." style prefixes; Q.01 labels already show the number. */
+function faqHeading(question: string) {
+  return question.replace(/^\d+\.\s*/, "").trimStart();
+}
+
 export function ServiceAreaFaqList({
   items,
 }: {
@@ -22,14 +27,14 @@ export function ServiceAreaFaqList({
               aria-controls={`service-area-faq-${item.id}`}
               id={`service-area-faq-trigger-${item.id}`}
               onClick={() => setOpenId(isOpen ? null : item.id)}
-              className="flex w-full items-start justify-between gap-4 py-5 pl-1 text-left transition-colors hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold sm:py-6"
+              className="flex w-full items-start justify-between gap-4 py-5 pl-1 text-left transition-colors hover:text-gold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold sm:py-6"
             >
               <span className="flex gap-4 sm:gap-6">
                 <span className="mt-1 shrink-0 font-mono text-[0.68rem] tracking-[0.18em] text-gold uppercase">
                   Q.{item.id}
                 </span>
                 <span className="font-display text-2xl leading-[1.05] font-extrabold tracking-wide text-paper uppercase sm:text-3xl">
-                  {item.question}
+                  {faqHeading(item.question)}
                 </span>
               </span>
               <span
