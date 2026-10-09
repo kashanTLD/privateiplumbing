@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heaters/mercer-island` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heaters in Mercer Island",
+  title:
+    "Certified & Professional #1 Water Heater Leak Repair or Replacement Services Contractor Mercer Island WA",
   eyebrow: "Open file · Mercer Island",
-  summary: "Water heaters cases in Mercer Island: Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Mercer Island WA homes with leaks, pressure changes, remodel plumbing, or code corrections — investigated carefully.",
+  summary:
+    "A water heater can show subtle signs of trouble before a major failure occurs. Private I Plumbing investigates moisture, corrosion, damaged fittings, temperature changes, and unusual operation in Mercer Island homes. We follow the evidence, identify the underlying cause, and determine whether repair or replacement is the appropriate solution for your residential water heater.",
   servingNote: "Serving Mercer Island as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Mercer Island",
   evidence: [
-    "Water at the base of the tank",
-    "Rust or corrosion on fittings",
-    "Inconsistent or no hot water",
-    "Rumbling, popping, or unusual noise",
-    "Age and prior repair history",
+    "Damp areas, dripping connections, rust around components, fluctuating water temperatures, and unfamiliar sounds can provide important clues. We inspect these signs to determine what is actually happening.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We inspect the tank, valves, anode, venting or combustion path, and supply connections to separate a failed component from a unit that has reached the end of reliable service. For Mercer Island homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:
+    "Mercer Island residences can have different water heater systems and plumbing configurations. We investigate the equipment and connected components together to trace the issue back to its source.",
   solutionHeading: "Closing the file",
-  solution: "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case. That close applies to Mercer Island files as well.",
+  solution:
+    "After identifying the cause, we complete the appropriate repair or replacement, check system operation, and explain the outcome before officially closing the case.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heaters across Mercer Island",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Repairing Services Contractor Mercer Island WA?",
       paragraphs: [
-        "Mercer Island is part of our Seattle & the Pacific Northwest jurisdiction. When water heaters symptoms show up in Mercer Island homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Mercer Island WA homes with leaks, pressure changes, remodel plumbing, or code corrections — investigated carefully. That local context helps us ask better questions, but it never replaces a proper investigation of your water heaters problem.",
+        "Water heater problems can involve the tank, connected plumbing, valves, fittings, or heating components. Private I Plumbing provides professional residential water heater repair and replacement services throughout Mercer Island WA. Our team examines the system before recommending work, looking for signs of leaking or blocked water heater lines, corrosion, damaged connections, faulty valves, and inconsistent heating. A visible leak may identify where water is escaping without explaining why it started. That is why our investigation considers the surrounding components and available evidence.",
+        "When a repair can restore reliable operation, we focus on the affected part. When extensive deterioration or repeated issues make replacement more practical, we explain the reasoning behind that recommendation. Our residential plumber services also support maintenance needs for homeowners who want to identify developing concerns earlier. Whether your system serves a bathroom, kitchen, utility space, or the entire home, Private I Plumbing examines the relevant equipment and plumbing. We provide professional water heater repairing services with a clear, investigation-led process designed around practical solutions.",
       ],
       image: "/images/services/water-heaters.jpg",
       imageAlt: "Water heaters work in Mercer Island",
@@ -33,23 +34,25 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heaters in Mercer Island",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Water Heater Install or Replace Services Contractor Mercer Island WA",
       paragraphs: [
-        "On a Mercer Island visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the tank, valves, anode, venting or combustion path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A replacement decision should be based on the condition of the existing system, not simply the presence of one visible symptom. Private I Plumbing investigates Mercer Island residential water heaters before recommending replacement or installation. Our skilled team checks leaking or blocked water heater lines, deteriorated fittings, damaged valves, corrosion, and other conditions that may be reducing performance. If the equipment can still operate reliably after a focused repair, we explain that option. If continued repairs are unlikely to provide a dependable result, we explain why replacement may make more sense.",
+        "Our premier plumber services focus on residential properties and their individual requirements. When replacement is necessary, we consider the existing plumbing arrangement and hot-water demands of the home. We keep homeowners informed throughout the process and explain the evidence behind our recommendations. Private I Plumbing follows the case from the initial inspection through installation or repair and performs the necessary final checks. This helps Mercer Island homeowners receive a solution based on the actual condition of their water heater.",
       ],
-      image: "/images/services/water-heater-maintenance-flushing.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site water heaters investigation in Mercer Island",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heaters cases in Mercer Island",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Repairing Services Contractor or Company Mercer Island WA?",
       paragraphs: [
-        "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
-        "For Mercer Island homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "Not every water heater problem is immediately obvious. A gradual reduction in hot-water availability, moisture around the equipment, corrosion, strange sounds, or repeated temperature changes may be the first evidence. Private I Plumbing provides certified and trusted water heater installation and repair services for Mercer Island residences. Our skilled and professional plumbing services specialists investigate the equipment and surrounding connections to determine what may be causing the issue. We examine the system rather than assuming that every warning sign requires complete replacement.",
+        "When a component or connection can be repaired, we focus on the appropriate correction. If the equipment has significant damage or continued repairs are no longer practical, we explain the evidence supporting replacement. Our trusted water heater repair or replacement services can support kitchen, bathroom, utility-room, and whole-home systems. Private I Plumbing gives homeowners a clear explanation before work begins, helping them understand both the problem and the proposed solution. Our objective is to investigate carefully, address the actual cause, and restore dependable hot-water performance.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a water heaters case in Mercer Island",
     },
   ],
@@ -60,74 +63,102 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heaters in Mercer Island?",
-        answer: "Yes. Mercer Island is inside our service area. We investigate and complete water heaters work for Mercer Island homes across Seattle & the Pacific Northwest.",
+        question: "1. What are common signs of a water heater problem?",
+        answer:
+          "Common clues include moisture, dripping connections, rust, corrosion, unusual sounds, inconsistent water temperatures, slow heating, and changes in normal hot-water availability.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Mercer Island?",
-        answer: "Urgent water damage and active leaks get priority. Other water heaters cases in Mercer Island are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "2. Can a leaking water heater connection be repaired?",
+        answer:
+          "Yes. Some leaks involving fittings, valves, or connections can be repaired. The correct approach depends on the location and severity of the problem.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heaters, that early evidence helps us work the Mercer Island case faster.",
+        question: "3. When should a homeowner consider water heater replacement?",
+        answer:
+          "Replacement may be appropriate when the equipment has serious damage, extensive corrosion, repeated failures, or conditions that make continued repairs impractical.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Mercer Island, water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "4. Can blocked water heater lines cause heating problems?",
+        answer:
+          "They can affect normal system performance. A professional investigation can help determine whether restricted or damaged lines are contributing to inconsistent hot-water delivery.",
+      },
+      {
+        id: "05",
+        question: "5. Does Private I Plumbing provide water heater installation?",
+        answer:
+          "Yes. Private I Plumbing provides residential water heater installation and replacement services when existing equipment needs replacement or a new system is required.",
+      },
+      {
+        id: "06",
+        question: "6. Why investigate a water heater before replacing it?",
+        answer:
+          "Investigation helps establish the actual cause. This can prevent unnecessary replacement when a repair may be capable of resolving the problem effectively.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heaters case with us in Mercer Island",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Mercer Island homes.",
+    title: "Why Open a Water Heater Case with Us in Mercer Island?",
+    lede: "Small changes can reveal larger water heater problems. We investigate the evidence carefully to understand the cause before deciding how your case should be resolved.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heaters problem before the wrench turns. Mercer Island homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We inspect the water heater and connected plumbing to determine whether the case requires a targeted repair, component replacement, or complete equipment replacement.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our investigation looks beyond the obvious symptom to identify what is actually creating the water heater problem.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Mercer Island homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We explain the findings and completed service clearly so Mercer Island homeowners know what was identified and addressed.",
       },
       {
         step: "04",
-        title: "Mercer Island residential focus",
-        text: "We work Mercer Island homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Mercer Island Residential Focus",
+        text: "We consider the property's equipment, plumbing layout, hot-water demands, and individual circumstances when developing a service recommendation.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heaters in Mercer Island",
-    paragraphs: ["If water heaters clues are stacking up in Mercer Island, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/hot-water-recirculation.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Repair Services Contractor Mercer Island WA",
+    paragraphs: [
+      "Water around a water heater is evidence that deserves attention. Private I Plumbing provides experienced and affordable water heater leak repair or replacement services for Mercer Island homeowners. We begin by examining where the moisture is appearing and then investigate possible sources, including the tank, fittings, valves, connections, and water heater lines. We also look for related changes in heating performance that may reveal a wider issue. Once the evidence points toward a likely cause, we explain whether repair or replacement is appropriate.",
+      "Our recommendations are based on the actual condition of your equipment rather than a standard solution for every property. If you notice dripping water, corrosion, unusual sounds, or inconsistent hot water, contact Private I Plumbing. Call or book your service and let our team investigate the case. We will work toward identifying the source, explaining the findings, and providing a dependable solution for your Mercer Island residential water heater.",
+    ],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Water heaters service call in Mercer Island",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heaters in Mercer Island & nearby",
-    paragraphs: ["We take water heaters cases for Mercer Island homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides residential water heater repair and replacement services throughout Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA. Every property has its own equipment, plumbing arrangement, and hot-water requirements.",
+      "Our investigation-led process helps identify leaking tanks, restricted lines, damaged fittings, corrosion, faulty valves, and unreliable heating. We examine the available evidence before deciding whether repair or replacement is appropriate. Homeowners receive clear information about the condition of their water heater and the recommended next step. Across these Washington communities, Private I Plumbing provides professional residential water heater services focused on careful diagnosis and practical solutions. Whether the issue involves a small connection or significant equipment failure, we investigate the individual case before determining how it should be resolved.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heaters in Mercer Island",
-    paragraphs: ["Private I Plumbing investigates water heaters problems in Mercer Island before the wrench turns. Evidence first, then diagnosis, then the fix — so Mercer Island homes get a clear cause and a repair that holds."],
-    image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Repair or Replace Services Contractor Mercer Island WA?",
+    paragraphs: [
+      "Private I Plumbing brings an investigative mindset to water heater service in Mercer Island. We do not assume that a visible leak, temperature change, or unusual sound tells the entire story. Our skilled and professional trusted water heater repair, replacement, and maintenance services examine the equipment and surrounding plumbing to uncover the underlying issue. We inspect tanks, fittings, valves, connected lines, and nearby areas for evidence that can explain the problem. This helps us determine whether a targeted repair can restore performance or whether replacement is the more practical choice.",
+      "We also consider the home's plumbing configuration and hot-water requirements when developing recommendations. Homeowners receive clear explanations instead of vague conclusions. Each service call is treated as its own case because different properties can present very different evidence. Private I Plumbing follows the clues from the first inspection through the final check. Every leak tells a story. We investigate that story carefully, identify the cause, complete the appropriate service, and work toward closing your Mercer Island case.",
+    ],
+    image: "/images/services/hot-water-recirculation.jpg",
     imageAlt: "Why choose Private I Plumbing for water heaters in Mercer Island",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heaters help in Mercer Island?",
-    text: "Tell us what you are seeing. We will investigate water heaters issues for Mercer Island homes and recommend the right fix.",
+    heading: "Need a Leaked Water Heater Repair or Replace in Mercer Island WA?",
+    text: "A water heater issue should not remain an unanswered question. Contact Private I Plumbing to investigate the evidence and determine the right repair or replacement solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Mercer Island case?",
-    text: "Request service or call. We take water heaters cases across Seattle & the Pacific Northwest, including Mercer Island.",
+    heading: "Ready to Close the Mercer Island Case?",
+    text: "Let Private I Plumbing follow the evidence, identify your water heater problem, and provide the right repair or replacement solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Mercer Island",
-  metaDescription: "Water heaters in Mercer Island. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Serving Mercer Island and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Water Heater Leak Repair or Replacement Services Contractor Mercer Island WA",
+  metaDescription:
+    "Professional water heater leak repair, replacement, and installation in Mercer Island WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
 };

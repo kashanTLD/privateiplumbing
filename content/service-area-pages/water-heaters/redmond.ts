@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heaters/redmond` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heaters in Redmond",
+  title:
+    "Certified & Professional #1 Water Heater Leak Repair or Replacement Services Contractor Redmond WA",
   eyebrow: "Open file · Redmond",
-  summary: "Open a water heaters file in Redmond. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Serving Redmond homes with the same investigative approach.",
+  summary:
+    "Reliable hot water depends on more than the heater itself. In Redmond, leaks, failing valves, damaged lines, and aging equipment can each create different warning signs. Private I Plumbing investigates the complete situation before recommending repair or replacement.",
   servingNote: "Serving Redmond as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Redmond",
   evidence: [
-    "Water at the base of the tank",
-    "Rust or corrosion on fittings",
-    "Inconsistent or no hot water",
-    "Rumbling, popping, or unusual noise",
-    "Age and prior repair history",
+    "Temperature instability, damp areas, rust, recurring leaks, or unusual equipment sounds can indicate that a water heater requires professional attention.",
   ],
   investigationHeading: "Local case work",
-  investigation: "Working Redmond homes: We inspect the tank, valves, anode, venting or combustion path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
+  investigation:
+    "Private I Plumbing follows the evidence across the heater, valves, piping, and connections to identify the source and determine the proper service.",
   solutionHeading: "Closing the file",
-  solution: "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
+  solution:
+    "We complete the recommended repair or replacement, test the system, and confirm that the water heater is ready for normal residential use.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heaters across Redmond",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Repairing Services Contractor Redmond WA?",
       paragraphs: [
-        "Redmond is part of our Seattle & the Pacific Northwest jurisdiction. When water heaters symptoms show up in Redmond homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Redmond plumbing cases from water heaters to repipes — followed from evidence through solution. That local context helps us ask better questions, but it never replaces a proper investigation of your water heaters problem.",
+        "Water heater issues can be deceptive. The location where water appears is not always the location where the problem began. Private I Plumbing takes time to investigate the surrounding components and understand the complete situation. Our skilled or professional all types water heater repair or replacement services Redmond WA cover residential leaks, damaged connections, failing components, aging equipment, and performance concerns. We use the condition of the system to guide the recommendation.",
+        "As a professional local residential buildings water heater repair or replacement services contractor Redmond WA, we provide focused residential support. Our trusted and premier clogged or leaked water heater replacement contractor experts can determine whether a replacement is appropriate when equipment deterioration is significant. Private I Plumbing also provides certified residential washroom water heater replacement services contractor assistance, local and affordable water heater maintenance repairing contractor services, and experienced and trusted all kind water heater maintenance or repair services company support.",
       ],
       image: "/images/services/water-heaters.jpg",
       imageAlt: "Water heaters work in Redmond",
@@ -33,23 +34,25 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heaters in Redmond",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Water Heater Install or Replace Services Contractor Redmond WA",
       paragraphs: [
-        "On a Redmond visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the tank, valves, anode, venting or combustion path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "Water heater replacement should solve a problem rather than simply replace equipment. Private I Plumbing investigates why the current system is failing before recommending the next step. Our skilled leaked or blocked water heater repair or replacement services contractor or agency Redmond WA team evaluates leaks, damaged components, piping, connections, and overall equipment condition. If the problem can be repaired effectively, we focus on the repair.",
+        "When the evidence points toward replacement, our premier and skilled plumber services contractor team provides a clear path forward. For damaged heater lines, our certified and trusted clogged or leaked water heater piped lines repair or replacement services contractor team can investigate and address related concerns. The result is a more deliberate service process that starts with evidence and ends with a verified solution.",
       ],
-      image: "/images/services/hot-water-recirculation.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site water heaters investigation in Redmond",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heaters cases in Redmond",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Repairing Services Contractor or Company Redmond WA?",
       paragraphs: [
-        "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
-        "For Redmond homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A water heater that changes temperature, leaks, or makes unusual sounds may be communicating an early warning. Private I Plumbing investigates those warnings before they become larger residential disruptions. Our skilled & professional plumbing services contractor specialist Redmond WA team checks the system and related components to determine the actual source. We look at more than the obvious symptom.",
+        "Our trusted and top-rated water heater repair or replacement services contractor services can address repairable problems or guide homeowners toward replacement when the equipment is no longer a dependable option. When installation is required, our certified or award-winning water heater install services contractor support helps ensure the new system is properly handled. Private I Plumbing keeps the process transparent from investigation to completion.",
       ],
-      image: "/images/services/thermostatic-tempering-valves.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a water heaters case in Redmond",
     },
   ],
@@ -60,74 +63,102 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heaters in Redmond?",
-        answer: "Yes. Redmond is inside our service area. We investigate and repair water heaters for Redmond homes across Seattle & the Pacific Northwest.",
+        question: "1. What are signs that a Redmond water heater needs service?",
+        answer:
+          "Leaks, corrosion, temperature changes, unusual sounds, damaged connections, and recurring hot-water issues can all indicate that professional inspection is needed.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Redmond?",
-        answer: "Urgent water damage and active leaks get priority. Other water heaters cases in Redmond are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "2. Can Private I Plumbing repair water heater piping?",
+        answer:
+          "Yes. Private I Plumbing can investigate related piping and connections and determine whether repair or replacement is appropriate.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heaters, that early evidence helps us work the Redmond case faster.",
+        question: "3. Is a noisy water heater always failing?",
+        answer:
+          "Not necessarily. Sounds can have different causes. Professional inspection can determine whether the noise represents buildup, deterioration, or another issue.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Redmond, water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "4. How quickly should a visible leak be addressed?",
+        answer:
+          "A visible leak should be investigated promptly. Continued water exposure can create additional property concerns and may indicate a developing equipment failure.",
+      },
+      {
+        id: "05",
+        question: "5. Does Private I Plumbing replace old water heaters?",
+        answer:
+          "Yes. When an older system is no longer practical to maintain, Private I Plumbing can provide residential replacement services.",
+      },
+      {
+        id: "06",
+        question: "6. Why does Private I Plumbing use detective-style language?",
+        answer:
+          "The concept reflects how the company approaches plumbing: investigate the evidence, diagnose the cause, solve the problem, and close the case.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heaters case with us in Redmond",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Redmond homes.",
+    title: "Why Open a Water Heater Case with Us in Redmond WA?",
+    lede: "Private I Plumbing uses a structured investigation process to turn confusing water heater symptoms into understandable solutions.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heaters problem before the wrench turns. Redmond homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We inspect the evidence and system condition before deciding whether repair or replacement is appropriate.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our focus is the underlying source, not simply the first place where a homeowner notices a problem.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Redmond homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "Redmond cases receive careful attention from inspection through completion and final system verification.",
       },
       {
         step: "04",
-        title: "Redmond residential focus",
-        text: "We work Redmond homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Redmond Residential Focus",
+        text: "Our recommendations are designed around residential water heater requirements and practical long-term performance.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heaters in Redmond",
-    paragraphs: ["If water heaters clues are stacking up in Redmond, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Repair Services Contractor Redmond WA",
+    paragraphs: [
+      "Private I Plumbing helps Redmond homeowners understand water heater problems before choosing a solution. Our experienced high-qualified affordable water heater leaked repair or replace services contractor or agency team investigates the evidence surrounding the heater. Leaks can originate from fittings, valves, piping, or equipment damage.",
+      "Performance issues may have different causes. That is why our process starts with inspection rather than assumptions. After identifying the likely cause, we recommend the most practical path. We then complete the necessary work and verify the system.",
+    ],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Water heaters service call in Redmond",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heaters in Redmond & nearby",
-    paragraphs: ["We take water heaters cases for Redmond homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides residential water heater services across Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Our services include water heater repair, replacement, installation, and maintenance for residential properties. Each case begins with an investigation into the available evidence, whether that means a leak, corrosion, temperature change, damaged line, or aging equipment. We then determine the practical solution and verify the result after the work is completed.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heaters in Redmond",
-    paragraphs: ["Private I Plumbing investigates water heaters problems in Redmond before the wrench turns. Evidence first, then diagnosis, then the fix — so Redmond homes get a clear cause and a repair that holds."],
-    image: "/images/services/gas-water-heaters.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Repair or Replace Services Contractor Redmond WA?",
+    paragraphs: [
+      "Private I Plumbing gives Redmond homeowners a more thoughtful way to approach water heater service. We do not begin with assumptions about what the system needs. Our skilled and professional trusted leaked or blocked water heater repair replace or maintenance services contractor provider in Redmond WA examines the equipment, surrounding piping, valves, connections, and visible signs. This investigation helps determine whether repair, maintenance, or replacement is justified.",
+      "Our brand philosophy is simple: every leak tells a story. The evidence may be moisture, corrosion, unusual noise, unstable temperature, or repeated equipment failure. Each clue helps build the case. Once the cause is understood, we move from diagnosis to solution and verify the result. This process helps keep residential water heater service professional, understandable, and focused on the actual problem.",
+    ],
+    image: "/images/services/hot-water-recirculation.jpg",
     imageAlt: "Why choose Private I Plumbing for water heaters in Redmond",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heaters help in Redmond?",
-    text: "Tell us what you are seeing. We will investigate water heaters issues for Redmond homes and recommend the right fix.",
+    heading: "Need a Leaked Water Heater Repair or Replace in Redmond WA?",
+    text: "A water heater problem can grow when ignored. Contact Private I Plumbing to investigate the clues and determine whether your Redmond system needs repair, maintenance, or replacement.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Redmond case?",
-    text: "Request service or call. We take water heaters cases across Seattle & the Pacific Northwest, including Redmond.",
+    heading: "Ready to Close the Redmond WA Case?",
+    text: "Let Private I Plumbing investigate the evidence and deliver a dependable water heater repair or replacement solution for your Redmond home.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Redmond",
-  metaDescription: "Water heaters in Redmond. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Redmond plumbing cas",
+  metaTitle:
+    "Water Heater Leak Repair or Replacement Services Contractor Redmond WA",
+  metaDescription:
+    "Professional water heater leak repair, replacement, and installation in Redmond WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
 };

@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heaters/shoreline` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heaters in Shoreline",
+  title:
+    "Certified & Professional #1 Water Heater Leak Repair or Replacement Services Contractor Shoreline WA",
   eyebrow: "Open file · Shoreline",
-  summary: "Water heaters cases in Shoreline: Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Shoreline WA homes with leaks, valves, heaters, and service-line failures — investigated and repaired with clear findings.",
+  summary:
+    "Water heater trouble in Shoreline can appear through small changes in performance, moisture, corrosion, or equipment sounds. Private I Plumbing investigates these signs carefully and determines whether your residential system needs repair, maintenance, or replacement.",
   servingNote: "Serving Shoreline as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Shoreline",
   evidence: [
-    "Water at the base of the tank",
-    "Rust or corrosion on fittings",
-    "Inconsistent or no hot water",
-    "Rumbling, popping, or unusual noise",
-    "Age and prior repair history",
+    "Leaks, temperature changes, rust, pressure concerns, and unusual sounds can provide early evidence that your water heater needs professional attention.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We inspect the tank, valves, anode, venting or combustion path, and supply connections to separate a failed component from a unit that has reached the end of reliable service. For Shoreline homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:
+    "Our team examines the equipment and connected plumbing to identify the source before selecting a repair or replacement solution.",
   solutionHeading: "Closing the file",
-  solution: "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case. That close applies to Shoreline files as well.",
+  solution:
+    "Private I Plumbing completes the appropriate work, tests the system, and confirms that the water heater is ready for dependable residential service.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heaters across Shoreline",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Repairing Services Contractor Shoreline WA?",
       paragraphs: [
-        "Shoreline is part of our Seattle & the Pacific Northwest jurisdiction. When water heaters symptoms show up in Shoreline homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Shoreline WA homes with leaks, valves, heaters, and service-line failures — investigated and repaired with clear findings. That local context helps us ask better questions, but it never replaces a proper investigation of your water heaters problem.",
+        "Water heater evidence can appear in unexpected places. A wet area may involve a connection rather than the tank, while unstable hot water may indicate an equipment or control issue. Private I Plumbing investigates the complete case. Our skilled or professional all types water heater repair or replacement services Shoreline WA cover residential leaks, damaged connections, aging systems, and other performance problems. We identify the likely source before recommending work.",
+        "As a professional local residential buildings water heater repair or replacement services contractor Shoreline WA, our goal is a clear diagnosis and dependable solution. Our trusted and premier clogged or leaked water heater replacement contractor experts can assess equipment when replacement becomes necessary. We also provide certified residential washroom water heater replacement services contractor support, local and affordable water heater maintenance repairing contractor services, and experienced and trusted all kind water heater maintenance or repair services company expertise.",
       ],
       image: "/images/services/water-heaters.jpg",
       imageAlt: "Water heaters work in Shoreline",
@@ -33,23 +34,25 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heaters in Shoreline",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Water Heater Install or Replace Services Contractor Shoreline WA",
       paragraphs: [
-        "On a Shoreline visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the tank, valves, anode, venting or combustion path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "Private I Plumbing approaches water heater replacement as a diagnosis, not a default recommendation. We examine the condition of the existing system and determine what the evidence supports. Our skilled leaked or blocked water heater repair or replacement services contractor or agency Shoreline WA team investigates equipment, valves, connections, piping, and visible damage. If repair can restore dependable performance, we focus on the specific issue.",
+        "As a premier and skilled plumber services contractor, we provide residential solutions based on actual findings. If damaged heater lines require attention, our certified and trusted clogged or leaked water heater piped lines repair or replacement services contractor team can investigate those components. The objective is to resolve the actual problem and verify the system before closing the case.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site water heaters investigation in Shoreline",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heaters cases in Shoreline",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Repairing Services Contractor or Company Shoreline WA?",
       paragraphs: [
-        "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
-        "For Shoreline homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "When a water heater becomes unreliable, the problem may be easier to understand once the evidence is reviewed. Private I Plumbing investigates the system and explains the likely cause. Our skilled & professional plumbing services contractor specialist Shoreline WA team examines equipment condition, connected plumbing, and visible warning signs. We use those findings to determine whether repair or replacement makes practical sense.",
+        "Our trusted and top-rated water heater repair or replacement services contractor team focuses on dependable residential solutions. When a new system is required, our certified or award-winning water heater install services contractor support helps homeowners move forward with replacement. We keep the process clear from investigation to final verification.",
       ],
-      image: "/images/services/tankless-systems.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a water heaters case in Shoreline",
     },
   ],
@@ -60,74 +63,102 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heaters in Shoreline?",
-        answer: "Yes. Shoreline is inside our service area. We investigate and complete water heaters work for Shoreline homes across Seattle & the Pacific Northwest.",
+        question: "1. What signs indicate a Shoreline water heater problem?",
+        answer:
+          "Common signs include moisture, corrosion, inconsistent temperatures, unusual noises, recurring leaks, and damaged connections. These symptoms should be investigated to identify their cause.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Shoreline?",
-        answer: "Urgent water damage and active leaks get priority. Other water heaters cases in Shoreline are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "2. Can a small water heater leak become worse?",
+        answer:
+          "Yes. A leak can continue developing or expose surrounding areas to water. Professional investigation can help determine the source and appropriate response.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heaters, that early evidence helps us work the Shoreline case faster.",
+        question: "3. Is water heater maintenance useful?",
+        answer:
+          "Maintenance can help identify developing problems and support dependable operation. The specific maintenance needs depend on the equipment and its condition.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Shoreline, water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "4. Can Private I Plumbing replace a damaged water heater?",
+        answer:
+          "Yes. Private I Plumbing provides residential water heater replacement when investigation shows that replacement is the appropriate solution.",
+      },
+      {
+        id: "05",
+        question: "5. Does a temperature change always mean replacement?",
+        answer:
+          "No. Temperature changes can have different causes. Professional diagnosis is needed before deciding whether repair or replacement is necessary.",
+      },
+      {
+        id: "06",
+        question: "6. What makes Private I Plumbing different?",
+        answer:
+          "Private I Plumbing uses an investigation-based concept: follow the evidence, identify the cause, solve the problem, and close the case.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heaters case with us in Shoreline",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Shoreline homes.",
+    title: "Why Open a Water Heater Case with Us in Shoreline WA?",
+    lede: "Private I Plumbing uses a deliberate investigation process to identify water heater problems and determine the right residential solution.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heaters problem before the wrench turns. Shoreline homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We inspect the system before choosing between repair and replacement.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "We investigate the source behind the visible symptom so the solution addresses the actual problem.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Shoreline homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "Shoreline service is handled with careful attention from the first clue through final testing.",
       },
       {
         step: "04",
-        title: "Shoreline residential focus",
-        text: "We work Shoreline homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Shoreline Residential Focus",
+        text: "Our work stays focused on residential water heater reliability and practical solutions.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heaters in Shoreline",
-    paragraphs: ["If water heaters clues are stacking up in Shoreline, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/thermostatic-tempering-valves.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Repair Services Contractor Shoreline WA",
+    paragraphs: [
+      "Private I Plumbing investigates Shoreline water heater problems before recommending a solution. Our experienced high-qualified affordable water heater leaked repair or replace services contractor or agency team examines the equipment and surrounding evidence. A leak can have several possible sources, and each requires a different response.",
+      "We determine what the evidence indicates and then focus on the appropriate repair or replacement. After the work, we verify system performance and make sure the case has been properly addressed.",
+    ],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Water heaters service call in Shoreline",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heaters in Shoreline & nearby",
-    paragraphs: ["We take water heaters cases for Shoreline homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing serves homeowners throughout Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Our residential water heater services include repair, replacement, installation, and maintenance. Each service begins with an investigation into the evidence present at the property. Leaks, damaged lines, corrosion, temperature changes, and aging equipment can point toward different solutions. Our team identifies the cause, recommends the appropriate work, and verifies the result before closing the case.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heaters in Shoreline",
-    paragraphs: ["Private I Plumbing investigates water heaters problems in Shoreline before the wrench turns. Evidence first, then diagnosis, then the fix — so Shoreline homes get a clear cause and a repair that holds."],
-    image: "/images/services/expansion-tanks.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Repair or Replace Services Contractor Shoreline WA?",
+    paragraphs: [
+      "Private I Plumbing gives Shoreline homeowners a more investigative approach to water heater service. The objective is not simply to react to a leak but to understand what created it. Our skilled and professional trusted leaked or blocked water heater repair replace or maintenance services contractor provider in Shoreline WA examines the equipment, connections, valves, piping, and surrounding evidence. This helps us determine whether repair or replacement is appropriate.",
+      "The Private I Plumbing approach follows Evidence → Investigation → Diagnosis → Solution → Case Closed. It gives each service call a clear direction while keeping the focus on professional residential plumbing. Water heater problems can reveal themselves through subtle clues. We pay attention to those details and use them to guide the recommendation. Every Leak Tells a Story, and our team follows that story until the residential case is resolved.",
+    ],
+    image: "/images/services/hot-water-recirculation.jpg",
     imageAlt: "Why choose Private I Plumbing for water heaters in Shoreline",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heaters help in Shoreline?",
-    text: "Tell us what you are seeing. We will investigate water heaters issues for Shoreline homes and recommend the right fix.",
+    heading: "Need a Leaked Water Heater Repair or Replace in Shoreline WA?",
+    text: "If your water heater is leaving clues, let Private I Plumbing investigate them. We identify the cause and recommend a practical solution for your Shoreline home.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Shoreline case?",
-    text: "Request service or call. We take water heaters cases across Seattle & the Pacific Northwest, including Shoreline.",
+    heading: "Ready to Close the Shoreline WA Case?",
+    text: "Let Private I Plumbing investigate your Shoreline water heater clues and provide the right repair or replacement solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Shoreline",
-  metaDescription: "Water heaters in Shoreline. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Serving Shoreline and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Water Heater Leak Repair or Replacement Services Contractor Shoreline WA",
+  metaDescription:
+    "Professional water heater leak repair, replacement, and installation in Shoreline WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
 };

@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heaters/snohomish` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heaters in Snohomish",
+  title:
+    "Certified & Professional #1 Water Heater Leak Repair or Replacement Services Contractor Snohomish WA",
   eyebrow: "Open file · Snohomish",
-  summary: "Water heaters cases in Snohomish: Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Snohomish WA residential plumbing: when water, pressure, or drainage does not add up, we open the file.",
+  summary:
+    "A dependable water heater supports everyday residential routines, so unusual moisture, temperature changes, or equipment noise should not be ignored. Private I Plumbing investigates Snohomish water heater problems and determines the right path forward.",
   servingNote: "Serving Snohomish as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Snohomish",
   evidence: [
-    "Water at the base of the tank",
-    "Rust or corrosion on fittings",
-    "Inconsistent or no hot water",
-    "Rumbling, popping, or unusual noise",
-    "Age and prior repair history",
+    "Leaks, corrosion, unstable temperatures, unusual sounds, and worn connections can provide useful evidence about developing water heater problems.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We inspect the tank, valves, anode, venting or combustion path, and supply connections to separate a failed component from a unit that has reached the end of reliable service. For Snohomish homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:
+    "Private I Plumbing examines the water heater and related components to determine whether the system needs repair, maintenance, or replacement.",
   solutionHeading: "Closing the file",
-  solution: "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case. That close applies to Snohomish files as well.",
+  solution:
+    "We complete the recommended service, check the system afterward, and confirm that the water heater is operating correctly.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heaters across Snohomish",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Repairing Services Contractor Snohomish WA?",
       paragraphs: [
-        "Snohomish is part of our Seattle & the Pacific Northwest jurisdiction. When water heaters symptoms show up in Snohomish homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Snohomish WA residential plumbing: when water, pressure, or drainage does not add up, we open the file. That local context helps us ask better questions, but it never replaces a proper investigation of your water heaters problem.",
+        "A water heater issue can involve the unit itself or a connected component. Private I Plumbing looks at the complete setup to determine where the problem actually begins. Our skilled or professional all types water heater repair or replacement services Snohomish WA cover leaking equipment, damaged connections, unreliable performance, and aging systems. We assess the evidence before deciding on repair or replacement.",
+        "As a professional local residential buildings water heater repair or replacement services contractor Snohomish WA, we focus on residential needs and clear recommendations. Our trusted and premier clogged or leaked water heater replacement contractor experts can evaluate equipment that has become unreliable. Private I Plumbing also provides certified residential washroom water heater replacement services contractor support, local and affordable water heater maintenance repairing contractor solutions, and experienced and trusted all kind water heater maintenance or repair services company assistance.",
       ],
       image: "/images/services/water-heaters.jpg",
       imageAlt: "Water heaters work in Snohomish",
@@ -33,23 +34,25 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heaters in Snohomish",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Water Heater Install or Replace Services Contractor Snohomish WA",
       paragraphs: [
-        "On a Snohomish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the tank, valves, anode, venting or combustion path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A failing water heater can create a difficult choice between continued repair and replacement. Private I Plumbing helps homeowners make that decision by investigating the actual condition of the system. Our skilled leaked or blocked water heater repair or replacement services contractor or agency Snohomish WA team examines the equipment, valves, piping, connections, and visible damage. If repair remains practical, we focus on the specific problem.",
+        "As a premier and skilled plumber services contractor, we provide recommendations based on the evidence. When leaking or damaged heater lines contribute to the issue, our certified and trusted clogged or leaked water heater piped lines repair or replacement services contractor team can investigate those areas. We aim to solve the actual case rather than simply react to its first symptom.",
       ],
-      image: "/images/services/water-heater-maintenance-flushing.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site water heaters investigation in Snohomish",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heaters cases in Snohomish",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Repairing Services Contractor or Company Snohomish WA?",
       paragraphs: [
-        "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
-        "For Snohomish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A water heater should not leave homeowners wondering whether a problem is minor or serious. Private I Plumbing investigates the evidence and explains what it may indicate. Our skilled & professional plumbing services contractor specialist Snohomish WA team reviews the heater, related plumbing, visible condition, and performance concerns. This helps identify whether repair can restore dependable service.",
+        "Our trusted and top-rated water heater repair or replacement services contractor support is designed around residential needs. When replacement is appropriate, our certified or award-winning water heater install services contractor team can support the next stage of the case. The process remains straightforward: investigate the evidence, identify the cause, complete the right work, and verify the outcome.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a water heaters case in Snohomish",
     },
   ],
@@ -60,74 +63,105 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heaters in Snohomish?",
-        answer: "Yes. Snohomish is inside our service area. We investigate and complete water heaters work for Snohomish homes across Seattle & the Pacific Northwest.",
+        question:
+          "1. What water heater warning signs should Snohomish homeowners watch for?",
+        answer:
+          "Watch for visible water, corrosion, unusual sounds, inconsistent temperatures, damaged connections, and repeated performance issues. These signs can indicate a developing water heater problem.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Snohomish?",
-        answer: "Urgent water damage and active leaks get priority. Other water heaters cases in Snohomish are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question:
+          "2. Can a water heater connection leak without the tank failing?",
+        answer:
+          "Yes. Connections, valves, and piping can develop leaks independently of the tank. Inspection can identify the specific source.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heaters, that early evidence helps us work the Snohomish case faster.",
+        question: "3. When is replacement more practical?",
+        answer:
+          "Replacement may make sense when equipment has major deterioration, recurring failures, serious damage, or repair needs that are no longer reasonable.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Snohomish, water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question:
+          "4. Does Private I Plumbing offer residential water heater maintenance?",
+        answer:
+          "Yes. Private I Plumbing provides residential maintenance, repair, replacement, and installation services.",
+      },
+      {
+        id: "05",
+        question: "5. Can unusual water temperature be investigated?",
+        answer:
+          "Yes. Temperature changes can have several possible causes, and professional inspection can help determine what is affecting the system.",
+      },
+      {
+        id: "06",
+        question: "6. What does case closed mean?",
+        answer:
+          "It means the evidence has been investigated, the appropriate work completed, and the system checked after service.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heaters case with us in Snohomish",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Snohomish homes.",
+    title: "Why Open a Water Heater Case with Us in Snohomish WA?",
+    lede: "Private I Plumbing uses investigation to bring clarity to residential water heater problems.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heaters problem before the wrench turns. Snohomish homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We examine the system and evidence before deciding what work is necessary.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "We look beyond the visible symptom to identify the underlying source.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Snohomish homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "Snohomish residential cases receive focused attention from inspection through completion.",
       },
       {
         step: "04",
-        title: "Snohomish residential focus",
-        text: "We work Snohomish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Snohomish Residential Focus",
+        text: "Our recommendations remain practical and centered on dependable residential water heater operation.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heaters in Snohomish",
-    paragraphs: ["If water heaters clues are stacking up in Snohomish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/hot-water-recirculation.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Repair Services Contractor Snohomish WA",
+    paragraphs: [
+      "Private I Plumbing helps Snohomish homeowners investigate water heater problems before choosing a repair or replacement. Our experienced high-qualified affordable water heater leaked repair or replace services contractor or agency team examines the complete situation.",
+      "We look for evidence around the equipment, including moisture, corrosion, damaged connections, temperature changes, and unusual sounds. These clues help distinguish between different possible causes. Once the cause is understood, we recommend the most practical solution. We then complete the necessary work and check the final system performance.",
+    ],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Water heaters service call in Snohomish",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heaters in Snohomish & nearby",
-    paragraphs: ["We take water heaters cases for Snohomish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides residential water heater repair, replacement, installation, and maintenance across Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Our service process begins with evidence. We investigate leaking equipment, damaged connections, aging systems, corrosion, temperature concerns, and other residential water heater clues. After diagnosis, we determine whether repair, maintenance, or replacement is appropriate and verify the system after the work is complete.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heaters in Snohomish",
-    paragraphs: ["Private I Plumbing investigates water heaters problems in Snohomish before the wrench turns. Evidence first, then diagnosis, then the fix — so Snohomish homes get a clear cause and a repair that holds."],
-    image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Repair or Replace Services Contractor Snohomish WA?",
+    paragraphs: [
+      "Private I Plumbing approaches Snohomish water heater problems with the same discipline used throughout our concept-led plumbing identity: investigate before deciding. Our skilled and professional trusted leaked or blocked water heater repair replace or maintenance services contractor provider in Snohomish WA evaluates the equipment and related plumbing to understand what caused the problem. This allows us to distinguish between an isolated component issue and a broader equipment failure.",
+      "We believe the evidence should guide the recommendation. A leak may require a connection repair. A severely deteriorated tank may point toward replacement. Repeated temperature problems may require a different investigation. Every leak tells a story. Private I Plumbing follows that story through evidence, diagnosis, solution, and final verification so homeowners can move forward with confidence.",
+    ],
+    image: "/images/services/hot-water-recirculation.jpg",
     imageAlt: "Why choose Private I Plumbing for water heaters in Snohomish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heaters help in Snohomish?",
-    text: "Tell us what you are seeing. We will investigate water heaters issues for Snohomish homes and recommend the right fix.",
+    heading: "Need a Leaked Water Heater Repair or Replace in Snohomish WA?",
+    text: "If your water heater is showing warning signs, let Private I Plumbing investigate before the problem becomes more disruptive. We identify the evidence and recommend the appropriate solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +169,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Snohomish case?",
-    text: "Request service or call. We take water heaters cases across Seattle & the Pacific Northwest, including Snohomish.",
+    heading: "Ready to Close the Snohomish WA Case?",
+    text: "Let Private I Plumbing investigate the clues and close your Snohomish water heater case with the right repair or replacement solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +179,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heaters nearby",
   backLabel: "← All water heaters areas",
-  metaTitle: "Water heaters in Snohomish",
-  metaDescription: "Water heaters in Snohomish. Leaking tanks, failing components, aging units, and heaters that no longer deliver the hot water your home needs. Serving Snohomish and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Water Heater Leak Repair or Replacement Services Contractor Snohomish WA",
+  metaDescription:
+    "Professional water heater leak repair, replacement, and installation in Snohomish WA. Private I Plumbing investigates tanks, lines, valves, and fittings before recommending the right residential solution.",
 };
