@@ -41,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: absoluteUrl(getServiceAreaHref(service, area)),
       lastModified: now,
       changeFrequency: "monthly" as const,
-      priority: 0.7,
+      priority: 0.8,
     })),
   );
 
