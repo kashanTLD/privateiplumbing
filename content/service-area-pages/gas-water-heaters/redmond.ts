@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/gas-water-heaters/redmond` */
 export const page: ServiceAreaPageContent = {
-  title: "Gas water heaters in Redmond",
+  title:
+    "Certified & Professional #1 Gas Water Heater Leak Repair or Replacement Services Contractor Redmond WA",
   eyebrow: "Open file · Redmond",
-  summary: "Gas water heaters cases in Redmond: Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Redmond WA plumbing cases from water heaters to repipes — followed from evidence through solution.",
+  summary:
+    "Gas water heater trouble can appear as a minor inconvenience before becoming a larger household problem. Private I Plumbing investigates the signs and identifies the cause. Our professional and affordable gas water heaters maintenance contractor services in Redmond WA support residential repairs, replacements, maintenance, and related plumbing concerns.",
   servingNote: "Serving Redmond as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Redmond",
+  evidenceHeading: "Clues We See in Redmond",
   evidence: [
-    "Pilot or ignition that will not stay lit",
-    "Unusual combustion odors or soot",
-    "Venting issues or poor draft",
-    "Inconsistent hot water output",
-    "Leaks at tank fittings or T&P discharge",
+    "Changes in water temperature, moisture, corrosion, and unusual equipment behavior can all become evidence. We connect these clues to determine what may be failing.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement. For Redmond homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water. That close applies to Redmond files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "A water heater case often involves several components. We inspect the equipment and nearby plumbing to establish what requires attention.",
+  solutionHeading: "Closing the File",
+  solution:
+    "Once the evidence points toward a solution, we explain the options and complete the necessary repair or replacement work.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Gas water heaters across Redmond",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Gas Water Heater Lines Repairing Services Contractor Redmond WA?",
       paragraphs: [
-        "Redmond is part of our Seattle & the Pacific Northwest jurisdiction. When gas water heaters symptoms show up in Redmond homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Redmond WA plumbing cases from water heaters to repipes — followed from evidence through solution. That local context helps us ask better questions, but it never replaces a proper investigation of your gas water heaters problem.",
+        "Water heater problems can affect hot-water availability, household routines, and the condition of nearby areas. Private I Plumbing approaches these issues by investigating the evidence. Our skilled or professional all types gas water heaters repair or replacement services Redmond WA help homeowners understand what is happening before deciding how to respond. We provide professional local residential buildings gas water heaters repair or replacement services contractor support for systems experiencing leaks, damage, or declining performance. Our certified residential gas water heaters replacement services contractor services can support residential washroom applications.",
+        "Private I Plumbing also provides local and affordable gas water heaters maintenance repairing contractor assistance for homeowners who want their systems assessed. As an experienced and trusted all kind gas water heaters maintenance or repair services company, we can also address professional and affordable kitchen or bathroom gas water heaters repairing or replacement services contractor needs. Our residential plumber services contractor and gas water heaters repairing services Redmond WA follow the same evidence-first philosophy.",
       ],
       image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "Gas water heaters work in Redmond",
@@ -33,101 +34,131 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for gas water heaters in Redmond",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Gas Water Heater Install or Replace Services Contractor Redmond WA",
       paragraphs: [
-        "On a Redmond visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A water heater replacement should address the reason the current system is no longer working properly. Private I Plumbing investigates the equipment before recommending a change. Our skilled leaked or blocked gas water heaters repair or replacement services contractor or agency in Redmond WA evaluates the condition of the complete case. We look for signs of tank failure, connection problems, corrosion, leakage, and poor performance. If repair is reasonable, we explain that route.",
+        "If replacement is the stronger option, we help homeowners understand the required next step. Our premier and skilled plumber services contractor approach keeps the work focused. Where leaking or damaged piping is part of the problem, our certified and trusted clogged or leaked gas water heaters piped lines repair or replacement services contractor support helps address the connected issue.",
       ],
-      image: "/images/services/gas-piping.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "On-site gas water heaters investigation in Redmond",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close gas water heaters cases in Redmond",
+      heading:
+        "Need to Hire a Certified or Trusted Gas Water Heater Install or Repairing Services Contractor or Company Redmond WA?",
       paragraphs: [
-        "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water.",
-        "For Redmond homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A gas water heater problem should be evaluated before the final service decision is made. Private I Plumbing provides skilled & professional plumbing services contractor specialist support in Redmond WA with a focus on diagnosis. We examine the equipment, visible leaks, connections, and performance concerns to establish what the evidence indicates. This helps homeowners understand whether their current water heater can remain in service or whether replacement deserves consideration.",
+        "Our trusted and top-rated gas water heaters repair or replacement services contractor team provides guidance based on the condition discovered. When a new system is needed, our certified or award-winning gas water heaters install services contractor support can help move the installation forward. Private I Plumbing combines technical plumbing work with a case-based mindset. We believe the best solution begins by understanding the problem, not by assuming the answer.",
       ],
-      image: "/images/services/gas-appliance-connections.jpg",
+      image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Closing a gas water heaters case in Redmond",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Gas water heaters FAQs · Redmond",
-    lede: "Straight answers for Redmond homes dealing with gas water heaters.",
+    title: "Gas Water Heater FAQs · Redmond",
+    lede: "Straight answers for Redmond homes dealing with gas water heater leaks.",
     items: [
       {
         id: "01",
-        question: "Do you handle gas water heaters in Redmond?",
-        answer: "Yes. Redmond is inside our service area. We investigate and complete gas water heaters work for Redmond homes across Seattle & the Pacific Northwest.",
+        question: "What signs indicate a gas water heater may be failing?",
+        answer:
+          "Leaks, corrosion, unusual noises, inconsistent temperatures, and damaged connections can indicate a problem that deserves professional inspection.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Redmond?",
-        answer: "Urgent water damage and active leaks get priority. Other gas water heaters cases in Redmond are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can Private I Plumbing repair leaking gas water heaters?",
+        answer:
+          "Yes. Private I Plumbing provides gas water heater repair services and can determine whether repair is appropriate after inspection.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For gas water heaters, that early evidence helps us work the Redmond case faster.",
+        question: "When should a gas water heater be replaced?",
+        answer:
+          "Replacement may be considered when the equipment is severely damaged, repeatedly failing, or no longer practical to repair.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Redmond, gas water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Can a connection cause water around the heater?",
+        answer:
+          "Yes. Water can originate from fittings, valves, connections, or nearby plumbing rather than the tank itself.",
+      },
+      {
+        id: "05",
+        question: "Why is diagnosis important?",
+        answer:
+          "Diagnosis helps identify the actual source of the problem and reduces the risk of choosing an unnecessary repair or replacement.",
+      },
+      {
+        id: "06",
+        question: "Does Private I Plumbing provide residential service?",
+        answer:
+          "Yes. Private I Plumbing provides residential plumbing and gas water heater repair or replacement services.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a gas water heaters case with us in Redmond",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Redmond homes.",
+    title: "Why Open a Gas Water Heater Case with Us in Redmond WA?",
+    lede: "Private I Plumbing investigates each gas water heater problem carefully, using the available evidence to guide homeowners toward a practical repair or replacement decision.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the gas water heaters problem before the wrench turns. Redmond homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We assess the water heater before deciding what work should be performed.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the gas water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our investigation seeks the underlying reason for the problem rather than treating symptoms alone.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Redmond homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We provide clear information about the findings and completed service.",
       },
       {
         step: "04",
-        title: "Redmond residential focus",
-        text: "We work Redmond homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Redmond Residential Focus",
+        text: "Our approach is designed for residential gas water heater cases throughout Redmond.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for gas water heaters in Redmond",
-    paragraphs: ["If gas water heaters clues are stacking up in Redmond, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/water-heaters.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Gas Water Heater Leaked Repair Services Contractor Redmond WA",
+    paragraphs: [
+      "A leaking water heater can affect more than the appliance itself. Private I Plumbing provides experienced high-qualified affordable gas water heaters leaked repair or replace services contractor or agency support in Redmond WA to help homeowners identify the source. We inspect visible water, equipment condition, connections, and surrounding plumbing for clues. These details can help determine whether the leak is connected to the tank or another component.",
+      "After reviewing the evidence, we explain the available repair or replacement direction. Our goal is to make the decision understandable before work begins. Private I Plumbing brings a professional investigation mindset to residential plumbing. We follow the evidence rather than assuming every water heater problem has the same cause. From the first clue to the final repair, every leak tells a story.",
+    ],
+    image: "/images/services/tankless-systems.jpg",
     imageAlt: "Gas water heaters service call in Redmond",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Gas water heaters in Redmond & nearby",
-    paragraphs: ["We take gas water heaters cases for Redmond homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Gas Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing serves residential customers throughout the region with gas water heater repair, replacement, maintenance, and related plumbing services. Our service areas include Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "While similar symptoms can appear in different homes, each system has its own condition and history. Private I Plumbing investigates the individual case before recommending repair or replacement. This helps keep the service focused on the actual water heater issue rather than applying a generic answer to every location.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for gas water heaters in Redmond",
-    paragraphs: ["Private I Plumbing investigates gas water heaters problems in Redmond before the wrench turns. Evidence first, then diagnosis, then the fix — so Redmond homes get a clear cause and a repair that holds."],
-    image: "/images/services/tankless-systems.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Gas Water Heater Repair or Replace Services Contractor Redmond WA?",
+    paragraphs: [
+      "Private I Plumbing approaches water heater problems as cases with evidence, causes, and solutions. Our skilled and professional trusted leaked or blocked gas water heaters repair replace or maintenance services contractor provider in Redmond WA starts by investigating the condition of the system. We inspect visible signs, connected plumbing, and equipment performance to understand what may have happened. This can help separate a tank problem from an issue involving another component.",
+      "Our recommendations are based on those findings. If repair makes sense, we explain the repair path. If replacement is more practical, we explain why the existing equipment may no longer be the right solution. Private I Plumbing keeps the detective concept professional and purposeful. We investigate without turning plumbing service into a gimmick. The goal is simple: uncover the cause and close the case.",
+    ],
+    image: "/images/services/gas-appliance-connections.jpg",
     imageAlt: "Why choose Private I Plumbing for gas water heaters in Redmond",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need gas water heaters help in Redmond?",
-    text: "Tell us what you are seeing. We will investigate gas water heaters issues for Redmond homes and recommend the right fix.",
+    heading: "Need a Leaked Gas Water Heater Repair or Replace in Redmond WA?",
+    text: "Don’t let a leaking gas water heater become a bigger problem. Private I Plumbing investigates the cause and provides practical repair or replacement options in Redmond WA.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Redmond case?",
-    text: "Request service or call. We take gas water heaters cases across Seattle & the Pacific Northwest, including Redmond.",
+    heading: "Ready to Close the Redmond WA Case?",
+    text: "Let Private I Plumbing investigate the evidence, identify the cause, and guide your Redmond property toward the right gas water heater solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
-  metaTitle: "Gas water heaters in Redmond",
-  metaDescription: "Gas water heaters in Redmond. Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Serving Redmond and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Redmond, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential gas water heater leak repair or installation in Redmond, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
 };

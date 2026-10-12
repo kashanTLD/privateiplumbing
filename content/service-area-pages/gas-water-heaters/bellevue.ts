@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/gas-water-heaters/bellevue` */
 export const page: ServiceAreaPageContent = {
-  title: "Gas water heaters in Bellevue",
+  title:
+    "Certified & Professional #1 Gas Water Heater Leak Repair or Replacement Services Contractor Bellevue WA",
   eyebrow: "Open file · Bellevue",
-  summary: "Gas water heaters cases in Bellevue: Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Bellevue WA homes with leaks, pressure changes, tankless issues, or code corrections — investigated and repaired with the same case-file approach.",
+  summary:
+    "Private I Plumbing handles Bellevue gas water heater problems as cases worth investigating. We examine leaks, corrosion, pressure concerns, connections, and system condition to uncover the cause. Whether your home needs maintenance, repair, or replacement, our residential plumbing team provides a practical solution based on the evidence. Every leak tells a story, and every case deserves careful attention.",
   servingNote: "Serving Bellevue as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Bellevue",
+  evidenceHeading: "Clues We See in Bellevue",
   evidence: [
-    "Pilot or ignition that will not stay lit",
-    "Unusual combustion odors or soot",
-    "Venting issues or poor draft",
-    "Inconsistent hot water output",
-    "Leaks at tank fittings or T&P discharge",
+    "A Bellevue water heater can reveal trouble through damp flooring, rusty connections, unusual noises, or inconsistent hot water. These clues help us narrow down the source before recommending repair or replacement.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement. For Bellevue homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water. That close applies to Bellevue files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "Every Bellevue property presents different plumbing conditions. We examine the water heater and surrounding components to determine what failed, why it happened, and which solution fits the household.",
+  solutionHeading: "Closing the File",
+  solution:
+    "After identifying the problem, Private I Plumbing completes the appropriate work and reviews the system. We aim to leave Bellevue homeowners with dependable performance and a clear understanding of the completed case.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Gas water heaters across Bellevue",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Gas Water Heater Lines Repairing Services Contractor Bellevue WA?",
       paragraphs: [
-        "Bellevue is part of our Seattle & the Pacific Northwest jurisdiction. When gas water heaters symptoms show up in Bellevue homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Bellevue WA homes with leaks, pressure changes, tankless issues, or code corrections — investigated and repaired with the same case-file approach. That local context helps us ask better questions, but it never replaces a proper investigation of your gas water heaters problem.",
+        "A gas water heater problem may begin with one obvious symptom, but the real cause can involve several connected components. Private I Plumbing investigates Bellevue residential water heater cases by examining the equipment, visible leaks, plumbing connections, valves, corrosion, and surrounding conditions. This helps us understand whether the system needs repair, maintenance, or replacement. Our skilled team works with homeowners dealing with leaking units, blocked lines, aging equipment, inconsistent hot water, and other gas water heater concerns.",
+        "We believe homeowners should understand the problem before deciding what work their property needs. Rather than making assumptions from one visible symptom, we look at the available evidence and explain what it indicates. If repair can reasonably restore the system, we focus on that solution. When replacement is more appropriate, we help homeowners understand the next step. Private I Plumbing brings professional residential plumbing knowledge and an investigative mindset to Bellevue service calls. Each case receives individual attention from beginning to end.",
       ],
       image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "Gas water heaters work in Bellevue",
@@ -33,101 +34,131 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for gas water heaters in Bellevue",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Gas Water Heater Install or Replace Services Contractor Bellevue WA",
       paragraphs: [
-        "On a Bellevue visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "When a Bellevue gas water heater begins leaking or stops performing properly, finding the reason matters. Private I Plumbing approaches the situation as a case rather than simply replacing equipment at the first sign of trouble. Our plumbers inspect the unit and relevant connections to understand the condition of the system. We can assist with leaking or blocked gas water heater lines, repair needs, replacement decisions, and routine maintenance.",
+        "The condition of your equipment, the age of the system, and the source of the problem can all influence the appropriate solution. That is why our recommendations are based on what the inspection reveals. Homeowners receive straightforward information about the issue and available options. Whether the problem involves an aging tank, damaged component, or persistent leak, our goal is to restore reliable hot water with the right service. Private I Plumbing helps Bellevue homeowners move from uncertainty to a clear resolution without turning every plumbing problem into an unnecessary replacement. We investigate first and act with purpose.",
       ],
-      image: "/images/services/tankless-systems.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "On-site gas water heaters investigation in Bellevue",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close gas water heaters cases in Bellevue",
+      heading:
+        "Need to Hire a Certified or Trusted Gas Water Heater Install or Repairing Services Contractor or Company Bellevue WA?",
       paragraphs: [
-        "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water.",
-        "For Bellevue homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "Your gas water heater plays an important role in everyday household routines, so a developing problem deserves more than a quick guess. Private I Plumbing provides Bellevue homeowners with professional plumbing support for gas water heater repairs, replacements, maintenance, and installation-related needs. Our approach starts by examining the evidence around the problem. A leak may come from a particular connection, component, tank condition, or another system issue. Understanding that source helps determine the most sensible next step.",
+        "Our experienced plumbing specialists can assess visible symptoms and explain the condition they find. If the equipment can be repaired effectively, we focus on restoring its function. If continued operation is no longer practical, we can help homeowners consider replacement. We also address concerns involving bathroom and kitchen water heater systems as part of residential plumbing service. Private I Plumbing combines technical experience with an investigative process designed to keep Bellevue homeowners informed. Instead of guessing what happened, we look for the clues and work toward a dependable answer for the property.",
       ],
-      image: "/images/services/gas-piping.jpg",
+      image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Closing a gas water heaters case in Bellevue",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Gas water heaters FAQs · Bellevue",
-    lede: "Straight answers for Bellevue homes dealing with gas water heaters.",
+    title: "Gas Water Heater FAQs · Bellevue",
+    lede: "Straight answers for Bellevue homes dealing with gas water heater leaks.",
     items: [
       {
         id: "01",
-        question: "Do you handle gas water heaters in Bellevue?",
-        answer: "Yes. Bellevue is inside our service area. We investigate and complete gas water heaters work for Bellevue homes across Seattle & the Pacific Northwest.",
+        question: "What are common signs of a leaking gas water heater in Bellevue?",
+        answer:
+          "Common signs include moisture around the tank, corrosion, unusual sounds, reduced hot water, or visible water near connections. An inspection can help determine where the problem originates and what action is appropriate.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Bellevue?",
-        answer: "Urgent water damage and active leaks get priority. Other gas water heaters cases in Bellevue are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Should I repair or replace my gas water heater?",
+        answer:
+          "The decision depends on the unit’s condition, age, leak source, repair requirements, and overall performance. Private I Plumbing can investigate the system and explain which option appears more practical.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For gas water heaters, that early evidence helps us work the Bellevue case faster.",
+        question: "Can a small water heater leak become a bigger problem?",
+        answer:
+          "Yes. A small leak can indicate a developing component or tank problem. Prompt investigation can help identify the source before the condition causes additional plumbing or property concerns.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Bellevue, gas water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Does Private I Plumbing service residential gas water heaters?",
+        answer:
+          "Private I Plumbing provides residential plumbing support for gas water heater repair, replacement, maintenance, and related service needs throughout Bellevue and other covered Washington communities.",
+      },
+      {
+        id: "05",
+        question: "How does Private I Plumbing investigate a water heater problem?",
+        answer:
+          "We examine visible symptoms, equipment condition, connected plumbing, and other relevant clues. The findings help establish the likely cause and guide the appropriate repair or replacement recommendation.",
+      },
+      {
+        id: "06",
+        question: "When should I call a plumber for my gas water heater?",
+        answer:
+          "Contact a qualified plumbing professional when you notice leaking water, corrosion, unusual operation, inconsistent hot water, or other changes that suggest the system may be failing.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a gas water heaters case with us in Bellevue",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Bellevue homes.",
+    title: "Why Open a Gas Water Heater Case with Us in Bellevue?",
+    lede: "Opening a gas water heater case with Private I Plumbing gives Bellevue homeowners a focused investigation designed to identify evidence, determine cause, and establish the next step.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the gas water heaters problem before the wrench turns. Bellevue homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We assess the water heater and surrounding plumbing before recommending work, helping ensure the proposed solution addresses the actual condition.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the gas water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our process looks beyond the visible symptom to understand what may have caused the leak, failure, or performance change.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Bellevue homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "Relevant findings from Bellevue service calls are considered when developing recommendations, giving homeowners a clearer picture of their water heater case.",
       },
       {
         step: "04",
-        title: "Bellevue residential focus",
-        text: "We work Bellevue homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Bellevue Residential Focus",
+        text: "We understand that residential water heater needs vary by property, household use, equipment condition, and the specific plumbing problem discovered.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for gas water heaters in Bellevue",
-    paragraphs: ["If gas water heaters clues are stacking up in Bellevue, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/gas-appliance-connections.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Gas Water Heater Leaked Repair Services Contractor Bellevue WA",
+    paragraphs: [
+      "A leaking gas water heater can create visible damage while the underlying problem remains hidden. Private I Plumbing helps Bellevue homeowners investigate the situation before choosing a repair or replacement path. Our team examines the water heater, associated plumbing, visible moisture, connections, and other relevant signs to establish what may have caused the issue. We provide support for gas water heater leaks, repairs, replacements, and maintenance requirements in residential properties. Our experienced approach is designed around the specific condition of the system rather than a standard recommendation for every customer.",
+      "This matters because one water heater may need a focused repair while another may be too compromised for continued service. We explain the findings clearly so homeowners can make informed decisions about their property. If your Bellevue gas water heater is leaking, producing unusual symptoms, or no longer delivering dependable hot water, Private I Plumbing can investigate the case and help determine the appropriate solution. We follow the evidence from the first clue through the final resolution, keeping the process professional and straightforward.",
+    ],
+    image: "/images/services/tankless-systems.jpg",
     imageAlt: "Gas water heaters service call in Bellevue",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Gas water heaters in Bellevue & nearby",
-    paragraphs: ["We take gas water heaters cases for Bellevue homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Gas Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing serves homeowners throughout a broad Washington service area for gas water heater repair, replacement, maintenance, and related residential plumbing needs. Our service areas include Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Each location can present different water heater conditions, property layouts, equipment ages, and household demands. Private I Plumbing approaches those differences through investigation rather than assumptions. From an unexpected leak to an aging gas water heater that struggles to provide consistent hot water, we examine the available clues and determine the appropriate course of action. Our goal across every service area remains consistent: identify the issue, explain the findings, provide the needed plumbing service, and close the case properly. Every leak tells a story, wherever the case begins.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for gas water heaters in Bellevue",
-    paragraphs: ["Private I Plumbing investigates gas water heaters problems in Bellevue before the wrench turns. Evidence first, then diagnosis, then the fix — so Bellevue homes get a clear cause and a repair that holds."],
-    image: "/images/services/electric-water-heaters.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Gas Water Heater Repair or Replace Services Contractor Bellevue WA?",
+    paragraphs: [
+      "Private I Plumbing gives Bellevue homeowners a different way to approach gas water heater problems. Instead of treating every leak or performance issue as an automatic replacement, we investigate the condition of the system first. Our skilled and professional plumbing team examines visible evidence, connected lines, fittings, valves, corrosion, and other relevant conditions that may explain the problem. This investigative approach helps distinguish between a repairable issue and a situation where replacement is more practical.",
+      "We also consider the property’s residential needs and the water heater’s overall condition when developing recommendations. Homeowners receive a clearer explanation of what we found and why a particular service may be appropriate. From maintenance concerns to unexpected leaks, Private I Plumbing handles each case with attention and professionalism. Our goal is not simply to complete a plumbing task. It is to understand the problem, solve it properly, and give Bellevue homeowners confidence in the outcome. Every leak tells a story, and we follow the clues.",
+    ],
+    image: "/images/services/gas-appliance-connections.jpg",
     imageAlt: "Why choose Private I Plumbing for gas water heaters in Bellevue",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need gas water heaters help in Bellevue?",
-    text: "Tell us what you are seeing. We will investigate gas water heaters issues for Bellevue homes and recommend the right fix.",
+    heading: "Need a Leaked Gas Water Heater Repair or Replace in Bellevue WA?",
+    text: "A leaking gas water heater can leave more questions than answers. Private I Plumbing can investigate the evidence, explain the findings, and help determine whether repair or replacement is the right move.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Bellevue case?",
-    text: "Request service or call. We take gas water heaters cases across Seattle & the Pacific Northwest, including Bellevue.",
+    heading: "Ready to Close the Bellevue Case?",
+    text: "Ready to close the Bellevue case? Let Private I Plumbing investigate the evidence, uncover the cause, and determine the right gas water heater solution for your property.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
-  metaTitle: "Gas water heaters in Bellevue",
-  metaDescription: "Gas water heaters in Bellevue. Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Serving Bellevue and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Bellevue, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential gas water heater leak repair or installation in Bellevue, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
 };

@@ -2,30 +2,32 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/gas-water-heaters/mountlake-terrace` */
 export const page: ServiceAreaPageContent = {
-  title: "Gas water heaters in Mountlake Terrace",
+  title:
+    "Certified & Professional #1 Gas Water Heater Leak Repair or Replacement Services Contractor Mountlake Terrace WA",
   eyebrow: "Open file · Mountlake Terrace",
-  summary: "Gas water heaters cases in Mountlake Terrace: Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Mountlake Terrace WA homes dealing with leaks, drains, pressure, and related residential plumbing mysteries.",
-  servingNote: "Serving Mountlake Terrace as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Mountlake Terrace",
+  summary:
+    "When a gas water heater starts leaking, the first clue is rarely the entire story. Private I Plumbing traces the evidence, checks the system, and determines the likely cause. Our professional and affordable gas water heaters maintenance contractor services in Mountlake Terrace WA support residential repairs, replacements, maintenance, and related plumbing needs.",
+  servingNote:
+    "Serving Mountlake Terrace as part of Seattle & the Pacific Northwest.",
+  evidenceHeading: "Clues We See in Mountlake Terrace",
   evidence: [
-    "Pilot or ignition that will not stay lit",
-    "Unusual combustion odors or soot",
-    "Venting issues or poor draft",
-    "Inconsistent hot water output",
-    "Leaks at tank fittings or T&P discharge",
+    "Wet areas, corrosion, temperature changes, or unusual noises can point toward different problems. We examine the clues together rather than treating one symptom as the answer.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement. For Mountlake Terrace homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water. That close applies to Mountlake Terrace files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "Our investigation considers the water heater and surrounding plumbing. This helps identify whether the case involves the equipment itself or a connected component.",
+  solutionHeading: "Closing the File",
+  solution:
+    "Once the problem is understood, we outline the practical repair or replacement option and complete the work with a focused service process.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Gas water heaters across Mountlake Terrace",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Gas Water Heater Lines Repairing Services Contractor Mountlake Terrace WA?",
       paragraphs: [
-        "Mountlake Terrace is part of our Seattle & the Pacific Northwest jurisdiction. When gas water heaters symptoms show up in Mountlake Terrace homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Mountlake Terrace WA homes dealing with leaks, drains, pressure, and related residential plumbing mysteries. That local context helps us ask better questions, but it never replaces a proper investigation of your gas water heaters problem.",
+        "A gas water heater can leave several clues when something starts going wrong. Moisture may appear near the equipment, hot water may become inconsistent, or corrosion can develop around important components. Private I Plumbing examines the complete picture before recommending service. Our skilled or professional all types gas water heaters repair or replacement services Mountlake Terrace WA are guided by what the inspection reveals. We provide professional local residential buildings gas water heaters repair or replacement services contractor support for homeowners dealing with leaks, damaged equipment, or unreliable performance.",
+        "If the system requires replacement, our trusted and premier clogged or leaked gas water heaters replacement contractor experts can help determine the next step. Homeowners can turn to Private I Plumbing as an experienced and trusted all kind gas water heaters maintenance or repair services company. Our professional and affordable kitchen or bathroom gas water heaters repairing or replacement services contractor support, residential plumber services contractor assistance, and gas water heaters repairing services Mountlake Terrace WA follow the same evidence-based process.",
       ],
       image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "Gas water heaters work in Mountlake Terrace",
@@ -33,101 +35,133 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for gas water heaters in Mountlake Terrace",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Gas Water Heater Install or Replace Services Contractor Mountlake Terrace WA",
       paragraphs: [
-        "On a Mountlake Terrace visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "Replacing a gas water heater is not simply about removing old equipment and installing something new. Private I Plumbing first investigates why the current system is failing. Our skilled leaked or blocked gas water heaters repair or replacement services contractor or agency in Mountlake Terrace WA focuses on the condition of the equipment and the needs of the property. We inspect visible leaks, damaged components, connections, and other signs of trouble.",
+        "If repair is a reasonable option, we explain it. If replacement is the stronger solution, we help homeowners understand the next step. Our premier and skilled plumber services contractor approach keeps the investigation focused from beginning to end. When related piping or connections are affected, our certified and trusted clogged or leaked gas water heaters piped lines repair or replacement services contractor services help address the broader case.",
       ],
-      image: "/images/services/tankless-systems.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "On-site gas water heaters investigation in Mountlake Terrace",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close gas water heaters cases in Mountlake Terrace",
+      heading:
+        "Need to Hire a Certified or Trusted Gas Water Heater Install or Repairing Services Contractor or Company Mountlake Terrace WA?",
       paragraphs: [
-        "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water.",
-        "For Mountlake Terrace homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A gas water heater problem can create questions that are difficult to answer from the outside. Private I Plumbing helps homeowners get those answers through a structured inspection process. Our skilled & professional plumbing services contractor specialist services in Mountlake Terrace WA begin by looking at the evidence. We assess visible leaks, equipment condition, connections, and performance issues before deciding whether repair or replacement should be recommended.",
+        "This keeps the service focused on the actual problem. When repair is practical, our trusted and top-rated gas water heaters repair or replacement services contractor team can address the identified issue. If replacement is necessary, our certified or award-winning gas water heaters install services contractor support helps homeowners move forward. Private I Plumbing believes a clear explanation is part of professional service. We investigate the problem, communicate the findings, and help homeowners understand the solution before the case is closed.",
       ],
-      image: "/images/services/gas-piping.jpg",
+      image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Closing a gas water heaters case in Mountlake Terrace",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Gas water heaters FAQs · Mountlake Terrace",
-    lede: "Straight answers for Mountlake Terrace homes dealing with gas water heaters.",
+    title: "Gas Water Heater FAQs · Mountlake Terrace",
+    lede: "Straight answers for Mountlake Terrace homes dealing with gas water heater leaks.",
     items: [
       {
         id: "01",
-        question: "Do you handle gas water heaters in Mountlake Terrace?",
-        answer: "Yes. Mountlake Terrace is inside our service area. We investigate and complete gas water heaters work for Mountlake Terrace homes across Seattle & the Pacific Northwest.",
+        question: "What are the first signs of a gas water heater problem?",
+        answer:
+          "Common clues can include visible water, corrosion, unusual noises, inconsistent hot water, or moisture around connections. Professional inspection can identify the source.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Mountlake Terrace?",
-        answer: "Urgent water damage and active leaks get priority. Other gas water heaters cases in Mountlake Terrace are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can a small water heater leak become worse?",
+        answer:
+          "Yes. A small leak can indicate an underlying problem that may progress. Prompt inspection helps determine the condition before the issue develops further.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For gas water heaters, that early evidence helps us work the Mountlake Terrace case faster.",
+        question: "Does Private I Plumbing repair and replace gas water heaters?",
+        answer:
+          "Yes. Private I Plumbing provides both repair and replacement services depending on the condition and requirements of the existing system.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Mountlake Terrace, gas water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Why should the source of a leak be identified first?",
+        answer:
+          "The visible water may not come from the tank itself. Identifying the source helps ensure the recommended repair addresses the actual problem.",
+      },
+      {
+        id: "05",
+        question: "When should I consider replacing my gas water heater?",
+        answer:
+          "Replacement may be appropriate when equipment is significantly damaged, repeatedly failing, or no longer practical to maintain or repair.",
+      },
+      {
+        id: "06",
+        question: "What makes Private I Plumbing different?",
+        answer:
+          "Private I Plumbing uses an investigation-based approach. Instead of guessing from the first symptom, the team follows the evidence to understand the plumbing problem.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a gas water heaters case with us in Mountlake Terrace",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Mountlake Terrace homes.",
+    title: "Why Open a Gas Water Heater Case with Us in Mountlake Terrace WA?",
+    lede: "Private I Plumbing investigates each water heater concern carefully, connecting visible symptoms to the underlying cause before recommending repair or replacement.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the gas water heaters problem before the wrench turns. Mountlake Terrace homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We inspect the water heater and relevant components before deciding what service the case requires.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the gas water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our process aims to identify why the problem developed instead of simply addressing the visible symptom.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Mountlake Terrace homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We keep homeowners informed about the findings and the work performed during the service.",
       },
       {
         step: "04",
-        title: "Mountlake Terrace residential focus",
-        text: "We work Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Mountlake Terrace Residential Focus",
+        text: "Our approach centers on residential gas water heater cases throughout Mountlake Terrace.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for gas water heaters in Mountlake Terrace",
-    paragraphs: ["If gas water heaters clues are stacking up in Mountlake Terrace, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/gas-appliance-connections.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Gas Water Heater Leaked Repair Services Contractor Mountlake Terrace WA",
+    paragraphs: [
+      "A leaking gas water heater can create more than a wet floor. It can signal equipment failure, a damaged connection, or another plumbing problem that needs attention. Private I Plumbing offers experienced high-qualified affordable gas water heaters leaked repair or replace services contractor or agency support in Mountlake Terrace WA. We begin by looking for the evidence. The water heater, visible connections, surrounding plumbing, and performance changes can all help establish what happened.",
+      "Once the likely cause is understood, we explain the available repair or replacement route. Our goal is to make the process easier to understand. You should know what is wrong and why a particular service is being recommended. Private I Plumbing combines professional residential plumbing with an investigation-first identity. We do not treat every case as identical. We follow the evidence, identify the cause, and work toward a practical resolution. Every leak tells a story.",
+    ],
+    image: "/images/services/tankless-systems.jpg",
     imageAlt: "Gas water heaters service call in Mountlake Terrace",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Gas water heaters in Mountlake Terrace & nearby",
-    paragraphs: ["We take gas water heaters cases for Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Gas Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing serves homeowners across a wide regional area with gas water heater repair, replacement, maintenance, and related plumbing services. Our service locations include Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Each community contains different homes, plumbing layouts, equipment ages, and hot-water requirements. Private I Plumbing therefore approaches each service request as an individual case. Whether the concern involves a leaking gas water heater, replacement decision, maintenance requirement, or connected plumbing issue, we investigate the evidence before determining the most appropriate direction.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for gas water heaters in Mountlake Terrace",
-    paragraphs: ["Private I Plumbing investigates gas water heaters problems in Mountlake Terrace before the wrench turns. Evidence first, then diagnosis, then the fix — so Mountlake Terrace homes get a clear cause and a repair that holds."],
-    image: "/images/services/electric-water-heaters.jpg",
-    imageAlt: "Why choose Private I Plumbing for gas water heaters in Mountlake Terrace",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Gas Water Heater Repair or Replace Services Contractor Mountlake Terrace WA?",
+    paragraphs: [
+      "Private I Plumbing approaches residential gas water heater problems with investigation at the center. Our skilled and professional trusted leaked or blocked gas water heaters repair replace or maintenance services contractor provider in Mountlake Terrace WA focuses on identifying the actual cause. We inspect the visible evidence and consider how the water heater is performing. This can help determine whether the problem is connected to the tank, fittings, valves, piping, or another component.",
+      "Instead of automatically recommending replacement, we consider the condition of the existing equipment. If repair is reasonable, we explain that option. If replacement makes more sense, we help homeowners understand why. This case-based approach is part of the Private I Plumbing identity. Every leak tells a story. Our role is to read the clues, uncover the cause, and provide a practical path toward closing the case.",
+    ],
+    image: "/images/services/gas-appliance-connections.jpg",
+    imageAlt:
+      "Why choose Private I Plumbing for gas water heaters in Mountlake Terrace",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need gas water heaters help in Mountlake Terrace?",
-    text: "Tell us what you are seeing. We will investigate gas water heaters issues for Mountlake Terrace homes and recommend the right fix.",
+    heading:
+      "Need a Leaked Gas Water Heater Repair or Replace in Mountlake Terrace WA?",
+    text: "Your water heater should not leave you guessing about the source of a leak. Private I Plumbing investigates the case and helps determine the right repair or replacement solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +169,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Mountlake Terrace case?",
-    text: "Request service or call. We take gas water heaters cases across Seattle & the Pacific Northwest, including Mountlake Terrace.",
+    heading: "Ready to Close the Mountlake Terrace WA Case?",
+    text: "Let Private I Plumbing investigate your gas water heater, identify the evidence, and guide you toward the right repair or replacement solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +179,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
-  metaTitle: "Gas water heaters in Mountlake Terrace",
-  metaDescription: "Gas water heaters in Mountlake Terrace. Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Serving Mountlake Terrace and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Mountlake Terrace, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential gas water heater leak repair or installation in Mountlake Terrace, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
 };

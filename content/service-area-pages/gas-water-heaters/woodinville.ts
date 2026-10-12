@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/gas-water-heaters/woodinville` */
 export const page: ServiceAreaPageContent = {
-  title: "Gas water heaters in Woodinville",
+  title:
+    "Certified & Professional #1 Gas Water Heater Leak Repair or Replacement Services Contractor Woodinville WA",
   eyebrow: "Open file · Woodinville",
-  summary: "Gas water heaters cases in Woodinville: Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Woodinville WA plumbing cases from hidden leaks to water heaters — evidence first, then the fix.",
+  summary:
+    "A gas water heater can show several signs before complete failure. Private I Plumbing follows those clues to understand what is happening and what should happen next. Our professional and affordable gas water heaters maintenance contractor services in Woodinville WA cover residential leaks, repairs, replacements, and maintenance.",
   servingNote: "Serving Woodinville as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Woodinville",
+  evidenceHeading: "Clues We See in Woodinville",
   evidence: [
-    "Pilot or ignition that will not stay lit",
-    "Unusual combustion odors or soot",
-    "Venting issues or poor draft",
-    "Inconsistent hot water output",
-    "Leaks at tank fittings or T&P discharge",
+    "Rust, water around the equipment, inconsistent temperatures, or unusual sounds can reveal different problems. We examine the evidence instead of assuming the cause.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement. For Woodinville homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water. That close applies to Woodinville files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "We assess the water heater and related plumbing as one case. This helps determine whether the source requires repair, replacement, or additional attention.",
+  solutionHeading: "Closing the File",
+  solution:
+    "Once the evidence is clear, we explain the findings and complete the appropriate service with a focused, professional approach.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Gas water heaters across Woodinville",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Gas Water Heater Lines Repairing Services Contractor Woodinville WA?",
       paragraphs: [
-        "Woodinville is part of our Seattle & the Pacific Northwest jurisdiction. When gas water heaters symptoms show up in Woodinville homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Woodinville WA plumbing cases from hidden leaks to water heaters — evidence first, then the fix. That local context helps us ask better questions, but it never replaces a proper investigation of your gas water heaters problem.",
+        "A water heater can communicate trouble through several signs. Homeowners may notice moisture, corrosion, unusual sounds, reduced hot-water performance, or a problem around the connected lines. Private I Plumbing investigates these clues before selecting a solution. Our skilled or professional all types gas water heaters repair or replacement services Woodinville WA are guided by the condition we discover. We provide professional local residential buildings gas water heaters repair or replacement services contractor support for homes dealing with unreliable or damaged systems.",
+        "Our certified residential gas water heaters replacement services contractor support can address residential washroom requirements. We also provide local and affordable gas water heaters maintenance repairing contractor services for homeowners seeking professional evaluation. Private I Plumbing serves as an experienced and trusted all kind gas water heaters maintenance or repair services company for residential needs. This includes professional and affordable kitchen or bathroom gas water heaters repairing or replacement services contractor support, residential plumber services contractor assistance, and gas water heaters repairing services Woodinville WA.",
       ],
       image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "Gas water heaters work in Woodinville",
@@ -33,101 +34,133 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for gas water heaters in Woodinville",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Gas Water Heater Install or Replace Services Contractor Woodinville WA",
       paragraphs: [
-        "On a Woodinville visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "When an existing gas water heater starts failing, replacement may seem like the obvious answer. Private I Plumbing investigates before making that recommendation. Our skilled leaked or blocked gas water heaters repair or replacement services contractor or agency in Woodinville WA examines the full condition of the system. We look for evidence of leakage, corrosion, damaged components, connection problems, and declining performance. If repair is still practical, we explain the option.",
+        "If replacement is more suitable, we explain what supports that decision. Our premier and skilled plumber services contractor approach keeps the work focused. If connected piping or other components are involved, our certified and trusted clogged or leaked gas water heaters piped lines repair or replacement services contractor services can help address those concerns.",
       ],
-      image: "/images/services/electric-water-heaters.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "On-site gas water heaters investigation in Woodinville",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close gas water heaters cases in Woodinville",
+      heading:
+        "Need to Hire a Certified or Trusted Gas Water Heater Install or Repairing Services Contractor or Company Woodinville WA?",
       paragraphs: [
-        "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water.",
-        "For Woodinville homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "The right gas water heater solution starts with a clear understanding of the problem. Private I Plumbing investigates before recommending service. Our skilled & professional plumbing services contractor specialist support in Woodinville WA helps homeowners understand the condition of their system. We inspect visible leaks, equipment condition, connections, and performance changes. These clues help establish whether repair or replacement should be considered.",
+        "Our trusted and top-rated gas water heaters repair or replacement services contractor team can provide repair support when the equipment remains suitable for continued service. If replacement is necessary, our certified or award-winning gas water heaters install services contractor support can help complete the process. Private I Plumbing believes the homeowner should understand the case before the case is closed. We explain the evidence, identify the cause, and provide a practical direction.",
       ],
-      image: "/images/services/tankless-systems.jpg",
+      image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Closing a gas water heaters case in Woodinville",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Gas water heaters FAQs · Woodinville",
-    lede: "Straight answers for Woodinville homes dealing with gas water heaters.",
+    title: "Gas Water Heater FAQs · Woodinville",
+    lede: "Straight answers for Woodinville homes dealing with gas water heater leaks.",
     items: [
       {
         id: "01",
-        question: "Do you handle gas water heaters in Woodinville?",
-        answer: "Yes. Woodinville is inside our service area. We investigate and complete gas water heaters work for Woodinville homes across Seattle & the Pacific Northwest.",
+        question: "What are signs that a gas water heater needs attention?",
+        answer:
+          "Common signs include leaks, corrosion, unusual noises, inconsistent hot water, and visible problems around fittings or connections.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Woodinville?",
-        answer: "Urgent water damage and active leaks get priority. Other gas water heaters cases in Woodinville are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can Private I Plumbing replace a gas water heater?",
+        answer:
+          "Yes. Private I Plumbing provides gas water heater replacement services when the existing system requires replacement.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For gas water heaters, that early evidence helps us work the Woodinville case faster.",
+        question: "How do I know whether the tank or connection is leaking?",
+        answer:
+          "The source may not be obvious from visual inspection alone. Professional evaluation can identify where the leak originates.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Woodinville, gas water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Can an older gas water heater still be repaired?",
+        answer:
+          "Potentially. Repair depends on the condition of the system and the nature of the failure.",
+      },
+      {
+        id: "05",
+        question: "Why does Private I Plumbing focus on evidence?",
+        answer:
+          "Because the visible symptom may not reveal the actual cause. Investigating the evidence helps guide a more appropriate solution.",
+      },
+      {
+        id: "06",
+        question: "Does Private I Plumbing provide residential plumbing services?",
+        answer:
+          "Yes. Private I Plumbing provides residential plumbing services along with gas water heater repair, replacement, and related solutions.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a gas water heaters case with us in Woodinville",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Woodinville homes.",
+    title: "Why Open a Gas Water Heater Case with Us in Woodinville WA?",
+    lede: "Private I Plumbing uses evidence, inspection, and clear communication to turn Woodinville gas water heater problems into manageable cases with practical solutions.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the gas water heaters problem before the wrench turns. Woodinville homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We investigate the system before deciding what service is appropriate.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the gas water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our process looks beyond the visible symptom to understand the underlying problem.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Woodinville homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We explain what was found and what work was completed.",
       },
       {
         step: "04",
-        title: "Woodinville residential focus",
-        text: "We work Woodinville homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Woodinville Residential Focus",
+        text: "Our service approach is tailored to residential gas water heater concerns throughout Woodinville.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for gas water heaters in Woodinville",
-    paragraphs: ["If gas water heaters clues are stacking up in Woodinville, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/gas-piping.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Gas Water Heater Leaked Repair Services Contractor Woodinville WA",
+    paragraphs: [
+      "A leaking gas water heater can leave homeowners wondering whether the tank or another component is responsible. Private I Plumbing provides experienced high-qualified affordable gas water heaters leaked repair or replace services contractor or agency support in Woodinville WA. Our team investigates the location of the water, condition of the equipment, visible fittings, and surrounding plumbing. These clues help establish the likely source of the problem.",
+      "After reviewing the evidence, we explain whether repair or replacement makes more sense. The goal is to provide a clear answer rather than a rushed assumption. Private I Plumbing combines skilled residential plumbing with a professional detective-inspired process. We investigate first, identify the cause, and then work toward resolution. Every leak tells a story, and we are here to uncover yours.",
+    ],
+    image: "/images/services/tankless-systems.jpg",
     imageAlt: "Gas water heaters service call in Woodinville",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Gas water heaters in Woodinville & nearby",
-    paragraphs: ["We take gas water heaters cases for Woodinville homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Gas Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides gas water heater repair, replacement, maintenance, and related residential plumbing services across its regional coverage area. Our service locations include Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Every location has homes with different plumbing layouts, equipment conditions, and hot-water requirements. Private I Plumbing therefore treats every service request as an individual case. Whether the need involves a leaking gas water heater, replacement, maintenance, or related plumbing issue, we investigate the evidence before recommending the appropriate solution.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for gas water heaters in Woodinville",
-    paragraphs: ["Private I Plumbing investigates gas water heaters problems in Woodinville before the wrench turns. Evidence first, then diagnosis, then the fix — so Woodinville homes get a clear cause and a repair that holds."],
-    image: "/images/services/water-heaters.jpg",
-    imageAlt: "Why choose Private I Plumbing for gas water heaters in Woodinville",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Gas Water Heater Repair or Replace Services Contractor Woodinville WA?",
+    paragraphs: [
+      "Private I Plumbing brings a case-solving mindset to gas water heater service. Our skilled and professional trusted leaked or blocked gas water heaters repair replace or maintenance services contractor provider in Woodinville WA starts by investigating the evidence. We examine the water heater and surrounding plumbing for clues that can reveal the source of the issue. This helps determine whether the problem involves the tank, a fitting, a connection, or another component.",
+      "Our team explains the findings and provides repair or replacement guidance based on the condition discovered. The objective is not to complicate the problem. It is to make the correct solution easier to understand. Private I Plumbing keeps the detective identity professional and useful. We follow the clues, uncover the cause, and work toward a proper resolution. Every leak tells a story.",
+    ],
+    image: "/images/services/gas-appliance-connections.jpg",
+    imageAlt:
+      "Why choose Private I Plumbing for gas water heaters in Woodinville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need gas water heaters help in Woodinville?",
-    text: "Tell us what you are seeing. We will investigate gas water heaters issues for Woodinville homes and recommend the right fix.",
+    heading:
+      "Need a Leaked Gas Water Heater Repair or Replace in Woodinville WA?",
+    text: "A gas water heater leak can leave important questions unanswered. Private I Plumbing investigates the evidence and helps Woodinville homeowners determine the right repair or replacement path.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +168,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Woodinville case?",
-    text: "Request service or call. We take gas water heaters cases across Seattle & the Pacific Northwest, including Woodinville.",
+    heading: "Ready to Close the Woodinville WA Case?",
+    text: "Let Private I Plumbing investigate the clues, identify the cause, and help you resolve your Woodinville gas water heater case with confidence.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +178,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
-  metaTitle: "Gas water heaters in Woodinville",
-  metaDescription: "Gas water heaters in Woodinville. Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Serving Woodinville and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Woodinville, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential gas water heater leak repair or installation in Woodinville, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
 };

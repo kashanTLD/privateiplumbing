@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/gas-water-heaters/everett` */
 export const page: ServiceAreaPageContent = {
-  title: "Gas water heaters in Everett",
+  title:
+    "Certified & Professional #1 Gas Water Heater Leak Repair or Replacement Services Contractor Everett WA",
   eyebrow: "Open file · Everett",
-  summary: "Gas water heaters cases in Everett: Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Everett WA service area coverage for water heaters, leaks, gas piping, and other residential plumbing case types.",
+  summary:
+    "Private I Plumbing treats every Everett gas water heater issue as a case with evidence to uncover. We investigate leaks, corrosion, damaged connections, unusual performance, and aging equipment before recommending repair or replacement. Our residential plumbing team focuses on finding the actual cause and delivering a practical solution for your property. Every leak tells a story, and we follow the evidence.",
   servingNote: "Serving Everett as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Everett",
+  evidenceHeading: "Clues We See in Everett",
   evidence: [
-    "Pilot or ignition that will not stay lit",
-    "Unusual combustion odors or soot",
-    "Venting issues or poor draft",
-    "Inconsistent hot water output",
-    "Leaks at tank fittings or T&P discharge",
+    "A failing gas water heater can leave clues such as moisture, rust, strange sounds, or inconsistent temperatures. We examine these signs to understand what is happening within your Everett home.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement. For Everett homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water. That close applies to Everett files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "Everett homes can present different water heater conditions. We investigate the equipment, surrounding plumbing, and visible symptoms to determine what caused the problem and which solution best fits the property.",
+  solutionHeading: "Closing the File",
+  solution:
+    "After identifying the cause, Private I Plumbing performs the appropriate service and checks the system. We work to leave your Everett home with dependable hot water and a clear resolution.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Gas water heaters across Everett",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Gas Water Heater Lines Repairing Services Contractor Everett WA?",
       paragraphs: [
-        "Everett is part of our Seattle & the Pacific Northwest jurisdiction. When gas water heaters symptoms show up in Everett homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Everett WA service area coverage for water heaters, leaks, gas piping, and other residential plumbing case types. That local context helps us ask better questions, but it never replaces a proper investigation of your gas water heaters problem.",
+        "A gas water heater problem may appear straightforward, but the visible symptom is not always the real cause. Private I Plumbing investigates Everett residential cases by examining the water heater, connected lines, valves, fittings, corrosion, and other relevant conditions. Our team assists homeowners with leaking or blocked gas water heater lines, repair needs, replacement decisions, and maintenance concerns. We approach each system individually because equipment condition, property layout, household use, and the source of failure can all affect the appropriate solution. When a repair can reasonably restore performance, we focus on addressing the identified problem.",
+        "When the equipment is no longer practical to maintain, we help homeowners understand the replacement path. Private I Plumbing combines residential plumbing expertise with a case-based process that keeps the investigation clear and purposeful. We explain what the available evidence indicates instead of relying on assumptions. Whether the issue begins with a small leak or a noticeable decline in hot water performance, our Everett team works toward identifying the cause and resolving the case professionally. The goal is to provide homeowners with a practical solution based on the actual condition of their gas water heater.",
       ],
       image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "Gas water heaters work in Everett",
@@ -33,101 +34,131 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for gas water heaters in Everett",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Gas Water Heater Install or Replace Services Contractor Everett WA",
       paragraphs: [
-        "On a Everett visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A leaking or unreliable gas water heater can disrupt everyday life, making a prompt and accurate investigation important. Private I Plumbing provides Everett homeowners with residential gas water heater repair, replacement, maintenance, and installation-related services. Our process begins by examining the equipment and the surrounding plumbing for signs that may reveal what went wrong. We look at connections, fittings, valves, corrosion, leaks, and other relevant conditions before determining the appropriate course of action. A system with a localized problem may benefit from repair, while an aging or severely compromised unit may make replacement more practical.",
+        "We explain these differences so homeowners understand why a particular recommendation is being made. Private I Plumbing does not approach every case with the same answer. We follow the evidence and consider the actual needs of the property. If your Everett gas water heater is leaking, underperforming, or showing signs of deterioration, our team can investigate the situation and help establish the next step. From the first clue through the completed service, we keep the case focused, professional, and understandable for the homeowner.",
       ],
-      image: "/images/services/gas-piping.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "On-site gas water heaters investigation in Everett",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close gas water heaters cases in Everett",
+      heading:
+        "Need to Hire a Certified or Trusted Gas Water Heater Install or Repairing Services Contractor or Company Everett WA?",
       paragraphs: [
-        "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water.",
-        "For Everett homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "Your home depends on a reliable supply of hot water, so an unexplained gas water heater problem should not be left without investigation. Private I Plumbing serves Everett residential properties with professional support for gas water heater repair, replacement, maintenance, and installation-related needs. We examine the visible signs surrounding the issue and consider the condition of the equipment and connected plumbing. A leak may point toward a damaged connection, failing component, corrosion, or a larger system concern. Understanding that evidence helps determine whether repair or replacement is the more practical choice.",
+        "Our experienced team can also address water heater concerns affecting kitchens, bathrooms, and other household areas. We keep homeowners informed by explaining what we discover and how the findings influence the recommended service. Private I Plumbing combines skilled residential plumbing knowledge with an investigative approach that makes each case distinct. Rather than treating the first symptom as the complete answer, we look deeper into the available clues. For Everett homeowners, our objective is to identify the problem, address the underlying concern, and provide a dependable path forward for the property.",
       ],
-      image: "/images/services/gas-appliance-connections.jpg",
+      image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Closing a gas water heaters case in Everett",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Gas water heaters FAQs · Everett",
-    lede: "Straight answers for Everett homes dealing with gas water heaters.",
+    title: "Gas Water Heater FAQs · Everett",
+    lede: "Straight answers for Everett homes dealing with gas water heater leaks.",
     items: [
       {
         id: "01",
-        question: "Do you handle gas water heaters in Everett?",
-        answer: "Yes. Everett is inside our service area. We investigate and complete gas water heaters work for Everett homes across Seattle & the Pacific Northwest.",
+        question: "What are the warning signs of a gas water heater leak?",
+        answer:
+          "Look for water around the unit, corrosion, damaged connections, unusual sounds, or changes in hot water performance. These signs can have different causes and should be investigated by a qualified professional.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Everett?",
-        answer: "Urgent water damage and active leaks get priority. Other gas water heaters cases in Everett are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Does every leaking gas water heater need replacement?",
+        answer:
+          "No. Some leaks may result from repairable components or connections. The appropriate choice depends on the equipment’s condition, the leak source, and the overall state of the system.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For gas water heaters, that early evidence helps us work the Everett case faster.",
+        question: "Can Private I Plumbing inspect my Everett water heater?",
+        answer:
+          "Private I Plumbing can investigate residential gas water heater concerns in Everett, examining visible evidence and system conditions to help determine the appropriate repair, replacement, or maintenance direction.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Everett, gas water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "What can cause inconsistent hot water?",
+        answer:
+          "Several conditions may contribute to inconsistent hot water, including equipment problems, aging components, system issues, or other plumbing concerns. An inspection can help identify the likely cause.",
+      },
+      {
+        id: "05",
+        question: "How does the Private I Plumbing case approach work?",
+        answer:
+          "We treat the plumbing problem as an investigation. We examine the available clues, identify the likely cause, explain the findings, and determine the most appropriate solution for the property.",
+      },
+      {
+        id: "06",
+        question: "When should I schedule gas water heater maintenance?",
+        answer:
+          "Maintenance should be considered when your system shows changing performance, developing symptoms, or other concerns. Professional evaluation can help identify potential issues before they become larger plumbing cases.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a gas water heaters case with us in Everett",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Everett homes.",
+    title: "Why Open a Gas Water Heater Case with Us in Everett?",
+    lede: "Opening a gas water heater case with Private I Plumbing means investigating the evidence, identifying the underlying issue, and finding a practical solution for your Everett residence.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the gas water heaters problem before the wrench turns. Everett homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We examine the system and visible symptoms before recommending service, helping connect the proposed repair with the actual condition discovered.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the gas water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our process looks beyond the obvious symptom to understand what may have caused the leak, malfunction, or performance change.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Everett homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "Findings from each Everett service call help shape the recommendation, giving homeowners a clearer understanding of what was discovered.",
       },
       {
         step: "04",
-        title: "Everett residential focus",
-        text: "We work Everett homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Everett Residential Focus",
+        text: "We consider the property, equipment condition, household requirements, and specific circumstances when investigating each Everett gas water heater case.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for gas water heaters in Everett",
-    paragraphs: ["If gas water heaters clues are stacking up in Everett, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/water-heaters.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Gas Water Heater Leaked Repair Services Contractor Everett WA",
+    paragraphs: [
+      "When a gas water heater begins leaking, the visible water is only the first clue. Private I Plumbing investigates Everett service calls by examining the water heater, plumbing connections, valves, fittings, and surrounding conditions to determine where the problem may originate. Our experienced team provides residential assistance with gas water heater leak repair, replacement, maintenance, and related plumbing services. We understand that not every leak has the same cause, and not every water heater needs the same solution. The age of the system, equipment condition, location of the leak, and evidence discovered during inspection can influence the recommendation.",
+      "If repair can reasonably restore the unit, we focus on that option. If replacement is more appropriate, we explain the reason and help homeowners understand the next step. Private I Plumbing keeps the investigation centered on the actual condition of your Everett property. When your gas water heater is leaking, aging, or producing inconsistent hot water, let us follow the clues and determine what the case requires. Our goal is a professional resolution that addresses the problem rather than simply covering up the symptom.",
+    ],
+    image: "/images/services/tankless-systems.jpg",
     imageAlt: "Gas water heaters service call in Everett",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Gas water heaters in Everett & nearby",
-    paragraphs: ["We take gas water heaters cases for Everett homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Gas Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides gas water heater repair, replacement, maintenance, and related residential plumbing services throughout its Washington service area. Our covered locations include Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA. Each community brings its own combination of residential properties, plumbing configurations, water heater ages, and household requirements.",
+      "Private I Plumbing investigates those differences rather than assuming one solution works everywhere. Our team can address cases involving leaks, damaged connections, inconsistent hot water, aging systems, maintenance concerns, and replacement decisions. We focus on the evidence available at the property, determine the likely cause, and recommend the appropriate service. Whether the case begins in Everett or another community we serve, the process remains centered on professional workmanship and clear communication. Every leak tells a story, and we are prepared to investigate it.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for gas water heaters in Everett",
-    paragraphs: ["Private I Plumbing investigates gas water heaters problems in Everett before the wrench turns. Evidence first, then diagnosis, then the fix — so Everett homes get a clear cause and a repair that holds."],
-    image: "/images/services/tankless-systems.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Gas Water Heater Repair or Replace Services Contractor Everett WA?",
+    paragraphs: [
+      "Private I Plumbing approaches Everett gas water heater service with an investigative mindset designed around the actual problem. When a homeowner notices a leak, corrosion, poor performance, or another warning sign, our team looks for the evidence behind it. We can examine the water heater, connected pipes, valves, fittings, and surrounding conditions to understand what may be causing the issue. This approach helps distinguish between problems that may be addressed through repair and systems where replacement is more appropriate.",
+      "We also consider the property’s residential requirements and the condition of the equipment when developing recommendations. Homeowners deserve to know why a particular service is being suggested, so we keep our findings straightforward and understandable. From routine maintenance to unexpected leaks, every situation receives individual attention. For Everett properties, our focus is not simply completing a plumbing task. It is finding the evidence, understanding the cause, selecting the appropriate solution, and closing the case properly.",
+    ],
+    image: "/images/services/gas-appliance-connections.jpg",
     imageAlt: "Why choose Private I Plumbing for gas water heaters in Everett",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need gas water heaters help in Everett?",
-    text: "Tell us what you are seeing. We will investigate gas water heaters issues for Everett homes and recommend the right fix.",
+    heading: "Need a Leaked Gas Water Heater Repair or Replace in Everett WA?",
+    text: "If your Everett gas water heater has developed a leak or stopped working properly, Private I Plumbing can investigate the evidence and help determine the right repair or replacement option.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Everett case?",
-    text: "Request service or call. We take gas water heaters cases across Seattle & the Pacific Northwest, including Everett.",
+    heading: "Ready to Close the Everett Case?",
+    text: "Ready to close the Everett case? Let Private I Plumbing investigate the evidence, identify the cause, and determine the right gas water heater solution for your property.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
-  metaTitle: "Gas water heaters in Everett",
-  metaDescription: "Gas water heaters in Everett. Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Serving Everett and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Everett, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential gas water heater leak repair or installation in Everett, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
 };

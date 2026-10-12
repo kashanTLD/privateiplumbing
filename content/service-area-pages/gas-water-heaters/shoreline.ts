@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/gas-water-heaters/shoreline` */
 export const page: ServiceAreaPageContent = {
-  title: "Gas water heaters in Shoreline",
+  title:
+    "Certified & Professional #1 Gas Water Heater Leak Repair or Replacement Services Contractor Shoreline WA",
   eyebrow: "Open file · Shoreline",
-  summary: "Gas water heaters cases in Shoreline: Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Shoreline WA homes with leaks, valves, heaters, and service-line failures — investigated and repaired with clear findings.",
+  summary:
+    "A gas water heater leaves warning signs when something goes wrong. Private I Plumbing follows those clues to identify the cause and determine the right response. Our professional and affordable gas water heaters maintenance contractor services in Shoreline WA cover residential leak repair, replacement, and water heater maintenance.",
   servingNote: "Serving Shoreline as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Shoreline",
+  evidenceHeading: "Clues We See in Shoreline",
   evidence: [
-    "Pilot or ignition that will not stay lit",
-    "Unusual combustion odors or soot",
-    "Venting issues or poor draft",
-    "Inconsistent hot water output",
-    "Leaks at tank fittings or T&P discharge",
+    "Damp areas, corrosion, unusual noises, or inconsistent hot water can point toward different failures. We inspect the evidence before recommending service.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement. For Shoreline homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water. That close applies to Shoreline files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "The source of a leak may be hidden behind an obvious symptom. We examine the heater and connected plumbing to understand the complete case.",
+  solutionHeading: "Closing the File",
+  solution:
+    "After identifying the issue, we explain the findings and focus on the repair or replacement work needed to resolve it.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Gas water heaters across Shoreline",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Gas Water Heater Lines Repairing Services Contractor Shoreline WA?",
       paragraphs: [
-        "Shoreline is part of our Seattle & the Pacific Northwest jurisdiction. When gas water heaters symptoms show up in Shoreline homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Shoreline WA homes with leaks, valves, heaters, and service-line failures — investigated and repaired with clear findings. That local context helps us ask better questions, but it never replaces a proper investigation of your gas water heaters problem.",
+        "When a gas water heater behaves differently, the change may provide the first clue. A leak, temperature fluctuation, damaged fitting, or unusual sound can point toward a larger issue. Private I Plumbing investigates these signs before recommending work. Our skilled or professional all types gas water heaters repair or replacement services Shoreline WA focus on identifying the actual problem. We provide professional local residential buildings gas water heaters repair or replacement services contractor support for homes experiencing unreliable equipment or leaks. When replacement is necessary, our trusted and premier clogged or leaked gas water heaters replacement contractor experts can help.",
+        "Our certified residential gas water heaters replacement services contractor solutions support residential washroom requirements, while our local and affordable gas water heaters maintenance repairing contractor services help homeowners address equipment concerns before they become larger cases. Private I Plumbing also provides experienced and trusted all kind gas water heaters maintenance or repair services company support. This includes professional and affordable kitchen or bathroom gas water heaters repairing or replacement services contractor needs, residential plumber services contractor support, and gas water heaters repairing services Shoreline WA.",
       ],
       image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "Gas water heaters work in Shoreline",
@@ -33,101 +34,131 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for gas water heaters in Shoreline",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Gas Water Heater Install or Replace Services Contractor Shoreline WA",
       paragraphs: [
-        "On a Shoreline visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A replacement decision should be based on the actual condition of your gas water heater. Private I Plumbing investigates the equipment first. Our skilled leaked or blocked gas water heaters repair or replacement services contractor or agency services in Shoreline WA focus on determining what happened. We inspect visible leakage, corrosion, fittings, connections, and performance concerns. When repair remains a reasonable option, we explain it.",
+        "When the equipment requires replacement, we explain the reason for moving forward. Our premier and skilled plumber services contractor process keeps the investigation organized. If connected lines or components are also involved, our certified and trusted clogged or leaked gas water heaters piped lines repair or replacement services contractor services can address the broader concern.",
       ],
-      image: "/images/services/gas-appliance-connections.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "On-site gas water heaters investigation in Shoreline",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close gas water heaters cases in Shoreline",
+      heading:
+        "Need to Hire a Certified or Trusted Gas Water Heater Install or Repairing Services Contractor or Company Shoreline WA?",
       paragraphs: [
-        "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water.",
-        "For Shoreline homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A gas water heater issue can leave homeowners unsure whether they need a simple repair or a complete replacement. Private I Plumbing helps answer that question through careful investigation. Our skilled & professional plumbing services contractor specialist services in Shoreline WA begin with evidence. We assess the equipment, visible leaks, connections, and performance changes to understand the problem. Our trusted and top-rated gas water heaters repair or replacement services contractor team then explains the appropriate direction.",
+        "If the system can be repaired, we focus on the identified problem. If replacement is necessary, our certified or award-winning gas water heaters install services contractor support can help complete the new installation. Private I Plumbing keeps the process clear and professional. We believe homeowners should understand what caused the problem and why the recommended solution makes sense.",
       ],
-      image: "/images/services/water-heaters.jpg",
+      image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Closing a gas water heaters case in Shoreline",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Gas water heaters FAQs · Shoreline",
-    lede: "Straight answers for Shoreline homes dealing with gas water heaters.",
+    title: "Gas Water Heater FAQs · Shoreline",
+    lede: "Straight answers for Shoreline homes dealing with gas water heater leaks.",
     items: [
       {
         id: "01",
-        question: "Do you handle gas water heaters in Shoreline?",
-        answer: "Yes. Shoreline is inside our service area. We investigate and complete gas water heaters work for Shoreline homes across Seattle & the Pacific Northwest.",
+        question: "What can cause a gas water heater to leak?",
+        answer:
+          "Leaks can involve tanks, fittings, valves, connections, or nearby plumbing. Professional inspection helps identify the exact source.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Shoreline?",
-        answer: "Urgent water damage and active leaks get priority. Other gas water heaters cases in Shoreline are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can Private I Plumbing replace a leaking gas water heater?",
+        answer:
+          "Yes. Replacement services are available when the existing equipment is no longer practical to repair.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For gas water heaters, that early evidence helps us work the Shoreline case faster.",
+        question: "Should I repair an older gas water heater?",
+        answer:
+          "It depends on its condition and the nature of the problem. Professional evaluation can help determine whether repair remains sensible.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Shoreline, gas water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "What if the water heater is not producing enough hot water?",
+        answer:
+          "Reduced hot-water performance can have several causes. Inspection can help identify what is affecting the system.",
+      },
+      {
+        id: "05",
+        question: "Why does Private I Plumbing investigate the surrounding plumbing?",
+        answer:
+          "The visible symptom may originate from a connected component rather than the water heater itself.",
+      },
+      {
+        id: "06",
+        question: "Does Private I Plumbing provide maintenance services?",
+        answer:
+          "Yes. Private I Plumbing provides gas water heater maintenance and related residential plumbing services.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a gas water heaters case with us in Shoreline",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Shoreline homes.",
+    title: "Why Open a Gas Water Heater Case with Us in Shoreline WA?",
+    lede: "Private I Plumbing follows the clues surrounding your gas water heater to uncover the cause and determine the most practical repair or replacement path.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the gas water heaters problem before the wrench turns. Shoreline homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We investigate the equipment before deciding what work should be performed.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the gas water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our process focuses on the underlying reason for the problem.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Shoreline homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We keep homeowners informed about the findings and completed service.",
       },
       {
         step: "04",
-        title: "Shoreline residential focus",
-        text: "We work Shoreline homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Shoreline Residential Focus",
+        text: "Our approach is centered on residential gas water heater cases throughout Shoreline.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for gas water heaters in Shoreline",
-    paragraphs: ["If gas water heaters clues are stacking up in Shoreline, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/electric-water-heaters.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Gas Water Heater Leaked Repair Services Contractor Shoreline WA",
+    paragraphs: [
+      "When a gas water heater leaks, the visible water is only one piece of the case. Private I Plumbing provides experienced high-qualified affordable gas water heaters leaked repair or replace services contractor or agency support in Shoreline WA. Our team examines the equipment and nearby plumbing for evidence. We consider the location of the water, condition of components, and changes in system performance to identify a likely source.",
+      "After the investigation, we explain the repair or replacement options. This helps homeowners understand what needs to happen before the work begins. Private I Plumbing combines professional residential plumbing with an evidence-based approach. We investigate rather than assume. The result is a clearer understanding of the problem and a focused path toward resolution. Every leak tells a story.",
+    ],
+    image: "/images/services/tankless-systems.jpg",
     imageAlt: "Gas water heaters service call in Shoreline",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Gas water heaters in Shoreline & nearby",
-    paragraphs: ["We take gas water heaters cases for Shoreline homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Gas Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides gas water heater repair, replacement, maintenance, and related residential plumbing services across its regional coverage area. Our service locations include Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Every property presents different equipment conditions and plumbing circumstances. Private I Plumbing therefore treats each service request as an individual investigation. Whether the homeowner needs leak repair, replacement, maintenance, or related plumbing assistance, we examine the available evidence and recommend a practical solution based on the case.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for gas water heaters in Shoreline",
-    paragraphs: ["Private I Plumbing investigates gas water heaters problems in Shoreline before the wrench turns. Evidence first, then diagnosis, then the fix — so Shoreline homes get a clear cause and a repair that holds."],
-    image: "/images/services/gas-piping.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Gas Water Heater Repair or Replace Services Contractor Shoreline WA?",
+    paragraphs: [
+      "Private I Plumbing believes water heater problems should be investigated before solutions are selected. Our skilled and professional trusted leaked or blocked gas water heaters repair replace or maintenance services contractor provider in Shoreline WA follows that principle on every residential case. We inspect the equipment and connected plumbing for evidence that can reveal the source of the issue. This helps determine whether the problem is repairable or whether replacement should be considered.",
+      "Homeowners receive clear information about what was found and why a particular service is recommended. That keeps the process focused and understandable. Private I Plumbing brings a modern detective concept to professional plumbing without relying on gimmicks. Your water heater leaves clues. We follow them, identify the cause, and work toward closing the file.",
+    ],
+    image: "/images/services/gas-appliance-connections.jpg",
     imageAlt: "Why choose Private I Plumbing for gas water heaters in Shoreline",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need gas water heaters help in Shoreline?",
-    text: "Tell us what you are seeing. We will investigate gas water heaters issues for Shoreline homes and recommend the right fix.",
+    heading: "Need a Leaked Gas Water Heater Repair or Replace in Shoreline WA?",
+    text: "Don’t ignore the evidence around a leaking gas water heater. Private I Plumbing can investigate the source and help determine the appropriate repair or replacement.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Shoreline case?",
-    text: "Request service or call. We take gas water heaters cases across Seattle & the Pacific Northwest, including Shoreline.",
+    heading: "Ready to Close the Shoreline WA Case?",
+    text: "Private I Plumbing can trace the clues, identify the cause, and help you resolve your Shoreline gas water heater case.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
-  metaTitle: "Gas water heaters in Shoreline",
-  metaDescription: "Gas water heaters in Shoreline. Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Serving Shoreline and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Shoreline, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential gas water heater leak repair or installation in Shoreline, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
 };

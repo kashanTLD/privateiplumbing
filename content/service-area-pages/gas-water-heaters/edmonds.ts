@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/gas-water-heaters/edmonds` */
 export const page: ServiceAreaPageContent = {
-  title: "Gas water heaters in Edmonds",
+  title:
+    "Certified & Professional #1 Gas Water Heater Leak Repair or Replacement Services Contractor Edmonds WA",
   eyebrow: "Open file · Edmonds",
-  summary: "Gas water heaters cases in Edmonds: Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Edmonds WA plumbing cases from water heaters to drains — followed from evidence through solution.",
+  summary:
+    "Private I Plumbing approaches Edmonds gas water heater problems like a case that needs answers. We inspect leaks, aging components, connections, corrosion, and performance issues to determine what the evidence reveals. From routine maintenance to complete replacement, our residential plumbing team focuses on the actual cause and recommends a practical solution. Every leak tells a story, and we follow the clues.",
   servingNote: "Serving Edmonds as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Edmonds",
+  evidenceHeading: "Clues We See in Edmonds",
   evidence: [
-    "Pilot or ignition that will not stay lit",
-    "Unusual combustion odors or soot",
-    "Venting issues or poor draft",
-    "Inconsistent hot water output",
-    "Leaks at tank fittings or T&P discharge",
+    "A water heater may signal trouble through puddles, rust, temperature changes, strange noises, or deteriorating connections. These clues help us investigate what is happening inside and around your Edmonds home.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement. For Edmonds homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water. That close applies to Edmonds files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "Edmonds properties can have different plumbing layouts and equipment conditions. We examine each gas water heater individually, connecting visible symptoms with the underlying issue before recommending the next step.",
+  solutionHeading: "Closing the File",
+  solution:
+    "After the cause is established, Private I Plumbing completes the appropriate repair or replacement work and reviews the system, helping Edmonds homeowners move forward with dependable hot water.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Gas water heaters across Edmonds",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Gas Water Heater Lines Repairing Services Contractor Edmonds WA?",
       paragraphs: [
-        "Edmonds is part of our Seattle & the Pacific Northwest jurisdiction. When gas water heaters symptoms show up in Edmonds homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Edmonds WA plumbing cases from water heaters to drains — followed from evidence through solution. That local context helps us ask better questions, but it never replaces a proper investigation of your gas water heaters problem.",
+        "When a residential gas water heater develops a problem, the visible symptom does not always tell the whole story. Private I Plumbing investigates Edmonds water heater cases by looking at the unit, surrounding plumbing, connections, valves, corrosion, and other signs that may reveal the underlying cause. Our team works with homeowners facing leaks, blocked lines, aging equipment, inconsistent hot water, and other gas water heater concerns. We do not believe every problem should automatically lead to replacement. The condition of the system and the reason behind the failure matter.",
+        "If a repair can reasonably restore performance, we can focus on that solution. If the equipment is no longer practical to maintain, we can help homeowners understand the replacement path. Private I Plumbing provides professional residential plumbing service while keeping the investigation understandable for the customer. We explain what the evidence indicates and why a particular recommendation makes sense. From a small warning sign to a significant water heater failure, our Edmonds team treats every service call as an individual case that deserves careful attention and a clear resolution.",
       ],
       image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "Gas water heaters work in Edmonds",
@@ -33,101 +34,131 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for gas water heaters in Edmonds",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Gas Water Heater Install or Replace Services Contractor Edmonds WA",
       paragraphs: [
-        "On a Edmonds visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A gas water heater can become a serious household concern when it starts leaking, loses efficiency, or stops producing reliable hot water. Private I Plumbing helps Edmonds homeowners investigate these problems before deciding what work should be done. Our plumbers assess the water heater and relevant plumbing components to identify possible causes, including worn parts, damaged connections, corrosion, or aging equipment. We provide support for gas water heater repair, replacement, maintenance, and installation-related needs.",
+        "Rather than using the same recommendation for every property, we consider the evidence found during the service call. This allows homeowners to understand whether a repair may solve the problem or whether replacement is a more practical choice. We keep communication straightforward so you know what is happening with your system. Private I Plumbing combines residential plumbing experience with an investigative approach that gives each case its own attention. If your Edmonds water heater is leaking or showing signs of failure, we can help identify the issue and determine the appropriate next step. The goal is dependable service, not unnecessary work.",
       ],
-      image: "/images/services/tankless-systems.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "On-site gas water heaters investigation in Edmonds",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close gas water heaters cases in Edmonds",
+      heading:
+        "Need to Hire a Certified or Trusted Gas Water Heater Install or Repairing Services Contractor or Company Edmonds WA?",
       paragraphs: [
-        "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water.",
-        "For Edmonds homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "Your gas water heater should provide consistent hot water without leaving unexplained signs around the property. When something changes, Private I Plumbing helps Edmonds homeowners investigate the reason. Our residential plumbing specialists can assess gas water heater leaks, repair needs, replacement concerns, maintenance requirements, and installation-related issues. We start by examining what can be observed around the system. Moisture, corrosion, unusual operation, damaged connections, and other symptoms may provide useful evidence about the condition of the equipment. Understanding those clues helps determine whether repair is sensible or replacement should be considered.",
+        "We can also assist with water heater concerns affecting household kitchen and bathroom use. Private I Plumbing keeps the process focused on the individual property instead of applying a generic recommendation. Our team explains the findings clearly and helps homeowners understand the available path forward. Whether the case involves an aging unit or a sudden leak, we work toward a solution based on the evidence. For Edmonds homeowners, our objective is simple: investigate the problem, address the cause, and leave the system ready for dependable residential use.",
       ],
-      image: "/images/services/gas-piping.jpg",
+      image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Closing a gas water heaters case in Edmonds",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Gas water heaters FAQs · Edmonds",
-    lede: "Straight answers for Edmonds homes dealing with gas water heaters.",
+    title: "Gas Water Heater FAQs · Edmonds",
+    lede: "Straight answers for Edmonds homes dealing with gas water heater leaks.",
     items: [
       {
         id: "01",
-        question: "Do you handle gas water heaters in Edmonds?",
-        answer: "Yes. Edmonds is inside our service area. We investigate and complete gas water heaters work for Edmonds homes across Seattle & the Pacific Northwest.",
+        question: "What are signs that my Edmonds gas water heater needs attention?",
+        answer:
+          "Common warning signs include water around the unit, corrosion, unusual sounds, inconsistent temperatures, damaged connections, or changes in normal operation. These symptoms can indicate different underlying problems.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Edmonds?",
-        answer: "Urgent water damage and active leaks get priority. Other gas water heaters cases in Edmonds are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can Private I Plumbing repair a leaking gas water heater?",
+        answer:
+          "Private I Plumbing can investigate the source of a gas water heater leak and determine whether the condition appears suitable for repair or whether replacement should be considered.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For gas water heaters, that early evidence helps us work the Edmonds case faster.",
+        question: "What causes gas water heater leaks?",
+        answer:
+          "Leaks can originate from different components or connections, while tank deterioration can also become a concern. An inspection helps determine where the evidence points and what caused the issue.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Edmonds, gas water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Is replacing an older gas water heater always necessary?",
+        answer:
+          "Not necessarily. The system’s condition, performance, repair needs, and cause of the problem should be considered. An inspection can help establish whether repair or replacement makes more sense.",
+      },
+      {
+        id: "05",
+        question: "Does Private I Plumbing serve residential properties in Edmonds?",
+        answer:
+          "Yes. Private I Plumbing provides residential plumbing services for gas water heater repair, replacement, maintenance, and related concerns in Edmonds and other covered Washington communities.",
+      },
+      {
+        id: "06",
+        question: "Why should I investigate a water heater problem quickly?",
+        answer:
+          "Early investigation can help identify the source of a leak or performance issue before the condition develops further. Prompt attention also gives homeowners clearer options for addressing the problem.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a gas water heaters case with us in Edmonds",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Edmonds homes.",
+    title: "Why Open a Gas Water Heater Case with Us in Edmonds?",
+    lede: "Opening a gas water heater case with Private I Plumbing means examining the evidence carefully to understand the cause and identify the right residential solution.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the gas water heaters problem before the wrench turns. Edmonds homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We investigate the system’s condition before recommending service, helping ensure the proposed repair responds to the actual problem.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the gas water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Visible symptoms are only clues. We look for the underlying condition responsible for the leak, failure, or performance change.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Edmonds homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "Our recommendations reflect the findings from each Edmonds property, giving homeowners a clearer understanding of the water heater case.",
       },
       {
         step: "04",
-        title: "Edmonds residential focus",
-        text: "We work Edmonds homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Edmonds Residential Focus",
+        text: "We account for the property, equipment condition, household hot water needs, and specific plumbing circumstances surrounding each Edmonds case.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for gas water heaters in Edmonds",
-    paragraphs: ["If gas water heaters clues are stacking up in Edmonds, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/gas-appliance-connections.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Gas Water Heater Leaked Repair Services Contractor Edmonds WA",
+    paragraphs: [
+      "A leaking gas water heater can create more than a puddle; it can signal a problem that requires closer investigation. Private I Plumbing helps Edmonds homeowners identify what is behind the visible evidence. Our experienced plumbing team examines the water heater, connected pipes, fittings, valves, and surrounding conditions to understand the likely source. We provide residential assistance for gas water heater leak repair, replacement, maintenance, and related plumbing concerns. Every case is considered according to the condition of the actual system.",
+      "A repair may be appropriate when a specific component or connection is responsible. In other situations, replacement may make more sense because of equipment condition or repeated failures. We explain the findings so homeowners can make an informed decision instead of guessing what their property needs. If your Edmonds gas water heater is leaking, aging, or behaving differently, let our team investigate the evidence. We follow the clues, determine the cause, and work toward closing the case with a practical solution.",
+    ],
+    image: "/images/services/tankless-systems.jpg",
     imageAlt: "Gas water heaters service call in Edmonds",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Gas water heaters in Edmonds & nearby",
-    paragraphs: ["We take gas water heaters cases for Edmonds homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Gas Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing serves residential customers across Washington with gas water heater repair, replacement, maintenance, and related plumbing services. Our service areas include Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA. Each community brings different properties, plumbing configurations, equipment ages, and household requirements.",
+      "That is why Private I Plumbing treats every service location as a separate case rather than relying on a single solution. A leaking tank, damaged connection, inconsistent hot water, or aging system can each provide different clues. Our team investigates those signs, identifies the likely cause, and recommends the service that fits the actual condition. Whether the case begins in Edmonds or another covered community, our process remains focused on professional plumbing work, clear communication, and dependable results. Every leak tells a story, and our team is prepared to follow it.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for gas water heaters in Edmonds",
-    paragraphs: ["Private I Plumbing investigates gas water heaters problems in Edmonds before the wrench turns. Evidence first, then diagnosis, then the fix — so Edmonds homes get a clear cause and a repair that holds."],
-    image: "/images/services/electric-water-heaters.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Gas Water Heater Repair or Replace Services Contractor Edmonds WA?",
+    paragraphs: [
+      "Private I Plumbing gives Edmonds homeowners a more thoughtful approach to gas water heater problems. Instead of treating the visible symptom as the entire problem, we investigate the conditions that may have caused it. Our skilled and professional plumbing team can examine leaks, blocked lines, fittings, valves, corrosion, equipment condition, and other relevant evidence. This helps us determine whether maintenance, repair, or replacement is the more practical direction. We understand that homeowners need clear information before committing to plumbing work. That is why our recommendations are connected to what we find at the property.",
+      "A water heater may have a repairable issue, while another system may be too compromised for continued service. Private I Plumbing considers those differences when approaching each case. Our combination of residential plumbing expertise and investigative branding gives homeowners a clear process: identify the clues, understand the cause, determine the solution, and close the case. For Edmonds properties, we focus on professional service that addresses the actual gas water heater problem rather than simply treating its most obvious symptom.",
+    ],
+    image: "/images/services/gas-appliance-connections.jpg",
     imageAlt: "Why choose Private I Plumbing for gas water heaters in Edmonds",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need gas water heaters help in Edmonds?",
-    text: "Tell us what you are seeing. We will investigate gas water heaters issues for Edmonds homes and recommend the right fix.",
+    heading: "Need a Leaked Gas Water Heater Repair or Replace in Edmonds WA?",
+    text: "Something is wrong with your gas water heater, but you may not know why. Private I Plumbing can investigate the clues and help determine whether repair or replacement is appropriate.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Edmonds case?",
-    text: "Request service or call. We take gas water heaters cases across Seattle & the Pacific Northwest, including Edmonds.",
+    heading: "Ready to Close the Edmonds Case?",
+    text: "Ready to close the Edmonds case? Let Private I Plumbing investigate the evidence, uncover the cause, and determine the right gas water heater solution for your property.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
-  metaTitle: "Gas water heaters in Edmonds",
-  metaDescription: "Gas water heaters in Edmonds. Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Serving Edmonds and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Edmonds, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential gas water heater leak repair or installation in Edmonds, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
 };

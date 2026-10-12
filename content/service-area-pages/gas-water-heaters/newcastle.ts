@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/gas-water-heaters/newcastle` */
 export const page: ServiceAreaPageContent = {
-  title: "Gas water heaters in Newcastle",
+  title:
+    "Certified & Professional #1 Gas Water Heater Leak Repair or Replacement Services Contractor Newcastle WA",
   eyebrow: "Open file · Newcastle",
-  summary: "Gas water heaters cases in Newcastle: Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Newcastle WA homes with leaks, heaters, remodel plumbing, and pressure issues — handled with the same case-file approach.",
+  summary:
+    "A failing gas water heater can disrupt comfort while leaving the cause unclear. Private I Plumbing treats each issue as a case to investigate. Our professional and affordable gas water heaters maintenance contractor services in Newcastle WA help homeowners address leaks, damaged equipment, poor performance, repairs, and replacement decisions.",
   servingNote: "Serving Newcastle as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Newcastle",
+  evidenceHeading: "Clues We See in Newcastle",
   evidence: [
-    "Pilot or ignition that will not stay lit",
-    "Unusual combustion odors or soot",
-    "Venting issues or poor draft",
-    "Inconsistent hot water output",
-    "Leaks at tank fittings or T&P discharge",
+    "A dripping connection, rusty component, strange noise, or sudden change in hot water may reveal where the case begins. We examine the evidence carefully.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement. For Newcastle homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water. That close applies to Newcastle files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "The visible symptom is not always the source. Our inspection considers the water heater and related plumbing before a repair or replacement recommendation is made.",
+  solutionHeading: "Closing the File",
+  solution:
+    "With the evidence established, we explain the available solution and focus the service on resolving the actual water heater problem.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Gas water heaters across Newcastle",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Gas Water Heater Lines Repairing Services Contractor Newcastle WA?",
       paragraphs: [
-        "Newcastle is part of our Seattle & the Pacific Northwest jurisdiction. When gas water heaters symptoms show up in Newcastle homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Newcastle WA homes with leaks, heaters, remodel plumbing, and pressure issues — handled with the same case-file approach. That local context helps us ask better questions, but it never replaces a proper investigation of your gas water heaters problem.",
+        "A gas water heater problem can look simple from the outside while hiding a more specific cause. Private I Plumbing examines the equipment, connections, and surrounding plumbing to determine what the evidence suggests. Our skilled or professional all types gas water heaters repair or replacement services Newcastle WA provide homeowners with a focused approach to difficult water heater cases. For residential properties requiring professional local residential buildings gas water heaters repair or replacement services contractor support, we begin by understanding the problem.",
+        "If equipment has reached the point where replacement is appropriate, our trusted and premier clogged or leaked gas water heaters replacement contractor experts can help. Private I Plumbing provides local and affordable gas water heaters maintenance repairing contractor services when homeowners need their equipment evaluated or maintained. We can also assist as an experienced and trusted all kind gas water heaters maintenance or repair services company. From professional and affordable kitchen or bathroom gas water heaters repairing or replacement services contractor needs to residential plumber services contractor support and gas water heaters repairing services Newcastle WA, our process starts with investigation.",
       ],
       image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "Gas water heaters work in Newcastle",
@@ -33,101 +34,131 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for gas water heaters in Newcastle",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Gas Water Heater Install or Replace Services Contractor Newcastle WA",
       paragraphs: [
-        "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A replacement should be based on the condition of the existing water heater, not simply the appearance of one problem. Private I Plumbing investigates first. Our skilled leaked or blocked gas water heaters repair or replacement services contractor or agency in Newcastle WA considers the complete case. We look for leakage, corrosion, connection problems, performance changes, and other evidence. When repair remains reasonable, we explain that option.",
+        "When replacement offers a better solution, we help homeowners understand the next step. Our premier and skilled plumber services contractor approach keeps the work organized and transparent. If related piping or components are affected, our certified and trusted clogged or leaked gas water heaters piped lines repair or replacement services contractor services can address those concerns as part of the case.",
       ],
-      image: "/images/services/tankless-systems.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "On-site gas water heaters investigation in Newcastle",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close gas water heaters cases in Newcastle",
+      heading:
+        "Need to Hire a Certified or Trusted Gas Water Heater Install or Repairing Services Contractor or Company Newcastle WA?",
       paragraphs: [
-        "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water.",
-        "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A reliable gas water heater service begins with a proper diagnosis. Private I Plumbing examines the evidence before recommending work. Our skilled & professional plumbing services contractor specialist services in Newcastle WA are designed to help homeowners understand what is happening inside and around their water heater. We review visible leaks, corrosion, damaged connections, unusual performance, and other relevant clues. From there, we determine whether repair or replacement should be considered.",
+        "Our trusted and top-rated gas water heaters repair or replacement services contractor team can explain repair options when the equipment remains serviceable. If replacement becomes necessary, our certified or award-winning gas water heaters install services contractor support can help complete the next stage. Private I Plumbing believes every homeowner deserves a clear explanation before making a water heater decision. We follow the evidence, communicate the findings, and work toward closing the case properly.",
       ],
-      image: "/images/services/gas-piping.jpg",
+      image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Closing a gas water heaters case in Newcastle",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Gas water heaters FAQs · Newcastle",
-    lede: "Straight answers for Newcastle homes dealing with gas water heaters.",
+    title: "Gas Water Heater FAQs · Newcastle",
+    lede: "Straight answers for Newcastle homes dealing with gas water heater leaks.",
     items: [
       {
         id: "01",
-        question: "Do you handle gas water heaters in Newcastle?",
-        answer: "Yes. Newcastle is inside our service area. We investigate and complete gas water heaters work for Newcastle homes across Seattle & the Pacific Northwest.",
+        question: "What should I do when my gas water heater starts leaking?",
+        answer:
+          "A visible leak should be investigated promptly. Professional assessment can help identify the source and determine whether repair or replacement is appropriate.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Newcastle?",
-        answer: "Urgent water damage and active leaks get priority. Other gas water heaters cases in Newcastle are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can Private I Plumbing diagnose water heater problems?",
+        answer:
+          "Yes. Private I Plumbing investigates gas water heater leaks, performance concerns, and related residential plumbing issues.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For gas water heaters, that early evidence helps us work the Newcastle case faster.",
+        question: "Does every leak require replacement?",
+        answer:
+          "No. Some problems involve repairable components or connections. Replacement depends on the condition and extent of the equipment failure.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Newcastle, gas water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "What signs suggest my water heater is failing?",
+        answer:
+          "Leaks, corrosion, unusual noises, inconsistent hot water, and visible damage can indicate that the system needs professional attention.",
+      },
+      {
+        id: "05",
+        question: "Can old water heaters still be repaired?",
+        answer:
+          "Sometimes. The condition of the equipment and the nature of the problem determine whether repair remains a practical option.",
+      },
+      {
+        id: "06",
+        question: "Why does Private I Plumbing investigate before repairing?",
+        answer:
+          "The visible symptom may not be the actual cause. Investigation helps ensure the recommended work addresses the correct problem.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a gas water heaters case with us in Newcastle",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Newcastle homes.",
+    title: "Why Open a Gas Water Heater Case with Us in Newcastle WA?",
+    lede: "Private I Plumbing investigates gas water heater problems from the first clue through the final solution, helping homeowners understand what happened and what comes next.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the gas water heaters problem before the wrench turns. Newcastle homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We inspect the system before selecting a service path, keeping the response connected to the actual problem.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the gas water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our focus remains on identifying why the water heater developed its current symptoms.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Newcastle homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We keep homeowners informed about the evidence discovered and the work performed.",
       },
       {
         step: "04",
-        title: "Newcastle residential focus",
-        text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Newcastle Residential Focus",
+        text: "Our service approach is tailored to residential gas water heater cases throughout Newcastle.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for gas water heaters in Newcastle",
-    paragraphs: ["If gas water heaters clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/gas-appliance-connections.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Gas Water Heater Leaked Repair Services Contractor Newcastle WA",
+    paragraphs: [
+      "When water appears around a gas water heater, identifying the source should come before choosing a solution. Private I Plumbing offers experienced high-qualified affordable gas water heaters leaked repair or replace services contractor or agency services in Newcastle WA. Our investigation considers the water heater itself along with visible fittings, connections, and surrounding plumbing. We use the evidence to understand whether the problem is isolated or connected to another component.",
+      "Once the case is clearer, we explain whether repair or replacement makes more sense. This gives homeowners an opportunity to understand the recommendation rather than simply receiving a quick answer. Private I Plumbing combines professional plumbing service with a distinctive investigative mindset. We do not guess at the evidence. We examine it. Every leak tells a story, and our goal is to uncover the reason behind yours.",
+    ],
+    image: "/images/services/tankless-systems.jpg",
     imageAlt: "Gas water heaters service call in Newcastle",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Gas water heaters in Newcastle & nearby",
-    paragraphs: ["We take gas water heaters cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Gas Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides residential gas water heater repair, replacement, and maintenance services throughout its wider service region. Our coverage includes Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Each community includes different properties, systems, and plumbing conditions, so Private I Plumbing approaches each call individually. Whether the case involves a leaking gas water heater, aging equipment, replacement planning, or maintenance, we investigate the available evidence before recommending the appropriate direction.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for gas water heaters in Newcastle",
-    paragraphs: ["Private I Plumbing investigates gas water heaters problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
-    image: "/images/services/electric-water-heaters.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Gas Water Heater Repair or Replace Services Contractor Newcastle WA?",
+    paragraphs: [
+      "Private I Plumbing is built around the belief that plumbing problems have reasons worth uncovering. Our skilled and professional trusted leaked or blocked gas water heaters repair replace or maintenance services contractor provider in Newcastle WA investigates the problem before recommending a solution. We look beyond the first visible symptom and examine the equipment and related plumbing.",
+      "This helps determine whether the issue comes from the tank, connections, valves, fittings, or another component. Our service recommendations are based on what the investigation reveals. Homeowners receive a clear explanation of whether repair or replacement appears appropriate. This is what makes Private I Plumbing different. We do not treat every water heater case as identical. We follow the evidence and work toward a practical answer. Every leak tells a story.",
+    ],
+    image: "/images/services/gas-appliance-connections.jpg",
     imageAlt: "Why choose Private I Plumbing for gas water heaters in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need gas water heaters help in Newcastle?",
-    text: "Tell us what you are seeing. We will investigate gas water heaters issues for Newcastle homes and recommend the right fix.",
+    heading: "Need a Leaked Gas Water Heater Repair or Replace in Newcastle WA?",
+    text: "When your water heater starts leaking, knowing the cause matters. Private I Plumbing investigates the problem and provides a clear path toward repair or replacement.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Newcastle case?",
-    text: "Request service or call. We take gas water heaters cases across Seattle & the Pacific Northwest, including Newcastle.",
+    heading: "Ready to Close the Newcastle WA Case?",
+    text: "Private I Plumbing can investigate the evidence, identify the cause, and help you move forward with the right gas water heater solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
-  metaTitle: "Gas water heaters in Newcastle",
-  metaDescription: "Gas water heaters in Newcastle. Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Serving Newcastle and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Newcastle, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential gas water heater leak repair or installation in Newcastle, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
 };

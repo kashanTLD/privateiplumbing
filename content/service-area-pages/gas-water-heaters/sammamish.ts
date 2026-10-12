@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/gas-water-heaters/sammamish` */
 export const page: ServiceAreaPageContent = {
-  title: "Gas water heaters in Sammamish",
+  title:
+    "Certified & Professional #1 Gas Water Heater Leak Repair or Replacement Services Contractor Sammamish WA",
   eyebrow: "Open file · Sammamish",
-  summary: "Gas water heaters cases in Sammamish: Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Sammamish WA residential plumbing investigations across heaters, drains, leaks, and pressure cases.",
+  summary:
+    "When hot-water equipment starts showing warning signs, finding the reason matters. Private I Plumbing investigates gas water heater leaks, damage, and performance changes before recommending service. Our professional and affordable gas water heaters maintenance contractor services in Sammamish WA support residential repair, replacement, and maintenance needs.",
   servingNote: "Serving Sammamish as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Sammamish",
+  evidenceHeading: "Clues We See in Sammamish",
   evidence: [
-    "Pilot or ignition that will not stay lit",
-    "Unusual combustion odors or soot",
-    "Venting issues or poor draft",
-    "Inconsistent hot water output",
-    "Leaks at tank fittings or T&P discharge",
+    "A wet area, damaged fitting, rusty component, or unusual heating pattern can reveal useful evidence. We examine the complete set of clues before making a recommendation.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement. For Sammamish homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water. That close applies to Sammamish files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "The source of a water heater problem may not be obvious. We inspect the appliance and connected plumbing to establish what needs attention.",
+  solutionHeading: "Closing the File",
+  solution:
+    "Once the evidence is understood, we explain the available options and focus the service on resolving the actual water heater case.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Gas water heaters across Sammamish",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Gas Water Heater Lines Repairing Services Contractor Sammamish WA?",
       paragraphs: [
-        "Sammamish is part of our Seattle & the Pacific Northwest jurisdiction. When gas water heaters symptoms show up in Sammamish homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Sammamish WA residential plumbing investigations across heaters, drains, leaks, and pressure cases. That local context helps us ask better questions, but it never replaces a proper investigation of your gas water heaters problem.",
+        "Gas water heater problems can develop through leaks, worn components, connection issues, or declining equipment performance. Private I Plumbing examines the evidence before deciding what the case requires. Our skilled or professional all types gas water heaters repair or replacement services Sammamish WA provide homeowners with a structured approach to water heater problems. For homes needing professional local residential buildings gas water heaters repair or replacement services contractor support, we investigate the system and explain what we find.",
+        "Our certified residential gas water heaters replacement services contractor support also covers residential washroom needs. Private I Plumbing provides local and affordable gas water heaters maintenance repairing contractor assistance for homeowners who need professional evaluation. We also operate as an experienced and trusted all kind gas water heaters maintenance or repair services company. For professional and affordable kitchen or bathroom gas water heaters repairing or replacement services contractor support, residential plumber services contractor needs, or gas water heaters repairing services Sammamish WA, our investigation-first approach remains consistent.",
       ],
       image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "Gas water heaters work in Sammamish",
@@ -33,101 +34,131 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for gas water heaters in Sammamish",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Gas Water Heater Install or Replace Services Contractor Sammamish WA",
       paragraphs: [
-        "On a Sammamish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We check gas supply, burners, venting, thermocouple or ignition, and tank condition to identify whether the case is a component failure or a full replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "The decision to replace a gas water heater should come after understanding its condition. Private I Plumbing investigates the equipment first. Our skilled leaked or blocked gas water heaters repair or replacement services contractor or agency in Sammamish WA evaluates the available evidence before recommending the next move. We examine leaks, corrosion, connections, performance changes, and other signs of failure. When repair remains practical, we explain the repair option.",
+        "When replacement makes more sense, we explain the reason. Our premier and skilled plumber services contractor process keeps the work organized and transparent. If damaged piping or related components are involved, our certified and trusted clogged or leaked gas water heaters piped lines repair or replacement services contractor support can address those concerns as part of the wider case.",
       ],
-      image: "/images/services/electric-water-heaters.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "On-site gas water heaters investigation in Sammamish",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close gas water heaters cases in Sammamish",
+      heading:
+        "Need to Hire a Certified or Trusted Gas Water Heater Install or Repairing Services Contractor or Company Sammamish WA?",
       paragraphs: [
-        "Service, repair, or replacement is completed so the gas water heater runs safely and delivers reliable hot water.",
-        "For Sammamish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A water heater problem can create uncertainty about whether to repair the existing system or install a replacement. Private I Plumbing helps homeowners answer that question through investigation. Our skilled & professional plumbing services contractor specialist services in Sammamish WA begin with the evidence. We assess the equipment and related plumbing for leaks, corrosion, damaged components, and performance concerns. This information helps determine the appropriate direction.",
+        "Our trusted and top-rated gas water heaters repair or replacement services contractor team can provide repair support when the equipment remains serviceable. If replacement is the stronger choice, our certified or award-winning gas water heaters install services contractor support can help complete the next step. Private I Plumbing believes professional service should include clear communication. We explain what we find and why the recommended solution fits the case.",
       ],
-      image: "/images/services/tankless-systems.jpg",
+      image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Closing a gas water heaters case in Sammamish",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Gas water heaters FAQs · Sammamish",
-    lede: "Straight answers for Sammamish homes dealing with gas water heaters.",
+    title: "Gas Water Heater FAQs · Sammamish",
+    lede: "Straight answers for Sammamish homes dealing with gas water heater leaks.",
     items: [
       {
         id: "01",
-        question: "Do you handle gas water heaters in Sammamish?",
-        answer: "Yes. Sammamish is inside our service area. We investigate and complete gas water heaters work for Sammamish homes across Seattle & the Pacific Northwest.",
+        question: "What are common gas water heater warning signs?",
+        answer:
+          "Leaks, corrosion, unusual sounds, inconsistent heating, and damaged connections can indicate a problem requiring professional attention.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Sammamish?",
-        answer: "Urgent water damage and active leaks get priority. Other gas water heaters cases in Sammamish are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can a leaking water heater always be replaced?",
+        answer:
+          "Replacement is one option, but repair may be possible depending on the source and condition of the problem.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For gas water heaters, that early evidence helps us work the Sammamish case faster.",
+        question: "Does Private I Plumbing provide maintenance?",
+        answer:
+          "Yes. Private I Plumbing provides gas water heater maintenance and related residential plumbing services.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Sammamish, gas water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Why might my water heater leak from a connection?",
+        answer:
+          "Fittings, valves, or other connected components can develop problems and allow water to escape.",
+      },
+      {
+        id: "05",
+        question: "How does Private I Plumbing choose between repair and replacement?",
+        answer:
+          "The decision is based on the condition of the equipment, the nature of the failure, and what the inspection reveals.",
+      },
+      {
+        id: "06",
+        question: "What makes the Private I Plumbing approach different?",
+        answer:
+          "Private I Plumbing treats plumbing problems as cases, using evidence and investigation to understand the cause before recommending the solution.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a gas water heaters case with us in Sammamish",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Sammamish homes.",
+    title: "Why Open a Gas Water Heater Case with Us in Sammamish WA?",
+    lede: "Private I Plumbing connects the clues around your gas water heater to identify the cause and develop a focused path toward repair or replacement.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the gas water heaters problem before the wrench turns. Sammamish homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We investigate the equipment and connected components before choosing the appropriate service.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the gas water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our process looks beyond visible symptoms to understand why the water heater developed the problem.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Sammamish homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We keep homeowners informed about what the inspection found and what service was completed.",
       },
       {
         step: "04",
-        title: "Sammamish residential focus",
-        text: "We work Sammamish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Sammamish Residential Focus",
+        text: "Our approach is designed around residential gas water heater cases in Sammamish.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for gas water heaters in Sammamish",
-    paragraphs: ["If gas water heaters clues are stacking up in Sammamish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/gas-piping.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Gas Water Heater Leaked Repair Services Contractor Sammamish WA",
+    paragraphs: [
+      "When a gas water heater begins leaking, homeowners should not have to guess where the water came from. Private I Plumbing provides experienced high-qualified affordable gas water heaters leaked repair or replace services contractor or agency support in Sammamish WA. Our team investigates the visible evidence around the equipment and connected plumbing. We look for signs that can identify the source and establish whether the problem is isolated or part of a larger issue.",
+      "Once the case is understood, we explain whether repair or replacement appears appropriate. This gives homeowners a clear basis for making the next decision. Private I Plumbing brings the detective concept into real plumbing work without turning it into a gimmick. We investigate, explain, and resolve. Your plumbing leaves clues, and every leak tells a story.",
+    ],
+    image: "/images/services/tankless-systems.jpg",
     imageAlt: "Gas water heaters service call in Sammamish",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Gas water heaters in Sammamish & nearby",
-    paragraphs: ["We take gas water heaters cases for Sammamish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Gas Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides gas water heater repair, replacement, maintenance, and residential plumbing services across its regional service area. Our locations include Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Each location includes homes with different plumbing configurations and equipment conditions. Private I Plumbing therefore investigates each water heater case individually. Whether the homeowner needs leak repair, replacement guidance, maintenance, or related plumbing support, our team looks at the evidence before deciding how the case should be handled.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for gas water heaters in Sammamish",
-    paragraphs: ["Private I Plumbing investigates gas water heaters problems in Sammamish before the wrench turns. Evidence first, then diagnosis, then the fix — so Sammamish homes get a clear cause and a repair that holds."],
-    image: "/images/services/water-heaters.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Gas Water Heater Repair or Replace Services Contractor Sammamish WA?",
+    paragraphs: [
+      "Private I Plumbing treats every gas water heater problem as a case worth understanding. Our skilled and professional trusted leaked or blocked gas water heaters repair replace or maintenance services contractor provider in Sammamish WA investigates the system before suggesting a solution. We examine visible symptoms and connected plumbing to determine where the problem may originate.",
+      "This approach helps homeowners understand whether the tank itself has failed or whether another component may be responsible. We explain repair and replacement options according to the condition we find. The goal is not to make the case more complicated. It is to make the answer clearer. Private I Plumbing combines a professional plumbing service with a distinctive investigative identity. We follow the clues, uncover the cause, and work toward closing the case.",
+    ],
+    image: "/images/services/gas-appliance-connections.jpg",
     imageAlt: "Why choose Private I Plumbing for gas water heaters in Sammamish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need gas water heaters help in Sammamish?",
-    text: "Tell us what you are seeing. We will investigate gas water heaters issues for Sammamish homes and recommend the right fix.",
+    heading: "Need a Leaked Gas Water Heater Repair or Replace in Sammamish WA?",
+    text: "A leaking gas water heater deserves a clear answer. Private I Plumbing investigates the source, explains the findings, and helps homeowners choose repair or replacement.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Sammamish case?",
-    text: "Request service or call. We take gas water heaters cases across Seattle & the Pacific Northwest, including Sammamish.",
+    heading: "Ready to Close the Sammamish WA Case?",
+    text: "Private I Plumbing can investigate your water heater case, identify the cause, and help you choose the right repair or replacement path.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(206) 555-0134",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
-  metaTitle: "Gas water heaters in Sammamish",
-  metaDescription: "Gas water heaters in Sammamish. Gas-fired tanks that will not light, vent correctly, or deliver steady hot water need a focused investigation of combustion and plumbing. Serving Sammamish and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Sammamish, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential gas water heater leak repair or installation in Sammamish, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
 };
