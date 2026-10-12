@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Bothell, WA | Private I Plumbing",
+    "Need Gas Water Heater Repair in Bothell, WA? Call Private I Plumbing",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Bothell, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Having trouble with your gas water heater in Bothell, WA? Private I Plumbing can help investigate heating problems and hot water issues. Call today to discuss your repair or installation needs!",
 };
+

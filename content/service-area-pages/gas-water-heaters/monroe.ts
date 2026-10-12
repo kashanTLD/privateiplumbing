@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Monroe, WA | Private I Plumbing",
+    "Hire a Gas Water Heater Specialist in Monroe, WA | Private I Plumbing",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Monroe, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Searching for gas water heater services in Monroe, WA? Private I Plumbing helps investigate water heater problems and identify suitable repair solutions. Call today to request professional plumbing assistance!",
 };
+

@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Mill Creek, WA | Private I Plumbing",
+    "Call Today! Gas Water Heater Repair in Mill Creek, WA | Private I Plumbing",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Mill Creek, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Having trouble with your gas water heater in Mill Creek, WA? Private I Plumbing helps identify heating issues and hot water problems. Contact our team today to discuss repair or installation options!",
 };
+

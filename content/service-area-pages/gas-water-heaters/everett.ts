@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Everett, WA | Private I Plumbing",
+    "Private I Plumbing – Hire a Gas Water Heater Plumber in Everett, WA",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Everett, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Need a dependable gas water heater plumber in Everett, WA? Get help investigating heating failures, inconsistent hot water, and other water heater concerns. Contact Private I Plumbing today!",
 };
+

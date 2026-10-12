@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Marysville, WA | Private I Plumbing",
+    "Get Reliable Gas Water Heater Services in Marysville, WA – Hire Now",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Marysville, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Looking for gas water heater repair in Marysville, WA? Private I Plumbing helps troubleshoot heating problems and hot water supply issues. Call today to discuss your water heater service requirements!",
 };
+

@@ -180,7 +180,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Mountlake Terrace, WA | Private I Plumbing",
+    "Private I Plumbing – Gas Water Heater Repair in Mountlake Terrace, WA",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Mountlake Terrace, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Need gas water heater repair in Mountlake Terrace, WA? Get help diagnosing heating failures, inconsistent hot water, and water heater issues. Contact Private I Plumbing today to discuss your service needs!",
 };
+

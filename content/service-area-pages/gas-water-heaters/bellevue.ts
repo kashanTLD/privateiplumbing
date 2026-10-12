@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Bellevue, WA | Private I Plumbing",
+    "Hire Now for Gas Water Heater Services in Bellevue, WA | Private I Plumbing",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Bellevue, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Looking for gas water heater services in Bellevue, WA? Get professional help identifying water heater problems and exploring suitable repair options. Contact Private I Plumbing today to request service!",
 };
+

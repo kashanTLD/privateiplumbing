@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Arlington, WA | Private I Plumbing",
+    "Private I Plumbing | Gas Water Heater Repair in Arlington, WA",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Arlington, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Need gas water heater repair or installation in Arlington, WA? Private I Plumbing helps diagnose heating issues and restore reliable hot water. Contact our team today to discuss your service needs!",
 };
+

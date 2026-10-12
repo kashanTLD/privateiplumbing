@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Shoreline, WA | Private I Plumbing",
+    "Looking for Gas Water Heater Repair in Shoreline, WA? Call Today",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Shoreline, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Searching for gas water heater services in Shoreline, WA? Private I Plumbing helps identify water heating problems and explore suitable repair options. Get in touch today to request service!",
 };
+

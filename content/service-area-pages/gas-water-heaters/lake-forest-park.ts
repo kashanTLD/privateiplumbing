@@ -179,7 +179,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Lake Forest Park, WA | Private I Plumbing",
+    "Need a Gas Water Heater Plumber in Lake Forest Park, WA? Call Us",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Lake Forest Park, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Experiencing gas water heater problems in Lake Forest Park, WA? Private I Plumbing helps investigate heating issues and inconsistent hot water. Contact us today to discuss your repair needs!",
 };
+

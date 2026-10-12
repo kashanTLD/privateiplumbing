@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Newcastle, WA | Private I Plumbing",
+    "Need Gas Water Heater Installation in Newcastle, WA? Hire Private I Plumbing",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Newcastle, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Need gas water heater installation or repair in Newcastle, WA? Private I Plumbing helps identify water heating issues and explore suitable solutions. Contact us today to discuss your project!",
 };
+

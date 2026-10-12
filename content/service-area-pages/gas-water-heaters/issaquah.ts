@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Issaquah, WA | Private I Plumbing",
+    "Get Expert Gas Water Heater Repair in Issaquah, WA | Call Today",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Issaquah, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Looking for gas water heater repair or installation in Issaquah, WA? Private I Plumbing helps troubleshoot water heating problems and identify appropriate solutions. Reach out today to request service!",
 };
+

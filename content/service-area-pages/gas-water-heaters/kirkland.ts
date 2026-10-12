@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Kirkland, WA | Private I Plumbing",
+    "Hire Now Gas Water Heater Repair in Kirkland, WA | Private I Plumbing",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Kirkland, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Searching for gas water heater repair in Kirkland, WA? Private I Plumbing helps diagnose heating issues and find suitable repair options. Call today to arrange your water heater service!",
 };
+

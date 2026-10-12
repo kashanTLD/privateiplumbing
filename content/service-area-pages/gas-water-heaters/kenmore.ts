@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Kenmore, WA | Private I Plumbing",
+    "Call Private I Plumbing for Gas Water Heater Services in Kenmore, WA",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Kenmore, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Need gas water heater service in Kenmore, WA? Our team can help investigate hot water problems and water heater performance issues. Contact Private I Plumbing today to discuss your plumbing needs!",
 };
+

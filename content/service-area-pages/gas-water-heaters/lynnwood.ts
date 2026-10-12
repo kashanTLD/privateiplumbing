@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Lynnwood, WA | Private I Plumbing",
+    "Private I Plumbing | Book Gas Water Heater Installation in Lynnwood, WA",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Lynnwood, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Need gas water heater installation or repair in Lynnwood, WA? Private I Plumbing helps assess water heater problems and identify suitable solutions. Get in touch today to request service!",
 };
+

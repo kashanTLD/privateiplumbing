@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Redmond, WA | Private I Plumbing",
+    "Gas Water Heater Repair in Redmond, WA – Call Private I Plumbing Today",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Redmond, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Experiencing gas water heater problems in Redmond, WA? Private I Plumbing helps diagnose heating issues and inconsistent hot water. Call today to discuss your repair or installation requirements!",
 };
+

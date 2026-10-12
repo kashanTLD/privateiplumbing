@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Seattle, WA | Private I Plumbing",
+    "Private I Plumbing | Hire Now for Gas Water Heater Repair in Seattle, WA",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Seattle, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Need gas water heater repair or installation in Seattle, WA? Private I Plumbing helps investigate heating failures and hot water problems. Contact our team today to discuss your water heater needs!",
 };
+

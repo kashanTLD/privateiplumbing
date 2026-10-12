@@ -179,7 +179,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Mercer Island, WA | Private I Plumbing",
+    "Gas Water Heater Repair in Mercer Island, WA | Private I Plumbing",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Mercer Island, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Need professional gas water heater service in Mercer Island, WA? Private I Plumbing helps investigate water heater faults and recommend appropriate solutions. Contact us today to schedule assistance!",
 };
+

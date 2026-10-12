@@ -177,7 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Gas water heaters nearby",
   backLabel: "← All gas water heaters areas",
   metaTitle:
-    "Hire Now Residential Gas Water Heater Leak Repair & Installation in Mukilteo, WA | Private I Plumbing",
+    "Book Now: Gas Water Heater Services in Mukilteo, WA | Private I Plumbing",
   metaDescription:
-    "Need residential gas water heater leak repair or installation in Mukilteo, WA? Private I Plumbing offers professional plumbing services. Contact us today to schedule your service!",
+    "Looking for gas water heater repair or installation in Mukilteo, WA? Private I Plumbing helps investigate heating problems and determine appropriate solutions. Reach out today to request service!",
 };
+
