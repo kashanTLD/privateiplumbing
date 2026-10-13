@@ -1,10 +1,10 @@
 export const site = {
   name: "Private I Plumbing",
   slogan: "Professional Plumbing Services | Private I Plumbing",
-  phoneDisplay: "(206) 555-0134",
-  phoneHref: "tel:+12065550134",
-  phoneE164: "+12065550134",
-  phoneNote: "Placeholder number",
+  phoneDisplay: "(425) 220-9489",
+  phoneHref: "tel:+14252209489",
+  phoneE164: "+14252209489",
+  phoneNote: "Call or text",
   serviceArea: "Seattle & the Pacific Northwest",
   requestLabel: "Request Service",
   /** Canonical site origin. Override with NEXT_PUBLIC_SITE_URL in production. */
