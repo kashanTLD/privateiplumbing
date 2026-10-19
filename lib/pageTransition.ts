@@ -87,6 +87,7 @@ export function notifyPathname(pathname: string) {
   }
   if (lastPath === pathname) return;
   lastPath = pathname;
+  resetScroll();
   const el = loader;
   if (!el) return;
   void coverOut(el).then(() => {
@@ -109,7 +110,16 @@ function onClick(event: MouseEvent) {
   event.preventDefault();
   transitioning = true;
   const el = loader;
-  void coverIn(el).then(() => navigate?.(href));
+  void coverIn(el).then(() => {
+    resetScroll();
+    navigate?.(href);
+  });
+}
+
+function resetScroll() {
+  const lenis = getSmoothScroll();
+  lenis?.scrollTo(0, { immediate: true, force: true });
+  window.scrollTo(0, 0);
 }
 
 function nextRoute(anchor: HTMLAnchorElement) {

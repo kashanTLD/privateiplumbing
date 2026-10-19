@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/electric-water-heaters/lynnwood` */
 export const page: ServiceAreaPageContent = {
-  title: "Electric water heaters in Lynnwood",
+  title:
+    "Certified & Professional #1 Electric Water Heater Leak Repair or Replacement Services Contractor Lynnwood WA",
   eyebrow: "Open file · Lynnwood",
-  summary: "Electric water heaters cases in Lynnwood: Element failures, thermostat issues, and tank leaks leave clear clues. We trace the failure and restore electric hot water service. Lynnwood WA plumbing investigations across water heaters, drains, pressure, and related residential case types.",
+  summary:
+    "When hot water becomes unreliable or moisture appears around the tank, the clues deserve a closer look. Private I Plumbing investigates electric water heater problems in Lynnwood, assesses accessible components, and explains repair or replacement options. We help homeowners understand what may be wrong and choose a practical response. Every leak tells a story.",
   servingNote: "Serving Lynnwood as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Lynnwood",
+  evidenceHeading: "Clues We See in Lynnwood",
   evidence: [
-    "No hot water or only lukewarm output",
-    "Tripped breakers tied to the heater",
-    "Failed upper or lower elements",
-    "Thermostat that will not hold temperature",
-    "Tank leaks or corrosion at fittings",
+    "Unexpected puddles, dripping fittings, rust, and fluctuating water temperatures may signal trouble. We review these symptoms to help identify the likely source.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We test power, elements, thermostats, and tank integrity to isolate the failed part of the electric water heater case. For Lynnwood homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Elements and controls are repaired when appropriate. The tank is replaced when leaks or age make further repair unreliable. That close applies to Lynnwood files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "A water heater's age, condition, and plumbing connections all matter. We consider these factors alongside your household's hot water needs before discussing possible solutions.",
+  solutionHeading: "Closing the File",
+  solution:
+    "We explain the findings and outline suitable next steps. Our aim is to help Lynnwood homeowners understand their electric water heater options without unnecessary confusion.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Electric water heaters across Lynnwood",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Electric Water Heater Lines Repairing Services Contractor Lynnwood WA?",
       paragraphs: [
-        "Lynnwood is part of our Seattle & the Pacific Northwest jurisdiction. When electric water heaters symptoms show up in Lynnwood homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Lynnwood WA plumbing investigations across water heaters, drains, pressure, and related residential case types. That local context helps us ask better questions, but it never replaces a proper investigation of your electric water heaters problem.",
+        "An electric water heater problem can disrupt the household before the cause becomes obvious. Water around the unit, dripping connections, or inconsistent hot water may indicate different issues. Private I Plumbing helps Lynnwood homeowners investigate the symptoms before choosing a solution. Our process starts with an assessment of visible evidence and accessible plumbing components. We look for signs that may point to a leaking connection, faulty valve, or deteriorating tank. These findings help guide a discussion about whether a repair may resolve the problem or replacement should be considered.",
+        "We explain the options in plain language so you can understand what the problem may involve and why a particular solution is being recommended. If your water heater is leaking, showing visible corrosion, or struggling to maintain temperature, arrange an assessment. Private I Plumbing brings an investigation-led approach to electric water heater service in Lynnwood, helping you move from uncertain symptoms to a clearer plan.",
       ],
       image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Electric water heaters work in Lynnwood",
@@ -33,10 +34,11 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for electric water heaters in Lynnwood",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Electric Water Heater Install or Replace Services Contractor Lynnwood WA",
       paragraphs: [
-        "On a Lynnwood visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We test power, elements, thermostats, and tank integrity to isolate the failed part of the electric water heater case.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A water heater that leaks or fails to deliver consistent hot water can interrupt daily routines. Private I Plumbing helps Lynnwood homeowners determine whether an electric water heater needs repair, replacement, or a new installation. We begin by reviewing the reported symptoms and assessing accessible components. A dripping fitting or faulty valve may suggest a different solution from a tank showing significant deterioration. We also consider the unit's age, condition, and performance when discussing possible next steps.",
+        "If the unit has recurring problems or the tank is deteriorating, replacement may be worth considering. We help you understand the factors involved so you can compare options based on your home's needs. Planning for a new unit also involves considering household hot water use and the existing plumbing setup. For electric water heater leak repair, replacement, or installation in Lynnwood, contact Private I Plumbing. We will help investigate the problem and discuss an appropriate plan for restoring dependable hot water.",
       ],
       image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "On-site electric water heaters investigation in Lynnwood",
@@ -44,10 +46,11 @@ export const page: ServiceAreaPageContent = {
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close electric water heaters cases in Lynnwood",
+      heading:
+        "Need to Hire a Certified or Trusted Electric Water Heater Install or Repairing Services Contractor or Company Lynnwood WA?",
       paragraphs: [
-        "Elements and controls are repaired when appropriate. The tank is replaced when leaks or age make further repair unreliable.",
-        "For Lynnwood homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "When a water heater leaks, choosing the right service starts with understanding what has failed. Private I Plumbing helps Lynnwood homeowners investigate electric water heater concerns and consider practical options based on the available evidence. Water around the tank may come from a valve, fitting, plumbing connection, or deteriorating tank. These problems can look similar at first, but the recommended response may differ.",
+        "We assess visible symptoms and accessible components, then explain whether repair may be suitable or replacement deserves consideration. If your heater has become unreliable, an assessment can also help identify visible wear and other concerns. Periodic maintenance checks may reveal developing issues, although they cannot guarantee that a leak or equipment failure will not occur. Whether you need electric water heater maintenance, leak repair, or replacement, Private I Plumbing helps you make a more informed decision for your Lynnwood property.",
       ],
       image: "/images/services/tankless-systems.jpg",
       imageAlt: "Closing a electric water heaters case in Lynnwood",
@@ -60,74 +63,104 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle electric water heaters in Lynnwood?",
-        answer: "Yes. Lynnwood is inside our service area. We investigate and complete electric water heaters work for Lynnwood homes across Seattle & the Pacific Northwest.",
+        question: "1. What can cause an electric water heater to leak in Lynnwood?",
+        answer:
+          "Common causes include loose fittings, faulty valves, worn connections, corrosion, or tank deterioration. An assessment helps identify the likely source and appropriate response.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Lynnwood?",
-        answer: "Urgent water damage and active leaks get priority. Other electric water heaters cases in Lynnwood are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "2. Is it better to repair or replace a leaking water heater?",
+        answer:
+          "The decision depends on the leak's source, the unit's condition and age, and repair costs. A professional assessment can help you compare the options.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For electric water heaters, that early evidence helps us work the Lynnwood case faster.",
+        question: "3. Why is my water heater leaking but still producing hot water?",
+        answer:
+          "A leak can come from a connection or valve even when the heater still works. Have the source assessed rather than assuming the problem will resolve itself.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Lynnwood, electric water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "4. How can I reduce the risk of water damage from a leak?",
+        answer:
+          "Arrange an assessment promptly, protect nearby belongings when safe, and keep clear of standing water near electrical equipment. Follow professional guidance for the next steps.",
+      },
+      {
+        id: "05",
+        question: "5. Does Private I Plumbing serve Lynnwood, WA?",
+        answer:
+          "Private I Plumbing serves communities in the greater North King and South Snohomish County area. Contact the team to confirm service availability for your Lynnwood address.",
+      },
+      {
+        id: "06",
+        question: "6. When should I arrange electric water heater maintenance?",
+        answer:
+          "Consider an assessment if you notice moisture, corrosion, unusual noises, or inconsistent hot water. Periodic checks can help identify visible concerns that need attention.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a electric water heaters case with us in Lynnwood",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Lynnwood homes.",
+    title: "Why Open an Electric Water Heater Case with Us in Lynnwood?",
+    lede: "Private I Plumbing investigates electric water heater symptoms, explains the evidence, and helps Lynnwood homeowners decide between practical repair and replacement options.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the electric water heaters problem before the wrench turns. Lynnwood homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We review visible symptoms and accessible connections before recommending work, helping clarify where the leak may originate.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the electric water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "We consider the equipment's condition and available evidence before discussing why a particular solution may be appropriate.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Lynnwood homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We explain the observed issue and proposed next steps, helping homeowners understand the recommendation before proceeding.",
       },
       {
         step: "04",
-        title: "Lynnwood residential focus",
-        text: "We work Lynnwood homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Lynnwood Residential Focus",
+        text: "We consider your home's plumbing setup, water heater condition, and household hot water requirements when discussing possible service options.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for electric water heaters in Lynnwood",
-    paragraphs: ["If electric water heaters clues are stacking up in Lynnwood, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Electric Water Heater Leaked Repair Services Contractor Lynnwood WA",
+    paragraphs: [
+      "A small leak can be easy to overlook when the water heater still produces hot water. However, ongoing moisture may damage nearby surfaces or indicate a problem that needs attention. Identifying the source helps determine whether a repair or replacement is appropriate. Private I Plumbing helps Lynnwood homeowners investigate electric water heater leaks and understand their options. We assess visible symptoms, examine accessible connections, and explain the possible next steps based on the equipment's condition.",
+      "If water is actively escaping, keep clear of standing water near electrical equipment. Stop using the heater if it is safe to do so, and seek professional guidance. Avoid attempting repairs around electrical components without the right qualifications. You do not have to guess what the leak means. Contact Private I Plumbing to discuss the problem, arrange an assessment, and understand the options for your Lynnwood home. Every leak tells a story, and careful investigation helps reveal it.",
+    ],
     image: "/images/services/water-heaters.jpg",
     imageAlt: "Electric water heaters service call in Lynnwood",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Electric water heaters in Lynnwood & nearby",
-    paragraphs: ["We take electric water heaters cases for Lynnwood homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Electric Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing helps homeowners with electric water heater leaks, repairs, and replacement needs in Lynnwood and nearby Washington communities. Our service areas include Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville.",
+      "Plumbing layouts, equipment condition, and household hot water needs vary from one property to another. Our process starts with the reported symptoms and available evidence, helping identify the issue before recommending a response. Whether you have noticed a dripping connection, moisture around a valve, or signs of tank corrosion, an assessment can help clarify your options. Contact Private I Plumbing to discuss your electric water heater concern and determine the next step for your home.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for electric water heaters in Lynnwood",
-    paragraphs: ["Private I Plumbing investigates electric water heaters problems in Lynnwood before the wrench turns. Evidence first, then diagnosis, then the fix — so Lynnwood homes get a clear cause and a repair that holds."],
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Electric Water Heater Repair or Replace Services Contractor Lynnwood WA?",
+    paragraphs: [
+      "When an electric water heater leaks, you need a clear explanation of what may be causing the problem. Private I Plumbing brings a detective-inspired approach to residential water heater service in Lynnwood. We investigate the symptoms, assess accessible components, and explain what the evidence may reveal. Our recommendations depend on the leak's source, the unit's condition, and your household's hot water needs.",
+      "A faulty fitting may be repairable, while a deteriorating tank may require replacement. We discuss the options and explain the reasons behind the recommendation, helping you make a decision based on the situation rather than assumptions. Our goal is to make the process easier to navigate without unnecessary pressure or confusing terminology. If your Lynnwood home has a leaking electric water heater or inconsistent hot water, contact Private I Plumbing to discuss an assessment. Every leak tells a story, and investigating the evidence helps you choose the next chapter.",
+    ],
     image: "/images/services/hot-water-recirculation.jpg",
-    imageAlt: "Why choose Private I Plumbing for electric water heaters in Lynnwood",
+    imageAlt:
+      "Why choose Private I Plumbing for electric water heaters in Lynnwood",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need electric water heaters help in Lynnwood?",
-    text: "Tell us what you are seeing. We will investigate electric water heaters issues for Lynnwood homes and recommend the right fix.",
+    heading:
+      "Need a Leaked Electric Water Heater Repair or Replace in Lynnwood WA?",
+    text: "Is your water heater leaking or failing to provide dependable hot water? Contact Private I Plumbing to investigate the symptoms and discuss repair or replacement options for your Lynnwood property.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,8 +168,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Lynnwood case?",
-    text: "Request service or call. We take electric water heaters cases across Seattle & the Pacific Northwest, including Lynnwood.",
+    heading: "Ready to Close the Lynnwood Case?",
+    text: "If your water heater is showing warning signs, contact Private I Plumbing to investigate the cause and discuss a practical solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -145,6 +178,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Electric water heaters nearby",
   backLabel: "← All electric water heaters areas",
-  metaTitle: "Electric water heaters in Lynnwood",
-  metaDescription: "Electric water heaters in Lynnwood. Element failures, thermostat issues, and tank leaks leave clear clues. We trace the failure and restore electric hot water service. Serving Lynnwood and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Electric Water Heater Leak Repair & Replacement in Lynnwood, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential electric water heater leak repair or replacement in Lynnwood, WA? Private I Plumbing investigates the cause and provides dependable repair or replacement. Contact us today!",
 };

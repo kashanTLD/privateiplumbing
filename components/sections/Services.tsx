@@ -9,7 +9,9 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { closingService, services } from "@/content/services";
 import { site } from "@/content/site";
 
-const total = String(services.length).padStart(2, "0");
+/** Homepage rail shows the core investigations; the full catalog lives on /services. */
+const featuredServices = services.slice(0, 10);
+const total = String(featuredServices.length).padStart(2, "0");
 
 export function Services() {
   const root = useRef<HTMLElement>(null);
@@ -22,7 +24,7 @@ export function Services() {
     viewport,
     track,
     counter,
-    count: services.length,
+    count: featuredServices.length,
   });
 
   return (
@@ -37,7 +39,7 @@ export function Services() {
 
       <div
         ref={viewport}
-        className="relative mt-14 h-[78svh] snap-x snap-mandatory overflow-x-auto overflow-y-hidden sm:mt-20 lg:h-screen lg:snap-none lg:overflow-hidden"
+        className="relative mt-14 h-[78svh] snap-x snap-mandatory overflow-x-auto overflow-y-hidden sm:mt-20 lg:h-svh lg:snap-none lg:overflow-hidden"
       >
         <span
           data-rail-ghost
@@ -49,22 +51,16 @@ export function Services() {
 
         <div
           ref={track}
-          className="relative flex h-full items-center gap-6 pr-[max(1.25rem,calc((100%-78vw)/2))] pb-16 pl-5 will-change-transform sm:gap-8 sm:pr-[max(2rem,calc((100%-52vw)/2))] sm:pl-8 lg:gap-8 lg:pr-[max(3rem,calc((100%-28vw)/2))] lg:pl-12 lg:perspective-distant lg:transform-3d"
+          className="relative flex h-full items-center gap-6 pr-[max(1.25rem,calc((100%-78vw)/2))] pb-16 pl-5 will-change-transform sm:gap-8 sm:pr-[max(2rem,calc((100%-52vw)/2))] sm:pl-8 lg:gap-8 lg:pr-[max(3rem,calc((100%-28vw)/2))] lg:pl-12"
         >
-          {services.map((service, index) => (
+          {featuredServices.map((service, index) => (
             <ServiceCard
-              key={service.name}
+              key={service.slug}
               service={service}
               index={index}
               priority={index < 2}
             />
           ))}
-           <ServiceCard
-              key={closingService.name}
-              service={closingService}
-              index={services.length}
-              priority={services.length < 2}
-            />
         </div>
 
         <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center gap-6 bg-linear-to-t from-ink via-ink/80 to-transparent px-5 py-5 sm:px-8 lg:px-12">

@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/electric-water-heaters/snohomish` */
 export const page: ServiceAreaPageContent = {
-  title: "Electric water heaters in Snohomish",
+  title:
+    "Certified & Professional #1 Electric Water Heater Leak Repair or Replacement Services Contractor Snohomish WA",
   eyebrow: "Open file · Snohomish",
-  summary: "Electric water heaters cases in Snohomish: Element failures, thermostat issues, and tank leaks leave clear clues. We trace the failure and restore electric hot water service. Snohomish WA residential plumbing: when water, pressure, or drainage does not add up, we open the file.",
+  summary:
+    "A leaking electric water heater can interrupt household routines and leave Snohomish homeowners wondering what went wrong. Private I Plumbing investigates the source, checks accessible components, and explains repair or replacement options. We focus on the evidence instead of assumptions, helping you understand the problem and decide how to proceed. Every leak tells a story.",
   servingNote: "Serving Snohomish as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Snohomish",
+  evidenceHeading: "Clues We See in Snohomish",
   evidence: [
-    "No hot water or only lukewarm output",
-    "Tripped breakers tied to the heater",
-    "Failed upper or lower elements",
-    "Thermostat that will not hold temperature",
-    "Tank leaks or corrosion at fittings",
+    "Moisture near the tank, dripping connections, unusual noises, and changes in hot water can signal trouble. We investigate these symptoms to help identify the likely cause.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We test power, elements, thermostats, and tank integrity to isolate the failed part of the electric water heater case. For Snohomish homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Elements and controls are repaired when appropriate. The tank is replaced when leaks or age make further repair unreliable. That close applies to Snohomish files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "Water heater problems may involve deteriorated fittings, valve issues, corrosion, or tank failure. We assess the available evidence at your Snohomish property before discussing suitable options.",
+  solutionHeading: "Closing the File",
+  solution:
+    "We explain the likely cause, review practical repair or replacement options, and outline the next steps. This helps you make a decision based on the assessment.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Electric water heaters across Snohomish",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Electric Water Heater Lines Repairing Services Contractor Snohomish WA?",
       paragraphs: [
-        "Snohomish is part of our Seattle & the Pacific Northwest jurisdiction. When electric water heaters symptoms show up in Snohomish homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Snohomish WA residential plumbing: when water, pressure, or drainage does not add up, we open the file. That local context helps us ask better questions, but it never replaces a proper investigation of your electric water heaters problem.",
+        "A water heater leak can have several possible causes, and the first visible sign may not reveal the source. Water could escape from a connection, valve, or deteriorating tank before collecting on the floor. Private I Plumbing helps Snohomish homeowners investigate the symptoms and understand what may be happening with their electric water heater. We begin by considering the location of the moisture, the condition of accessible components, visible corrosion, and any changes in hot water performance.",
+        "These details help guide the investigation, but a proper assessment is needed to confirm the issue. We explain our findings in clear language so you can understand the possible causes and the work that may be required. If your Snohomish property has a leaking electric water heater, contact Private I Plumbing to discuss the issue and confirm service availability. Our case-focused approach helps you move from uncertainty toward an informed decision.",
       ],
       image: "/images/services/electric-water-heaters.jpg",
       imageAlt: "Electric water heaters work in Snohomish",
@@ -33,10 +34,11 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for electric water heaters in Snohomish",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Electric Water Heater Install or Replace Services Contractor Snohomish WA",
       paragraphs: [
-        "On a Snohomish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We test power, elements, thermostats, and tank integrity to isolate the failed part of the electric water heater case.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "When a water heater begins leaking, choosing between repair and replacement can feel difficult. Private I Plumbing helps Snohomish homeowners understand the condition of their electric water heater and consider the most practical way forward. The investigation begins with the symptoms you have noticed and an assessment of accessible components. A leak might involve a worn fitting, a faulty valve, a damaged connection, or a tank that has deteriorated. Each cause can call for a different response, so the recommended work should reflect the actual problem.",
+        "If the issue can reasonably be repaired, we explain the proposed work and what it is intended to address. If replacement appears more appropriate, we discuss the considerations involved in selecting a suitable unit and arranging installation. Our goal is to make the decision easier to understand. Contact Private I Plumbing to discuss electric water heater repair or replacement for your Snohomish home and verify current service availability. We help you review the evidence and plan the next step.",
       ],
       image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "On-site electric water heaters investigation in Snohomish",
@@ -44,10 +46,11 @@ export const page: ServiceAreaPageContent = {
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close electric water heaters cases in Snohomish",
+      heading:
+        "Need to Hire a Certified or Trusted Electric Water Heater Install or Repairing Services Contractor or Company Snohomish WA?",
       paragraphs: [
-        "Elements and controls are repaired when appropriate. The tank is replaced when leaks or age make further repair unreliable.",
-        "For Snohomish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "When an electric water heater leaks, homeowners need a clear explanation of what may have failed and what can be done about it. Private I Plumbing helps Snohomish residents investigate the symptoms and understand their repair or replacement options. The source may be a valve, a pipe connection, a worn fitting, or the tank itself. Because water can move along surfaces before appearing on the floor, the visible puddle does not always tell the whole story.",
+        "We focus on the available evidence and the condition of accessible components to help identify the likely cause. If replacement is worth considering, we explain the relevant factors so you can make an informed decision for your household. If water is close to electrical components, do not touch the equipment or stand in pooled water. Keep clear and seek qualified assistance. Contact Private I Plumbing to discuss your water heater concerns and confirm service availability in Snohomish, WA.",
       ],
       image: "/images/services/tankless-systems.jpg",
       imageAlt: "Closing a electric water heaters case in Snohomish",
@@ -60,74 +63,105 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle electric water heaters in Snohomish?",
-        answer: "Yes. Snohomish is inside our service area. We investigate and complete electric water heaters work for Snohomish homes across Seattle & the Pacific Northwest.",
+        question:
+          "1. What are common signs of an electric water heater leak in Snohomish?",
+        answer:
+          "Common signs include water near the tank, damp flooring, dripping connections, corrosion, or changes in hot water. An assessment can help identify the source.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Snohomish?",
-        answer: "Urgent water damage and active leaks get priority. Other electric water heaters cases in Snohomish are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "2. Can a leaking electric water heater be repaired?",
+        answer:
+          "Some leaks can be repaired, depending on their source and the unit’s condition. A professional assessment can help determine whether repair is appropriate.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For electric water heaters, that early evidence helps us work the Snohomish case faster.",
+        question: "3. When should I replace a leaking electric water heater?",
+        answer:
+          "Replacement may be appropriate if the tank has failed, the unit has deteriorated, or repair is impractical. An assessment can help clarify the options.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Snohomish, electric water heaters calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "4. Why is my water heater leaking near the bottom?",
+        answer:
+          "Possible causes include a valve, a connection, or tank failure. The visible location alone cannot confirm the source, so professional assessment is recommended.",
+      },
+      {
+        id: "05",
+        question: "5. Does Private I Plumbing offer water heater replacement in Snohomish?",
+        answer:
+          "Private I Plumbing offers water heater repair and replacement services. Contact the company to confirm current availability in Snohomish and discuss your unit.",
+      },
+      {
+        id: "06",
+        question: "6. What should I do if I find water around my electric water heater?",
+        answer:
+          "Keep away from pooled water and wet electrical components. Do not touch the equipment, and contact a qualified professional to investigate the leak.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a electric water heaters case with us in Snohomish",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Snohomish homes.",
+    title: "Why Open an Electric Water Heater Case with Us in Snohomish?",
+    lede: "Private I Plumbing takes a case-by-case approach to water heater leaks, helping Snohomish homeowners understand the symptoms and compare practical repair or replacement options.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the electric water heaters problem before the wrench turns. Snohomish homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We assess the visible symptoms and accessible connections to help identify the likely source before discussing a solution.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the electric water heaters case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "We consider the available evidence and equipment condition rather than assuming every leak has the same cause.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Snohomish homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We explain the findings, proposed service, and next steps so you can understand the plan before moving forward.",
       },
       {
         step: "04",
-        title: "Snohomish residential focus",
-        text: "We work Snohomish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Snohomish Residential Focus",
+        text: "We help Snohomish homeowners address water heater leaks and inconsistent hot water with clear explanations and practical guidance.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for electric water heaters in Snohomish",
-    paragraphs: ["If electric water heaters clues are stacking up in Snohomish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Electric Water Heater Leaked Repair Services Contractor Snohomish WA",
+    paragraphs: [
+      "A leaking electric water heater should be assessed before the problem worsens. Private I Plumbing helps Snohomish homeowners investigate warning signs, understand possible causes, and consider suitable repair or replacement options. When you contact us, describe where the water is appearing, when you noticed it, and whether your hot water supply has changed. These details can help guide the initial conversation, although an assessment may be needed to confirm the cause.",
+      "We explain the findings and outline the next steps based on the situation. If water is near electrical components, avoid touching the equipment and keep clear of standing water. Seek qualified help if the area may be unsafe. Contact Private I Plumbing to discuss your electric water heater leak and confirm current service availability in Snohomish, WA. Our aim is to investigate the evidence and help you understand how to move forward.",
+    ],
     image: "/images/services/water-heaters.jpg",
     imageAlt: "Electric water heaters service call in Snohomish",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Electric water heaters in Snohomish & nearby",
-    paragraphs: ["We take electric water heaters cases for Snohomish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Electric Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides electric water heater repair and replacement services across Snohomish and surrounding Washington communities, subject to service availability. The listed service areas include Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville.",
+      "If your electric water heater is leaking, producing inconsistent hot water, or showing signs of deterioration, contact our team to discuss your situation and confirm coverage for your address. We help homeowners understand possible causes and consider whether repair or replacement may be suitable. Our process emphasizes careful assessment, clear communication, and realistic next steps. Every leak tells a story, and identifying the evidence helps you understand what may be required to resolve the issue.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for electric water heaters in Snohomish",
-    paragraphs: ["Private I Plumbing investigates electric water heaters problems in Snohomish before the wrench turns. Evidence first, then diagnosis, then the fix — so Snohomish homes get a clear cause and a repair that holds."],
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Electric Water Heater Repair or Replace Services Contractor Snohomish WA?",
+    paragraphs: [
+      "Private I Plumbing brings an investigative approach to electric water heater repair and replacement. For Snohomish homeowners, this means examining the warning signs and explaining the options in clear, practical terms. A leak may come from a deteriorating fitting, a faulty valve, a connection, or a damaged tank. Because each problem can require a different response, we consider the evidence and the condition of accessible components rather than relying on assumptions.",
+      "We explain when repair may be reasonable and when replacement may deserve consideration. We also understand the value of clear communication when household hot water is disrupted. Our aim is to help you understand the proposed work and make an informed choice without unnecessary pressure. If your electric water heater is leaking or showing signs of trouble, contact Private I Plumbing to discuss your property’s needs and confirm service availability in Snohomish, WA.",
+    ],
     image: "/images/services/hot-water-recirculation.jpg",
-    imageAlt: "Why choose Private I Plumbing for electric water heaters in Snohomish",
+    imageAlt:
+      "Why choose Private I Plumbing for electric water heaters in Snohomish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need electric water heaters help in Snohomish?",
-    text: "Tell us what you are seeing. We will investigate electric water heaters issues for Snohomish homes and recommend the right fix.",
+    heading:
+      "Need a Leaked Electric Water Heater Repair or Replace in Snohomish WA?",
+    text: "Find out what is behind the leak. Private I Plumbing helps Snohomish homeowners investigate electric water heater problems and understand the available options.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,8 +169,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Snohomish case?",
-    text: "Request service or call. We take electric water heaters cases across Seattle & the Pacific Northwest, including Snohomish.",
+    heading: "Ready to Close the Snohomish Case?",
+    text: "Contact Private I Plumbing to investigate the leak, understand your repair or replacement options, and plan the next step for your Snohomish home.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -145,6 +179,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Electric water heaters nearby",
   backLabel: "← All electric water heaters areas",
-  metaTitle: "Electric water heaters in Snohomish",
-  metaDescription: "Electric water heaters in Snohomish. Element failures, thermostat issues, and tank leaks leave clear clues. We trace the failure and restore electric hot water service. Serving Snohomish and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Electric Water Heater Leak Repair & Replacement in Snohomish, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential electric water heater leak repair or replacement in Snohomish, WA? Private I Plumbing investigates the cause and provides dependable repair or replacement. Contact us today!",
 };

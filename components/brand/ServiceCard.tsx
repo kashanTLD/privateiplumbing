@@ -18,14 +18,11 @@ export function ServiceCard({
   const href = getServiceHref(service);
 
   return (
-    <article
+    <Link
+      href={href}
       data-card
-      className="group relative h-[58vh] w-[78vw] shrink-0 snap-center overflow-hidden bg-panel sm:w-[52vw] lg:h-[62vh] lg:w-[28vw]"
+      className="group relative block h-[58svh] w-[78vw] shrink-0 snap-center overflow-hidden bg-panel backface-hidden sm:w-[52vw] lg:h-[62svh] lg:w-[28vw]"
     >
-      <Link href={href} className="absolute inset-0 z-10" aria-label={`View ${service.name}`}>
-        <span className="sr-only">{service.name}</span>
-      </Link>
-
       <div data-card-photo className="absolute inset-y-0 left-[-10%] h-full w-[120%] overflow-hidden">
         <Image
           src={service.image}
@@ -57,7 +54,7 @@ export function ServiceCard({
           <h3 className="overflow-hidden">
             <span
               data-card-title
-              className="block font-display text-[clamp(2.25rem,3.4vw,3.4rem)] leading-[0.86] font-extrabold tracking-[-0.01em] text-paper uppercase"
+              className="block py-[0.08em] font-display text-[clamp(2.25rem,3.4vw,3.4rem)] leading-[0.86] font-extrabold tracking-[-0.01em] text-paper uppercase"
             >
               {service.name}
             </span>
@@ -75,6 +72,6 @@ export function ServiceCard({
           ) : null}
         </div>
       </div>
-    </article>
+    </Link>
   );
 }

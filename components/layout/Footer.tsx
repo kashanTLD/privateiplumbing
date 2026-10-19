@@ -113,7 +113,16 @@ export function Footer() {
                 <p className="mt-2 font-mono text-[0.6rem] tracking-[0.16em] text-muted uppercase">
                   {site.phoneNote}
                 </p>
-                <p className="mt-4 text-sm text-muted">{site.serviceArea}</p>
+                <a
+                  href={site.emailHref}
+                  className={`mt-4 inline-block whitespace-nowrap text-[0.8rem] text-paper transition-colors duration-300 hover:text-gold sm:text-sm ${focus}`}
+                >
+                  {site.email}
+                </a>
+                <p className="mt-4 text-sm text-muted">
+                  {site.location.addressLocality}, {site.location.addressRegion}{" "}
+                  {site.location.postalCode}
+                </p>
                 <Button href={site.phoneHref} variant="outline" className="mt-6 font-mono text-[0.68rem] tracking-[0.2em] uppercase">
                   {site.requestLabel}
                 </Button>

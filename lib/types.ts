@@ -125,9 +125,16 @@ export type Testimonial = {
   id: string;
   quote: string;
   name: string;
-  city: string;
-  service: string;
+  city?: string;
+  service?: string;
   placeholder?: boolean;
+  /** Set only when the customer stated a score. */
+  rating?: number;
+  when?: string;
+  href?: string;
+  note?: string;
+  featured?: boolean;
+  localGuide?: boolean;
 };
 
 export type FaqItem = {

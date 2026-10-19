@@ -96,16 +96,14 @@ export function JurisdictionMap({
       });
 
       const hqIsFocus =
-        focusArea != null &&
-        (focusArea.slug === "seattle" ||
-          (focusArea.lat === HQ.lat && focusArea.lng === HQ.lng));
+        focusArea != null && focusArea.lat === HQ.lat && focusArea.lng === HQ.lng;
 
       const hqMarker = L.marker([HQ.lat, HQ.lng], { icon: hqIcon })
         .addTo(map)
         .bindPopup(
           hqIsFocus
             ? `<strong>${focusArea?.name ?? "Seattle"}</strong><br/><span style="opacity:0.7">WA · Current service area</span>`
-            : `<strong>${HQ.name}</strong><br/><span style="opacity:0.7">Seattle</span>`,
+            : `<strong>${HQ.name}</strong><br/><span style="opacity:0.7">${HQ.addressLocality}, ${HQ.addressRegion} ${HQ.postalCode}</span>`,
         );
 
       const bounds = L.latLngBounds([[HQ.lat, HQ.lng]]);
@@ -118,7 +116,7 @@ export function JurisdictionMap({
         const areaPoint: [number, number] = [area.lat, area.lng];
         bounds.extend(areaPoint);
 
-        // HQ already marks Seattle — skip a stacked duplicate pin/line.
+        // HQ already marks this point — skip a stacked duplicate pin/line.
         if (area.lat === HQ.lat && area.lng === HQ.lng) {
           continue;
         }

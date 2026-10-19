@@ -75,6 +75,12 @@ export function useServicesRail({ root, viewport, track, counter, count }: RailR
           cards.forEach((card) => {
             const photo = card.querySelector("[data-card-photo]");
 
+            // Keep perspective on the card. Perspective on the moving track flips later cards.
+            gsap.set(card, {
+              transformPerspective: 1400,
+              transformOrigin: "center center",
+            });
+
             gsap
               .timeline({
                 defaults: { ease: "none" },

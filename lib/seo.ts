@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { site } from "@/content/site";
-import type { Service, ServiceArea, ServiceAreaPageContent } from "@/lib/types";
+import type { Service, ServiceArea, ServiceAreaPageContent, Testimonial } from "@/lib/types";
 import { getServiceAreaHref, getServiceHref } from "@/lib/serviceRoutes";
 
 export function getSiteUrl(): string {
@@ -210,6 +210,36 @@ export function serviceJsonLd(
     },
     areaServed: area?.name ?? site.serviceArea,
     serviceType: "Residential plumbing",
+  };
+}
+
+export function testimonialsJsonLd(items: readonly Testimonial[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: `${site.name} testimonials`,
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      item: {
+        "@type": "Review",
+        author: { "@type": "Person", name: item.name },
+        reviewBody: item.quote,
+        ...(item.rating
+          ? {
+              reviewRating: {
+                "@type": "Rating",
+                ratingValue: item.rating,
+                bestRating: 5,
+              },
+            }
+          : {}),
+        ...(item.href ? { url: item.href } : {}),
+        itemReviewed: {
+          "@id": `${absoluteUrl()}/#business`,
+        },
+      },
+    })),
   };
 }
 

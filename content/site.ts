@@ -5,6 +5,8 @@ export const site = {
   phoneHref: "tel:+14252209489",
   phoneE164: "+14252209489",
   phoneNote: "Call or text",
+  email: "mark@privateiplumbing.net",
+  emailHref: "mailto:mark@privateiplumbing.net",
   serviceArea: "Seattle & the Pacific Northwest",
   requestLabel: "Request Service",
   /** Canonical site origin. Override with NEXT_PUBLIC_SITE_URL in production. */
@@ -82,15 +84,15 @@ export const site = {
   logo: "/images/brand-logo.png",
   themeColor: "#090909",
   backgroundColor: "#090909",
-  /** Primary base of operations — Seattle metro HQ. */
+  /** Primary base of operations — Bothell, WA 98012. */
   location: {
-    name: "Private I Plumbing · HQ",
-    lat: 47.6062,
-    lng: -122.3321,
-    streetAddress: "Seattle",
-    addressLocality: "Seattle",
+    name: "Private I Plumbing · Bothell",
+    lat: 47.7791,
+    lng: -122.1873,
+    streetAddress: "Bothell",
+    addressLocality: "Bothell",
     addressRegion: "WA",
-    postalCode: "98101",
+    postalCode: "98012",
     addressCountry: "US",
   },
 } as const;
@@ -98,9 +100,10 @@ export const site = {
 export const nav = [
   { href: "/", label: "Home" },
   { href: "/#method", label: "Method" },
-  { href: "/#services", label: "Services" },
+  { href: "/services", label: "Services" },
   { href: "/#cases", label: "Cases" },
   { href: "/#areas", label: "Areas" },
+  { href: "/testimonials", label: "Testimonials" },
   { href: "/#contact", label: "Contact" },
 ] as const;
 
@@ -109,7 +112,7 @@ export const footerNav = [
   { href: "/#why", label: "Why us" },
   { href: "/#details", label: "Details" },
   { href: "/#faq", label: "FAQ" },
-  { href: "/#testimonials", label: "Witnesses" },
+  { href: "/testimonials", label: "Testimonials" },
 ] as const;
 
 export const method = [
