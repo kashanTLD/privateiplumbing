@@ -95,6 +95,18 @@ export const site = {
     postalCode: "98012",
     addressCountry: "US",
   },
+  social: [
+    {
+      id: "facebook",
+      label: "Facebook",
+      href: "https://www.facebook.com/privateiplumbing/",
+    },
+    {
+      id: "instagram",
+      label: "Instagram",
+      href: "https://www.instagram.com/mark.a.bailey3",
+    },
+  ],
 } as const;
 
 export const nav = [

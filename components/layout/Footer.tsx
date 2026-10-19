@@ -16,6 +16,51 @@ const linkClass = `block py-1.5 text-sm text-muted transition-colors duration-30
 const colLabel =
   "mb-4 font-mono text-[0.62rem] tracking-[0.2em] text-gold uppercase";
 
+function SocialIcon({ id }: { id: string }) {
+  if (id === "facebook") {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden className="size-[1.15rem]" role="img">
+        <circle cx="12" cy="12" r="12" fill="#1877F2" />
+        <path
+          fill="#fff"
+          d="M13.4 19.2v-6.5h2.2l.3-2.5h-2.5V8.6c0-.7.2-1.2 1.3-1.2h1.4V5.1c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.1-3.2 3.2v1.8H8.5v2.5h2.2v6.5h2.7Z"
+        />
+      </svg>
+    );
+  }
+
+  if (id === "instagram") {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden className="size-[1.15rem]" role="img">
+        <defs>
+          <radialGradient id="footer-ig" cx="0.3" cy="1.07" r="1.2">
+            <stop offset="0%" stopColor="#FCEC75" />
+            <stop offset="25%" stopColor="#F9A84B" />
+            <stop offset="50%" stopColor="#E6683C" />
+            <stop offset="75%" stopColor="#D92E7F" />
+            <stop offset="100%" stopColor="#6B5CE7" />
+          </radialGradient>
+        </defs>
+        <rect width="24" height="24" rx="6.5" fill="url(#footer-ig)" />
+        <rect
+          x="6.2"
+          y="6.2"
+          width="11.6"
+          height="11.6"
+          rx="3.4"
+          fill="none"
+          stroke="#fff"
+          strokeWidth="1.6"
+        />
+        <circle cx="12" cy="12" r="2.85" fill="none" stroke="#fff" strokeWidth="1.6" />
+        <circle cx="15.85" cy="8.2" r="1" fill="#fff" />
+      </svg>
+    );
+  }
+
+  return null;
+}
+
 export function Footer() {
   const year = new Date().getFullYear();
 
@@ -40,9 +85,28 @@ export function Footer() {
 
           <div className="flex flex-wrap items-end justify-between gap-4">
             <Eyebrow>File closed</Eyebrow>
-            <p className="font-mono text-[0.62rem] tracking-[0.18em] text-muted uppercase">
-              Ref · PIP-{year}
-            </p>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+              <nav aria-label="Social">
+                <ul className="flex flex-wrap items-center gap-x-5 gap-y-2">
+                  {site.social.map((item) => (
+                    <li key={item.href}>
+                      <a
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`inline-flex items-center gap-2 font-mono text-[0.68rem] font-bold tracking-[0.2em] text-gold uppercase transition-colors duration-300 hover:text-gold-highlight ${focus}`}
+                      >
+                        <SocialIcon id={item.id} />
+                        {item.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+              <p className="font-mono text-[0.62rem] tracking-[0.18em] text-muted uppercase">
+                Ref · PIP-{year}
+              </p>
+            </div>
           </div>
 
           <GoldRule className="my-8 max-w-xs origin-left" />
