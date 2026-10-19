@@ -101,10 +101,10 @@ export const nav = [
   { href: "/", label: "Home" },
   { href: "/#method", label: "Method" },
   { href: "/services", label: "Services" },
-  { href: "/#cases", label: "Cases" },
+  { href: "/recent-cases", label: "Recent Cases" },
   { href: "/#areas", label: "Areas" },
   { href: "/testimonials", label: "Testimonials" },
-  { href: "/#contact", label: "Contact" },
+  { href: "/contact", label: "Contact" },
 ] as const;
 
 export const footerNav = [

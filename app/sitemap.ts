@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { getRecentCaseStaticParams } from "@/content/cases";
 import {
   getServiceAreaHref,
   getServiceAreas,
@@ -32,7 +33,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    {
+      url: absoluteUrl("/recent-cases"),
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: absoluteUrl("/contact"),
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
   ];
+
+  const recentCaseEntries: MetadataRoute.Sitemap = getRecentCaseStaticParams().map(
+    ({ slug }) => ({
+      url: absoluteUrl(`/${slug}`),
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.65,
+    }),
+  );
 
   const serviceEntries: MetadataRoute.Sitemap = services.map((service) => ({
     url: absoluteUrl(getServiceHref(service)),
@@ -51,5 +73,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   );
 
-  return [...staticEntries, ...serviceEntries, ...areaEntries];
+  return [...staticEntries, ...recentCaseEntries, ...serviceEntries, ...areaEntries];
 }

@@ -116,9 +116,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${instrumentSerif.variable} ${outfit.variable} ${ibmPlexMono.variable} ${alumniSans.variable} h-full antialiased`}
     >
-      <body data-barba="wrapper" className="flex min-h-full flex-col font-sans">
+      <body
+        data-barba="wrapper"
+        suppressHydrationWarning
+        className="flex min-h-full flex-col font-sans"
+      >
         <JsonLd data={[localBusinessJsonLd(), websiteJsonLd()]} />
         <SmoothScroll />
         <PageTransition />

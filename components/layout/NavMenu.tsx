@@ -292,8 +292,8 @@ export function NavMenu() {
                         </p>
                       </div>
                       <Link
-                        href="/#contact"
-                        onClick={(event) => goTo(event, "/#contact")}
+                        href="/contact"
+                        onClick={() => setOpen(false)}
                         tabIndex={open ? 0 : -1}
                         className={`inline-flex w-fit items-center border border-gold/80 px-5 py-3 font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase transition-colors hover:bg-gold hover:text-ink ${focus}`}
                       >

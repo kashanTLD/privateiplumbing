@@ -23,6 +23,25 @@ export type CaseFile = {
   placeholder: boolean;
 };
 
+export type RecentCaseSection = {
+  heading: string;
+  paragraphs: readonly string[];
+};
+
+export type RecentCase = {
+  slug: string;
+  title: string;
+  summary: string;
+  date: string;
+  author: string;
+  /** Optional related service or contact path when no full article exists. */
+  href?: string;
+  /** Intro paragraph shown under the title on the article page. */
+  lede?: string;
+  sections?: readonly RecentCaseSection[];
+  closing?: string;
+};
+
 export type WhyPoint = {
   step: string;
   title: string;

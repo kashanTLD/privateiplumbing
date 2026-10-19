@@ -102,7 +102,7 @@ export function TestimonialsIndex() {
           <p className="max-w-md text-sm leading-relaxed text-muted">
             Ready to open a file of your own? Tell us what you are seeing.
           </p>
-          <Button href="/#contact">{site.requestLabel}</Button>
+          <Button href="/contact">{site.requestLabel}</Button>
         </div>
       </Container>
     </article>

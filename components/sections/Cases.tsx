@@ -6,6 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { CaseCard } from "@/components/brand/CaseCard";
 import { Container } from "@/components/layout/Container";
+import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { casesSection, featuredCase } from "@/content/cases";
 
@@ -103,6 +104,11 @@ export function Cases() {
         />
         <div className="mt-16 sm:mt-20">
           <CaseCard file={featuredCase} />
+        </div>
+        <div className="mt-10 flex justify-start sm:mt-12">
+          <Button href="/recent-cases" variant="outline">
+            All recent cases
+          </Button>
         </div>
       </Container>
     </section>
