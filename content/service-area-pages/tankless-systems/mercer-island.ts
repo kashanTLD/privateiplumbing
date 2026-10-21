@@ -2,132 +2,165 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/tankless-systems/mercer-island` */
 export const page: ServiceAreaPageContent = {
-  title: "Tankless systems in Mercer Island",
+  title:
+    "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Mercer Island WA",
   eyebrow: "Open file · Mercer Island",
-  summary: "Tankless systems cases in Mercer Island: Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue. Mercer Island WA homes with leaks, pressure changes, remodel plumbing, or code corrections — investigated carefully.",
+  summary:
+    "Private I Plumbing helps Mercer Island, WA, homeowners investigate tankless water heater leaks and understand problems affecting their residential plumbing systems. We examine accessible connections, valves, and relevant components before recommending repair or replacement. Our team explains the evidence and outlines practical options for your household. Every leak tells a story, and a careful investigation helps reveal the cause before a solution is chosen.",
   servingNote: "Serving Mercer Island as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Mercer Island",
   evidence: [
-    "Error or fault codes on the unit",
-    "Cold-water sandwiches or weak hot water",
-    "Scale buildup and hard-water symptoms",
-    "Ignition or combustion-related issues",
-    "Skipped maintenance or filter neglect",
+    "Moisture around the unit, leaking fittings, or inconsistent hot water can signal equipment trouble. We investigate these symptoms before recommending an appropriate repair.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure. For Mercer Island homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:
+    "We assess each Mercer Island home's tankless water heater according to its symptoms, accessible connections, and overall condition before discussing service options.",
   solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork. That close applies to Mercer Island files as well.",
+  solution:
+    "After approved work, we assess relevant connections and system operation. We explain the outcome and discuss maintenance considerations that may help reduce future problems.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Tankless systems across Mercer Island",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Mercer Island WA?",
       paragraphs: [
-        "Mercer Island is part of our Seattle & the Pacific Northwest jurisdiction. When tankless systems symptoms show up in Mercer Island homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Mercer Island WA homes with leaks, pressure changes, remodel plumbing, or code corrections — investigated carefully. That local context helps us ask better questions, but it never replaces a proper investigation of your tankless systems problem.",
+        "When a tankless water heater leaks, the visible water may be only one clue. A loose fitting, damaged valve, or another component could be responsible. Private I Plumbing helps Mercer Island, WA, homeowners investigate these problems and understand their residential plumbing options. Our team examines accessible piping, fittings, valves, and visible signs of equipment trouble. We also consider changes in hot water delivery and other reported symptoms.",
+        "If you need tankless water heater repair services in Mercer Island, we focus on identifying the problem before recommending work. Our team explains the findings and proposed solution in straightforward language, helping you make an informed decision about your equipment. Private I Plumbing approaches each service request as a case to investigate. We follow the clues, assess potential causes, and discuss practical next steps. Whether your system has a leaking connection or recurring performance issues, contact us to arrange an assessment and understand what your tankless water heater may need.",
       ],
       image: "/images/services/tankless-systems.jpg",
-      imageAlt: "Tankless systems work in Mercer Island",
+      imageAlt: "Tankless water heater work in Mercer Island",
     },
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for tankless systems in Mercer Island",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Mercer Island WA",
       paragraphs: [
-        "On a Mercer Island visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A leaking tankless water heater can raise questions about equipment condition, repair costs, and the possibility of replacement. Private I Plumbing helps Mercer Island homeowners investigate the source of the problem before deciding how to proceed. We assess visible moisture, accessible pipe connections, and relevant system components. We also consider recurring symptoms and the unit's overall condition. If the evidence indicates a repairable issue, we explain the proposed work.",
+        "Homeowners searching for tankless water heater repair or replacement in Mercer Island, WA, deserve clear recommendations grounded in the problem itself. We explain our findings before approved work begins and help you understand the reasoning behind the proposed solution. Private I Plumbing combines professional residential plumbing service with an investigative mindset. Our aim is to identify the cause, explain the options, and help you make an informed decision. Contact us if your tankless water heater leaks or no longer delivers dependable hot water.",
       ],
-      image: "/images/services/expansion-tanks.jpg",
-      imageAlt: "On-site tankless systems investigation in Mercer Island",
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "On-site tankless water heater investigation in Mercer Island",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close tankless systems cases in Mercer Island",
+      heading:
+        "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Mercer Island WA?",
       paragraphs: [
-        "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork.",
-        "For Mercer Island homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A tankless water heater problem can affect household comfort and leave you unsure whether repair or replacement is the right choice. Private I Plumbing helps Mercer Island homeowners investigate leaks, temperature changes, and other equipment concerns before selecting a solution. We begin by reviewing the symptoms and examining accessible components. Our recommendations consider the evidence, equipment condition, and your home's hot water needs. If repair is appropriate, we explain the proposed service.",
+        "If replacement deserves consideration, we discuss installation requirements and factors that may affect system suitability. Choosing a tankless water heater contractor in Mercer Island, WA, should involve clear communication and an understanding of the problem. We explain our findings and answer questions before proceeding with approved work. Every leak tells a story. Private I Plumbing follows the evidence to help you understand what may be happening with your system. Contact us to discuss your tankless water heater concerns and arrange a professional assessment.",
       ],
-      image: "/images/services/water-heaters.jpg",
-      imageAlt: "Closing a tankless systems case in Mercer Island",
+      image: "/images/services/gas-water-heaters.jpg",
+      imageAlt: "Closing a tankless water heater case in Mercer Island",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Tankless systems FAQs · Mercer Island",
-    lede: "Straight answers for Mercer Island homes dealing with tankless systems.",
+    title: "Tankless water heater FAQs · Mercer Island",
+    lede: "Straight answers for Mercer Island homes dealing with tankless water heaters.",
     items: [
       {
         id: "01",
-        question: "Do you handle tankless systems in Mercer Island?",
-        answer: "Yes. Mercer Island is inside our service area. We investigate and complete tankless systems work for Mercer Island homes across Seattle & the Pacific Northwest.",
+        question: "Why Is My Tankless Water Heater Leaking?",
+        answer:
+          "Possible causes include loose fittings, worn seals, damaged valves, corrosion, or pressure-related issues. A professional assessment helps identify the source and determine the appropriate repair.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Mercer Island?",
-        answer: "Urgent water damage and active leaks get priority. Other tankless systems cases in Mercer Island are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can I Repair a Leaking Tankless Water Heater?",
+        answer:
+          "Many leaks can be repaired if the affected components remain serviceable. A plumber can inspect the system and explain whether repair or replacement is more practical.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For tankless systems, that early evidence helps us work the Mercer Island case faster.",
+        question: "What Are Signs of a Failing Tankless Water Heater?",
+        answer:
+          "Warning signs include recurring leaks, inconsistent temperatures, unusual operating sounds, and reduced hot water. An assessment can help identify the underlying cause.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Mercer Island, tankless systems calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "When Should I Consider Replacement?",
+        answer:
+          "Replacement may be worth considering when damage is extensive, problems recur, or repairs become impractical. A professional assessment can help compare the available options.",
+      },
+      {
+        id: "05",
+        question: "Does Private I Plumbing Serve Mercer Island?",
+        answer:
+          "Private I Plumbing assists homeowners with residential tankless water heater concerns. Contact the company to discuss your issue and confirm current service availability in Mercer Island, WA.",
+      },
+      {
+        id: "06",
+        question: "How Can I Reduce Future Water Heater Problems?",
+        answer:
+          "Follow manufacturer maintenance instructions, monitor accessible connections, and investigate unusual symptoms promptly. A qualified plumber can recommend servicing based on your model and water conditions.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a tankless systems case with us in Mercer Island",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Mercer Island homes.",
+    title: "Why Open a Tankless Water Heater Case with Us in Mercer Island?",
+    lede: "Private I Plumbing investigates tankless water heater problems in Mercer Island, helping homeowners understand the cause and evaluate practical service options.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the tankless systems problem before the wrench turns. Mercer Island homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We examine reported symptoms and accessible components before recommending repairs, helping homeowners understand the issue and why the proposed work may be necessary.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the tankless systems case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "We investigate possible causes of leaking connections and inconsistent heating instead of assuming the entire tankless water heater needs replacement.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Mercer Island homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We explain the identified problem, recommended service, and completed work clearly so Mercer Island homeowners understand their plumbing case.",
       },
       {
         step: "04",
-        title: "Mercer Island residential focus",
-        text: "We work Mercer Island homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Mercer Island Residential Focus",
+        text: "We consider the home's plumbing arrangement, equipment condition, and hot water needs when discussing suitable repair or replacement options.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for tankless systems in Mercer Island",
-    paragraphs: ["If tankless systems clues are stacking up in Mercer Island, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/hot-water-recirculation.jpg",
-    imageAlt: "Tankless systems service call in Mercer Island",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Mercer Island WA",
+    paragraphs: [
+      "Water around a tankless water heater may indicate a damaged fitting, faulty valve, or another plumbing problem. Private I Plumbing helps Mercer Island homeowners investigate the source and understand which service may be appropriate. Our team assesses visible symptoms, checks accessible connections, and explains potential repair or replacement options.",
+      "We consider the evidence and equipment condition rather than assuming every leak requires the same solution. Looking for tankless water heater leak repair in Mercer Island, WA? Contact Private I Plumbing to discuss the issue and arrange an assessment. We explain the findings and recommended work so you can make an informed decision. Let us follow the clues, investigate the problem, and help restore dependable hot water to your home.",
+    ],
+    image: "/images/services/electric-water-heaters.jpg",
+    imageAlt: "Tankless water heater service call in Mercer Island",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Tankless systems in Mercer Island & nearby",
-    paragraphs: ["We take tankless systems cases for Mercer Island homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides residential plumbing assistance in Mercer Island and surrounding Washington communities, including Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville.",
+      "Our services address tankless water heater leaks, damaged connections, inconsistent performance, maintenance concerns, and replacement projects. We review the reported symptoms, assess the available evidence, and explain practical options before approved work begins. Service availability and scheduling depend on location and project requirements. Contact Private I Plumbing to discuss your tankless water heater concern and confirm whether service is available for your property.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for tankless systems in Mercer Island",
-    paragraphs: ["Private I Plumbing investigates tankless systems problems in Mercer Island before the wrench turns. Evidence first, then diagnosis, then the fix — so Mercer Island homes get a clear cause and a repair that holds."],
-    image: "/images/services/gas-water-heaters.jpg",
-    imageAlt: "Why choose Private I Plumbing for tankless systems in Mercer Island",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Mercer Island WA?",
+    paragraphs: [
+      "When a tankless water heater leaks, choosing a solution without understanding the cause can lead to unnecessary expense or recurring problems. Private I Plumbing helps Mercer Island homeowners assess their systems and understand the available options through a methodical residential plumbing process. We examine accessible fittings, piping, valves, and relevant components according to the reported symptoms. Then we explain whether repair, maintenance, or replacement may be appropriate.",
+      "Our team explains the proposed work, answers questions, and discusses relevant installation considerations if replacement is being considered. This helps you understand the decision before work proceeds. Private I Plumbing's detective-inspired identity reflects our practical approach: investigate the evidence, identify the cause, and recommend a suitable response. If your Mercer Island home has a leaking or underperforming tankless water heater, contact us to discuss the problem and arrange an assessment.",
+    ],
+    image: "/images/services/water-heater-repair-replacement.jpg",
+    imageAlt:
+      "Why choose Private I Plumbing for tankless water heaters in Mercer Island",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need tankless systems help in Mercer Island?",
-    text: "Tell us what you are seeing. We will investigate tankless systems issues for Mercer Island homes and recommend the right fix.",
+    heading:
+      "Need a Tankless Water Heater Repair or Replace in Mercer Island WA?",
+    text: "Is your tankless water heater leaking or failing to perform consistently? Contact Private I Plumbing to investigate the issue and discuss repair or replacement options in Mercer Island.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,16 +168,18 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Mercer Island case?",
-    text: "Request service or call. We take tankless systems cases across Seattle & the Pacific Northwest, including Mercer Island.",
+    heading: "Ready to Close the Mercer Island Case?",
+    text: "Let Private I Plumbing investigate your tankless water heater problem, explain the evidence, and help you choose a practical repair or replacement solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
     secondaryHref: "tel:+14252209489",
   },
   nearbyEyebrow: "Same case · other jurisdictions",
-  nearbyTitle: "Tankless systems nearby",
-  backLabel: "← All tankless systems areas",
-  metaTitle: "Tankless systems in Mercer Island",
-  metaDescription: "Tankless systems in Mercer Island. Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue. Serving Mercer Island and Seattle & the Pacific Northwest.",
+  nearbyTitle: "Tankless water heaters nearby",
+  backLabel: "← All tankless water heater areas",
+  metaTitle:
+    "Certified Tankless Water Heater Leak Repair or Replacement in Mercer Island, WA | Private I Plumbing",
+  metaDescription:
+    "Need tankless water heater leak repair or replacement in Mercer Island, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
 };

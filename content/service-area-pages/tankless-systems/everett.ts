@@ -2,132 +2,163 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/tankless-systems/everett` */
 export const page: ServiceAreaPageContent = {
-  title: "Tankless systems in Everett",
+  title:
+    "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Everett WA",
   eyebrow: "Open file · Everett",
-  summary: "For Everett residences, tankless systems work starts with the evidence. Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue. Everett service area coverage for water heaters, leaks, gas piping, and other residential plumbing case types.",
+  summary:
+    "Private I Plumbing investigates tankless water heater problems for homeowners throughout Everett, WA. Whether water appears around a fitting or the unit struggles to maintain hot water, we examine the available evidence before recommending service. Our residential plumbing team explains repair and replacement options based on the system's condition. Every leak tells a story, and a careful investigation helps reveal the next step.",
   servingNote: "Serving Everett as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Everett",
   evidence: [
-    "Error or fault codes on the unit",
-    "Cold-water sandwiches or weak hot water",
-    "Scale buildup and hard-water symptoms",
-    "Ignition or combustion-related issues",
-    "Skipped maintenance or filter neglect",
+    "Dripping pipe joints, damp surfaces near the unit, and changes in hot water delivery can indicate trouble. We assess these signs to identify possible causes.",
   ],
   investigationHeading: "Local case work",
-  investigation: "In Everett, we read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure. Local context matters; the method stays consistent.",
+  investigation:
+    "We investigate each Everett service request individually, considering the reported symptoms, visible damage, and system condition before recommending repair, maintenance, or replacement.",
   solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork. For Everett residences, we leave the system working and the case explained.",
+  solution:
+    "Following approved repairs, we check relevant connections and system operation. We explain the completed work and discuss maintenance steps suited to the equipment.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Tankless systems across Everett",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Everett WA?",
       paragraphs: [
-        "Everett is part of our Seattle & the Pacific Northwest jurisdiction. When tankless systems symptoms show up in Everett residences, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Everett service area coverage for water heaters, leaks, gas piping, and other residential plumbing case types. That local context helps us ask better questions, but it never replaces a proper investigation of your tankless systems problem.",
+        "A tankless water heater that leaks or delivers inconsistent hot water can disrupt daily routines. Before choosing a repair, homeowners need to understand whether the cause involves a fitting, valve, damaged line, or another component. Private I Plumbing helps Everett, WA, residents investigate these symptoms and evaluate practical solutions. Our residential plumbing team inspects accessible connections and piping, reviews visible signs of trouble, and considers changes in system performance. We explain whether the evidence points toward a targeted repair, maintenance, or possible replacement.",
+        "If the problem involves a suspected obstruction or damaged line, we assess the situation before recommending further work. Private I Plumbing treats each plumbing problem as a case to solve. From an unexplained drip to a system that struggles to provide reliable hot water, we help homeowners understand the evidence and plan an appropriate response. Every leak tells a story, and we are here to help uncover its cause.",
       ],
       image: "/images/services/tankless-systems.jpg",
-      imageAlt: "Tankless systems work in Everett",
+      imageAlt: "Tankless water heater work in Everett",
     },
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for tankless systems in Everett",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Everett WA",
       paragraphs: [
-        "On a Everett visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "When a tankless water heater leaks, the visible symptom does not always reveal the component responsible. A connection may need attention, a valve may be failing, or the equipment may have a more extensive problem. Private I Plumbing helps Everett homeowners determine which possibilities deserve investigation. Our team assesses the reported symptoms, examines accessible fittings and piping, and considers the unit's overall condition. We explain whether repair is a reasonable option or whether replacement deserves consideration.",
+        "This evaluation helps homeowners understand the decision instead of assuming a new system is always necessary. If you are looking for a tankless water heater repair or replacement contractor in Everett, WA, Private I Plumbing provides clear explanations and practical recommendations. A dependable result starts with a sound diagnosis. Contact Private I Plumbing when your tankless water heater leaks, experiences repeated issues, or no longer performs as expected. We will help investigate the case and explain the next steps toward restoring reliable hot water.",
       ],
-      image: "/images/services/hot-water-recirculation.jpg",
-      imageAlt: "On-site tankless systems investigation in Everett",
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "On-site tankless water heater investigation in Everett",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close tankless systems cases in Everett",
+      heading:
+        "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Everett WA?",
       paragraphs: [
-        "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork.",
-        "For Everett residences, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A tankless water heater can develop problems that are not immediately obvious. Leaks, unusual sounds, and temperature fluctuations may point to different underlying causes. Private I Plumbing helps Everett homeowners investigate these warning signs and understand their service options. We begin by reviewing the reported symptoms and inspecting accessible system components. Based on the evidence, we discuss whether repair, maintenance, or replacement may be appropriate.",
+        "When a new unit is being considered, we can explain relevant installation factors, including existing plumbing connections and household hot water demands. Choosing a residential plumbing contractor in Everett, WA, should involve more than a quick recommendation. Private I Plumbing approaches every service request with a focus on diagnosis, communication, and practical solutions. If your tankless water heater is leaking or failing to deliver consistent hot water, contact us to discuss the issue. We will help you understand the evidence and determine which next steps are appropriate for your home.",
       ],
-      image: "/images/services/expansion-tanks.jpg",
-      imageAlt: "Closing a tankless systems case in Everett",
+      image: "/images/services/gas-water-heaters.jpg",
+      imageAlt: "Closing a tankless water heater case in Everett",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Tankless systems FAQs · Everett",
-    lede: "Straight answers for Everett residences dealing with tankless systems.",
+    title: "Tankless water heater FAQs · Everett",
+    lede: "Straight answers for Everett homes dealing with tankless water heaters.",
     items: [
       {
         id: "01",
-        question: "Do you handle tankless systems in Everett?",
-        answer: "Yes. Everett is inside our service area. We investigate and repair tankless systems for Everett residences across Seattle & the Pacific Northwest.",
+        question: "Why Is My Tankless Water Heater Dripping?",
+        answer:
+          "Dripping can result from a loose connection, worn seal, faulty valve, corrosion, or pressure-related issue. An inspection helps determine where the water originates and what repair may be needed.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Everett?",
-        answer: "Urgent water damage and active leaks get priority. Other tankless systems cases in Everett are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can a Tankless Water Heater Leak Damage My Home?",
+        answer:
+          "Yes, continuing leaks can affect nearby flooring, walls, cabinets, or stored belongings. Address visible moisture promptly and seek professional help if the source is unclear or the leak worsens.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For tankless systems, that early evidence helps us work the Everett case faster.",
+        question: "How Do I Know Whether Repair or Replacement Is Better?",
+        answer:
+          "The decision depends on the damage, equipment condition, repair costs, and recurrence of problems. A plumber can assess the system and explain the practical options.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Everett, tankless systems calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Does a Tankless Water Heater Need Regular Maintenance?",
+        answer:
+          "Maintenance requirements vary by model, water quality, and usage. Follow manufacturer recommendations and consult a qualified professional about the appropriate service schedule for your particular unit.",
+      },
+      {
+        id: "05",
+        question: "Can Private I Plumbing Help With Tankless Water Heater Leaks in Everett?",
+        answer:
+          "Private I Plumbing assists homeowners with residential tankless water heater concerns. Contact the company to discuss your symptoms, confirm current service availability, and arrange an assessment in Everett.",
+      },
+      {
+        id: "06",
+        question: "What Should I Do When My Water Heater Starts Leaking?",
+        answer:
+          "Avoid contact with wet electrical components and seek qualified assistance if the leak is substantial or creates a safety concern. Addressing the problem promptly can help limit further damage.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a tankless systems case with us in Everett",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Everett residences.",
+    title: "Why Open a Tankless Water Heater Case with Us in Everett?",
+    lede: "When hot water equipment develops a leak, Private I Plumbing examines the symptoms and explains the available solutions for Everett homeowners.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the tankless systems problem before the wrench turns. Everett homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We assess the leak and relevant accessible components before recommending service, helping homeowners understand the problem and the reasoning behind the proposed work.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the tankless systems case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "We investigate possible causes of leaking connections and performance changes instead of assuming the entire tankless water heater needs replacement.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Everett residences so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We explain the identified issue, recommended service, and completed work clearly, giving Everett homeowners a useful understanding of their plumbing repair.",
       },
       {
         step: "04",
-        title: "Everett residential focus",
-        text: "We work Everett residences as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Everett Residential Focus",
+        text: "We consider your home's existing plumbing connections, equipment condition, and hot water requirements before discussing suitable repair or replacement options.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for tankless systems in Everett",
-    paragraphs: ["If tankless systems clues are stacking up in Everett, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/gas-water-heaters.jpg",
-    imageAlt: "Tankless systems service call in Everett",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Everett WA",
+    paragraphs: [
+      "Water around your tankless water heater can signal a problem that deserves prompt attention. Private I Plumbing helps Everett homeowners investigate visible leaks, examine accessible connections, and understand whether repair or replacement is the appropriate response. We explain the potential causes and discuss recommended work before proceeding.",
+      "If the equipment has a repairable problem, a targeted service may be appropriate. If repeated failures or extensive damage make replacement worth considering, we can discuss those options with you. Need tankless water heater leak repair in Everett, WA? Contact Private I Plumbing to describe the issue and arrange an assessment. Our investigative approach helps you understand what happened, why it matters, and how to move forward. Every leak leaves clues. Let us investigate yours and help restore dependable hot water to your home.",
+    ],
+    image: "/images/services/electric-water-heaters.jpg",
+    imageAlt: "Tankless water heater service call in Everett",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Tankless systems in Everett & nearby",
-    paragraphs: ["We take tankless systems cases for Everett homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides residential plumbing assistance in Everett and nearby Washington communities, including Arlington, Bellevue, Bothell, Edmonds, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville.",
+      "We help homeowners address tankless water heater leaks, damaged fittings, inconsistent performance, maintenance concerns, and replacement needs. Our process starts with the symptoms and available evidence, followed by clear recommendations for the next step. Scheduling and service availability depend on the property's location and project requirements. Contact Private I Plumbing to discuss your tankless water heater concern and confirm service availability in your area.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for tankless systems in Everett",
-    paragraphs: ["Private I Plumbing investigates tankless systems problems in Everett before the wrench turns. Evidence first, then diagnosis, then the fix — so Everett homes get a clear cause and a repair that holds."],
-    image: "/images/services/water-heaters.jpg",
-    imageAlt: "Why choose Private I Plumbing for tankless systems in Everett",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Everett WA?",
+    paragraphs: [
+      "A tankless water heater problem can leave you uncertain about the cause, the urgency, and the cost-effective way forward. Private I Plumbing helps Everett homeowners work through those questions with a careful approach to residential plumbing diagnosis. We examine accessible connections, piping, valves, and relevant components according to the reported symptoms. Then we explain whether repair, maintenance, or replacement appears appropriate for the system's condition.",
+      "Clear communication remains central throughout the service. We explain the findings, discuss the options, and answer questions before approved work begins. If replacement is being considered, we can discuss the practical factors involved in selecting a suitable tankless system. Private I Plumbing's detective-inspired identity reflects a straightforward service philosophy: investigate the cause before deciding on the solution. If your Everett home has a leaking or underperforming tankless water heater, contact us to discuss the problem and arrange an assessment.",
+    ],
+    image: "/images/services/water-heater-repair-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for tankless water heaters in Everett",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need tankless systems help in Everett?",
-    text: "Tell us what you are seeing. We will investigate tankless systems issues for Everett residences and recommend the right fix.",
+    heading: "Need a Tankless Water Heater Repair or Replace in Everett WA?",
+    text: "A leaking tankless water heater needs a clear diagnosis. Contact Private I Plumbing to investigate your Everett home's problem and discuss appropriate repair or replacement options.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,16 +166,18 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Everett case?",
-    text: "Request service or call. We take tankless systems cases across Seattle & the Pacific Northwest, including Everett.",
+    heading: "Ready to Close the Everett Case?",
+    text: "Let Private I Plumbing investigate your tankless water heater leak, explain the evidence, and help you choose a practical path toward reliable hot water.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
     secondaryHref: "tel:+14252209489",
   },
   nearbyEyebrow: "Same case · other jurisdictions",
-  nearbyTitle: "Tankless systems nearby",
-  backLabel: "← All tankless systems areas",
-  metaTitle: "Tankless systems in Everett",
-  metaDescription: "Tankless systems in Everett. Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue. Eve",
+  nearbyTitle: "Tankless water heaters nearby",
+  backLabel: "← All tankless water heater areas",
+  metaTitle:
+    "Certified Tankless Water Heater Leak Repair or Replacement in Everett, WA | Private I Plumbing",
+  metaDescription:
+    "Need tankless water heater leak repair or replacement in Everett, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
 };

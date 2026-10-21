@@ -12,10 +12,12 @@ export function ServiceDetailPage({
   service,
   areas,
   siblings,
+  relatedCards,
 }: {
   service: Service;
   areas: ServiceArea[];
   siblings: Service[];
+  relatedCards?: Service[];
 }) {
   return (
     <div className="pt-28 pb-24 sm:pt-36 sm:pb-32">
@@ -118,7 +120,61 @@ export function ServiceDetailPage({
           </div>
         </section>
 
-        {siblings.length > 0 ? (
+        {relatedCards && relatedCards.length > 0 ? (
+          <section className="mt-20 border-t border-gold/20 pt-14 sm:mt-24 sm:pt-16">
+            <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
+              Water heater services
+            </p>
+            <h2 className="mt-3 font-display text-4xl leading-[0.9] font-extrabold tracking-[-0.02em] text-paper uppercase sm:text-5xl">
+              Related investigations
+            </h2>
+            <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {relatedCards.map((card, index) => {
+                const number = String(index + 1).padStart(2, "0");
+
+                return (
+                  <li key={card.slug}>
+                    <Link
+                      href={getServiceHref(card)}
+                      className="group relative flex h-full min-h-64 flex-col overflow-hidden bg-panel"
+                    >
+                      <div className="absolute inset-0">
+                        <Image
+                          src={card.image}
+                          alt=""
+                          fill
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                          className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.76,0,0.24,1)] group-hover:scale-110"
+                        />
+                        <span
+                          aria-hidden
+                          className="absolute inset-0 bg-linear-to-t from-ink via-ink/60 to-ink/20"
+                        />
+                        <span
+                          aria-hidden
+                          className="absolute inset-0 bg-gold/0 transition-colors duration-500 group-hover:bg-gold/15"
+                        />
+                      </div>
+                      <div className="relative flex h-full flex-col justify-between p-5 sm:p-6">
+                        <span className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
+                          {number}
+                        </span>
+                        <div>
+                          <h3 className="font-display text-2xl leading-[0.9] font-extrabold tracking-[-0.01em] text-paper uppercase">
+                            {card.name}
+                          </h3>
+                          <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-paper/80">
+                            {card.summary}
+                          </p>
+                        </div>
+                      </div>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        ) : siblings.length > 0 ? (
           <section className="mt-20 border-t border-gold/20 pt-14 sm:mt-24 sm:pt-16">
             <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
               Related cases

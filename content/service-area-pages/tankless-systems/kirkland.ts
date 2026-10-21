@@ -2,132 +2,163 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/tankless-systems/kirkland` */
 export const page: ServiceAreaPageContent = {
-  title: "Tankless systems in Kirkland",
+  title:
+    "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Kirkland WA",
   eyebrow: "Open file · Kirkland",
-  summary: "Kirkland homeowners call us when tankless systems symptoms do not add up. Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue. Kirkland residential calls for hidden leaks, valves, water service, and other plumbing problems that need a clear diagnosis.",
+  summary:
+    "A tankless water heater leak can point to a connection failure, a damaged component, or another plumbing issue. Private I Plumbing helps Kirkland homeowners investigate the evidence, assess the system, and consider repair or replacement. Our approach puts diagnosis first, with practical recommendations for water heater maintenance, leaking pipes, and residential plumbing concerns that deserve a closer look.",
   servingNote: "Serving Kirkland as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Kirkland",
   evidence: [
-    "Error or fault codes on the unit",
-    "Cold-water sandwiches or weak hot water",
-    "Scale buildup and hard-water symptoms",
-    "Ignition or combustion-related issues",
-    "Skipped maintenance or filter neglect",
+    "Moisture around fittings, corrosion, and inconsistent hot water can signal different problems. We assess visible symptoms and accessible connections to help identify the likely source before recommending work.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure. Kirkland jobs get the same case-file discipline we use throughout Seattle & the Pacific Northwest.",
+  investigation:
+    "Every home has its own water-heating setup. We review the affected equipment, examine the reported issue, and explain whether a focused repair, maintenance, or replacement assessment may be appropriate.",
   solutionHeading: "Closing the file",
-  solution: "Closing the Kirkland file: service, repair, or replacement guidance is based on what the unit is telling us, not guesswork.",
+  solution:
+    "After assessing the evidence, we explain the recommended work and why it may help. Our goal is to address the identified concern instead of merely hiding its visible symptoms.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Tankless systems across Kirkland",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Kirkland WA?",
       paragraphs: [
-        "Kirkland is part of our Seattle & the Pacific Northwest jurisdiction. When tankless systems symptoms show up in Kirkland properties, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Kirkland residential calls for hidden leaks, valves, water service, and other plumbing problems that need a clear diagnosis. That local context helps us ask better questions, but it never replaces a proper investigation of your tankless systems problem.",
+        "A tankless water heater should provide hot water without unexplained leaks around the equipment or connected plumbing. When you notice dripping, damp surfaces, or reduced performance, Private I Plumbing can help investigate the issue at your Kirkland home. The visible water may not reveal where the leak began. A loose fitting, worn seal, damaged supply line, valve, or internal component could be involved. Water can also travel along a pipe before collecting in a noticeable spot.",
+        "Our approach considers the reported symptoms and accessible evidence to help narrow down the likely source. Private I Plumbing treats each plumbing concern as a case to investigate. We discuss the evidence and potential solutions in straightforward language, helping you understand what needs attention. Contact our team to ask about tankless water heater repair or replacement service in Kirkland, WA, and confirm current availability and relevant qualifications.",
       ],
       image: "/images/services/tankless-systems.jpg",
-      imageAlt: "Tankless systems work in Kirkland",
+      imageAlt: "Tankless water heater work in Kirkland",
     },
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for tankless systems in Kirkland",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Kirkland WA",
       paragraphs: [
-        "On a Kirkland visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "When a tankless water heater starts leaking, the immediate question is whether a repair will resolve the problem or replacement is the more practical choice. Private I Plumbing helps Kirkland homeowners evaluate the situation by considering the source of the leak, the equipment’s condition, and the possibility of recurring issues. Some problems involve a serviceable fitting or replaceable component. Others may indicate extensive deterioration or repeated failures that make replacement worth assessing.",
+        "We explain the potential options and the reasoning behind the proposed work instead of assuming every leak requires the same solution. If a new unit is needed, it should suit the home’s hot-water demand and installation requirements. Private I Plumbing helps homeowners approach repair and replacement decisions with a clearer understanding of the evidence. We can discuss tankless water heater leak repair, maintenance, replacement planning, and related residential plumbing concerns in Kirkland. Contact our team to describe the issue and ask about service options for your property.",
       ],
-      image: "/images/services/expansion-tanks.jpg",
-      imageAlt: "On-site tankless systems investigation in Kirkland",
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "On-site tankless water heater investigation in Kirkland",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close tankless systems cases in Kirkland",
+      heading:
+        "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Kirkland WA?",
       paragraphs: [
-        "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork.",
-        "For Kirkland properties, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "Choosing a contractor for a tankless water heater problem starts with understanding the work your home needs. Private I Plumbing helps Kirkland residents investigate leaks, damaged connections, and changes in hot-water performance before deciding how to proceed. The assessment may consider moisture near the unit, corrosion around fittings, reduced water flow, or signs of a recurring leak. These symptoms can have different causes, so the solution should follow an appropriate inspection.",
+        "Depending on the evidence, the next step may involve repairing a connection, replacing a component, investigating a restriction, or evaluating the unit for replacement. Installation requires careful attention to compatibility and manufacturer requirements. Depending on the system, the work may involve water lines, venting, gas supply, or electrical connections. Private I Plumbing emphasizes clear explanations and practical recommendations. Contact us about tankless water heater repair or replacement in Kirkland, WA, and confirm current service availability before arranging work.",
       ],
-      image: "/images/services/water-heaters.jpg",
-      imageAlt: "Closing a tankless systems case in Kirkland",
+      image: "/images/services/gas-water-heaters.jpg",
+      imageAlt: "Closing a tankless water heater case in Kirkland",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Tankless systems FAQs · Kirkland",
-    lede: "Straight answers for Kirkland properties dealing with tankless systems.",
+    title: "Tankless water heater FAQs · Kirkland",
+    lede: "Straight answers for Kirkland homes dealing with tankless water heaters.",
     items: [
       {
         id: "01",
-        question: "Do you handle tankless systems in Kirkland?",
-        answer: "Yes. Kirkland is inside our service area. We investigate and repair tankless systems for Kirkland properties across Seattle & the Pacific Northwest.",
+        question: "What causes a tankless water heater to leak in Kirkland?",
+        answer:
+          "Possible causes include loose fittings, worn seals, corrosion, damaged supply lines, or faulty components. An inspection can help identify the likely source and suitable repair.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Kirkland?",
-        answer: "Urgent water damage and active leaks get priority. Other tankless systems cases in Kirkland are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can a leaking tankless water heater be repaired?",
+        answer:
+          "Yes, some leaks involve serviceable connections or components. The right approach depends on the source, the extent of damage, and the unit’s condition.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For tankless systems, that early evidence helps us work the Kirkland case faster.",
+        question: "When should I consider replacing my water heater?",
+        answer:
+          "Replacement may be worth evaluating if the unit has recurring leaks, extensive damage, or repeated failures. A professional assessment can help compare options.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Kirkland, tankless systems calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Can restricted plumbing affect tankless water heater performance?",
+        answer:
+          "Yes. Restricted water flow can affect system operation. A qualified professional can investigate the plumbing and determine whether cleaning, repair, or further testing is appropriate.",
+      },
+      {
+        id: "05",
+        question: "Is maintenance important for a tankless water heater?",
+        answer:
+          "Maintenance needs depend on the unit, water conditions, and manufacturer guidance. Follow the recommended schedule and arrange qualified service when necessary.",
+      },
+      {
+        id: "06",
+        question: "How can I arrange service in Kirkland?",
+        answer:
+          "Contact Private I Plumbing with your location and a description of the issue. Confirm service availability, relevant qualifications, and the proposed work before scheduling.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a tankless systems case with us in Kirkland",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Kirkland properties.",
+    title: "Why Open a Tankless Water Heater Case with Us in Kirkland?",
+    lede: "Private I Plumbing helps Kirkland homeowners investigate tankless water heater concerns through evidence-led assessment, straightforward explanations, and practical repair or replacement recommendations.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the tankless systems problem before the wrench turns. Kirkland homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We review the reported symptoms and accessible plumbing components to help identify the likely source before recommending a solution.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the tankless systems case is identified.",
+        title: "Follow the Evidence",
+        text: "Visible moisture may not reveal where the leak began. We consider nearby connections and equipment conditions when assessing possible causes.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Kirkland properties so you know what was found and what was done.",
+        title: "Clear Repair Options",
+        text: "We explain the potential repair and replacement paths so you can understand the proposed work and make an informed decision.",
       },
       {
         step: "04",
-        title: "Kirkland residential focus",
-        text: "We work Kirkland properties as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Kirkland Residential Focus",
+        text: "We consider the existing water heater, plumbing layout, and household needs when discussing possible solutions for your property.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for tankless systems in Kirkland",
-    paragraphs: ["If tankless systems clues are stacking up in Kirkland, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/hot-water-recirculation.jpg",
-    imageAlt: "Tankless systems service call in Kirkland",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Kirkland WA",
+    paragraphs: [
+      "Water near your tankless water heater is a clue worth investigating. Private I Plumbing helps Kirkland homeowners understand possible causes and decide whether the issue may require a repair, further inspection, or replacement assessment. When contacting us, describe where the water appears, when you first noticed it, and whether the hot-water supply has changed. These details can help establish the case.",
+      "If the leak is active or water is near electrical components, avoid touching wet equipment and follow the manufacturer’s safety instructions. Our focus is to identify the likely source and explain a practical response. Depending on the findings, the service may involve a leaking connection, damaged plumbing line, maintenance concern, or replacement planning. Contact Private I Plumbing to discuss your Kirkland tankless water heater problem and ask about the options available for your home.",
+    ],
+    image: "/images/services/electric-water-heaters.jpg",
+    imageAlt: "Tankless water heater service call in Kirkland",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Tankless systems in Kirkland & nearby",
-    paragraphs: ["We take tankless systems cases for Kirkland homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing serves selected communities across the greater Puget Sound region, subject to current availability. Our service areas include Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville, Washington.",
+      "Homeowners can ask about tankless water heater leak repair, damaged connections, maintenance, restricted plumbing lines, and replacement assessments. Because each property has a different installation and equipment setup, we consider the individual issue before discussing possible work. When you contact us, provide your location and a short description of the symptoms. We can confirm whether service is available at your address and explain the next steps for your tankless water heater case.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for tankless systems in Kirkland",
-    paragraphs: ["Private I Plumbing investigates tankless systems problems in Kirkland before the wrench turns. Evidence first, then diagnosis, then the fix — so Kirkland homes get a clear cause and a repair that holds."],
-    image: "/images/services/gas-water-heaters.jpg",
-    imageAlt: "Why choose Private I Plumbing for tankless systems in Kirkland",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Kirkland WA?",
+    paragraphs: [
+      "Private I Plumbing approaches residential plumbing through investigation rather than assumptions. For Kirkland homeowners, a tankless water heater leak may involve a connection, valve, supply line, or internal component. In other cases, inconsistent hot water or reduced flow may point to a separate plumbing or equipment concern. We consider the reported symptoms and accessible evidence to help narrow down the likely cause. A focused repair may be suitable when the issue involves a serviceable component.",
+      "Extensive damage or repeated leaks may make replacement worth evaluating. We explain the reasoning behind the proposed work so you can compare your options with a clearer understanding of the situation. Replacement planning should also account for the property’s hot-water needs and the system’s installation requirements. Confirm the contractor’s qualifications and the scope of work before proceeding. Contact Private I Plumbing to discuss tankless water heater repair, maintenance, or replacement in Kirkland, WA, and take the next step toward resolving the issue.",
+    ],
+    image: "/images/services/water-heater-repair-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for tankless water heaters in Kirkland",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need tankless systems help in Kirkland?",
-    text: "Tell us what you are seeing. We will investigate tankless systems issues for Kirkland properties and recommend the right fix.",
+    heading: "Need a Tankless Water Heater Repair or Replace in Kirkland WA?",
+    text: "If your tankless water heater is leaking, do not leave the cause to guesswork. Contact Private I Plumbing to discuss the issue, explore repair options, and determine whether replacement deserves consideration.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,16 +166,18 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Kirkland case?",
-    text: "Request service or call. We take tankless systems cases across Seattle & the Pacific Northwest, including Kirkland.",
+    heading: "Ready to Close the Kirkland Case?",
+    text: "Let Private I Plumbing investigate your tankless water heater problem in Kirkland. Contact us to discuss the evidence, review repair options, and plan your next step.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
     secondaryHref: "tel:+14252209489",
   },
   nearbyEyebrow: "Same case · other jurisdictions",
-  nearbyTitle: "Tankless systems nearby",
-  backLabel: "← All tankless systems areas",
-  metaTitle: "Tankless systems in Kirkland",
-  metaDescription: "Tankless systems in Kirkland. Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue. Ki",
+  nearbyTitle: "Tankless water heaters nearby",
+  backLabel: "← All tankless water heater areas",
+  metaTitle:
+    "Certified Tankless Water Heater Leak Repair or Replacement in Kirkland, WA | Private I Plumbing",
+  metaDescription:
+    "Need tankless water heater leak repair or replacement in Kirkland, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
 };

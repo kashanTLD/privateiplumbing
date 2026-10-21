@@ -2,132 +2,163 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/tankless-systems/seattle` */
 export const page: ServiceAreaPageContent = {
-  title: "Tankless systems in Seattle",
+  title:
+    "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Seattle WA",
   eyebrow: "Open file · Seattle",
-  summary: "Tankless systems cases in Seattle: Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue. Residential plumbing investigations across Seattle — from aging service lines to water heaters, drains, and pressure cases.",
+  summary:
+    "When a tankless water heater leaks, the source may be a connection, valve, supply line, or internal component. Private I Plumbing helps Seattle homeowners investigate the evidence, understand the condition of their equipment, and evaluate repair or replacement. We focus on clear diagnosis and practical recommendations that address the plumbing problem rather than simply covering up its visible signs.",
   servingNote: "Serving Seattle as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Seattle",
   evidence: [
-    "Error or fault codes on the unit",
-    "Cold-water sandwiches or weak hot water",
-    "Scale buildup and hard-water symptoms",
-    "Ignition or combustion-related issues",
-    "Skipped maintenance or filter neglect",
+    "Water near the unit, corroded fittings, and changing hot-water performance can point to different issues. We assess the symptoms and accessible plumbing before recommending a course of action.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure. For Seattle homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:
+    "Seattle homes have varied plumbing layouts and water-heating systems. We review the affected setup, identify concerns that warrant attention, and explain whether repair or replacement may be appropriate.",
   solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork. That close applies to Seattle files as well.",
+  solution:
+    "After assessing the issue, we explain the recommended work and what it is intended to address. Our focus is a clear plan based on the evidence.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Tankless systems across Seattle",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Seattle WA?",
       paragraphs: [
-        "Seattle is part of our Seattle & the Pacific Northwest jurisdiction. When tankless systems symptoms show up in Seattle homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Residential plumbing investigations across Seattle — from aging service lines to water heaters, drains, and pressure cases. That local context helps us ask better questions, but it never replaces a proper investigation of your tankless systems problem.",
+        "A leaking tankless water heater can create concern about water damage, system performance, and the cost of future repairs. Private I Plumbing helps Seattle homeowners investigate the problem and understand which parts of the plumbing system may need attention. The visible drip does not always reveal the original source. Water can travel along pipes or equipment surfaces before collecting below the leak. Our approach considers the location of the moisture, the reported symptoms, and accessible connections, valves, and supply lines.",
+        "This helps narrow down whether the concern involves the water heater itself or nearby plumbing. Private I Plumbing brings an investigative mindset to residential plumbing service in Seattle. We explain the issue and proposed work in practical language, helping you make an informed decision. Contact us to ask about service availability and the qualifications relevant to your tankless water heater repair or replacement project.",
       ],
       image: "/images/services/tankless-systems.jpg",
-      imageAlt: "Tankless systems work in Seattle",
+      imageAlt: "Tankless water heater work in Seattle",
     },
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for tankless systems in Seattle",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Seattle WA",
       paragraphs: [
-        "On a Seattle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "When a tankless water heater leaks, deciding between repair and replacement can feel like another problem to solve. Private I Plumbing helps Seattle homeowners evaluate the situation by examining the reported symptoms and considering the condition of the unit and connected plumbing. Some leaks involve a fitting or component that can be serviced. Other cases may involve extensive deterioration, repeated failures, or equipment that no longer meets the household’s needs.",
+        "Depending on the model, the work may involve venting, fuel supply, electrical connections, and manufacturer specifications. These factors should be reviewed by an appropriately qualified professional. Private I Plumbing helps homeowners approach the decision with a clearer understanding of the evidence and the proposed scope of work. Whether you need tankless water heater leak repair, maintenance, or replacement planning, contact us to discuss your Seattle property and confirm available service options.",
       ],
-      image: "/images/services/expansion-tanks.jpg",
-      imageAlt: "On-site tankless systems investigation in Seattle",
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "On-site tankless water heater investigation in Seattle",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close tankless systems cases in Seattle",
+      heading:
+        "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Seattle WA?",
       paragraphs: [
-        "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork.",
-        "For Seattle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "Seattle homeowners can encounter tankless water heater problems that are not easy to diagnose from a quick glance. A leak may come from a connection, a valve, a supply line, or an internal component. Private I Plumbing helps investigate these concerns and explain which solutions may fit the condition of the system. The assessment starts with the symptoms. Visible moisture, corrosion, reduced water flow, or inconsistent hot water can each provide useful clues.",
+        "We consider the reported problem and accessible components to help determine whether a targeted repair, additional testing, maintenance, or replacement assessment is appropriate. Private I Plumbing aims to make the investigation understandable from the first conversation through the proposed work. We explain the evidence and discuss practical options rather than relying on assumptions. Contact our team about tankless water heater repair or replacement in Seattle, WA, and ask about current service availability.",
       ],
-      image: "/images/services/water-heaters.jpg",
-      imageAlt: "Closing a tankless systems case in Seattle",
+      image: "/images/services/gas-water-heaters.jpg",
+      imageAlt: "Closing a tankless water heater case in Seattle",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Tankless systems FAQs · Seattle",
-    lede: "Straight answers for Seattle homes dealing with tankless systems.",
+    title: "Tankless water heater FAQs · Seattle",
+    lede: "Straight answers for Seattle homes dealing with tankless water heaters.",
     items: [
       {
         id: "01",
-        question: "Do you handle tankless systems in Seattle?",
-        answer: "Yes. Seattle is inside our service area. We investigate and repair tankless systems for Seattle homes across Seattle & the Pacific Northwest.",
+        question: "What should I do when my tankless water heater leaks in Seattle?",
+        answer:
+          "Avoid touching wet electrical components and follow the manufacturer’s safety guidance. Arrange a professional assessment to identify the source and determine the appropriate response.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Seattle?",
-        answer: "Urgent water damage and active leaks get priority. Other tankless systems cases in Seattle are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Why is water collecting beneath my tankless water heater?",
+        answer:
+          "The source may be a fitting, valve, supply line, internal component, or nearby plumbing. Water can travel before collecting, so inspection is important.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For tankless systems, that early evidence helps us work the Seattle case faster.",
+        question: "Can you repair a leaking tankless water heater instead of replacing it?",
+        answer:
+          "Some leaks involve serviceable connections or components. Whether repair is practical depends on the source, extent of damage, and condition of the equipment.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Seattle, tankless systems calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "What causes low water flow from a tankless water heater?",
+        answer:
+          "Possible causes include plumbing restrictions, equipment problems, or other system issues. A qualified professional can investigate the symptoms and recommend appropriate testing or repairs.",
+      },
+      {
+        id: "05",
+        question: "How do I choose a water heater replacement contractor?",
+        answer:
+          "Ask about relevant qualifications, experience with the system type, installation requirements, written estimates, and the scope of work before approving a replacement.",
+      },
+      {
+        id: "06",
+        question: "How can I arrange service in Seattle?",
+        answer:
+          "Contact Private I Plumbing with your address area and a description of the problem. Confirm service availability and discuss the recommended inspection before scheduling work.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a tankless systems case with us in Seattle",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Seattle homes.",
+    title: "Why Open a Tankless Water Heater Case with Us in Seattle?",
+    lede: "Private I Plumbing helps Seattle homeowners investigate tankless water heater concerns through evidence-led assessment, understandable recommendations, and attention to the plumbing issue behind the visible symptoms.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the tankless systems problem before the wrench turns. Seattle homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We review the reported symptoms and accessible components to help establish the likely source before recommending a repair.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the tankless systems case is identified.",
+        title: "Trace the Leak",
+        text: "Water can travel away from its origin. We consider nearby plumbing and visible clues rather than relying only on the location of a puddle.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Seattle homes so you know what was found and what was done.",
+        title: "Repair or Replace",
+        text: "We explain when a targeted repair may be practical and when the system’s condition makes replacement worth evaluating.",
       },
       {
         step: "04",
-        title: "Seattle residential focus",
-        text: "We work Seattle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Seattle Residential Focus",
+        text: "We consider each property’s equipment and plumbing arrangement when discussing potential solutions for tankless water heater problems.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for tankless systems in Seattle",
-    paragraphs: ["If tankless systems clues are stacking up in Seattle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/hot-water-recirculation.jpg",
-    imageAlt: "Tankless systems service call in Seattle",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Seattle WA",
+    paragraphs: [
+      "If you discover water around your tankless water heater, take the issue seriously and avoid guessing at the cause. Private I Plumbing helps Seattle homeowners investigate leaks and understand whether the problem may require a repair, further inspection, or system replacement. When you contact us, describe where the water is collecting, when you first noticed it, and whether hot-water delivery has changed.",
+      "Mention any recent plumbing work if it may be relevant. If water is near electrical components, do not touch the wet equipment; follow the manufacturer’s safety instructions and seek qualified help. Our aim is to identify the likely source and explain the options. We can discuss available service for leaking connections, damaged plumbing, and tankless water heater replacement assessments. Contact Private I Plumbing to talk through your Seattle plumbing concern and plan an appropriate next step.",
+    ],
+    image: "/images/services/electric-water-heaters.jpg",
+    imageAlt: "Tankless water heater service call in Seattle",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Tankless systems in Seattle & nearby",
-    paragraphs: ["We take tankless systems cases for Seattle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing serves selected communities across the greater Puget Sound region, depending on current availability. Our service-area list includes Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville, Washington.",
+      "Homeowners can ask about tankless water heater leak repair, damaged connections, maintenance, plumbing line concerns, and replacement assessments. Since every property has its own equipment and installation requirements, we consider the specific problem before discussing a solution. When contacting us, provide your location and describe the symptoms you have noticed. We can confirm current service coverage and help you understand the next steps for your tankless water heater case.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for tankless systems in Seattle",
-    paragraphs: ["Private I Plumbing investigates tankless systems problems in Seattle before the wrench turns. Evidence first, then diagnosis, then the fix — so Seattle homes get a clear cause and a repair that holds."],
-    image: "/images/services/gas-water-heaters.jpg",
-    imageAlt: "Why choose Private I Plumbing for tankless systems in Seattle",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Seattle WA?",
+    paragraphs: [
+      "Private I Plumbing brings an investigative mindset to residential plumbing. For Seattle homeowners, a tankless water heater leak may involve a loose connection, damaged line, valve, or component inside the unit. Moisture can also appear away from the original source, making it important to consider the surrounding plumbing. We focus on understanding the symptoms and explaining the likely causes in clear language. Repair and replacement are different decisions. A limited issue may be resolved through a targeted repair, while repeated leaks or significant deterioration may justify evaluating a new system.",
+      "We discuss the options based on the available evidence and the equipment’s condition. We also recognize that replacement work must suit the property and follow the selected system’s requirements. Confirm the relevant contractor qualifications and proposed scope before authorizing work. Contact Private I Plumbing to discuss tankless water heater repair, maintenance, or replacement in Seattle. We will help you consider the case and identify a practical next step.",
+    ],
+    image: "/images/services/water-heater-repair-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for tankless water heaters in Seattle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need tankless systems help in Seattle?",
-    text: "Tell us what you are seeing. We will investigate tankless systems issues for Seattle homes and recommend the right fix.",
+    heading: "Need a Tankless Water Heater Repair or Replace in Seattle WA?",
+    text: "A leak should not remain an unsolved case. Contact Private I Plumbing to discuss tankless water heater repair or replacement in Seattle and learn which next steps may suit your plumbing problem.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,16 +166,18 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Seattle case?",
-    text: "Request service or call. We take tankless systems cases across Seattle & the Pacific Northwest, including Seattle.",
+    heading: "Ready to Close the Seattle Case?",
+    text: "Every leak leaves clues. Contact Private I Plumbing to investigate your Seattle tankless water heater problem and discuss the right repair or replacement path.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
     secondaryHref: "tel:+14252209489",
   },
   nearbyEyebrow: "Same case · other jurisdictions",
-  nearbyTitle: "Tankless systems nearby",
-  backLabel: "← All tankless systems areas",
-  metaTitle: "Tankless systems in Seattle",
-  metaDescription: "Tankless systems in Seattle. Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue. Res",
+  nearbyTitle: "Tankless water heaters nearby",
+  backLabel: "← All tankless water heater areas",
+  metaTitle:
+    "Certified Tankless Water Heater Leak Repair or Replacement in Seattle, WA | Private I Plumbing",
+  metaDescription:
+    "Need tankless water heater leak repair or replacement in Seattle, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
 };

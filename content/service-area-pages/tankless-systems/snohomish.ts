@@ -2,132 +2,163 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/tankless-systems/snohomish` */
 export const page: ServiceAreaPageContent = {
-  title: "Tankless systems in Snohomish",
+  title:
+    "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Snohomish WA",
   eyebrow: "Open file · Snohomish",
-  summary: "Tankless systems cases in Snohomish: Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue. Snohomish WA residential plumbing: when water, pressure, or drainage does not add up, we open the file.",
+  summary:
+    "A tankless water heater leak needs a clear diagnosis before a repair plan can be chosen. Private I Plumbing helps Snohomish homeowners investigate water around the unit, assess connected plumbing, and consider repair or replacement options. We focus on finding the likely cause, explaining the evidence, and helping you choose a practical response for your home’s water-heating needs.",
   servingNote: "Serving Snohomish as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Snohomish",
   evidence: [
-    "Error or fault codes on the unit",
-    "Cold-water sandwiches or weak hot water",
-    "Scale buildup and hard-water symptoms",
-    "Ignition or combustion-related issues",
-    "Skipped maintenance or filter neglect",
+    "Dripping connections, corrosion, damp surfaces, or changes in hot-water delivery can indicate different issues. We examine the available clues to help narrow down the source.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure. For Snohomish homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:
+    "The unit’s condition and the surrounding plumbing help determine the next step. We assess the reported problem and explain whether repair, maintenance, or replacement should be considered.",
   solutionHeading: "Closing the file",
-  solution: "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork. That close applies to Snohomish files as well.",
+  solution:
+    "Once the likely cause has been assessed, we explain the recommended work and what it should address. Clear communication helps homeowners understand the resolution plan.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Tankless systems across Snohomish",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Snohomish WA?",
       paragraphs: [
-        "Snohomish is part of our Seattle & the Pacific Northwest jurisdiction. When tankless systems symptoms show up in Snohomish homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Snohomish WA residential plumbing: when water, pressure, or drainage does not add up, we open the file. That local context helps us ask better questions, but it never replaces a proper investigation of your tankless systems problem.",
+        "Water around a tankless water heater can leave homeowners wondering whether the unit, a connection, or nearby plumbing has failed. Private I Plumbing helps Snohomish residents investigate the symptoms and understand which components may need attention. A visible drip is only a starting clue. Water may travel along a pipe or surface before reaching the floor, so the apparent location does not always reveal the original source. Possible causes include loose fittings, worn seals, corrosion, damaged supply lines, or a faulty component.",
+        "We consider the reported symptoms and accessible evidence to help narrow down the issue. Private I Plumbing uses an investigative approach to make residential plumbing problems easier to understand. We explain the likely cause and discuss potential next steps without relying on guesswork. Contact us to ask about tankless water heater repair or replacement service in Snohomish, WA, and confirm current availability and relevant qualifications.",
       ],
       image: "/images/services/tankless-systems.jpg",
-      imageAlt: "Tankless systems work in Snohomish",
+      imageAlt: "Tankless water heater work in Snohomish",
     },
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for tankless systems in Snohomish",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Snohomish WA",
       paragraphs: [
-        "On a Snohomish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We read the system’s clues — codes, flow, temperature rise, and service history — to separate a maintenance issue from a component or installation failure.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "When a tankless water heater develops a leak, a homeowner needs to understand both the immediate problem and the long-term options. Private I Plumbing helps Snohomish residents evaluate whether repairing the affected component is practical or whether replacement should be considered. If a new unit is needed, the installation must match the household’s hot-water demand and the property’s existing setup. Depending on the model, relevant requirements may include water connections, venting, gas supply, electrical service, and manufacturer specifications.",
+        "An appropriately qualified professional should review these factors before installation. Private I Plumbing aims to make the process clear, from identifying the likely issue to discussing the scope of work. We can help you explore tankless water heater repair, replacement planning, and related residential plumbing needs in Snohomish. Contact our team to describe the problem and ask about the service options available for your home.",
       ],
-      image: "/images/services/expansion-tanks.jpg",
-      imageAlt: "On-site tankless systems investigation in Snohomish",
+      image: "/images/services/water-heaters.jpg",
+      imageAlt: "On-site tankless water heater investigation in Snohomish",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close tankless systems cases in Snohomish",
+      heading:
+        "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Snohomish WA?",
       paragraphs: [
-        "Service, repair, or replacement guidance is based on what the unit is telling us, not guesswork.",
-        "For Snohomish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A tankless water heater problem can have several possible causes, and the right repair depends on identifying the one affecting your home. Private I Plumbing helps Snohomish homeowners investigate leaks, damaged connections, and changes in hot-water performance before deciding on a solution. The assessment begins with the reported symptoms and visible evidence. Moisture around a fitting, corrosion, reduced water flow, or recurring leaks can each point toward different concerns.",
+        "Depending on the findings, a suitable next step may be a focused repair, component replacement, further testing, maintenance, or an evaluation of the entire system. Private I Plumbing emphasizes clear explanations so homeowners understand the issue and their choices. We discuss the evidence and outline the next steps rather than making unsupported promises. Contact us to ask about tankless water heater repair or replacement in Snohomish, WA, and confirm which services are currently available.",
       ],
-      image: "/images/services/water-heaters.jpg",
-      imageAlt: "Closing a tankless systems case in Snohomish",
+      image: "/images/services/gas-water-heaters.jpg",
+      imageAlt: "Closing a tankless water heater case in Snohomish",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
-    title: "Tankless systems FAQs · Snohomish",
-    lede: "Straight answers for Snohomish homes dealing with tankless systems.",
+    title: "Tankless water heater FAQs · Snohomish",
+    lede: "Straight answers for Snohomish homes dealing with tankless water heaters.",
     items: [
       {
         id: "01",
-        question: "Do you handle tankless systems in Snohomish?",
-        answer: "Yes. Snohomish is inside our service area. We investigate and complete tankless systems work for Snohomish homes across Seattle & the Pacific Northwest.",
+        question: "What causes tankless water heater leaks in Snohomish?",
+        answer:
+          "Potential causes include loose fittings, worn seals, corrosion, damaged lines, or a faulty component. An inspection can help identify the likely source.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Snohomish?",
-        answer: "Urgent water damage and active leaks get priority. Other tankless systems cases in Snohomish are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can a small leak cause water damage?",
+        answer:
+          "It can, particularly if moisture continues unnoticed or reaches nearby building materials. Investigating the source promptly can help determine what action is needed.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For tankless systems, that early evidence helps us work the Snohomish case faster.",
+        question: "Can I repair the water heater myself?",
+        answer:
+          "Water heater repairs may involve pressurized plumbing, electricity, gas, or specialized components. Follow manufacturer safety guidance and seek a qualified professional for appropriate repairs.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Snohomish, tankless systems calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "How do I decide between repair and replacement?",
+        answer:
+          "Consider the source of the leak, the unit’s condition, recurring problems, and the proposed repair scope. A professional assessment can help compare the options.",
+      },
+      {
+        id: "05",
+        question: "Can a tankless water heater’s lines become restricted?",
+        answer:
+          "Restrictions can affect water flow and system performance. A qualified professional can investigate the plumbing and determine whether cleaning, repair, or further testing is appropriate.",
+      },
+      {
+        id: "06",
+        question: "How do I request service in Snohomish?",
+        answer:
+          "Contact Private I Plumbing with your location and a description of the problem. Confirm service availability, relevant qualifications, and the proposed scope before approving work.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a tankless systems case with us in Snohomish",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Snohomish homes.",
+    title: "Why Open a Tankless Water Heater Case with Us in Snohomish?",
+    lede: "Private I Plumbing helps Snohomish homeowners investigate tankless water heater leaks through careful assessment, clear communication, and practical recommendations based on the condition of the equipment and plumbing.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the tankless systems problem before the wrench turns. Snohomish homes deserve a clear cause, not a hopeful swap.",
+        title: "Look Beyond the Drip",
+        text: "We consider the reported symptoms and accessible components to help identify the likely source rather than relying on the visible water alone.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the tankless systems case is identified.",
+        title: "Assess the Equipment",
+        text: "The unit’s condition and the state of its connections help guide whether repair or replacement deserves consideration.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Snohomish homes so you know what was found and what was done.",
+        title: "Explain the Solution",
+        text: "We discuss the proposed work and its purpose, helping homeowners understand the next steps before proceeding.",
       },
       {
         step: "04",
-        title: "Snohomish residential focus",
-        text: "We work Snohomish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Snohomish Residential Focus",
+        text: "We consider the home’s water-heating setup and plumbing requirements when discussing options for a leaking tankless water heater.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for tankless systems in Snohomish",
-    paragraphs: ["If tankless systems clues are stacking up in Snohomish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/hot-water-recirculation.jpg",
-    imageAlt: "Tankless systems service call in Snohomish",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Snohomish WA",
+    paragraphs: [
+      "Do you see water around your tankless water heater? Private I Plumbing helps Snohomish homeowners investigate the source and understand whether the issue may require repair, additional inspection, or replacement. When you contact us, explain where the water appears, when the leak started, and whether the unit’s performance has changed. Mention any visible corrosion or recent plumbing work if relevant.",
+      "If the leak is active or water is near electrical components, avoid touching the equipment and follow the manufacturer’s safety guidance. Our aim is to identify the likely cause and explain the next step. Depending on the findings, the service may involve a leaking connection, damaged line, maintenance concern, or replacement assessment. Contact Private I Plumbing to discuss your Snohomish property and ask about available tankless water heater services.",
+    ],
+    image: "/images/services/electric-water-heaters.jpg",
+    imageAlt: "Tankless water heater service call in Snohomish",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Tankless systems in Snohomish & nearby",
-    paragraphs: ["We take tankless systems cases for Snohomish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing serves selected communities across the greater Puget Sound region, depending on current service availability. Our service areas include Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville, Washington.",
+      "Homeowners can ask about tankless water heater leak repair, damaged supply connections, maintenance, plumbing line concerns, and replacement assessments. Since each home has its own equipment and installation requirements, we consider the reported issue before discussing possible work. When you contact us, provide your location and a brief description of the symptoms. We can confirm current service coverage and help you understand the next step for your tankless water heater case.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for tankless systems in Snohomish",
-    paragraphs: ["Private I Plumbing investigates tankless systems problems in Snohomish before the wrench turns. Evidence first, then diagnosis, then the fix — so Snohomish homes get a clear cause and a repair that holds."],
-    image: "/images/services/gas-water-heaters.jpg",
-    imageAlt: "Why choose Private I Plumbing for tankless systems in Snohomish",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Snohomish WA?",
+    paragraphs: [
+      "Private I Plumbing is built around a simple principle: every leak tells a story. Our investigative approach helps homeowners understand the likely cause of a plumbing problem before deciding how to resolve it. For Snohomish residents, a tankless water heater leak may involve a fitting, valve, damaged supply line, or internal component. A drop in water flow or inconsistent hot water may indicate another issue.",
+      "We consider the reported symptoms and accessible evidence to help narrow down the possibilities and explain the next steps. We also recognize that replacement requires suitable equipment and correct installation. Homeowners should confirm relevant contractor qualifications and applicable requirements before approving the work. Contact Private I Plumbing to discuss tankless water heater repair, maintenance, or replacement in Snohomish, WA. We will help you examine the issue and consider a practical plan for moving forward.",
+    ],
+    image: "/images/services/water-heater-repair-replacement.jpg",
+    imageAlt: "Why choose Private I Plumbing for tankless water heaters in Snohomish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need tankless systems help in Snohomish?",
-    text: "Tell us what you are seeing. We will investigate tankless systems issues for Snohomish homes and recommend the right fix.",
+    heading: "Need a Tankless Water Heater Repair or Replace in Snohomish WA?",
+    text: "Every leak leaves evidence. Contact Private I Plumbing to investigate your tankless water heater problem in Snohomish, review the possible solutions, and determine whether repair or replacement fits your situation.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,16 +166,18 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Snohomish case?",
-    text: "Request service or call. We take tankless systems cases across Seattle & the Pacific Northwest, including Snohomish.",
+    heading: "Ready to Close the Snohomish Case?",
+    text: "Let Private I Plumbing investigate the clues behind your Snohomish tankless water heater leak. Contact us to discuss your options and plan the next step.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
     secondaryHref: "tel:+14252209489",
   },
   nearbyEyebrow: "Same case · other jurisdictions",
-  nearbyTitle: "Tankless systems nearby",
-  backLabel: "← All tankless systems areas",
-  metaTitle: "Tankless systems in Snohomish",
-  metaDescription: "Tankless systems in Snohomish. Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue. Serving Snohomish and Seattle & the Pacific Northwest.",
+  nearbyTitle: "Tankless water heaters nearby",
+  backLabel: "← All tankless water heater areas",
+  metaTitle:
+    "Certified Tankless Water Heater Leak Repair or Replacement in Snohomish, WA | Private I Plumbing",
+  metaDescription:
+    "Need tankless water heater leak repair or replacement in Snohomish, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
 };

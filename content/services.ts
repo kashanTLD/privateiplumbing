@@ -139,9 +139,9 @@ const coreServices: Service[] = [
   },
   {
     slug: "tankless-systems",
-    name: "Tankless systems",
+    name: "Tankless water heaters",
     summary:
-      "Scale, fault codes, poor performance, and systems that stop delivering reliable hot water can all point to an underlying issue.",
+      "Scale, fault codes, poor performance, and tankless water heaters that stop delivering reliable hot water can all point to an underlying issue.",
     image: "/images/services/tankless-systems.jpg",
     evidence: [
       "Error or fault codes on the unit",
@@ -213,6 +213,29 @@ const coreServices: Service[] = [
 
 /** Core case types plus the extended residential catalog. */
 export const services: Service[] = [...coreServices, ...additionalServices];
+
+/** Water heater family shown as related service cards (5). */
+export const waterHeaterServiceSlugs = [
+  "gas-water-heaters",
+  "electric-water-heaters",
+  "heat-pump-hybrid-water-heaters",
+  "tankless-systems",
+  "water-heater-repair-replacement",
+] as const;
+
+export function getWaterHeaterServiceCards(excludeSlug?: string): Service[] {
+  return waterHeaterServiceSlugs
+    .map((slug) => services.find((service) => service.slug === slug))
+    .filter((service): service is Service => Boolean(service))
+    .filter((service) => service.slug !== excludeSlug);
+}
+
+export function isWaterHeaterFamilyService(slug: string): boolean {
+  return (
+    slug === "water-heaters" ||
+    (waterHeaterServiceSlugs as readonly string[]).includes(slug)
+  );
+}
 
 export const closingService: Service = {
   slug: "not-listed",
