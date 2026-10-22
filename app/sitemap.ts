@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { getBlogStaticParams } from "@/content/blog";
 import { getRecentCaseStaticParams } from "@/content/cases";
 import {
   getServiceAreaHref,
@@ -40,6 +41,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: absoluteUrl("/blog"),
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.75,
+    },
+    {
       url: absoluteUrl("/contact"),
       lastModified: now,
       changeFrequency: "monthly",
@@ -48,6 +55,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const recentCaseEntries: MetadataRoute.Sitemap = getRecentCaseStaticParams().map(
+    ({ slug }) => ({
+      url: absoluteUrl(`/${slug}`),
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.65,
+    }),
+  );
+
+  const blogEntries: MetadataRoute.Sitemap = getBlogStaticParams().map(
     ({ slug }) => ({
       url: absoluteUrl(`/${slug}`),
       lastModified: now,
@@ -73,5 +89,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   );
 
-  return [...staticEntries, ...recentCaseEntries, ...serviceEntries, ...areaEntries];
+  return [
+    ...staticEntries,
+    ...recentCaseEntries,
+    ...blogEntries,
+    ...serviceEntries,
+    ...areaEntries,
+  ];
 }

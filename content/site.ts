@@ -114,6 +114,7 @@ export const nav = [
   { href: "/#method", label: "Method" },
   { href: "/services", label: "Services" },
   { href: "/recent-cases", label: "Recent Cases" },
+  { href: "/blog", label: "Blog" },
   { href: "/#areas", label: "Areas" },
   { href: "/testimonials", label: "Testimonials" },
   { href: "/contact", label: "Contact" },
@@ -124,6 +125,7 @@ export const footerNav = [
   { href: "/#why", label: "Why us" },
   { href: "/#details", label: "Details" },
   { href: "/#faq", label: "FAQ" },
+  { href: "/blog", label: "Blog" },
   { href: "/testimonials", label: "Testimonials" },
 ] as const;
 

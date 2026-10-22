@@ -42,6 +42,37 @@ export type RecentCase = {
   closing?: string;
 };
 
+export type BlogPostSection = {
+  heading: string;
+  paragraphs?: readonly string[];
+  table?: {
+    headers: readonly string[];
+    rows: readonly (readonly string[])[];
+  };
+};
+
+export type BlogInlineImage = {
+  src: string;
+  alt: string;
+};
+
+export type BlogPost = {
+  slug: string;
+  title: string;
+  excerpt: string;
+  date: string;
+  author: string;
+  category: string;
+  image: string;
+  imageAlt: string;
+  /** Intro paragraph shown under the title on the article page. */
+  lede?: string;
+  /** Ordered pool of mid-article images (one shown after every two prose paragraphs). */
+  inlineImages?: readonly BlogInlineImage[];
+  sections: readonly BlogPostSection[];
+  closing?: string;
+};
+
 export type WhyPoint = {
   step: string;
   title: string;

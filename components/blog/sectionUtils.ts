@@ -1,0 +1,141 @@
+import type { BlogPostSection } from "@/lib/types";
+
+export type SectionKind =
+  | "lead"
+  | "evidence"
+  | "checklist"
+  | "panel"
+  | "table"
+  | "maintenance-intro"
+  | "maintenance-step";
+
+export function slugifyHeading(heading: string): string {
+  return heading
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+export function isLabelParagraph(text: string) {
+  return /^\*\*[^*]+\*\*$/.test(text.trim());
+}
+
+export function isBulletParagraph(text: string) {
+  return text.trim().startsWith("• ");
+}
+
+const CAUSE_MARKERS = new Set([
+  "**Common Cause**",
+  "**Potential Causes**",
+  "**Why It Matters?**",
+]);
+const ACTION_MARKER = "**Action Plan**";
+
+export function hasCommonCause(section: BlogPostSection) {
+  return (
+    section.paragraphs?.some((p) => CAUSE_MARKERS.has(p.trim())) ?? false
+  );
+}
+
+export function hasBullets(section: BlogPostSection) {
+  return section.paragraphs?.some(isBulletParagraph) ?? false;
+}
+
+export function classifySection(section: BlogPostSection): SectionKind {
+  if (section.table) return "table";
+  if (hasCommonCause(section)) return "evidence";
+  if (hasBullets(section)) return "checklist";
+
+  const h = section.heading.toLowerCase();
+  if (h.includes("key signs")) return "lead";
+  if (h.includes("protect your investment") || h.includes("annual maintenance")) {
+    return "maintenance-intro";
+  }
+  if (
+    h.includes("flush the tank") ||
+    h.includes("anode rod") ||
+    h.includes("tpr valve")
+  ) {
+    return "maintenance-step";
+  }
+  if (
+    h.includes("over 10 years") ||
+    h.includes("rusty") ||
+    h.includes("discolored") ||
+    h.includes("main tank") ||
+    h.includes("frequent") ||
+    h.includes("expensive repairs")
+  ) {
+    return "panel";
+  }
+
+  return "lead";
+}
+
+export function splitCommonCause(paragraphs: readonly string[]) {
+  const body: string[] = [];
+  const cause: string[] = [];
+  const action: string[] = [];
+  let mode: "body" | "cause" | "action" = "body";
+  let causeLabel = "Common cause";
+
+  for (const paragraph of paragraphs) {
+    const trimmed = paragraph.trim();
+    if (CAUSE_MARKERS.has(trimmed)) {
+      mode = "cause";
+      causeLabel =
+        trimmed === "**Potential Causes**"
+          ? "Potential causes"
+          : trimmed === "**Why It Matters?**"
+            ? "Why it matters"
+            : "Common cause";
+      continue;
+    }
+    if (trimmed === ACTION_MARKER) {
+      mode = "action";
+      continue;
+    }
+    if (mode === "body") body.push(paragraph);
+    else if (mode === "cause") cause.push(paragraph);
+    else action.push(paragraph);
+  }
+
+  return { body, cause, action, causeLabel };
+}
+
+export function splitChecklist(paragraphs: readonly string[]) {
+  const intro: string[] = [];
+  const bullets: string[] = [];
+  let label: string | null = null;
+
+  for (const p of paragraphs) {
+    if (isLabelParagraph(p)) {
+      label = p.replace(/\*\*/g, "");
+      continue;
+    }
+    if (isBulletParagraph(p)) {
+      bullets.push(p.replace(/^•\s*/, ""));
+      continue;
+    }
+    intro.push(p);
+  }
+
+  return { intro, label, bullets };
+}
+
+/** How many prose paragraphs a section contributes (must match BlogArticlePage). */
+export function countProseParagraphs(
+  section: BlogPostSection,
+  kind: SectionKind,
+): number {
+  const paragraphs = section.paragraphs ?? [];
+  if (kind === "table") return paragraphs.length;
+  if (kind === "evidence") {
+    const { body, cause, action } = splitCommonCause(paragraphs);
+    return body.length + cause.length + action.length;
+  }
+  if (kind === "checklist") {
+    return splitChecklist(paragraphs).intro.length;
+  }
+  return paragraphs.length;
+}

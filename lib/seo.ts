@@ -1,6 +1,13 @@
 import type { Metadata } from "next";
+import { getBlogHref } from "@/content/blog";
 import { site } from "@/content/site";
-import type { Service, ServiceArea, ServiceAreaPageContent, Testimonial } from "@/lib/types";
+import type {
+  BlogPost,
+  Service,
+  ServiceArea,
+  ServiceAreaPageContent,
+  Testimonial,
+} from "@/lib/types";
 import { getServiceAreaHref, getServiceHref } from "@/lib/serviceRoutes";
 
 export function getSiteUrl(): string {
@@ -255,5 +262,37 @@ export function breadcrumbJsonLd(
       name: item.name,
       item: absoluteUrl(item.path),
     })),
+  };
+}
+
+export function blogPostingJsonLd(post: BlogPost) {
+  const path = getBlogHref(post.slug);
+  const parsed = Date.parse(post.date);
+  const datePublished = Number.isNaN(parsed)
+    ? post.date
+    : new Date(parsed).toISOString().slice(0, 10);
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    datePublished,
+    author: {
+      "@type": "Organization",
+      name: post.author,
+    },
+    image: [absoluteUrl(post.image)],
+    url: absoluteUrl(path),
+    mainEntityOfPage: absoluteUrl(path),
+    publisher: {
+      "@type": "Organization",
+      name: site.name,
+      logo: {
+        "@type": "ImageObject",
+        url: absoluteUrl(site.logo),
+      },
+    },
+    articleSection: post.category,
   };
 }
