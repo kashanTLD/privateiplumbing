@@ -14,10 +14,10 @@ export const page: ServiceAreaPageContent = {
   ],
   investigationHeading: "Local Case Work",
   investigation:
-    "Our Arlington case work traces gas water heater problems to their source before selecting a practical repair or replacement solution for your home, for your Arlington property and household needs.",
+    "Our Arlington case work traces gas water heater problems to their source before selecting a practical repair or replacement solution for your Arlington property and household needs.",
   solutionHeading: "Closing the File",
   solution:
-    "Once the cause is confirmed, Private I Plumbing completes the needed work, checks the system, and closes the case with confidence and documents the recommended next step for your home.",
+    "Once the cause is confirmed, Private I Plumbing completes the needed work, checks the system, closes the case with confidence, and documents the recommended next step for your home.",
   sections: [
     {
       id: "local-file",
@@ -26,7 +26,7 @@ export const page: ServiceAreaPageContent = {
         "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Gas Water Heater Lines Repairing Services Contractor Arlington WA?",
       paragraphs: [
         "When a gas water heater leaks, the right response starts with investigation. Private I Plumbing examines the unit, surrounding pipes, connections, valves, and visible signs of failure to determine whether repair or replacement makes sense. Our plumbers handle residential gas water heater cases with careful attention to the source of the problem. We can help with leaking or blocked lines, worn components, maintenance concerns, and replacement needs.",
-        "Rather than recommending work before understanding the situation, we follow the evidence and explain what we find. That approach helps homeowners make informed decisions about their property. Whether your water heater serves a bathroom, kitchen, or utility area, our team works toward a dependable solution. If replacement is practical, we can help identify the next step. Private I Plumbing treats every Arlington service call as a case worth solving correctly. We keep the process focused, practical, and easy to understand for homeowners clearly.",
+        "Rather than recommending work before understanding the situation, we follow the evidence and explain what we find. That approach helps homeowners make informed decisions about their property. Whether your water heater serves a bathroom, kitchen, or utility area, our team works toward a dependable solution. If replacement is practical, we can help identify the next step. Private I Plumbing treats every Arlington service call as a case worth solving correctly. We keep the process focused, practical, and easy for homeowners to understand.",
       ],
       image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "Gas water heaters work in Arlington",
@@ -38,7 +38,7 @@ export const page: ServiceAreaPageContent = {
         "Hire Now Most Trusted Residential Leaked Gas Water Heater Install or Replace Services Contractor Arlington WA",
       paragraphs: [
         "Choosing a gas water heater contractor should involve more than finding someone who can replace a unit. Private I Plumbing brings an investigative approach to residential plumbing services in Arlington. We look for evidence behind leaks, poor performance, damaged connections, and other warning signs before recommending work. Our plumbing specialists can inspect gas water heater systems, explain the condition we find, and help determine whether repair, maintenance, installation, or replacement is the better option.",
-        "Homeowners want dependable hot water without unnecessary work or confusing recommendations. Our process focuses on the actual condition of the system and the needs of the property. From a leaking water heater to aging equipment, we approach each case with professional care and clear communication. When you need a trusted Arlington gas water heater service provider, Private I Plumbing is ready to investigate the issue and help bring the case to a proper close. throughout Arlington",
+        "Homeowners want dependable hot water without unnecessary work or confusing recommendations. Our process focuses on the actual condition of the system and the needs of the property. From a leaking water heater to aging equipment, we approach each case with professional care and clear communication. When you need a trusted Arlington gas water heater service provider, Private I Plumbing is ready to investigate the issue and help bring the case to a proper close throughout Arlington.",
       ],
       image: "/images/services/water-heaters.jpg",
       imageAlt: "On-site gas water heaters investigation in Arlington",
@@ -149,8 +149,8 @@ export const page: ServiceAreaPageContent = {
     heading:
       "Why Choose Private I Plumbing for Your Properties Gas Water Heater Repair or Replace Services Contractor Arlington WA?",
     paragraphs: [
-      "Private I Plumbing takes a approach to gas water heater service in Arlington. Instead of treating every call as a routine repair, we investigate the evidence surrounding the problem. Our skilled plumbing team examines leaks, blocked or damaged lines, worn connections, performance changes, and other signs that can point toward the real cause. This helps homeowners understand what is happening before deciding between repair, replacement, or maintenance.",
-      "Every property has different plumbing conditions, household demands, and equipment ages. Our recommendations are based on the specific case rather than a standard sales pitch. From an unexpected leak to aging equipment, we focus on clear explanations and solutions. Private I Plumbing combines residential plumbing expertise with a distinctive case-based process, helping Arlington homeowners move from uncertainty to a clear next step. Every investigation follows one principle: every leak tells a story. from start to finish.",
+      "Private I Plumbing takes a case-based approach to gas water heater service in Arlington. Instead of treating every call as a routine repair, we investigate the evidence surrounding the problem. Our skilled plumbing team examines leaks, blocked or damaged lines, worn connections, performance changes, and other signs that can point toward the real cause. This helps homeowners understand what is happening before deciding between repair, replacement, or maintenance.",
+      "Every property has different plumbing conditions, household demands, and equipment ages. Our recommendations are based on the specific case rather than a standard sales pitch. From an unexpected leak to aging equipment, we focus on clear explanations and solutions. Private I Plumbing combines residential plumbing expertise with a distinctive case-based process, helping Arlington homeowners move from uncertainty to a clear next step. Every investigation follows one principle from start to finish: every leak tells a story.",
     ],
     image: "/images/services/gas-appliance-connections.jpg",
     imageAlt: "Why choose Private I Plumbing for gas water heaters in Arlington",

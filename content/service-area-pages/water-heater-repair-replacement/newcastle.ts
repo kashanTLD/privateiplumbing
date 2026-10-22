@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heater-repair-replacement/newcastle` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heater repair & replacement in Newcastle",
+  title:
+    "Certified & Professional #1 Water Heater Leak Repair or Replacement Services Contractor Newcastle WA",
   eyebrow: "Open file · Newcastle",
-  summary: "Water heater repair & replacement cases in Newcastle: When a tank leaks, fails to heat, or ages past reliable service, we diagnose the unit and repair or replace it correctly. Newcastle WA homes with leaks, heaters, remodel plumbing, and pressure issues — handled with the same case-file approach.",
+  summary:
+    "A water heater does not always fail all at once. In Newcastle, warning signs can develop through moisture, temperature changes, corrosion, or declining performance. Private I Plumbing investigates those signs, determines the source, and recommends the appropriate residential repair or replacement solution.",
   servingNote: "Serving Newcastle as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Newcastle",
   evidence: [
-    "Water pooling at the base of the tank",
-    "No hot water or inconsistent temperature",
-    "Pilot, element, or thermostat failures",
-    "Rust, corrosion, or scorched fittings",
-    "Age and prior repair history",
+    "A heater may reveal trouble through damp connections, inconsistent hot water, corrosion, pressure concerns, or unusual sounds around the equipment.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We inspect the tank, valves, anode, heating path, and supply connections to separate a failed component from a unit that has reached the end of reliable service. For Newcastle homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:
+    "We inspect the heater and connected components to determine whether a repair can resolve the issue or replacement is the stronger solution.",
   solutionHeading: "Closing the file",
-  solution: "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case. That close applies to Newcastle files as well.",
+  solution:
+    "After completing the selected work, Private I Plumbing tests the system and confirms that the water heater is operating as expected.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heater repair & replacement across Newcastle",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Repairing Services Contractor Newcastle WA?",
       paragraphs: [
-        "Newcastle is part of our Seattle & the Pacific Northwest jurisdiction. When water heater repair & replacement symptoms show up in Newcastle homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Newcastle WA homes with leaks, heaters, remodel plumbing, and pressure issues — handled with the same case-file approach. That local context helps us ask better questions, but it never replaces a proper investigation of your water heater repair & replacement problem.",
+        "Residential water heater problems can involve several connected components. A leak near the heater may come from a fitting, valve, line, or the equipment itself. Private I Plumbing examines the evidence before selecting a repair or replacement path. Our skilled or professional all types water heater repair or replacement services Newcastle WA address common residential concerns involving leaking equipment, damaged connections, worn components, and unreliable performance. We focus on identifying the actual source rather than simply treating the visible symptom.",
+        "As a professional local residential buildings water heater repair or replacement services contractor Newcastle WA, we provide practical recommendations based on the condition found. Our trusted and premier clogged or leaked water heater replacement contractor experts can also access systems that have reached the end of their useful service. We provide certified residential washroom water heater replacement services contractor support, local and affordable water heater maintenance repairing contractor solutions, and experienced and trusted all kind water heater maintenance or repair services company assistance.",
       ],
       image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "Water heater repair & replacement work in Newcastle",
@@ -33,23 +34,25 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heater repair & replacement in Newcastle",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Water Heater Install or Replace Services Contractor Newcastle WA",
       paragraphs: [
-        "On a Newcastle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the tank, valves, anode, heating path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "Private I Plumbing does not treat replacement as the automatic answer to every water heater problem. We first investigate what caused the failure and determine whether the existing system remains serviceable. Our skilled leaked or blocked water heater repair or replacement services contractor or agency Newcastle WA team handles residential water heater concerns with careful inspection and clear recommendations.",
+        "If a component can be repaired, we focus on that specific issue. If the system has significant deterioration, replacement may be more appropriate. As a premier and skilled plumber services contractor, we also investigate damaged or leaking lines that may affect water heater performance. Our certified and trusted clogged or leaked water heater piped lines repair or replacement services contractor team can address those related concerns. The objective is simple: solve the case correctly and avoid unnecessary work.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site water heater repair & replacement investigation in Newcastle",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heater repair & replacement cases in Newcastle",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Repairing Services Contractor or Company Newcastle WA?",
       paragraphs: [
-        "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
-        "For Newcastle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "When hot-water performance changes, the cause may be hidden behind the first obvious symptom. Private I Plumbing investigates the system to identify the complete story. Our skilled & professional plumbing services contractor specialist Newcastle WA team examines equipment condition, connections, valves, piping, and visible evidence. This helps us decide whether repair or replacement is the more reasonable option.",
+        "Our trusted and top-rated water heater repair or replacement services contractor services are built around practical diagnosis. We explain what we find instead of relying on vague recommendations. If replacement is required, our certified or award-winning water heater install services contractor support helps homeowners move forward with a professional installation process. If the existing unit can be repaired, we focus on the affected component. Private I Plumbing follows the evidence from inspection through completion and final verification.",
       ],
-      image: "/images/services/electric-water-heaters.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a water heater repair & replacement case in Newcastle",
     },
   ],
@@ -60,74 +63,102 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heater repair & replacement in Newcastle?",
-        answer: "Yes. Newcastle is inside our service area. We investigate and complete water heater repair & replacement work for Newcastle homes across Seattle & the Pacific Northwest.",
+        question: "1. What causes a water heater to leak in Newcastle?",
+        answer:
+          "Possible causes include failed valves, loose connections, damaged piping, corrosion, or tank deterioration. Inspection is needed to determine the actual source.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Newcastle?",
-        answer: "Urgent water damage and active leaks get priority. Other water heater repair & replacement cases in Newcastle are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "2. Can a leaking connection be repaired?",
+        answer:
+          "Many connection-related leaks can be repaired when the underlying water heater remains in good condition. A professional inspection helps determine the correct repair.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heater repair & replacement, that early evidence helps us work the Newcastle case faster.",
+        question: "3. When is replacement better than repair?",
+        answer:
+          "Replacement may be better when equipment has major deterioration, repeated failures, serious tank damage, or repair needs that no longer make practical sense.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Newcastle, water heater repair & replacement calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "4. Does Private I Plumbing work on residential systems?",
+        answer:
+          "Yes. Private I Plumbing focuses on residential plumbing and provides water heater repair, replacement, installation, and maintenance services.",
+      },
+      {
+        id: "05",
+        question: "5. Can corrosion indicate water heater trouble?",
+        answer:
+          "Yes. Visible corrosion can indicate developing equipment or connection problems. The significance depends on where the corrosion appears and how advanced it is.",
+      },
+      {
+        id: "06",
+        question: "6. Why is diagnosis important before water heater replacement?",
+        answer:
+          "Diagnosis confirms whether replacement is actually necessary. It can prevent homeowners from replacing an otherwise serviceable system when a targeted repair would solve the issue.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heater repair & replacement case with us in Newcastle",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Newcastle homes.",
+    title: "Why Open a Water Heater Repair & Replacement Case with Us in Newcastle WA?",
+    lede: "Private I Plumbing turns water heater problems into structured cases, helping homeowners understand the evidence and solution.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heater repair & replacement problem before the wrench turns. Newcastle homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We investigate the system first so the recommended work addresses the actual condition.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heater repair & replacement case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our process looks for the source behind the visible symptom rather than assuming the first clue is the whole problem.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Newcastle homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "Newcastle service receives focused attention from initial investigation through completion and final verification.",
       },
       {
         step: "04",
-        title: "Newcastle residential focus",
-        text: "We work Newcastle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Newcastle Residential Focus",
+        text: "We keep the process centered on residential needs, practical solutions, and dependable water heater performance.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heater repair & replacement in Newcastle",
-    paragraphs: ["If water heater repair & replacement clues are stacking up in Newcastle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/tankless-systems.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Repair Services Contractor Newcastle WA",
+    paragraphs: [
+      "Water heater problems can create more than inconvenience when they remain unresolved. Private I Plumbing helps Newcastle homeowners investigate leaks, unstable temperatures, corrosion, and other warning signs. Our experienced high-qualified affordable water heater leaked repair or replace services contractor or agency team begins with the evidence.",
+      "We inspect the water heater and related components to understand whether the issue can be repaired or whether replacement is justified. The goal is not simply to make the visible symptom disappear. We want to identify why the problem occurred and deliver a dependable solution. Once the work is complete, we verify the system so the case does not remain open.",
+    ],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Water heater repair & replacement service call in Newcastle",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heater repair & replacement in Newcastle & nearby",
-    paragraphs: ["We take water heater repair & replacement cases for Newcastle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides water heater repair, replacement, installation, and maintenance services throughout Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Our residential service approach begins by identifying the evidence around a water heater problem. We investigate leaks, damaged connections, aging equipment, performance changes, and other signs before determining the appropriate solution. Whether the case requires repair or replacement, our team works toward a clear diagnosis and dependable resolution.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heater repair & replacement in Newcastle",
-    paragraphs: ["Private I Plumbing investigates water heater repair & replacement problems in Newcastle before the wrench turns. Evidence first, then diagnosis, then the fix — so Newcastle homes get a clear cause and a repair that holds."],
-    image: "/images/services/water-heaters.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Repair or Replace Services Contractor Newcastle WA?",
+    paragraphs: [
+      "Private I Plumbing combines residential plumbing expertise with a case-based investigation process. For Newcastle homeowners, that means the visible problem is only the beginning of the investigation. Our skilled and professional trusted leaked or blocked water heater repair replace or maintenance services contractor provider in Newcastle WA checks the equipment and connected components to identify the actual source of trouble. We consider the condition of the heater, piping, valves, fittings, and surrounding evidence.",
+      "This approach helps us avoid unnecessary recommendations. A repair may be enough in one case, while another may clearly justify replacement. Private I Plumbing uses a consistent sequence: investigate the evidence, diagnose the cause, apply the right solution, and verify the result. That process reflects our core identity without turning plumbing service into a gimmick. Every leak tells a story, and our team follows the clues until the case is closed.",
+    ],
+    image: "/images/services/hot-water-recirculation.jpg",
     imageAlt: "Why choose Private I Plumbing for water heater repair & replacement in Newcastle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heater repair & replacement help in Newcastle?",
-    text: "Tell us what you are seeing. We will investigate water heater repair & replacement issues for Newcastle homes and recommend the right fix.",
+    heading: "Need a Leaked Water Heater Repair or Replace in Newcastle WA?",
+    text: "Do not ignore unexplained water or unreliable hot-water performance. Private I Plumbing can investigate your Newcastle water heater and identify the most appropriate next step.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Newcastle case?",
-    text: "Request service or call. We take water heater repair & replacement cases across Seattle & the Pacific Northwest, including Newcastle.",
+    heading: "Ready to Close the Newcastle WA Case?",
+    text: "Open your water heater case with Private I Plumbing and let our team investigate, diagnose, repair, or replace the system.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heater repair & replacement nearby",
   backLabel: "← All water heater repair & replacement areas",
-  metaTitle: "Water heater repair & replacement in Newcastle",
-  metaDescription: "Water heater repair & replacement in Newcastle. When a tank leaks, fails to heat, or ages past reliable service, we diagnose the unit and repair or replace it correctly. Serving Newcastle and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Affordable Residential Water Heater Leak Repair & Installation in Newcastle, WA | Private I Plumbing",
+  metaDescription:
+    "Need affordable water heater leak repair or installation in Newcastle, WA? Private I Plumbing provides residential plumbing services for common water heater problems. Contact us today for booking!",
 };

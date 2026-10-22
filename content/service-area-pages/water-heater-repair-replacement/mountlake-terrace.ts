@@ -2,30 +2,32 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heater-repair-replacement/mountlake-terrace` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heater repair & replacement in Mountlake Terrace",
+  title:
+    "Certified & Professional #1 Water Heater Leak Repair or Replacement Services Contractor Mountlake Terrace WA",
   eyebrow: "Open file · Mountlake Terrace",
-  summary: "Water heater repair & replacement cases in Mountlake Terrace: When a tank leaks, fails to heat, or ages past reliable service, we diagnose the unit and repair or replace it correctly. Mountlake Terrace WA homes dealing with leaks, drains, pressure, and related residential plumbing mysteries.",
-  servingNote: "Serving Mountlake Terrace as part of Seattle & the Pacific Northwest.",
+  summary:
+    "Hot-water trouble in Mountlake Terrace can start quietly and become disruptive without warning. Private I Plumbing examines the signs around your water heater, traces the source, and determines whether repair or replacement is appropriate. Our residential approach combines professional plumbing knowledge with a deliberate investigation process.",
+  servingNote:
+    "Serving Mountlake Terrace as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Mountlake Terrace",
   evidence: [
-    "Water pooling at the base of the tank",
-    "No hot water or inconsistent temperature",
-    "Pilot, element, or thermostat failures",
-    "Rust, corrosion, or scorched fittings",
-    "Age and prior repair history",
+    "A damp area, changing water temperature, corrosion, pressure changes, or repeated heater problems can provide useful clues about developing water heater trouble.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We inspect the tank, valves, anode, heating path, and supply connections to separate a failed component from a unit that has reached the end of reliable service. For Mountlake Terrace homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:
+    "Our technicians examine the unit, valves, connections, piping, and surrounding evidence to determine the actual cause before recommending water heater repair or replacement.",
   solutionHeading: "Closing the file",
-  solution: "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case. That close applies to Mountlake Terrace files as well.",
+  solution:
+    "After the repair or replacement is completed, we test the system, review the result, and make sure the water heater performs as expected.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heater repair & replacement across Mountlake Terrace",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Repairing Services Contractor Mountlake Terrace WA?",
       paragraphs: [
-        "Mountlake Terrace is part of our Seattle & the Pacific Northwest jurisdiction. When water heater repair & replacement symptoms show up in Mountlake Terrace homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Mountlake Terrace WA homes dealing with leaks, drains, pressure, and related residential plumbing mysteries. That local context helps us ask better questions, but it never replaces a proper investigation of your water heater repair & replacement problem.",
+        "A water heater problem can involve more than the component where water first appears. A damaged connection may create moisture, while corrosion, pressure problems, or aging equipment can create conditions that require a deeper inspection. Private I Plumbing looks at the complete case. Our skilled or professional all types water heater repair or replacement services Mountlake Terrace WA are designed around residential needs. We investigate tanks, supply connections, valves, related piping, and other components before determining the most suitable solution.",
+        "As a professional local residential buildings water heater repair or replacement services contractor Mountlake Terrace WA, we aim to make the diagnosis understandable. Our trusted and premier clogged or leaked water heater replacement contractor experts can also access equipment that has reached the point where continued repairs are no longer practical. Private I Plumbing provides certified residential washroom water heater replacement services contractor support, local and affordable water heater maintenance repairing contractor solutions, and experienced and trusted all kind water heater maintenance or repair services company assistance.",
       ],
       image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "Water heater repair & replacement work in Mountlake Terrace",
@@ -33,23 +35,25 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heater repair & replacement in Mountlake Terrace",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Water Heater Install or Replace Services Contractor Mountlake Terrace WA",
       paragraphs: [
-        "On a Mountlake Terrace visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the tank, valves, anode, heating path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "Water heater replacement should be based on evidence rather than assumptions. Private I Plumbing reviews the condition of the equipment, identifies the source of the problem, and determines whether repair remains reasonable. Our skilled leaked or blocked water heater repair or replacement services contractor or agency Mountlake Terrace WA team can address leaks, damaged components, deteriorated connections, and equipment that no longer performs reliably. We explain the findings so homeowners can make an informed decision.",
+        "As a premier and skilled plumber services contractor, Private I Plumbing focuses on careful work and dependable results. If damaged piping or heater lines are contributing to the problem, our certified and trusted clogged or leaked water heater piped lines repair or replacement services contractor team can investigate those components as part of the case. Whether you need a targeted repair or a complete replacement, we follow a clear process from inspection through final testing.",
       ],
-      image: "/images/services/electric-water-heaters.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site water heater repair & replacement investigation in Mountlake Terrace",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heater repair & replacement cases in Mountlake Terrace",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Repairing Services Contractor or Company Mountlake Terrace WA?",
       paragraphs: [
-        "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
-        "For Mountlake Terrace homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A dependable water heater should not leave you guessing about temperature, moisture, pressure, or performance. Private I Plumbing approaches these concerns as evidence that deserves investigation. Our skilled & professional plumbing services contractor specialist Mountlake Terrace WA team examines the system before deciding what work is necessary. We consider the visible condition, equipment performance, connections, and surrounding signs to understand the complete situation.",
+        "When repair is appropriate, our trusted and top-rated water heater repair or replacement services contractor team focuses on resolving the specific failure. If the equipment has reached the point where replacement is more practical, we can provide a clear replacement recommendation. Private I Plumbing also offers certified or award-winning water heater install services contractor support for residential properties. Our goal is not to push a standard solution. We investigate the case, explain what we find, complete the appropriate work, and verify the result.",
       ],
-      image: "/images/services/tankless-systems.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a water heater repair & replacement case in Mountlake Terrace",
     },
   ],
@@ -60,74 +64,104 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heater repair & replacement in Mountlake Terrace?",
-        answer: "Yes. Mountlake Terrace is inside our service area. We investigate and complete water heater repair & replacement work for Mountlake Terrace homes across Seattle & the Pacific Northwest.",
+        question: "1. What should I do when my Mountlake Terrace water heater leaks?",
+        answer:
+          "Turn off the appropriate water supply if safe to do so and arrange professional inspection. The source may be a connection, valve, line, or damaged tank.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Mountlake Terrace?",
-        answer: "Urgent water damage and active leaks get priority. Other water heater repair & replacement cases in Mountlake Terrace are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "2. Is every water heater leak serious?",
+        answer:
+          "Not every leak has the same cause or severity. However, visible water should be investigated promptly because continued leakage can damage surrounding areas.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heater repair & replacement, that early evidence helps us work the Mountlake Terrace case faster.",
+        question: "3. Can old water heaters be repaired?",
+        answer:
+          "Some older systems can be repaired successfully. The decision depends on the condition, failure type, recurring issues, and practicality of continued repairs.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Mountlake Terrace, water heater repair & replacement calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "4. Does replacement solve recurring water heater problems?",
+        answer:
+          "Replacement can be appropriate when repeated failures indicate declining equipment reliability. A professional inspection helps determine whether replacement is justified.",
+      },
+      {
+        id: "05",
+        question: "5. Does Private I Plumbing service bathrooms and kitchens?",
+        answer:
+          "Yes. Private I Plumbing provides residential water heater repair, replacement, and related plumbing services for systems serving kitchen and bathroom needs.",
+      },
+      {
+        id: "06",
+        question: "6. How does Private I Plumbing diagnose water heater problems?",
+        answer:
+          "We review visible evidence, equipment condition, connections, performance, and related components to identify the likely source before recommending repair or replacement.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heater repair & replacement case with us in Mountlake Terrace",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Mountlake Terrace homes.",
+    title: "Why Open a Water Heater Repair & Replacement Case with Us in Mountlake Terrace WA?",
+    lede: "Private I Plumbing uses careful investigation to determine what your water heater problem is really telling you.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heater repair & replacement problem before the wrench turns. Mountlake Terrace homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We investigate the equipment and surrounding components before recommending a repair or replacement path.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heater repair & replacement case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "The visible leak may not be the source, so we look for the underlying reason behind the water heater problem.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Mountlake Terrace homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "Our Mountlake Terrace residential service focuses on clear findings, appropriate work, and a final performance check.",
       },
       {
         step: "04",
-        title: "Mountlake Terrace residential focus",
-        text: "We work Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Mountlake Terrace Residential Focus",
+        text: "We approach residential water heater cases with practical recommendations and attention to the details found at your property.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heater repair & replacement in Mountlake Terrace",
-    paragraphs: ["If water heater repair & replacement clues are stacking up in Mountlake Terrace, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/expansion-tanks.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Repair Services Contractor Mountlake Terrace WA",
+    paragraphs: [
+      "Private I Plumbing helps Mountlake Terrace homeowners investigate water heater leaks and performance problems with a methodical residential approach. Our experienced high-qualified affordable water heater leaked repair or replace services contractor or agency team looks for the source before selecting the solution.",
+      "A loose connection, failing valve, damaged line, corrosion, or aging heater can each tell a different story. We examine those clues instead of assuming that every leak requires the same response. If repair can restore dependable performance, we focus on the affected component. If replacement is more appropriate, we explain why. The goal is a practical resolution supported by what the inspection reveals.",
+    ],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Water heater repair & replacement service call in Mountlake Terrace",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heater repair & replacement in Mountlake Terrace & nearby",
-    paragraphs: ["We take water heater repair & replacement cases for Mountlake Terrace homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides residential water heater repair, replacement, installation, and maintenance throughout the surrounding Washington service area. We serve Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Our investigation-based approach helps homeowners understand leaks, equipment failures, damaged connections, aging systems, and replacement requirements. Each case begins with evidence and moves toward diagnosis, solution, and verification. Whether a residential water heater needs a focused repair or complete replacement, our team keeps the process clear, professional, and centered on the actual condition of the system.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heater repair & replacement in Mountlake Terrace",
-    paragraphs: ["Private I Plumbing investigates water heater repair & replacement problems in Mountlake Terrace before the wrench turns. Evidence first, then diagnosis, then the fix — so Mountlake Terrace homes get a clear cause and a repair that holds."],
-    image: "/images/services/gas-water-heaters.jpg",
-    imageAlt: "Why choose Private I Plumbing for water heater repair & replacement in Mountlake Terrace",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Repair or Replace Services Contractor Mountlake Terrace WA?",
+    paragraphs: [
+      "Private I Plumbing brings an investigative mindset to residential water heater service in Mountlake Terrace. Instead of treating every problem as a standard repair, we look at the clues surrounding the equipment. Our skilled and professional trusted leaked or blocked water heater repair replace or maintenance services contractor provider in Mountlake Terrace WA evaluates the heater, connections, piping, valves, and visible evidence. This helps identify whether a targeted repair can solve the issue or whether replacement is the more dependable route.",
+      "The Private I Plumbing approach is built around Evidence → Investigation → Diagnosis → Solution → Case Closed. That structure helps keep the work organized while giving homeowners a clearer understanding of the problem. A water heater can reveal important clues through moisture, corrosion, temperature changes, pressure concerns, and unusual sounds. We investigate those clues before recommending action. Every leak tells a story, and Private I Plumbing is ready to uncover what yours means.",
+    ],
+    image: "/images/services/hot-water-recirculation.jpg",
+    imageAlt:
+      "Why choose Private I Plumbing for water heater repair & replacement in Mountlake Terrace",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heater repair & replacement help in Mountlake Terrace?",
-    text: "Tell us what you are seeing. We will investigate water heater repair & replacement issues for Mountlake Terrace homes and recommend the right fix.",
+    heading:
+      "Need a Leaked Water Heater Repair or Replace in Mountlake Terrace WA?",
+    text: "If your water heater is leaking, underperforming, or showing unusual signs, contact Private I Plumbing for a focused residential investigation. We identify the cause and recommend the appropriate next step.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,8 +169,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Mountlake Terrace case?",
-    text: "Request service or call. We take water heater repair & replacement cases across Seattle & the Pacific Northwest, including Mountlake Terrace.",
+    heading: "Ready to Close the Mountlake Terrace WA Case?",
+    text: "Contact Private I Plumbing to investigate your water heater evidence and determine the right repair or replacement solution for your home.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -145,6 +179,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heater repair & replacement nearby",
   backLabel: "← All water heater repair & replacement areas",
-  metaTitle: "Water heater repair & replacement in Mountlake Terrace",
-  metaDescription: "Water heater repair & replacement in Mountlake Terrace. When a tank leaks, fails to heat, or ages past reliable service, we diagnose the unit and repair or replace it correctly. Serving Mountlake Terrace and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Water Heater Leak Repair & Installation in Mountlake Terrace, WA | Private I Plumbing",
+  metaDescription:
+    "Need residential water heater leak repair or installation in Mountlake Terrace, WA? Private I Plumbing offers reliable plumbing solutions for your home. Contact us today to book an appointment!",
 };

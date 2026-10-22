@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heater-repair-replacement/seattle` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heater repair & replacement in Seattle",
+  title:
+    "Certified & Professional #1 Water Heater Leak Repair or Replacement Services Contractor Seattle WA",
   eyebrow: "Open file · Seattle",
-  summary: "Water heater repair & replacement cases in Seattle: When a tank leaks, fails to heat, or ages past reliable service, we diagnose the unit and repair or replace it correctly. Residential plumbing investigations across Seattle WA — from aging service lines to water heaters, drains, and pressure cases.",
+  summary:
+    "Seattle homes depend on reliable hot water every day, making water heater problems difficult to ignore. Private I Plumbing investigates leaks, equipment failures, damaged connections, and performance changes to determine whether repair or replacement is the right answer.",
   servingNote: "Serving Seattle as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Seattle",
   evidence: [
-    "Water pooling at the base of the tank",
-    "No hot water or inconsistent temperature",
-    "Pilot, element, or thermostat failures",
-    "Rust, corrosion, or scorched fittings",
-    "Age and prior repair history",
+    "Water around the heater, unusual sounds, temperature fluctuations, corrosion, and recurring failures can reveal that a system needs professional attention.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We inspect the tank, valves, anode, heating path, and supply connections to separate a failed component from a unit that has reached the end of reliable service. For Seattle homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:
+    "Private I Plumbing investigates the equipment and connected plumbing to identify the source of the issue before choosing a repair or replacement solution.",
   solutionHeading: "Closing the file",
-  solution: "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case. That close applies to Seattle files as well.",
+  solution:
+    "After completing the required work, we test the system, confirm proper operation, and make sure the residential water heater case is resolved.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heater repair & replacement across Seattle",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Repairing Services Contractor Seattle WA?",
       paragraphs: [
-        "Seattle is part of our Seattle & the Pacific Northwest jurisdiction. When water heater repair & replacement symptoms show up in Seattle homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Residential plumbing investigations across Seattle WA — from aging service lines to water heaters, drains, and pressure cases. That local context helps us ask better questions, but it never replaces a proper investigation of your water heater repair & replacement problem.",
+        "Seattle homes can experience water heater concerns in different ways. A leak may appear around a fitting, while the actual issue could involve a valve, line, tank, or aging component. Private I Plumbing investigates the full system before recommending work. Our skilled or professional all types water heater repair or replacement services Seattle WA address residential equipment concerns involving leaks, unreliable temperatures, damaged components, and aging systems. We use the findings to determine the next step.",
+        "As a professional local residential buildings water heater repair or replacement services contractor Seattle WA, we focus on clear diagnosis and careful workmanship. Our trusted and premier clogged or leaked water heater replacement contractor experts can assess systems that are no longer practical to maintain. Private I Plumbing provides certified residential washroom water heater replacement services contractor support, local and affordable water heater maintenance repairing contractor solutions, and experienced and trusted all kind water heater maintenance or repair services company expertise.",
       ],
       image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "Water heater repair & replacement work in Seattle",
@@ -33,23 +34,25 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heater repair & replacement in Seattle",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Water Heater Install or Replace Services Contractor Seattle WA",
       paragraphs: [
-        "On a Seattle visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the tank, valves, anode, heating path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A water heater replacement is a significant residential decision, so Private I Plumbing starts by investigating the condition of the existing system. Our skilled leaked or blocked water heater repair or replacement services contractor or agency Seattle WA team looks at equipment condition, connections, valves, piping, and visible evidence. When repair is reasonable, we focus on the specific failure.",
+        "As a premier and skilled plumber services contractor, we provide practical recommendations based on the case. If leaking or damaged heater lines contribute to the problem, our certified and trusted clogged or leaked water heater piped lines repair or replacement services contractor team can investigate the related piping. Whether the solution is repair or replacement, we follow the evidence and verify the work afterward.",
       ],
-      image: "/images/services/water-heaters.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site water heater repair & replacement investigation in Seattle",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heater repair & replacement cases in Seattle",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Repairing Services Contractor or Company Seattle WA?",
       paragraphs: [
-        "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
-        "For Seattle homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A Seattle water heater may provide warning signs before complete failure. Changes in temperature, visible moisture, corrosion, unusual sounds, or repeated performance issues deserve investigation. Our skilled & professional plumbing services contractor specialist Seattle WA team examines the system instead of assuming the cause. We evaluate the heater and related components to understand the case.",
+        "Our trusted and top-rated water heater repair or replacement services contractor services are designed around practical residential needs. When repair is suitable, we focus on restoring the affected component. When replacement is justified, we explain the reason. Private I Plumbing also offers certified or award-winning water heater install services contractor support for residential replacement projects. The goal is a dependable result supported by proper diagnosis.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a water heater repair & replacement case in Seattle",
     },
   ],
@@ -60,74 +63,103 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heater repair & replacement in Seattle?",
-        answer: "Yes. Seattle is inside our service area. We investigate and complete water heater repair & replacement work for Seattle homes across Seattle & the Pacific Northwest.",
+        question:
+          "1. What should Seattle homeowners do about a leaking water heater?",
+        answer:
+          "A visible leak should be investigated promptly. The source may be a valve, connection, line, or damaged tank, and each situation can require a different solution.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Seattle?",
-        answer: "Urgent water damage and active leaks get priority. Other water heater repair & replacement cases in Seattle are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "2. Can water heater leaks cause property damage?",
+        answer:
+          "Yes. Continued leakage can expose surrounding areas to water. Prompt investigation can help identify the source and reduce the chance of a larger problem.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heater repair & replacement, that early evidence helps us work the Seattle case faster.",
+        question: "3. Does Private I Plumbing repair water heater valves?",
+        answer:
+          "Yes. Private I Plumbing can inspect valves and related components to determine whether repair or replacement is appropriate.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Seattle, water heater repair & replacement calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "4. When does a water heater need replacement?",
+        answer:
+          "Replacement may be appropriate when the equipment has significant damage, repeated failures, declining reliability, or repair requirements that are no longer practical.",
+      },
+      {
+        id: "05",
+        question: "5. Does Private I Plumbing handle residential installations?",
+        answer:
+          "Yes. Private I Plumbing provides residential water heater installation and replacement services throughout its service area.",
+      },
+      {
+        id: "06",
+        question: "6. Why should I investigate a small water heater leak?",
+        answer:
+          "A small leak can indicate a developing component or equipment problem. Investigating early can help identify the source before the situation becomes more disruptive.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heater repair & replacement case with us in Seattle",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Seattle homes.",
+    title: "Why Open a Water Heater Repair & Replacement Case with Us in Seattle WA?",
+    lede: "Private I Plumbing approaches Seattle water heater concerns as cases that require evidence, diagnosis, and a clear solution.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heater repair & replacement problem before the wrench turns. Seattle homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We investigate the system and connected components before recommending specific work.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heater repair & replacement case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our process focuses on identifying why the problem occurred rather than simply treating the visible symptom.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Seattle homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "Seattle residential cases receive careful attention from initial evidence review through final testing.",
       },
       {
         step: "04",
-        title: "Seattle residential focus",
-        text: "We work Seattle homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Seattle Residential Focus",
+        text: "We focus on practical residential water heater solutions designed around the actual property and equipment condition.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heater repair & replacement in Seattle",
-    paragraphs: ["If water heater repair & replacement clues are stacking up in Seattle, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/electric-water-heaters.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Repair Services Contractor Seattle WA",
+    paragraphs: [
+      "Private I Plumbing brings an evidence-first process to Seattle water heater service. Our experienced high-qualified affordable water heater leaked repair or replace services contractor or agency team investigates the source before choosing the solution. Water around a heater can come from several places.",
+      "Equipment age, connection failure, valve problems, or piping damage can change the recommended response. We identify those clues during the inspection. Our goal is straightforward: understand the cause, complete the appropriate work, and confirm that the system performs properly afterward.",
+    ],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Water heater repair & replacement service call in Seattle",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heater repair & replacement in Seattle & nearby",
-    paragraphs: ["We take water heater repair & replacement cases for Seattle homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing serves Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA for residential water heater repair, replacement, installation, and maintenance.",
+      "Our team investigates each case according to the evidence found at the property. Whether the issue involves leaking equipment, damaged piping, aging components, inconsistent temperatures, or replacement needs, we work toward a clear diagnosis and appropriate solution. The process remains focused on residential reliability and careful verification after the work is complete.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heater repair & replacement in Seattle",
-    paragraphs: ["Private I Plumbing investigates water heater repair & replacement problems in Seattle before the wrench turns. Evidence first, then diagnosis, then the fix — so Seattle homes get a clear cause and a repair that holds."],
-    image: "/images/services/expansion-tanks.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Repair or Replace Services Contractor Seattle WA?",
+    paragraphs: [
+      "Private I Plumbing offers Seattle homeowners a water heater service experience built around investigation rather than assumptions. We believe the first clue should guide the investigation, not automatically determine the solution. Our skilled and professional trusted leaked or blocked water heater repair replace or maintenance services contractor provider in Seattle WA examines the water heater, surrounding evidence, connections, valves, and piping. This helps identify whether repair or replacement is justified.",
+      "Our concept-led plumbing identity is built around the sequence of evidence, investigation, diagnosis, solution, and case closed. That structure keeps the service deliberate while maintaining a clear residential plumbing purpose. Water heater problems can leave clues through moisture, corrosion, noise, pressure changes, or inconsistent temperatures. Private I Plumbing follows those clues to understand what happened. Every leak tells a story, and our team works to close each case with a dependable solution.",
+    ],
+    image: "/images/services/hot-water-recirculation.jpg",
     imageAlt: "Why choose Private I Plumbing for water heater repair & replacement in Seattle",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heater repair & replacement help in Seattle?",
-    text: "Tell us what you are seeing. We will investigate water heater repair & replacement issues for Seattle homes and recommend the right fix.",
+    heading: "Need a Leaked Water Heater Repair or Replace in Seattle WA?",
+    text: "When your Seattle water heater shows signs of trouble, do not rely on guesswork. Private I Plumbing can investigate the evidence and determine the most appropriate repair or replacement path.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,8 +167,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Seattle case?",
-    text: "Request service or call. We take water heater repair & replacement cases across Seattle & the Pacific Northwest, including Seattle.",
+    heading: "Ready to Close the Seattle WA Case?",
+    text: "Let Private I Plumbing investigate your Seattle water heater case and provide the repair or replacement solution supported by the evidence.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -145,6 +177,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heater repair & replacement nearby",
   backLabel: "← All water heater repair & replacement areas",
-  metaTitle: "Water heater repair & replacement in Seattle",
-  metaDescription: "Water heater repair & replacement in Seattle. When a tank leaks, fails to heat, or ages past reliable service, we diagnose the unit and repair or replace it correctly. Serving Seattle and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Professional Residential Water Heater Leak Repair & Installation Contractor in Seattle, WA | Private I Plumbing",
+  metaDescription:
+    "Looking for residential water heater installation or leak repair in Seattle, WA? Private I Plumbing provides reliable plumbing services for your home. Contact us today to schedule an appointment!",
 };

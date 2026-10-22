@@ -2,31 +2,26 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/tankless-systems/lake-forest-park` */
 export const page: ServiceAreaPageContent = {
-  title:
-    "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Lake Forest Park WA",
+  title:"Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Lake Forest Park WA",
   eyebrow: "Open file · Lake Forest Park",
-  summary:
-    "A leaking tankless water heater can leave homeowners uncertain about the source and the best way to resolve it. Private I Plumbing helps Lake Forest Park residents assess leaking connections, investigate plumbing symptoms, and consider repair or replacement. We use a case-focused approach to identify likely causes, explain the options, and recommend practical next steps based on the system’s condition.",
+  summary:"A tankless water heater problem can begin with a small change that is easy to overlook. Private I Plumbing investigates leaks, corrosion, pressure concerns, damaged fittings, and heating issues in Lake Forest Park homes. We trace the evidence, identify the underlying problem, and determine whether repair or replacement is the right course of action.",
   servingNote: "Serving Lake Forest Park as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Lake Forest Park",
   evidence: [
-    "Damp surfaces, water around fittings, corrosion, or changes in hot-water delivery may point to different issues. We assess the visible clues and reported symptoms before recommending a response.",
+    "Water beneath the heater, corroded fittings, damp connections, inconsistent temperatures, and strange operating sounds can reveal trouble. We examine each sign to determine what the system is communicating.",
   ],
   investigationHeading: "Local case work",
-  investigation:
-    "The plumbing layout and water heater setup influence the solution. We examine the reported problem and explain whether repair, maintenance, further testing, or replacement assessment may be appropriate.",
+  investigation:"Lake Forest Park homes can have different tankless water heater locations, plumbing layouts, and equipment configurations. We examine the complete setup to trace the issue back to its source.",
   solutionHeading: "Closing the file",
-  solution:
-    "Once the likely cause is understood, we explain the proposed work and its purpose. Clear communication helps homeowners understand how the issue may be resolved.",
+  solution:"Once the evidence points to the cause, we complete the appropriate repair or replacement, test the system, and explain the outcome before closing the case.",
   sections: [
     {
       id: "local-file",
+      heading:"Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Lake Forest Park WA?",
       eyebrow: "Local file",
-      heading:
-        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Lake Forest Park WA?",
       paragraphs: [
-        "Water around a tankless water heater can originate from several places, and the visible drip does not always tell the full story. Private I Plumbing helps Lake Forest Park homeowners investigate leaks, examine accessible connections, and understand what may be affecting their hot-water system. Potential causes include loose fittings, worn seals, corrosion, damaged supply lines, or a faulty component. Water can also travel along a pipe or equipment surface before collecting in a noticeable spot.",
-        "Restricted or damaged water lines can also affect system performance. Depending on the findings, the next step may involve a targeted repair, additional testing, maintenance, or a replacement assessment. Private I Plumbing treats each residential plumbing problem as a case to investigate. We help Lake Forest Park homeowners understand the likely cause and the available options in straightforward language. Contact our team to ask about tankless water heater repair or replacement, relevant qualifications, and current service availability.",
+        "Residential tankless water heater problems can involve several connected components, making the visible symptom only part of the case. Private I Plumbing provides professional tankless water heater repair and replacement services throughout Lake Forest Park WA. We investigate leaking units, blocked or damaged lines, worn fittings, faulty valves, corrosion, inconsistent temperatures, and other conditions that can affect reliable hot-water delivery. Our skilled residential service begins with inspection so recommendations are based on the actual condition of the system.",
+        "If a specific component is responsible for the problem, we focus on an appropriate repair. If the equipment has reached a condition where replacement is more practical, we explain the evidence supporting that decision. We also provide maintenance services to help homeowners recognize developing concerns earlier. From bathroom tankless water heaters to kitchen and whole-home systems, our team examines the relevant equipment and connected plumbing. Private I Plumbing combines professional residential plumber services with a case-based approach designed to identify the real cause and provide a practical solution.",
       ],
       image: "/images/services/tankless-systems.jpg",
       imageAlt: "Tankless water heater work in Lake Forest Park",
@@ -34,25 +29,24 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading:
-        "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Lake Forest Park WA",
+      heading:"Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Lake Forest Park WA",
       paragraphs: [
-        "A tankless water heater leak can raise two important questions: what caused it, and what will it take to resolve it? Private I Plumbing helps Lake Forest Park homeowners evaluate repair and replacement options by considering the evidence and the condition of the equipment. A localized connection problem may be resolved with a focused repair. If the unit has significant deterioration, repeated leaks, or multiple failing components, replacement may be worth assessing. We explain the potential options and help you understand the reason behind the recommendation.",
-        "Depending on the model, the work may involve water connections, venting, fuel supply, electrical service, and manufacturer instructions. Private I Plumbing aims to make the process easier to follow, from the first reported symptom to the proposed solution. We can discuss tankless water heater leak repair, replacement planning, maintenance, and related plumbing concerns in Lake Forest Park. Contact us to describe your situation and ask about the services currently available for your home.",
+
+        "Replacing a tankless water heater should not be treated as a routine decision without first understanding the existing problem. Private I Plumbing investigates Lake Forest Park residential systems to determine whether repair or replacement is the stronger solution. Our skilled team checks for leaking units, blocked or damaged lines, worn fittings, faulty valves, corrosion, and other conditions that may affect performance. If the equipment remains suitable for continued service, a focused repair may resolve the case. If the system has extensive damage or ongoing problems, replacement may provide a more dependable result.",
+        "Our premier plumber services are built around clear findings and practical recommendations. When installation is needed, we consider the home's existing plumbing arrangement and hot-water requirements. We keep homeowners informed throughout the process instead of leaving them uncertain about what is happening. Private I Plumbing follows the evidence from inspection through completion, helping Lake Forest Park homeowners make a confident decision about their tankless water heater repair, installation, or replacement needs.",
       ],
-      image: "/images/services/water-heaters.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site tankless water heater investigation in Lake Forest Park",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading:
-        "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Lake Forest Park WA?",
+      heading:"Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Lake Forest Park WA?",
       paragraphs: [
-        "Finding the right solution for a tankless water heater problem begins with a clear understanding of the symptoms. Private I Plumbing helps Lake Forest Park homeowners investigate leaks, damaged plumbing connections, and changes in water flow or heating performance. The investigation may include reviewing visible moisture, corrosion around fittings, and the condition of accessible supply lines. These clues can help distinguish a connection problem from an issue that requires further testing or a broader repair.",
-        "Depending on the findings, the next step may be a component repair, maintenance, or replacement assessment. Installation and replacement also require attention to the selected system’s specifications and the property’s plumbing configuration. Private I Plumbing emphasizes clear explanations and practical recommendations. We help you understand the reported problem, the options under consideration, and the purpose of the proposed work. Contact our team about tankless water heater repair or replacement in Lake Forest Park, WA, and confirm current service availability.",
+        "Tankless water heater trouble can show itself through several different clues. You may notice moisture, rusty components, unusual noises, inconsistent hot water, or longer heating times. Private I Plumbing provides certified and trusted tankless water heater installation and repair services for Lake Forest Park residences. Our skilled and professional plumbing services specialists examine the equipment and relevant plumbing connections before determining what may be responsible for the problem. We look beyond the most obvious symptom to understand the complete situation. If the issue can be corrected through repair, we focus on the affected component.",
+        "If the existing tankless water heater is no longer a practical option, we explain the reasons for replacement and discuss the appropriate next step. Our trusted tankless water heater repair or replacement services are suitable for residential bathrooms, kitchens, utility areas, and whole-home systems. Private I Plumbing gives homeowners clear information before work begins, helping them understand the condition of their equipment and the solution being recommended. The goal is simple: investigate carefully, solve the real problem, and restore dependable hot-water service.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a tankless water heater case in Lake Forest Park",
     },
   ],
@@ -63,104 +57,93 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Why is my tankless water heater leaking?",
-        answer:
-          "Possible causes include loose fittings, damaged seals, corrosion, supply-line issues, or a faulty component. A professional inspection can help determine the likely source.",
+        question:"1. What are the warning signs of a tankless water heater leak?",
+        answer:"Warning signs can include standing water, damp fittings, dripping connections, corrosion, rusty areas, unusual sounds, or changes in hot-water temperature and availability.",
       },
       {
         id: "02",
-        question: "Can a water heater leak come from nearby plumbing?",
-        answer:
-          "Yes. Water may originate from a nearby pipe or connection rather than the heater itself. An inspection can help distinguish between the possible sources.",
+        question:"2. Can Private I Plumbing repair leaking tankless water heater connections?",
+        answer:"Yes. Certain leaks involving fittings, valves, or connections may be repairable. An inspection can help determine the source and identify the appropriate service.",
       },
       {
         id: "03",
-        question: "Is repair always cheaper than replacement?",
-        answer:
-          "Not necessarily. The cost depends on the failed component, extent of damage, and equipment condition. A professional assessment can help compare the available options.",
+        question:"3. Does a tankless water heater leak always mean replacement is needed?",
+        answer:"No. Some leaks can be addressed through targeted repairs. However, serious tank damage, corrosion, or repeated failures may make replacement the better option.",
       },
       {
         id: "04",
-        question: "What should I do if the leak is active?",
-        answer:
-          "Avoid touching wet electrical components and follow the manufacturer’s safety instructions. Seek qualified assistance to assess the leak and determine the appropriate response.",
+        question:"4. How can blocked tankless water heater lines affect my home?",
+        answer:"Blocked or restricted lines can interfere with normal water flow and system performance. Professional inspection can help determine whether a line issue is affecting your heater.",
       },
       {
         id: "05",
-        question: "Can restricted lines affect tankless water heaters?",
-        answer:
-          "Yes. Restricted water flow may affect performance. A qualified professional can investigate the plumbing and determine whether cleaning, repair, or additional testing is needed.",
+        question:"5. Does Private I Plumbing install replacement tankless water heaters?",
+        answer:"Yes. Private I Plumbing provides residential tankless water heater installation and replacement services when existing equipment is no longer suitable or repair is not practical.",
       },
       {
         id: "06",
-        question: "How can I request service in Lake Forest Park?",
-        answer:
-          "Contact Private I Plumbing with your location and a description of the problem. Confirm current coverage, relevant qualifications, and the recommended scope of work.",
+        question:"6. Why is diagnosis important before replacing a tankless water heater?",
+        answer:"Diagnosis identifies the actual source of the problem. This helps homeowners avoid unnecessary replacement when a focused repair could resolve the issue effectively.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why Open a Tankless Water Heater Case with Us in Lake Forest Park?",
-    lede: "Private I Plumbing helps Lake Forest Park homeowners investigate water heater problems through careful assessment, clear explanations, and practical recommendations based on the available evidence.",
+    title: "Why open a tankless water heater case with us in Lake Forest Park",
+    lede: "Your tankless water heater can leave evidence long before complete failure. We investigate those signs carefully to understand the problem before choosing the solution.",
     points: [
       {
         step: "01",
-        title: "Start with the Symptoms",
-        text: "We review the reported leak and accessible components to help establish which parts of the system may need attention.",
+        title: "Diagnosis before repair",
+        text:"We evaluate the tankless water heater, connected plumbing, fittings, and valves before determining whether repair or replacement is necessary.",
       },
       {
         step: "02",
-        title: "Look Beyond Visible Water",
-        text: "The wettest area may not be the original source. We consider nearby connections and plumbing when assessing possible causes.",
+        title: "Real cause, not guesswork",
+        text:"Our investigation seeks the underlying reason for the problem rather than simply addressing the most visible symptom.",
       },
       {
         step: "03",
-        title: "Explain the Next Step",
-        text: "We discuss repair, maintenance, and replacement considerations so homeowners understand the purpose of the recommended work.",
+        title: "Documented local work",
+        text:"We explain the findings and completed service clearly, helping Lake Forest Park homeowners understand what was discovered and resolved.",
       },
       {
         step: "04",
-        title: "Lake Forest Park Residential Focus",
-        text: "We consider the home’s existing plumbing setup and water-heating requirements when discussing potential solutions.",
+        title: "Lake Forest Park residential focus",
+        text:"Our recommendations account for your home's equipment, plumbing configuration, hot-water demands, and specific residential circumstances.", 
       },
     ],
   },
   callNow: {
-    heading:
-      "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Lake Forest Park WA",
-    paragraphs: [
-      "If you have noticed moisture around your tankless water heater, do not assume the cause is obvious. Private I Plumbing helps Lake Forest Park homeowners investigate the leak and determine whether repair, further inspection, or replacement planning may be needed. When you contact us, describe where the water appears, when the problem began, and whether the unit still provides hot water normally. These details can help establish the case.",
-      "If water is near electrical components, avoid touching wet equipment and follow the manufacturer’s safety guidance. Our focus is to identify the likely source and explain practical options. Depending on the findings, the service may involve a leaking connection, damaged plumbing, maintenance, or replacement assessment. Contact Private I Plumbing to discuss your Lake Forest Park property and ask about available tankless water heater services.",
+    heading:"Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Lake Forest Park WA",
+    paragraphs:[
+      "A tankless water heater leak can create moisture where it should not be and may indicate a larger equipment or plumbing concern. Private I Plumbing provides experienced and affordable tankless water heater leak repair or replacement services in Lake Forest Park. Our investigation starts by locating the evidence and examining possible sources, including units, valves, fittings, connections, and nearby lines. We also consider changes in hot-water performance that may help identify what is happening inside the system.",
+      "After determining the likely cause, we explain whether repair or replacement is the more suitable option. Our approach keeps the recommendation connected to the actual condition of your equipment. If you notice leaking water, corrosion, unusual sounds, temperature changes, or other warning signs, do not wait for the problem to become more disruptive. Call or book Private I Plumbing today. We will investigate the case, explain the findings, and work toward a reliable solution for your Lake Forest Park residence.",
     ],
-    image: "/images/services/electric-water-heaters.jpg",
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Tankless water heater service call in Lake Forest Park",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading:
-      "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
-    paragraphs: [
-      "Private I Plumbing serves selected communities throughout the greater Puget Sound region, subject to current service availability. Our service areas include Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville, Washington.",
-      "Homeowners can ask about tankless water heater leak repair, damaged connections, restricted plumbing lines, maintenance, and replacement assessments. Because water heater models and property layouts vary, we consider the specific issue before discussing a solution. When contacting us, share your city and a brief description of the symptoms. We can confirm current service coverage and explain the next steps for your tankless water heater concern.",
+    heading:"Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
+    paragraphs:[
+      "Private I Plumbing provides tankless water heater repair and replacement services for residential properties throughout Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA. Every property presents different equipment, plumbing connections, and water-heating requirements.",
+      "Our case-based process helps identify leaks, blocked lines, corroded components, damaged fittings, valve problems, and unreliable heating. We inspect the available evidence before deciding whether repair or replacement is appropriate. Homeowners receive clear information about the condition of their system and the recommended next step. Across these Washington communities, Private I Plumbing provides professional residential tankless water heater services focused on careful investigation and practical solutions. Whether the issue involves a small connection or a complete system, we treat each service call as its own case.",
     ],
   },
   whyChooseUsSummary: {
-    heading:
-      "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Lake Forest Park WA?",
-    paragraphs: [
-      "Private I Plumbing approaches plumbing problems as investigations. For Lake Forest Park homeowners, water near a tankless heater may point to a loose fitting, a damaged line, a valve, or an internal component. Changes in water flow or hot-water delivery can also signal a concern. We consider the available evidence and explain the likely causes in clear language. Not every leak means the whole unit must be replaced. A serviceable connection may need a focused repair, while recurring leaks or extensive deterioration may justify evaluating a new system.",
-      "We explain the options so you can understand the recommended work and make an informed decision. Replacement planning should account for the home’s needs and the selected unit’s installation requirements. Confirm the contractor’s qualifications and proposed scope before authorizing work. Contact Private I Plumbing to discuss tankless water heater repair, maintenance, or replacement in Lake Forest Park, WA, and work toward a clear resolution.",
+    heading:"Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Lake Forest Park WA?",
+    paragraphs:[
+      "Private I Plumbing approaches residential tankless water heater problems differently. Instead of immediately treating the visible symptom, we investigate the evidence to determine what is actually happening inside and around the system. Our skilled and professional trusted tankless water heater repair, replacement, and maintenance services in Lake Forest Park are designed around that process. We inspect relevant components, including the unit, valves, fittings, connected pipes, and surrounding areas. This helps us determine whether a focused repair can resolve the problem or whether replacement is more appropriate.",
+      "We also consider the home's existing plumbing arrangement and hot-water requirements when developing recommendations. Homeowners receive clear explanations rather than vague answers about what may be wrong. Our work remains focused on practical service and dependable results. At Private I Plumbing, no two cases are automatically treated the same because no two residential systems leave identical evidence. Every leak tells a story. We follow the clues, identify the cause, and work toward closing the case with the right solution for your Lake Forest Park property.",
     ],
-    image: "/images/services/water-heater-repair-replacement.jpg",
-    imageAlt:
-      "Why choose Private I Plumbing for tankless water heaters in Lake Forest Park",
+    image: "/images/services/hot-water-recirculation.jpg",
+    imageAlt: "Why choose Private I Plumbing for tankless water heaters in Lake Forest Park",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading:
-      "Need a Tankless Water Heater Repair or Replace in Lake Forest Park WA?",
-    text: "A water heater leak should not remain an open case. Contact Private I Plumbing to investigate your Lake Forest Park plumbing concern and discuss whether repair, maintenance, or replacement is the right direction.",
+    heading:"Need a Leaked Tankless Water Heater Repair or Replace in Lake Forest Park WA?",
+    text:"A tankless water heater leak should not be left unexplained. Contact Private I Plumbing to investigate the evidence and determine the right repair or replacement for your home.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -168,8 +151,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to Close the Lake Forest Park Case?",
-    text: "Contact Private I Plumbing to investigate your Lake Forest Park tankless water heater leak, understand the evidence, and review practical repair or replacement options.",
+    heading: "Ready to close the Lake Forest Park case?",
+    text:"Let Private I Plumbing follow the evidence, identify your tankless water heater problem, and provide the right repair or replacement solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -179,7 +162,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Tankless water heaters nearby",
   backLabel: "← All tankless water heater areas",
   metaTitle:
-    "Certified Tankless Water Heater Leak Repair or Replacement in Lake Forest Park, WA | Private I Plumbing",
+    "Residential Tankless Water Heater Installation, Repair & Replacement Services in Lake Forest Park, WA | Private I Plumbing",
   metaDescription:
-    "Need tankless water heater leak repair or replacement in Lake Forest Park, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
+    "Looking for residential tankless water heater services in Lake Forest Park, WA? Private I Plumbing helps with tankless water heater leaks, repairs, and new installations. Book your plumbing service today!",
 };

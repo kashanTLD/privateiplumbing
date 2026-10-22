@@ -6,18 +6,18 @@ export const page: ServiceAreaPageContent = {
     "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Marysville WA",
   eyebrow: "Open file · Marysville",
   summary:
-    "Private I Plumbing helps Marysville, WA, homeowners investigate tankless water heater leaks and identify potential failures affecting their hot water systems. We inspect accessible fittings, valves, and connections before recommending repair or replacement. Our residential plumbing team explains the findings and helps you understand the available options. Every leak tells a story, and we follow the evidence to uncover the cause and determine a sensible next step.",
+    "A failing tankless water heater can affect daily routines before a complete breakdown occurs. Private I Plumbing investigates leaks, rust, damaged connections, heating changes, and other warning signs in Marysville homes. We trace each clue, determine what is causing the trouble, and recommend the right repair or replacement based on the system's condition.",
   servingNote: "Serving Marysville as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Marysville",
   evidence: [
-    "Water beneath the unit, dripping connections, or an unexpected loss of hot water may indicate a problem. We investigate these symptoms before recommending repairs.",
+    "Water collecting near the heater, corroded fittings, dripping connections, temperature changes, and unusual sounds can all provide useful evidence. We examine these signs to understand the actual problem.",
   ],
   investigationHeading: "Local case work",
   investigation:
-    "We assess each Marysville tankless water heater according to its symptoms, visible condition, and accessible connections before explaining suitable repair or replacement options.",
+    "Marysville homes have different equipment, plumbing arrangements, and water-heating demands. We investigate the complete setup to determine where the issue begins and how it affects the system.",
   solutionHeading: "Closing the file",
   solution:
-    "After approved work, we assess relevant connections and system operation. We explain the results and discuss maintenance steps that may help reduce recurring issues.",
+    "Once the source is established, we perform the appropriate repair or replacement, check the equipment, and explain the completed work before closing the Marysville case.",
   sections: [
     {
       id: "local-file",
@@ -25,8 +25,8 @@ export const page: ServiceAreaPageContent = {
       heading:
         "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Marysville WA?",
       paragraphs: [
-        "A leaking tankless water heater can raise concerns about damaged fittings, faulty valves, or problems within the connected plumbing. Private I Plumbing helps Marysville, WA, homeowners investigate these symptoms and understand which service may be necessary. Our residential plumbing team checks accessible connections, piping, valves, and visible signs of equipment trouble. We also consider reported changes in hot water delivery and overall system performance.",
-        "Based on the evidence, we explain whether a repair, maintenance visit, or replacement may be appropriate. If you are searching for a tankless water heater repair contractor in Marysville, our approach focuses on clear diagnosis rather than assumptions. Private I Plumbing treats every plumbing concern as a case to solve. We look for the source, explain the findings, and help you consider practical options for your property. Contact us if your tankless water heater is leaking or struggling to provide consistent hot water.",
+        "Tankless water heater problems can originate from the unit, valves, fittings, connected lines, or other components. Private I Plumbing provides professional residential tankless water heater repair and replacement services throughout Marysville WA. Our team investigates the system before recommending work, looking for evidence of leaks, blocked or damaged tankless water heater lines, corrosion, faulty connections, pressure concerns, and inconsistent heating. This approach helps homeowners understand the actual condition of their equipment instead of relying on assumptions. If the problem can be corrected with a targeted repair, we focus on the affected area.",
+        "If serious deterioration or repeated failures make replacement more practical, we explain the reason for that recommendation. Our residential plumber services also support maintenance needs that can help identify developing problems earlier. Whether the tankless water heater serves a bathroom, kitchen, utility area, or the whole residence, we examine the relevant equipment and plumbing connections. Private I Plumbing provides experienced tankless water heater repairing services with a case-based process focused on accurate diagnosis and practical solutions for Marysville homeowners.",
       ],
       image: "/images/services/tankless-systems.jpg",
       imageAlt: "Tankless water heater work in Marysville",
@@ -37,10 +37,10 @@ export const page: ServiceAreaPageContent = {
       heading:
         "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Marysville WA",
       paragraphs: [
-        "When a tankless water heater starts leaking, homeowners need to know whether the issue can be repaired or whether replacing the equipment deserves consideration. Private I Plumbing helps Marysville residents investigate the problem and understand their choices. Our team assesses visible moisture, accessible pipe connections, valves, and relevant system components. We also consider the unit's condition and history of recurring problems. If a serviceable component is responsible, we explain the repair option. Searching for a tankless water heater repair or replacement contractor in Marysville, WA?",
-        "We explain the available options before approved work begins, helping you understand why a particular solution may be appropriate. Private I Plumbing brings a practical investigative mindset to residential plumbing. We follow the clues, identify potential causes, and communicate our recommendations clearly. Contact us when your tankless water heater leaks or performs inconsistently. We will help you understand the problem and plan an appropriate next step.",
+        "Tankless water heater replacement should begin with a clear understanding of what went wrong. Private I Plumbing investigates Marysville residential systems before recommending installation or replacement. Our team examines leaking or blocked tankless water heater lines, deteriorated fittings, faulty valves, corrosion, and other conditions that may be affecting performance. When the existing equipment can still provide reliable service after repair, we focus on the identified issue. When the system has significant damage or continued repair would be impractical, we explain why replacement may be the better option.",
+        "Our skilled plumber services are designed for residential properties and their individual requirements. During replacement, we consider the home's plumbing arrangement and hot-water needs rather than treating every installation the same way. We also keep homeowners informed throughout the process so they understand the reason behind each recommendation. Private I Plumbing follows the evidence from the first inspection to the final system check, helping Marysville homeowners receive an appropriate repair, installation, or replacement solution based on the actual condition of their tankless water heater.",
       ],
-      image: "/images/services/water-heaters.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site tankless water heater investigation in Marysville",
     },
     {
@@ -49,10 +49,10 @@ export const page: ServiceAreaPageContent = {
       heading:
         "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Marysville WA?",
       paragraphs: [
-        "Your tankless water heater should provide dependable hot water without unexplained leaks or recurring performance issues. If something changes, Private I Plumbing helps Marysville homeowners investigate the cause and determine which service may be suitable. We examine the reported symptoms and accessible system components. Based on the findings, we explain whether repair, maintenance, or replacement deserves consideration. If installation is needed, we discuss relevant plumbing requirements and the household's hot water demands before work proceeds.",
-        "Choosing a tankless water heater contractor in Marysville, WA, should involve a clear understanding of the problem and proposed solution. Our team explains the findings, discusses practical options, and answers questions to help you make an informed decision. Every leak tells a story. Private I Plumbing follows the evidence rather than relying on assumptions, helping homeowners understand the condition of their equipment. Contact us to discuss your tankless water heater concerns and arrange an assessment for your Marysville property.",
+        "Changes in hot-water performance can sometimes reveal a tankless water heater problem before visible damage appears. Longer heating times, unexpected temperature changes, moisture, rust, or unusual sounds may all deserve attention. Private I Plumbing provides certified and trusted tankless water heater installation and repair services for Marysville residences. Our skilled and professional plumbing services specialists examine the equipment and relevant connections to determine what may be causing the issue. We do not automatically recommend replacement because one warning sign appears.",
+        "Instead, we investigate the surrounding evidence and determine whether the problem can be corrected through repair. If the equipment has serious damage or is no longer practical to maintain, we explain why replacement may be appropriate. Our trusted tankless water heater repair or replacement services can support residential kitchen, bathroom, utility, and whole-home systems. Private I Plumbing gives homeowners a clear explanation of the findings before work begins. The objective is to identify the real cause, select an appropriate solution, and restore dependable hot-water performance without unnecessary work or guesswork.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a tankless water heater case in Marysville",
     },
   ],
@@ -63,66 +63,66 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "What Are Common Causes of Tankless Water Heater Leaks?",
+        question: "1. What signs suggest a Marysville tankless water heater needs attention?",
         answer:
-          "Leaks may come from loose fittings, worn seals, damaged valves, corrosion, or pressure-related issues. A professional assessment helps identify the source and determine the appropriate repair.",
+          "Leaks, rust, damp connections, unusual sounds, inconsistent temperatures, longer heating times, or reduced hot-water availability can indicate a developing tankless water heater problem.",
       },
       {
         id: "02",
-        question: "Can I Repair a Tankless Water Heater Without Replacing It?",
+        question: "2. Can a damaged tankless water heater connection be repaired?",
         answer:
-          "Some leaks can be repaired when the affected components remain serviceable. A plumber can assess the damage and explain whether repair or replacement is the more practical option.",
+          "Some damaged connections, valves, or fittings may be repairable. An inspection can determine where the problem originates and whether a targeted repair is appropriate.",
       },
       {
         id: "03",
-        question: "Why Does My Tankless Water Heater Stop Producing Hot Water?",
+        question: "3. Does corrosion mean a tankless water heater must be replaced?",
         answer:
-          "Possible causes include flow issues, maintenance needs, faulty components, or system settings. An assessment can help identify the problem and determine suitable next steps.",
+          "Not always. The extent and location of corrosion matter. Professional inspection can help determine whether repair remains practical or replacement is more suitable.",
       },
       {
         id: "04",
-        question: "Should I Address a Small Leak Immediately?",
+        question: "4. What can cause inconsistent water temperature?",
         answer:
-          "Yes. Even a small leak can worsen or damage nearby materials. Arrange a professional assessment promptly, particularly if the source is unclear or the leak continues.",
+          "Several conditions can affect temperature consistency, including equipment problems, component failures, buildup, or plumbing issues. Investigation can help identify the specific cause.",
       },
       {
         id: "05",
-        question: "Does Private I Plumbing Serve Marysville, WA?",
+        question: "5. Does Private I Plumbing handle tankless water heater replacement?",
         answer:
-          "Private I Plumbing provides residential plumbing assistance for tankless water heater concerns. Contact the company to discuss your issue and confirm current service availability in Marysville.",
+          "Yes. Private I Plumbing provides residential tankless water heater replacement and installation services when existing equipment is damaged, unreliable, or no longer practical to repair.",
       },
       {
         id: "06",
-        question: "How Can I Help Prevent Future Tankless Water Heater Leaks?",
+        question: "6. Why should I have a tankless water heater leak investigated quickly?",
         answer:
-          "Follow manufacturer maintenance instructions, monitor visible connections, and address unusual symptoms early. A qualified plumber can advise on service requirements based on your model and water conditions.",
+          "Early investigation can identify the source before the problem causes additional damage or becomes more disruptive to your home's hot-water system.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
     title: "Why Open a Tankless Water Heater Case with Us in Marysville?",
-    lede: "Private I Plumbing investigates tankless water heater problems in Marysville, helping homeowners understand the cause and choose appropriate repair or replacement options.",
+    lede: "A tankless water heater can reveal its condition through small changes in appearance and performance. We examine those clues to uncover the real problem.",
     points: [
       {
         step: "01",
         title: "Diagnosis Before Repair",
-        text: "We examine the reported symptoms and accessible components before recommending work, helping homeowners understand the problem and the reason for the proposed service.",
+        text: "We inspect the tankless water heater and connected plumbing before determining whether the case calls for repair, component replacement, or complete system replacement.",
       },
       {
         step: "02",
         title: "Real Cause, Not Guesswork",
-        text: "We investigate leaking fittings and system performance changes instead of assuming a tankless water heater needs replacement without assessment.",
+        text: "Our investigation looks beyond the visible symptom to understand what caused the tankless water heater problem in the first place.",
       },
       {
         step: "03",
         title: "Documented Local Work",
-        text: "We explain the problem, recommended service, and completed work clearly so Marysville homeowners understand the outcome of their plumbing case.",
+        text: "We explain the findings and completed service so Marysville homeowners understand what was identified and how the issue was addressed.",
       },
       {
         step: "04",
         title: "Marysville Residential Focus",
-        text: "We consider your property's plumbing connections, equipment condition, and hot water needs when discussing appropriate repair or replacement options.",
+        text: "We account for the property's equipment, plumbing configuration, hot-water requirements, and individual conditions when recommending the next step.",
       },
     ],
   },
@@ -130,10 +130,10 @@ export const page: ServiceAreaPageContent = {
     heading:
       "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Marysville WA",
     paragraphs: [
-      "Water around a tankless water heater may indicate a damaged connection, worn component, or another plumbing concern. Private I Plumbing helps Marysville homeowners investigate the source and understand what service may be needed. We examine visible symptoms, assess accessible connections, and explain repair or replacement options based on the available evidence.",
-      "If the problem appears repairable, we discuss the recommended work. If repeated failures or significant damage make replacement worth considering, we explain the relevant factors. Looking for tankless water heater leak repair in Marysville, WA? Contact Private I Plumbing to describe the problem and arrange an assessment. We provide straightforward recommendations so you can understand your options before proceeding. Let us investigate the clues and help restore dependable hot water to your home.",
+      "A tankless water heater leak may start small, but the evidence should not be ignored. Private I Plumbing provides experienced and affordable tankless water heater leak repair or replacement services for homeowners in Marysville. We investigate the location of the moisture and examine possible sources such as the unit, fittings, valves, connections, and nearby tankless water heater lines. We also consider changes in temperature and heating performance that may help reveal a related issue.",
+      "After identifying the likely cause, we explain whether repair or replacement is the appropriate course. Our process is focused on the condition of your actual system rather than a one-size-fits-all recommendation. If you notice water around the heater, rust, dripping connections, strange sounds, or inconsistent hot water, contact Private I Plumbing. Call or book your service today and let our team investigate the case. We will work toward finding the cause and providing a dependable solution for your Marysville residential tankless water heater.",
     ],
-    image: "/images/services/electric-water-heaters.jpg",
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Tankless water heater service call in Marysville",
   },
   ourServiceArea: {
@@ -141,24 +141,24 @@ export const page: ServiceAreaPageContent = {
     heading:
       "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
     paragraphs: [
-      "Private I Plumbing provides residential plumbing assistance in Marysville and surrounding Washington communities, including Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville.",
-      "Our services address tankless water heater leaks, damaged connections, inconsistent heating, maintenance needs, and replacement projects. We review the symptoms and available evidence before explaining practical options. Scheduling and service availability depend on the property's location and project requirements. Contact Private I Plumbing to discuss your tankless water heater concern and confirm service availability for your home.",
+      "Private I Plumbing provides residential tankless water heater repair and replacement services throughout Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA. Each service area includes homes with different tankless water heater equipment, plumbing layouts, and hot-water requirements.",
+      "Our investigation-led approach helps identify leaks, blocked lines, damaged fittings, corroded components, valve issues, and unreliable heating. We examine the evidence before deciding whether repair or replacement is appropriate. Homeowners receive a clear explanation of the condition found and the recommended course of action. Across these Washington communities, Private I Plumbing provides professional residential service built around careful diagnosis and practical solutions. From individual component concerns to complete equipment failures, every tankless water heater case is investigated according to the evidence found at the property.",
     ],
   },
   whyChooseUsSummary: {
     heading:
       "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Marysville WA?",
     paragraphs: [
-      "A tankless water heater leak can leave homeowners uncertain about the cause and the most practical way to resolve it. Private I Plumbing helps Marysville residents investigate the issue through a structured residential plumbing assessment. We inspect accessible fittings, valves, piping, and relevant components based on the reported symptoms. After reviewing the evidence, we explain whether repair, maintenance, or replacement may be appropriate. Our recommendations consider the system's condition and the problem identified rather than automatically directing homeowners toward a new unit.",
-      "We also focus on communication throughout the process. Our team explains the proposed work, answers questions, and discusses relevant installation considerations if replacement is being considered. This helps you understand the reasoning behind the recommendation. Private I Plumbing's detective-inspired identity supports a practical goal: investigate the problem before choosing a solution. If your Marysville home's tankless water heater is leaking or performing inconsistently, contact us to discuss your concerns and arrange professional service.",
+      "Private I Plumbing takes a deliberate approach to tankless water heater problems in Marysville homes. Rather than treating every leak or performance issue as the same situation, we investigate the evidence surrounding the equipment and connected plumbing. Our skilled and professional trusted tankless water heater repair, replacement, and maintenance services examine units, valves, fittings, pipes, and nearby areas to identify the likely source of trouble. This helps determine whether a focused repair can restore performance or whether replacement is more appropriate.",
+      "We also consider the home's plumbing arrangement and hot-water needs when developing recommendations. Homeowners receive clear information about what we find and why a particular solution is being suggested. Our process is designed to keep the work practical and focused on the actual condition of the system. At Private I Plumbing, each service call is treated as an individual case. Every leak tells a story. We follow the clues, identify the cause, complete the appropriate service, and work toward closing your Marysville case with dependable results.",
     ],
-    image: "/images/services/water-heater-repair-replacement.jpg",
+    image: "/images/services/hot-water-recirculation.jpg",
     imageAlt: "Why choose Private I Plumbing for tankless water heaters in Marysville",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need a Tankless Water Heater Repair or Replace in Marysville WA?",
-    text: "If your tankless water heater is leaking or malfunctioning, contact Private I Plumbing. We will investigate the problem and discuss appropriate repair or replacement options for your Marysville home.",
+    heading: "Need a Leaked Tankless Water Heater Repair or Replace in Marysville WA?",
+    text: "Do not let an unexplained tankless water heater leak become a bigger problem. Contact Private I Plumbing to investigate the evidence and find the right solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -167,7 +167,7 @@ export const page: ServiceAreaPageContent = {
   ctaSecondary: {
     eyebrow: "Direct line",
     heading: "Ready to Close the Marysville Case?",
-    text: "Contact Private I Plumbing to investigate your tankless water heater leak, review the evidence, and plan an appropriate repair or replacement.",
+    text: "Let Private I Plumbing investigate the evidence, uncover the tankless water heater problem, and provide the right repair or replacement solution for your home.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Tankless water heaters nearby",
   backLabel: "← All tankless water heater areas",
   metaTitle:
-    "Certified Tankless Water Heater Leak Repair or Replacement in Marysville, WA | Private I Plumbing",
+    "Affordable Residential Tankless Water Heater Repair & Installation in Marysville, WA | Private I Plumbing",
   metaDescription:
-    "Need tankless water heater leak repair or replacement in Marysville, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
+    "Searching for affordable residential tankless water heater repair in Marysville, WA? Private I Plumbing provides reliable leak repair, installation, and replacement solutions. Call today to schedule an appointment!",
 };

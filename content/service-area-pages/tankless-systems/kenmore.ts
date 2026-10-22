@@ -2,31 +2,26 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/tankless-systems/kenmore` */
 export const page: ServiceAreaPageContent = {
-  title:
-    "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Kenmore WA",
+  title:"Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Kenmore WA",
   eyebrow: "Open file · Kenmore",
-  summary:
-    "Private I Plumbing helps Kenmore, WA, homeowners investigate tankless water heater leaks and identify possible problems with connections, valves, or equipment. We assess the visible evidence before recommending repair or replacement, keeping your home's hot water needs in focus. Our residential plumbing team explains each proposed step clearly. Every leak tells a story, and careful investigation helps uncover the cause.",
+  summary:"A tankless water heater can give off warning signs before the real failure becomes obvious. Private I Plumbing investigates leaks, corrosion, temperature problems, and unusual sounds in Kenmore homes. We trace the evidence, identify the cause, and determine whether professional repair or replacement is the right solution for your residential property.",
   servingNote: "Serving Kenmore as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Kenmore",
   evidence: [
-    "Dripping fittings, unexplained moisture, or changes in hot water delivery may signal trouble. We investigate these symptoms to determine what needs attention before recommending repairs.",
+   "Wet areas, dripping fittings, rusty components, fluctuating temperatures, and unexpected heater noises can point to different issues. We examine these signs closely to understand what your system is revealing.",
   ],
   investigationHeading: "Local case work",
-  investigation:
-    "We assess each Kenmore home's tankless water heater individually, considering its visible symptoms, plumbing connections, and operating condition before discussing practical solutions.",
+  investigation:"Our Kenmore investigations begin with the tankless water heater itself and extend to relevant connections, valves, and lines. This helps us determine what caused the trouble and what should happen next.",
   solutionHeading: "Closing the file",
-  solution:
-    "After approved repairs, we assess relevant connections and system operation. We explain the outcome and discuss maintenance considerations that may help limit repeat problems.",
+  solution:"After confirming the source, Private I Plumbing completes the appropriate repair or replacement, verifies the system's performance, and explains the result before closing the Kenmore case.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading:
-        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Kenmore WA?",
+      heading:"Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Kenmore WA?",
       paragraphs: [
-        "When a tankless water heater develops a leak, the first visible symptom may not reveal the actual cause. Water around a connection, reduced hot water delivery, or an unexpected change in temperature can point to different problems. Private I Plumbing helps Kenmore, WA, homeowners investigate these signs and understand their options. Our residential plumbing team examines accessible fittings, piping, valves, and visible signs of equipment trouble. We review the symptoms and explain whether repair, maintenance, or replacement may be appropriate.",
-        "If a line appears damaged or obstructed, we assess the evidence before recommending additional work. Homeowners looking for tankless water heater repair in Kenmore deserve clear information about the problem and proposed solution. Private I Plumbing treats each plumbing concern as a case to solve. We follow the clues, investigate the source, and recommend practical solutions for your home. If your tankless water heater is leaking or producing inconsistent hot water, contact us to discuss the problem.",
+        "When a tankless water heater begins leaking or stops performing properly, identifying the actual source is important. Private I Plumbing provides residential tankless water heater repair or replacement services throughout Kenmore WA with a careful investigation process. Our team handles problems involving leaking units, blocked or damaged tankless water heater lines, worn connections, faulty valves, corrosion, and other equipment concerns. We inspect the system before recommending work so the solution is based on evidence rather than assumptions.",
+        "Homeowners can also rely on professional maintenance services to identify developing issues before they become disruptive. Whether your tankless water heater is located in a bathroom, kitchen, utility space, or another part of your residence, we examine the relevant components and explain our findings. If repair can restore dependable performance, we focus on the affected area. If replacement is more practical, we explain the reason and help determine the next step. Private I Plumbing delivers professional residential plumber services and dependable tankless water heater repairing solutions for Kenmore homeowners.",
       ],
       image: "/images/services/tankless-systems.jpg",
       imageAlt: "Tankless water heater work in Kenmore",
@@ -34,25 +29,23 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading:
-        "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Kenmore WA",
+      heading:"Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Kenmore WA",
       paragraphs: [
-        "A tankless water heater leak can originate from a connection, valve, or another component within the system. Deciding whether to repair or replace the equipment starts with identifying what failed. Private I Plumbing helps Kenmore homeowners investigate these issues and understand the available choices. Our team reviews the symptoms, examines accessible piping and fittings, and considers the unit's overall condition. When the problem involves a serviceable component, a targeted repair may be appropriate.",
-        "Searching for a tankless water heater repair or replacement contractor in Kenmore, WA? Our investigative approach prioritizes a clear diagnosis and practical recommendations. We explain the findings and proposed work so you can make an informed decision about your home's hot water system. Private I Plumbing combines professional residential plumbing service with a commitment to following the evidence. Contact us when your tankless unit leaks, performs inconsistently, or requires evaluation. We will help you understand the case and explore a sensible path toward dependable hot water.",
+        "The right tankless water heater solution begins with understanding what caused the original problem. Private I Plumbing investigates Kenmore properties before recommending repair, installation, or replacement. Our team checks for leaking or blocked tankless water heater lines, deteriorated connections, faulty valves, corrosion, and other signs that may explain the system's condition. We then determine whether the existing equipment can be restored or whether replacement would offer greater reliability. Our skilled plumber services focus on residential properties and practical outcomes.",
+        "When installation is necessary, we consider the home's hot-water requirements and existing plumbing setup. When repair is possible, we address the component responsible for the issue rather than replacing equipment unnecessarily. We keep homeowners informed throughout the process and explain the reasoning behind our recommendations. Private I Plumbing follows the evidence from the initial clue through the final inspection, helping Kenmore homeowners receive appropriate tankless water heater service and dependable performance without unnecessary guesswork.",
       ],
-      image: "/images/services/water-heaters.jpg",
+      image: "/images/services/hot-water-recirculation.jpg",
       imageAlt: "On-site tankless water heater investigation in Kenmore",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading:
-        "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Kenmore WA?",
+      heading:"Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Kenmore WA?",
       paragraphs: [
-        "Your tankless water heater may show signs of trouble before it stops working completely. Leaking connections, inconsistent temperatures, and reduced hot water output can indicate issues that need investigation. Private I Plumbing helps Kenmore homeowners understand these symptoms and choose an appropriate service. We assess the reported problem and inspect accessible system components. The available evidence helps us explain whether repair, maintenance, or replacement may be the most practical option.",
-        "If a new unit is being considered, we discuss relevant installation factors and the hot water requirements of your household. Our team focuses on understanding the cause before discussing the solution. We also explain the proposed work and answer questions before proceeding with your approval. Private I Plumbing brings its detective-inspired identity to residential plumbing through careful investigation and straightforward communication. Every leak tells a story, and we help you understand what the evidence may reveal. Contact us to discuss your tankless water heater concern and arrange a professional assessment.",
+        "A tankless water heater does not always fail without warning. Sometimes the clues appear as lukewarm water, unusual sounds, visible rust, moisture, or longer heating times. Private I Plumbing investigates these signs for residential customers in Kenmore. Our skilled and professional plumbing services specialists inspect the heater, tank, fittings, valves, connected lines, and surrounding areas to determine what may be causing the problem. When a repair is appropriate, we focus on correcting the identified issue.",
+        "When the equipment has reached the point where replacement is more sensible, we explain the evidence behind that recommendation. Our trusted tankless water heater repair or replacement services are designed to give homeowners useful information before work begins. We understand how important reliable hot water is for everyday household routines. Whether you need service for a bathroom system, kitchen setup, or whole-home tankless water heater, Private I Plumbing provides careful diagnosis and professional workmanship to help Kenmore homeowners reach a clear, practical solution.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/thermostatic-tempering-valves.jpg",
       imageAlt: "Closing a tankless water heater case in Kenmore",
     },
   ],
@@ -63,102 +56,93 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "What Should I Do if My Tankless Water Heater Starts Leaking?",
-        answer:
-          "Address the issue promptly and avoid contact with wet electrical components. If the leak is substantial or creates a safety concern, keep clear and seek qualified assistance.",
+        question:" What signs can indicate a Kenmore tankless water heater is failing?",
+        answer:"Common warning signs include leaks, rust, unusual noises, inconsistent water temperatures, slow heating, corrosion, moisture around fittings, or reduced overall hot-water performance.",
       },
       {
         id: "02",
-        question: "Can a Loose Connection Cause a Tankless Water Heater Leak?",
-        answer:
-          "Yes, a loose or damaged connection can allow water to escape. A plumber can inspect the accessible fittings and determine whether tightening, repair, or component replacement is appropriate.",
+        question:" Can a leaking tankless water heater be repaired instead of replaced?",
+        answer:"Yes, depending on the source. Leaks involving certain valves, fittings, or connections may be repairable, while structural tank damage may require replacement.",
       },
       {
         id: "03",
-        question: "How Do I Know Whether My Tankless Water Heater Needs Replacement?",
-        answer:
-          "Recurring failures, extensive damage, or impractical repair costs may make replacement worth considering. A professional assessment helps compare the condition of your unit with available options.",
+        question:" How can I know whether my tankless water heater needs replacement?",
+        answer:"An inspection can help determine whether serious corrosion, repeated failures, tank damage, age, or poor performance makes replacement more practical than continued repairs.",
       },
       {
         id: "04",
-        question: "Why Does My Tankless Water Heater Keep Losing Hot Water?",
-        answer:
-          "Inconsistent hot water can result from flow issues, maintenance needs, system settings, or faulty components. An inspection can help identify the cause and guide appropriate repairs.",
+        question:" Does Private I Plumbing provide tankless water heater maintenance?",
+        answer:"Yes. Maintenance can help identify developing issues, inspect important components, and address certain concerns before they become larger residential tankless water heater problems.",
       },
       {
         id: "05",
-        question: "Does Private I Plumbing Serve Kenmore, WA?",
-        answer:
-          "Private I Plumbing provides residential plumbing assistance for tankless water heater problems. Contact the company to discuss your needs and confirm current service availability in Kenmore.",
+        question:"What could cause inconsistent hot water?",
+        answer:"Inconsistent temperatures can result from several equipment or plumbing conditions. Professional investigation can help determine whether the issue involves heating components, connections, buildup, or another cause.",
       },
       {
         id: "06",
-        question: "How Can Regular Maintenance Help My Tankless Water Heater?",
-        answer:
-          "Maintenance can help identify developing problems and keep the system operating according to manufacturer recommendations. Ask a qualified plumber about service requirements for your model and water conditions.",
+        question:"How does Private I Plumbing approach a tankless water heater repair?",
+        answer:"We investigate the evidence, identify the likely cause, explain our findings, and recommend a repair or replacement based on the equipment's condition and your home's needs.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why Open a Tankless Water Heater Case with Us in Kenmore?",
-    lede: "Private I Plumbing investigates tankless water heater concerns in Kenmore, helping homeowners understand the source of a problem and evaluate appropriate repair or replacement options.",
+    title: "Why open a tankless water heater case with us in Kenmore",
+    lede: "Your Kenmore tankless water heater can reveal the problem through small details. We investigate those clues carefully before deciding how the case should be resolved.",
     points: [
       {
         step: "01",
-        title: "Diagnosis Before Repair",
-        text: "We inspect the reported symptoms and accessible components before recommending service, helping homeowners understand what may be causing the leak and how to address it.",
+        title: "Diagnosis before repair",
+        text:"We inspect the tankless water heater and connected plumbing to identify the source before recommending a repair, component replacement, or complete system replacement.",
       },
       {
         step: "02",
-        title: "Real Cause, Not Guesswork",
-        text: "We investigate dripping connections and performance changes rather than assuming the equipment needs replacement before assessing its condition.",
+        title: "Real cause, not guesswork",
+        text:"Our process focuses on discovering why the problem occurred instead of treating only the most noticeable symptom.",
       },
       {
         step: "03",
-        title: "Documented Local Work",
-        text: "We explain the problem, recommended work, and completed service clearly, helping Kenmore homeowners understand the resolution of their tankless water heater case.",
+        title: "Documented local work",
+        text:"We explain the findings and completed service clearly, giving Kenmore homeowners a straightforward record of what was addressed.",
       },
       {
         step: "04",
-        title: "Kenmore Residential Focus",
-        text: "We consider the property's plumbing configuration, equipment condition, and household hot water demands when discussing appropriate repair or replacement solutions.",
+        title: "Kenmore residential focus",
+        text:"Our recommendations consider the equipment, plumbing arrangement, hot-water demand, and specific residential conditions found at your Kenmore property.",
       },
     ],
   },
   callNow: {
-    heading:
-      "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Kenmore WA",
-    paragraphs: [
-      "A tankless water heater leak should be investigated before it causes additional damage or interrupts your hot water supply. Private I Plumbing helps Kenmore homeowners assess visible symptoms and understand which repair or replacement options may suit their system. Our team checks accessible connections, reviews the reported issue, and explains the recommended next steps. We focus on the underlying cause rather than assuming every leak requires the same treatment.",
-      "If the unit has recurring faults or extensive damage, we can discuss whether replacement deserves consideration. Looking for tankless water heater leak repair in Kenmore, WA? Contact Private I Plumbing to describe the problem and arrange an assessment. We provide clear explanations and practical recommendations to help you make an informed decision. Let us follow the evidence, identify the problem, and help restore dependable hot water to your home.",
+    heading:"Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Kenmore WA",
+    paragraphs:[
+      "A tankless water heater leak can become more disruptive when its source remains unknown. Private I Plumbing provides experienced and affordable tankless water heater leak repair or replacement services for Kenmore homeowners. Our investigation starts by examining where moisture is appearing and which components could be responsible. We inspect the unit, valves, fittings, connections, and nearby lines to establish the likely source. Once we understand the evidence, we explain whether repair or replacement makes the most sense.",
+      "Our approach is designed to avoid unnecessary work while making sure important problems are not overlooked. If your tankless water heater is leaking, producing inconsistent hot water, making unusual noises, or showing signs of deterioration, contact Private I Plumbing. Call or book now and let our team investigate your Kenmore case. We will work toward identifying the real cause and providing a dependable solution suited to your residential property's needs.",
     ],
-    image: "/images/services/electric-water-heaters.jpg",
+    image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
     imageAlt: "Tankless water heater service call in Kenmore",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading:
-      "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
+    heading: "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services  Contractor",
     paragraphs: [
-      "Private I Plumbing serves residential customers in Kenmore and surrounding Washington communities, including Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville. Our residential plumbing services address tankless water heater leaks, damaged fittings, inconsistent heating, maintenance concerns, and replacement needs.",
-      "We begin by understanding the symptoms and reviewing the available evidence, then explain practical service options before approved work begins. Availability and scheduling depend on location and project requirements. Contact Private I Plumbing to discuss your home's tankless water heater problem and confirm whether service is available in your area.",
+      "Private I Plumbing serves homeowners with tankless water heater repair and replacement services throughout Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA. Our investigation-led service is adapted to each individual property while maintaining the same commitment to careful diagnosis.",
+      "Tankless water heater cases may involve leaking units, damaged lines, failing valves, corrosion, faulty connections, or inconsistent heating. We examine the evidence before determining whether repair or replacement is appropriate. Across these communities, Private I Plumbing provides professional residential service focused on clear explanations, practical recommendations, and dependable hot water. Each case receives attention based on the condition of the actual equipment and plumbing system.",
     ],
   },
   whyChooseUsSummary: {
-    heading:
-      "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Kenmore WA?",
-    paragraphs: [
-      "When your tankless water heater leaks, a quick assumption can lead to the wrong solution. Private I Plumbing helps Kenmore homeowners investigate the source of plumbing problems and understand which options make sense for their equipment and household. We examine accessible connections, piping, valves, and other relevant components based on the reported symptoms. After assessing the available evidence, we explain whether repair, maintenance, or replacement may be appropriate.",
-      "Our recommendations consider the system's condition and the nature of the problem rather than treating every leak the same way. We also prioritize clear communication. Private I Plumbing's detective-inspired identity is built around a practical principle: investigate first, then recommend a solution. We follow the clues, explain our findings, and work toward a dependable result. If your Kenmore home has a leaking or underperforming tankless water heater, contact us to discuss the case and arrange an assessment.",
+    heading:"Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Kenmore WA?",
+    paragraphs:[
+      "Private I Plumbing brings a case-solving mindset to residential tankless water heater service in Kenmore. When something goes wrong, we do not simply react to the most visible symptom. Our skilled and professional team investigates the equipment, connections, valves, lines, and surrounding evidence to understand why the problem developed. We provide tankless water heater repair, replacement, and maintenance services based on those findings. A leaking connection may require a focused repair, while serious corrosion or repeated equipment failures may indicate that replacement is the better choice.",
+      "We explain the reasoning behind our recommendations so homeowners can make informed decisions for their properties. Our process is designed to keep the work practical, transparent, and focused on the actual cause. From the first inspection to the final check, Private I Plumbing treats each Kenmore tankless water heater as an individual case. Every leak tells a story. We follow the evidence until the right solution is completed and the case is closed.",
     ],
-    image: "/images/services/water-heater-repair-replacement.jpg",
+    image: "/images/services/gas-water-heaters.jpg",
     imageAlt: "Why choose Private I Plumbing for tankless water heaters in Kenmore",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need a Tankless Water Heater Repair or Replace in Kenmore WA?",
-    text: "If your tankless water heater is leaking or underperforming, contact Private I Plumbing. We will investigate the problem and explain suitable repair or replacement options for your Kenmore home.",
+    heading:"Need a Leaked Tankless Water Heater Repair or Replace in Kenmore WA?",
+    text:"Your tankless water heater should not leave you wondering what went wrong. Contact Private I Plumbing to investigate the evidence and find the appropriate repair or replacement solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -166,8 +150,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to Close the Kenmore Case?",
-    text: "Every leak tells a story. Contact Private I Plumbing to investigate your tankless water heater problem, understand the evidence, and plan your repair or replacement.",
+    heading: "Ready to close the Kenmore case?",
+    text:"Ready to close the Kenmore case? Let Private I Plumbing investigate the evidence, solve the tankless water heater problem, and restore dependable hot water.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -177,7 +161,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Tankless water heaters nearby",
   backLabel: "← All tankless water heater areas",
   metaTitle:
-    "Certified Tankless Water Heater Leak Repair or Replacement in Kenmore, WA | Private I Plumbing",
+    "Professional Residential Tankless Water Heater Repair & Installation Contractor in Kenmore, WA | Private I Plumbing",
   metaDescription:
-    "Need tankless water heater leak repair or replacement in Kenmore, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
+    "Looking for a reliable tankless water heater contractor in Kenmore, WA? Private I Plumbing provides residential tankless water heater repairs, leak fixes, and installation services. Contact us today for an appointment!",
 };

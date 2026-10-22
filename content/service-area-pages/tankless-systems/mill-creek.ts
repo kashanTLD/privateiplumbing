@@ -6,18 +6,18 @@ export const page: ServiceAreaPageContent = {
     "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Mill Creek WA",
   eyebrow: "Open file · Mill Creek",
   summary:
-    "Private I Plumbing helps Mill Creek, WA, homeowners investigate tankless water heater leaks and identify possible causes before recommending service. We examine accessible pipe connections, valves, and relevant components to determine whether repair or replacement may be appropriate. Our residential plumbing team explains the findings clearly and discusses practical options. Every leak tells a story, and we follow the evidence to help resolve the problem.",
+    "When hot water becomes unreliable, the first clue may appear as a temperature change, damp connection, or unusual sound. Private I Plumbing investigates tankless water heater problems in Mill Creek homes, identifies the evidence behind the issue, and determines whether repair or replacement is the right solution.",
   servingNote: "Serving Mill Creek as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Mill Creek",
   evidence: [
-    "A dripping connection, damp flooring, or inconsistent hot water can indicate a developing issue. We investigate these signs to determine what may need attention.",
+    "Rust around fittings, water near the heater, inconsistent temperatures, dripping connections, and strange operating sounds can indicate trouble. We examine each clue to understand what may be happening.",
   ],
   investigationHeading: "Local case work",
   investigation:
-    "We evaluate each Mill Creek home's tankless water heater based on reported symptoms, accessible plumbing connections, and equipment condition before discussing a suitable solution.",
+    "Mill Creek homes can have different tankless water heater equipment and plumbing configurations. We investigate the heater, connected lines, valves, and fittings together to locate the source of the problem.",
   solutionHeading: "Closing the file",
   solution:
-    "After approved repairs, we assess relevant connections and system operation. We explain the work completed and discuss maintenance considerations for the equipment.",
+    "After confirming the cause, we complete the necessary repair or replacement, check system performance, and explain the completed work before closing the Mill Creek case.",
   sections: [
     {
       id: "local-file",
@@ -25,8 +25,8 @@ export const page: ServiceAreaPageContent = {
       heading:
         "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Mill Creek WA?",
       paragraphs: [
-        "An unexpected tankless water heater leak can create uncertainty about the source and the best way to address it. Private I Plumbing helps Mill Creek, WA, homeowners investigate moisture around their equipment, leaking connections, and changes in hot water performance. Our residential plumbing team examines accessible fittings, valves, piping, and visible signs of equipment trouble. We consider the reported symptoms and explain whether repair, maintenance, or replacement may be appropriate.",
-        "Homeowners searching for tankless water heater repair services in Mill Creek deserve clear information about their options. We explain what the evidence suggests, outline the proposed work, and answer questions before proceeding. Private I Plumbing treats every plumbing concern as a case to investigate. We focus on identifying potential causes and explaining practical solutions for your home. Contact us when your tankless water heater leaks, produces inconsistent hot water, or needs professional evaluation.",
+        "A tankless water heater can develop problems in several places, including its tank, valves, fittings, connected lines, or heating components. Private I Plumbing provides professional residential tankless water heater repair and replacement services throughout Mill Creek WA. We investigate the system before recommending work, looking for signs of leaks, blocked or damaged tankless water heater lines, corrosion, worn connections, faulty valves, and inconsistent heating. The visible symptom does not always reveal the actual cause, so our process considers the surrounding equipment and plumbing.",
+        "If a focused repair can restore reliable performance, we address the affected component. If extensive deterioration or repeated failures make replacement more practical, we explain the evidence behind that recommendation. Our residential plumber services also include maintenance for homeowners who want to identify developing concerns earlier. Whether your tankless water heater supports a bathroom, kitchen, utility space, or entire residence, we examine the relevant system. Private I Plumbing provides professional tankless water heater repairing services using an investigation-led approach focused on accurate diagnosis and practical results for Mill Creek homeowners.",
       ],
       image: "/images/services/tankless-systems.jpg",
       imageAlt: "Tankless water heater work in Mill Creek",
@@ -37,10 +37,10 @@ export const page: ServiceAreaPageContent = {
       heading:
         "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Mill Creek WA",
       paragraphs: [
-        "A tankless water heater that repeatedly leaks or develops performance problems may need a more thorough assessment. Private I Plumbing helps Mill Creek homeowners determine whether a targeted repair can address the issue or replacement deserves consideration. We begin with the reported symptoms and inspect accessible fittings, piping, and relevant components. We also consider the system's condition and history of recurring trouble. When the evidence points to a repairable problem, we explain the proposed work.",
-        "Searching for tankless water heater repair or replacement in Mill Creek, WA? We help homeowners understand the findings before deciding how to proceed. Our recommendations focus on the actual condition of the equipment rather than assuming every leak requires a new unit. Private I Plumbing brings an investigative mindset to residential plumbing. We examine the evidence, explain the diagnosis, and discuss practical next steps. Contact us when your tankless water heater leaks or struggles to deliver consistent hot water.",
+        "Choosing a replacement tankless water heater starts with understanding why the current system is failing. Private I Plumbing investigates Mill Creek homes before recommending installation or replacement. Our team examines leaking or blocked tankless water heater lines, damaged fittings, deteriorated valves, corrosion, and other conditions that may affect reliable operation. If the existing equipment can be restored through a focused repair, we explain that option. If the system has significant damage or recurring problems, replacement may provide a more dependable outcome.",
+        "Our skilled plumber services are focused on residential properties and their individual requirements. During installation, we consider the home's existing plumbing arrangement and hot-water needs. We also keep homeowners informed about what we find and why a particular solution is recommended. Private I Plumbing follows the case from the initial inspection through the final system check. This deliberate approach helps Mill Creek homeowners avoid decisions based on guesswork and receive a tankless water heater repair, installation, or replacement solution suited to the actual condition of their equipment.",
       ],
-      image: "/images/services/water-heaters.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site tankless water heater investigation in Mill Creek",
     },
     {
@@ -49,10 +49,10 @@ export const page: ServiceAreaPageContent = {
       heading:
         "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Mill Creek WA?",
       paragraphs: [
-        "Tankless water heater problems can range from a leaking connection to an equipment fault that affects hot water delivery. Private I Plumbing helps Mill Creek homeowners investigate these symptoms and understand which service may fit their situation. Our team reviews the reported issue and examines accessible system components. We explain whether repair, maintenance, or replacement may be appropriate based on the available evidence. If installation is needed, we discuss relevant plumbing requirements and the household's hot water needs before work begins.",
-        "Choosing a tankless water heater contractor in Mill Creek, WA, should involve a clear understanding of the problem and the recommended solution. We communicate our findings in practical language and answer questions before proceeding with approved work. Every leak tells a story. Private I Plumbing follows the clues and explains the available options, helping homeowners make informed decisions about their equipment. Contact us to discuss your tankless water heater concerns and arrange a professional assessment.",
+        "A tankless water heater can show signs of trouble through changes in everyday performance. You may notice lukewarm water, moisture, rust, unfamiliar sounds, or longer heating times. Private I Plumbing provides certified and trusted tankless water heater installation and repair services for residential properties in Mill Creek. Our skilled and professional plumbing services specialists inspect the equipment and connected plumbing to determine what may be responsible for the problem. We look beyond the most obvious symptom so homeowners can understand the larger situation.",
+        "If the issue can be corrected with repair, we focus on the affected component. If the equipment is seriously damaged or replacement is more practical, we explain the evidence supporting that decision. Our trusted tankless water heater repair or replacement services can support bathroom, kitchen, utility, and whole-home systems. Private I Plumbing gives homeowners clear information before work begins and explains the recommended next step. The objective is to identify the real cause, avoid unnecessary work, and restore dependable hot-water performance to your Mill Creek residence.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a tankless water heater case in Mill Creek",
     },
   ],
@@ -63,66 +63,66 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "What Causes Tankless Water Heater Leaks?",
+        question: "1. What signs indicate a tankless water heater may need repair?",
         answer:
-          "Leaks can result from loose connections, worn seals, faulty valves, corrosion, or pressure-related issues. An inspection can help identify the source and determine which repair may be needed.",
+          "Common warning signs include leaking water, damp fittings, rust, corrosion, strange sounds, inconsistent temperatures, slow heating, or reduced hot-water availability.",
       },
       {
         id: "02",
-        question: "Is a Leaking Tankless Water Heater an Emergency?",
+        question: "2. Can a leaking tankless water heater fitting be repaired?",
         answer:
-          "The urgency depends on the amount of water and any associated safety concerns. Substantial leaks or water near electrical components require immediate caution and qualified assistance.",
+          "Some fitting, valve, and connection leaks can be repaired. The appropriate solution depends on the source, severity, and overall condition of the tankless water heater system.",
       },
       {
         id: "03",
-        question: "Can a Tankless Water Heater Be Repaired?",
+        question: "3. How do I know whether replacement is necessary?",
         answer:
-          "Yes, many problems can be repaired when the affected components remain serviceable. A professional assessment helps determine whether repair or replacement is more practical.",
+          "Replacement may be considered when the equipment has serious damage, extensive corrosion, recurring failures, or conditions that make continued repair impractical.",
       },
       {
         id: "04",
-        question: "Why Is My Hot Water Temperature Changing?",
+        question: "4. Can restricted tankless water heater lines cause problems?",
         answer:
-          "Possible causes include flow issues, maintenance needs, system settings, or component faults. A plumber can investigate the symptoms and explain the recommended next steps.",
+          "Yes. Blocked or restricted lines can affect normal system performance. Professional inspection can determine whether a line issue is contributing to your tankless water heater problem.",
       },
       {
         id: "05",
-        question: "Does Private I Plumbing Serve Mill Creek?",
+        question: "5. Does Private I Plumbing provide residential tankless water heater installation?",
         answer:
-          "Private I Plumbing provides residential plumbing assistance for tankless water heater concerns. Contact the company to discuss your issue and confirm current availability in Mill Creek, WA.",
+          "Yes. Private I Plumbing provides residential tankless water heater installation and replacement services when existing equipment requires replacement or a new system is needed.",
       },
       {
         id: "06",
-        question: "How Can I Maintain My Tankless Water Heater?",
+        question: "6. Why should I investigate a small tankless water heater leak?",
         answer:
-          "Follow the manufacturer's maintenance instructions, monitor accessible connections, and address unusual symptoms promptly. Ask a qualified plumber about maintenance suited to your equipment and water conditions.",
+          "A small leak may indicate a developing problem with the unit, fitting, valve, or connection. Early investigation can help identify the cause before the issue worsens.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
     title: "Why Open a Tankless Water Heater Case with Us in Mill Creek?",
-    lede: "Private I Plumbing investigates tankless water heater problems in Mill Creek, helping homeowners understand the symptoms and evaluate appropriate repair or replacement options.",
+    lede: "Tankless water heater problems leave evidence in different forms. We examine changes in temperature, moisture, sound, and appearance to understand the case before recommending service.",
     points: [
       {
         step: "01",
         title: "Diagnosis Before Repair",
-        text: "We assess the reported leak and accessible components before recommending service, helping homeowners understand the issue and the reason for the proposed work.",
+        text: "We inspect the tankless water heater and relevant plumbing components before deciding whether repair, component replacement, or complete equipment replacement is appropriate.",
       },
       {
         step: "02",
         title: "Real Cause, Not Guesswork",
-        text: "We investigate leaking connections and inconsistent hot water instead of assuming every tankless water heater problem requires replacement.",
+        text: "Our investigation focuses on the underlying source of the problem rather than treating only the symptom that first gets noticed.",
       },
       {
         step: "03",
         title: "Documented Local Work",
-        text: "We explain the identified problem, recommended service, and completed work clearly so Mill Creek homeowners understand the resolution of their plumbing case.",
+        text: "We explain what we found and what was completed, giving Mill Creek homeowners a clearer understanding of their tankless water heater service.",
       },
       {
         step: "04",
         title: "Mill Creek Residential Focus",
-        text: "We consider your home's plumbing arrangement, equipment condition, and hot water requirements when discussing suitable repair or replacement options.",
+        text: "We consider the home's equipment, plumbing arrangement, hot-water demand, and individual conditions when determining the appropriate solution.",
       },
     ],
   },
@@ -130,10 +130,10 @@ export const page: ServiceAreaPageContent = {
     heading:
       "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Mill Creek WA",
     paragraphs: [
-      "Water around your tankless water heater may indicate a loose fitting, damaged component, or another plumbing concern. Private I Plumbing helps Mill Creek homeowners investigate the source and determine what service may be necessary. Our team checks visible symptoms and accessible connections before explaining potential repair or replacement options.",
-      "We focus on identifying the problem rather than assuming every leak requires the same solution. If the equipment's condition suggests replacement may be practical, we discuss the relevant considerations. Looking for tankless water heater leak repair in Mill Creek, WA? Contact Private I Plumbing to describe the issue and arrange an assessment. We explain the findings and proposed work so you can make an informed decision. Let us investigate the evidence and help restore dependable hot water to your home.",
+      "Water around a tankless water heater can be the first visible sign that something needs investigation. Private I Plumbing provides experienced and affordable tankless water heater leak repair or replacement services for Mill Creek homeowners. We begin by examining where the moisture appears and then inspect possible sources, including the unit, valves, fittings, connections, and tankless water heater lines. Other clues, such as temperature changes or unusual operation, may help establish whether a related problem is present.",
+      "Once we identify the likely source, we explain whether repair or replacement is appropriate. Our recommendation is based on the condition of your actual equipment rather than a standard approach. If you notice dripping water, rust, corrosion, unusual sounds, or inconsistent hot water, contact Private I Plumbing. Call or book your service today and let our team investigate the case. We will work toward identifying the cause and providing a dependable tankless water heater solution for your Mill Creek home.",
     ],
-    image: "/images/services/electric-water-heaters.jpg",
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Tankless water heater service call in Mill Creek",
   },
   ourServiceArea: {
@@ -141,24 +141,24 @@ export const page: ServiceAreaPageContent = {
     heading:
       "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
     paragraphs: [
-      "Private I Plumbing provides residential plumbing assistance in Mill Creek and nearby Washington communities, including Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville.",
-      "Our services address tankless water heater leaks, damaged connections, inconsistent hot water, maintenance concerns, and replacement projects. We assess the reported symptoms and explain practical options before approved work begins. Service availability and scheduling depend on location and project requirements. Contact Private I Plumbing to discuss your tankless water heater problem and confirm service availability in your area.",
+      "Private I Plumbing provides residential tankless water heater repair and replacement services throughout Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA. Each community includes homes with different tankless water heater equipment, plumbing configurations, and hot-water requirements.",
+      "Our investigation-led service helps identify leaking units, restricted lines, damaged fittings, corrosion, valve concerns, and unreliable heating. We examine the evidence before determining whether repair or replacement is appropriate. Homeowners receive clear information about the system's condition and the recommended next step. Across these Washington service areas, Private I Plumbing provides professional residential tankless water heater services built around careful diagnosis and practical solutions. Every case receives individual attention based on the equipment and plumbing conditions found at the property.",
     ],
   },
   whyChooseUsSummary: {
     heading:
       "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Mill Creek WA?",
     paragraphs: [
-      "When a tankless water heater starts leaking, homeowners need a clear understanding of the problem before choosing a solution. Private I Plumbing helps Mill Creek residents investigate their plumbing concerns through a methodical assessment focused on evidence and practical recommendations. We examine accessible fittings, valves, piping, and relevant components based on the reported symptoms. After reviewing the findings, we explain whether repair, maintenance, or replacement may be appropriate. We consider the equipment's condition rather than assuming that every problem requires a new unit.",
-      "Our team also values straightforward communication. We explain the proposed work, answer questions, and discuss installation considerations if replacement is being considered. This approach helps you understand the available options before making a decision. Private I Plumbing's detective-inspired identity reflects a practical commitment to investigating the cause instead of guessing. If your Mill Creek home's tankless water heater is leaking or underperforming, contact us to discuss the problem and arrange an assessment.",
+      "Private I Plumbing approaches tankless water heater service in Mill Creek with the mindset of an investigator. We look beyond the obvious symptom and examine the evidence surrounding the equipment to understand what caused the problem. Our skilled and professional trusted tankless water heater repair, replacement, and maintenance services investigate units, valves, fittings, connected lines, and surrounding areas. This helps us determine whether a targeted repair can restore the system or whether replacement is more practical.",
+      "We also consider the home's existing plumbing arrangement and hot-water requirements when developing recommendations. Homeowners receive clear explanations about what we found and why a particular service is being recommended. Our process is designed to avoid unnecessary work while addressing the actual source of the problem. Private I Plumbing does not treat every tankless water heater case as identical because every property can reveal different clues. Every leak tells a story. We follow that story from investigation to solution and work toward closing your Mill Creek case with dependable results.",
     ],
-    image: "/images/services/water-heater-repair-replacement.jpg",
+    image: "/images/services/hot-water-recirculation.jpg",
     imageAlt: "Why choose Private I Plumbing for tankless water heaters in Mill Creek",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need a Tankless Water Heater Repair or Replace in Mill Creek WA?",
-    text: "If your tankless water heater is leaking or losing performance, contact Private I Plumbing to investigate the problem and discuss repair or replacement options in Mill Creek.",
+    heading: "Need a Leaked Tankless Water Heater Repair or Replace in Mill Creek WA?",
+    text: "Do not leave tankless water heater trouble unresolved. Contact Private I Plumbing to investigate the evidence, identify the cause, and determine the right repair or replacement.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -167,7 +167,7 @@ export const page: ServiceAreaPageContent = {
   ctaSecondary: {
     eyebrow: "Direct line",
     heading: "Ready to Close the Mill Creek Case?",
-    text: "Contact Private I Plumbing to investigate your tankless water heater leak, understand the evidence, and choose a practical solution for your home.",
+    text: "Let Private I Plumbing investigate the clues, uncover the cause, and provide the right tankless water heater repair or replacement solution for your home.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Tankless water heaters nearby",
   backLabel: "← All tankless water heater areas",
   metaTitle:
-    "Certified Tankless Water Heater Leak Repair or Replacement in Mill Creek, WA | Private I Plumbing",
+    "Residential Tankless Water Heater Repair, Installation & Replacement Contractor in Mill Creek, WA | Private I Plumbing",
   metaDescription:
-    "Need tankless water heater leak repair or replacement in Mill Creek, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
+    "Looking for a residential tankless water heater contractor in Mill Creek, WA? Private I Plumbing provides dependable repairs, leak fixes, and installation services. Schedule your plumbing service with us today!",
 };

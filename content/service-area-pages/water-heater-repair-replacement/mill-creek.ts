@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heater-repair-replacement/mill-creek` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heater repair & replacement in Mill Creek",
+  title:
+    "Certified & Professional #1 Water Heater Leak Repair or Replacement Services Contractor Mill Creek WA",
   eyebrow: "Open file · Mill Creek",
-  summary: "Water heater repair & replacement cases in Mill Creek: When a tank leaks, fails to heat, or ages past reliable service, we diagnose the unit and repair or replace it correctly. Mill Creek WA residential calls for heaters, valves, drains, and other plumbing problems that need diagnosis first.",
+  summary:
+    "When hot water becomes unreliable, the first clue may appear as a temperature change, damp connection, or unusual sound. Private I Plumbing investigates water heater problems in Mill Creek homes, identifies the evidence behind the issue, and determines whether repair or replacement is the right solution.",
   servingNote: "Serving Mill Creek as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Mill Creek",
   evidence: [
-    "Water pooling at the base of the tank",
-    "No hot water or inconsistent temperature",
-    "Pilot, element, or thermostat failures",
-    "Rust, corrosion, or scorched fittings",
-    "Age and prior repair history",
+    "Rust around fittings, water near the heater, inconsistent temperatures, dripping connections, and strange operating sounds can indicate trouble. We examine each clue to understand what may be happening.",
   ],
   investigationHeading: "Local case work",
-  investigation: "We inspect the tank, valves, anode, heating path, and supply connections to separate a failed component from a unit that has reached the end of reliable service. For Mill Creek homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
+  investigation:
+    "Mill Creek homes can have different water heater equipment and plumbing configurations. We investigate the heater, connected lines, valves, and fittings together to locate the source of the problem.",
   solutionHeading: "Closing the file",
-  solution: "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case. That close applies to Mill Creek files as well.",
+  solution:
+    "After confirming the cause, we complete the necessary repair or replacement, check system performance, and explain the completed work before closing the Mill Creek case.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heater repair & replacement across Mill Creek",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Repairing Services Contractor Mill Creek WA?",
       paragraphs: [
-        "Mill Creek is part of our Seattle & the Pacific Northwest jurisdiction. When water heater repair & replacement symptoms show up in Mill Creek homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Mill Creek WA residential calls for heaters, valves, drains, and other plumbing problems that need diagnosis first. That local context helps us ask better questions, but it never replaces a proper investigation of your water heater repair & replacement problem.",
+        "A water heater can develop problems in several places, including its tank, valves, fittings, connected lines, or heating components. Private I Plumbing provides professional residential water heater repair and replacement services throughout Mill Creek WA. We investigate the system before recommending work, looking for signs of leaks, blocked or damaged water heater lines, corrosion, worn connections, faulty valves, and inconsistent heating. The visible symptom does not always reveal the actual cause, so our process considers the surrounding equipment and plumbing.",
+        "If a focused repair can restore reliable performance, we address the affected component. If extensive deterioration or repeated failures make replacement more practical, we explain the evidence behind that recommendation. Our residential plumber services also include maintenance for homeowners who want to identify developing concerns earlier. Whether your water heater supports a bathroom, kitchen, utility space, or entire residence, we examine the relevant system. Private I Plumbing provides professional water heater repairing services using an investigation-led approach focused on accurate diagnosis and practical results for Mill Creek homeowners.",
       ],
       image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "Water heater repair & replacement work in Mill Creek",
@@ -33,23 +34,25 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heater repair & replacement in Mill Creek",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Water Heater Install or Replace Services Contractor Mill Creek WA",
       paragraphs: [
-        "On a Mill Creek visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We inspect the tank, valves, anode, heating path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "Choosing a replacement water heater starts with understanding why the current system is failing. Private I Plumbing investigates Mill Creek homes before recommending installation or replacement. Our team examines leaking or blocked water heater lines, damaged fittings, deteriorated valves, corrosion, and other conditions that may affect reliable operation. If the existing equipment can be restored through a focused repair, we explain that option. If the system has significant damage or recurring problems, replacement may provide a more dependable outcome.",
+        "Our skilled plumber services are focused on residential properties and their individual requirements. During installation, we consider the home's existing plumbing arrangement and hot-water needs. We also keep homeowners informed about what we find and why a particular solution is recommended. Private I Plumbing follows the case from the initial inspection through the final system check. This deliberate approach helps Mill Creek homeowners avoid decisions based on guesswork and receive a water heater repair, installation, or replacement solution suited to the actual condition of their equipment.",
       ],
-      image: "/images/services/expansion-tanks.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site water heater repair & replacement investigation in Mill Creek",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heater repair & replacement cases in Mill Creek",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Repairing Services Contractor or Company Mill Creek WA?",
       paragraphs: [
-        "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
-        "For Mill Creek homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A water heater can show signs of trouble through changes in everyday performance. You may notice lukewarm water, moisture, rust, unfamiliar sounds, or longer heating times. Private I Plumbing provides certified and trusted water heater installation and repair services for residential properties in Mill Creek. Our skilled and professional plumbing services specialists inspect the equipment and connected plumbing to determine what may be responsible for the problem. We look beyond the most obvious symptom so homeowners can understand the larger situation.",
+        "If the issue can be corrected with repair, we focus on the affected component. If the equipment is seriously damaged or replacement is more practical, we explain the evidence supporting that decision. Our trusted water heater repair or replacement services can support bathroom, kitchen, utility, and whole-home systems. Private I Plumbing gives homeowners clear information before work begins and explains the recommended next step. The objective is to identify the real cause, avoid unnecessary work, and restore dependable hot-water performance to your Mill Creek residence.",
       ],
-      image: "/images/services/water-heaters.jpg",
+      image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
       imageAlt: "Closing a water heater repair & replacement case in Mill Creek",
     },
   ],
@@ -60,74 +63,102 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heater repair & replacement in Mill Creek?",
-        answer: "Yes. Mill Creek is inside our service area. We investigate and complete water heater repair & replacement work for Mill Creek homes across Seattle & the Pacific Northwest.",
+        question: "1. What signs indicate a water heater may need repair?",
+        answer:
+          "Common warning signs include leaking water, damp fittings, rust, corrosion, strange sounds, inconsistent temperatures, slow heating, or reduced hot-water availability.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Mill Creek?",
-        answer: "Urgent water damage and active leaks get priority. Other water heater repair & replacement cases in Mill Creek are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "2. Can a leaking water heater fitting be repaired?",
+        answer:
+          "Some fitting, valve, and connection leaks can be repaired. The appropriate solution depends on the source, severity, and overall condition of the water heater system.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heater repair & replacement, that early evidence helps us work the Mill Creek case faster.",
+        question: "3. How do I know whether replacement is necessary?",
+        answer:
+          "Replacement may be considered when the equipment has serious damage, extensive corrosion, recurring failures, or conditions that make continued repair impractical.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Mill Creek, water heater repair & replacement calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "4. Can restricted water heater lines cause problems?",
+        answer:
+          "Yes. Blocked or restricted lines can affect normal system performance. Professional inspection can determine whether a line issue is contributing to your water heater problem.",
+      },
+      {
+        id: "05",
+        question: "5. Does Private I Plumbing provide residential water heater installation?",
+        answer:
+          "Yes. Private I Plumbing provides residential water heater installation and replacement services when existing equipment requires replacement or a new system is needed.",
+      },
+      {
+        id: "06",
+        question: "6. Why should I investigate a small water heater leak?",
+        answer:
+          "A small leak may indicate a developing problem with the tank, fitting, valve, or connection. Early investigation can help identify the cause before the issue worsens.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heater repair & replacement case with us in Mill Creek",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Mill Creek homes.",
+    title: "Why Open a Water Heater Repair & Replacement Case with Us in Mill Creek?",
+    lede: "Water heater problems leave evidence in different forms. We examine changes in temperature, moisture, sound, and appearance to understand the case before recommending service.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heater repair & replacement problem before the wrench turns. Mill Creek homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We inspect the water heater and relevant plumbing components before deciding whether repair, component replacement, or complete equipment replacement is appropriate.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heater repair & replacement case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our investigation focuses on the underlying source of the problem rather than treating only the symptom that first gets noticed.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Mill Creek homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We explain what we found and what was completed, giving Mill Creek homeowners a clearer understanding of their water heater service.",
       },
       {
         step: "04",
-        title: "Mill Creek residential focus",
-        text: "We work Mill Creek homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Mill Creek Residential Focus",
+        text: "We consider the home's equipment, plumbing arrangement, hot-water demand, and individual conditions when determining the appropriate solution.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heater repair & replacement in Mill Creek",
-    paragraphs: ["If water heater repair & replacement clues are stacking up in Mill Creek, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/gas-water-heaters.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Repair Services Contractor Mill Creek WA",
+    paragraphs: [
+      "Water around a water heater can be the first visible sign that something needs investigation. Private I Plumbing provides experienced and affordable water heater leak repair or replacement services for Mill Creek homeowners. We begin by examining where the moisture appears and then inspect possible sources, including the tank, valves, fittings, connections, and water heater lines. Other clues, such as temperature changes or unusual operation, may help establish whether a related problem is present.",
+      "Once we identify the likely source, we explain whether repair or replacement is appropriate. Our recommendation is based on the condition of your actual equipment rather than a standard approach. If you notice dripping water, rust, corrosion, unusual sounds, or inconsistent hot water, contact Private I Plumbing. Call or book your service today and let our team investigate the case. We will work toward identifying the cause and providing a dependable water heater solution for your Mill Creek home.",
+    ],
+    image: "/images/services/water-heater-maintenance-flushing.jpg",
     imageAlt: "Water heater repair & replacement service call in Mill Creek",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heater repair & replacement in Mill Creek & nearby",
-    paragraphs: ["We take water heater repair & replacement cases for Mill Creek homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Repair or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides residential water heater repair and replacement services throughout Arlington WA, Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA. Each community includes homes with different water heater equipment, plumbing configurations, and hot-water requirements.",
+      "Our investigation-led service helps identify leaking tanks, restricted lines, damaged fittings, corrosion, valve concerns, and unreliable heating. We examine the evidence before determining whether repair or replacement is appropriate. Homeowners receive clear information about the system's condition and the recommended next step. Across these Washington service areas, Private I Plumbing provides professional residential water heater services built around careful diagnosis and practical solutions. Every case receives individual attention based on the equipment and plumbing conditions found at the property.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heater repair & replacement in Mill Creek",
-    paragraphs: ["Private I Plumbing investigates water heater repair & replacement problems in Mill Creek before the wrench turns. Evidence first, then diagnosis, then the fix — so Mill Creek homes get a clear cause and a repair that holds."],
-    image: "/images/services/tankless-systems.jpg",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Repair or Replace Services Contractor Mill Creek WA?",
+    paragraphs: [
+      "Private I Plumbing approaches water heater service in Mill Creek with the mindset of an investigator. We look beyond the obvious symptom and examine the evidence surrounding the equipment to understand what caused the problem. Our skilled and professional trusted water heater repair, replacement, and maintenance services investigate tanks, valves, fittings, connected lines, and surrounding areas. This helps us determine whether a targeted repair can restore the system or whether replacement is more practical.",
+      "We also consider the home's existing plumbing arrangement and hot-water requirements when developing recommendations. Homeowners receive clear explanations about what we found and why a particular service is being recommended. Our process is designed to avoid unnecessary work while addressing the actual source of the problem. Private I Plumbing does not treat every water heater case as identical because every property can reveal different clues. Every leak tells a story. We follow that story from investigation to solution and work toward closing your Mill Creek case with dependable results.",
+    ],
+    image: "/images/services/hot-water-recirculation.jpg",
     imageAlt: "Why choose Private I Plumbing for water heater repair & replacement in Mill Creek",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heater repair & replacement help in Mill Creek?",
-    text: "Tell us what you are seeing. We will investigate water heater repair & replacement issues for Mill Creek homes and recommend the right fix.",
+    heading: "Need a Leaked Water Heater Repair or Replace in Mill Creek WA?",
+    text: "Do not leave water heater trouble unresolved. Contact Private I Plumbing to investigate the evidence, identify the cause, and determine the right repair or replacement.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Mill Creek case?",
-    text: "Request service or call. We take water heater repair & replacement cases across Seattle & the Pacific Northwest, including Mill Creek.",
+    heading: "Ready to Close the Mill Creek Case?",
+    text: "Let Private I Plumbing investigate the clues, uncover the cause, and provide the right water heater repair or replacement solution for your home.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heater repair & replacement nearby",
   backLabel: "← All water heater repair & replacement areas",
-  metaTitle: "Water heater repair & replacement in Mill Creek",
-  metaDescription: "Water heater repair & replacement in Mill Creek. When a tank leaks, fails to heat, or ages past reliable service, we diagnose the unit and repair or replace it correctly. Serving Mill Creek and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Residential Water Heater Repair, Installation & Replacement Contractor in Mill Creek, WA | Private I Plumbing",
+  metaDescription:
+    "Looking for a residential water heater contractor in Mill Creek, WA? Private I Plumbing provides dependable repairs, leak fixes, and installation services. Schedule your plumbing service with us today!",
 };

@@ -2,31 +2,26 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/tankless-systems/bellevue` */
 export const page: ServiceAreaPageContent = {
-  title:
-    "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Bellevue WA",
+  title: "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Bellevue WA",
   eyebrow: "Open file · Bellevue",
-  summary:
-    "Private I Plumbing investigates tankless water heater leaks throughout Bellevue, WA, helping homeowners identify damaged connections, faulty components, and other potential causes. Our residential plumbing team evaluates the evidence before recommending repair or replacement. Whether your system needs attention or continued maintenance, we explain practical options clearly. Every leak tells a story, and our job is to uncover its cause.",
+  summary: "A tankless water heater problem in Bellevue can leave more than standing water behind. Private I Plumbing examines the evidence, traces the source, and determines whether repair or replacement is the right answer. From leaking units to failing connections, our residential team provides professional, affordable service focused on solving the actual case for your home.",
   servingNote: "Serving Bellevue as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Bellevue",
   evidence: [
-    "Water collecting beneath a tankless unit, mineral deposits around fittings, or inconsistent temperatures may indicate trouble. Our inspection helps identify the source before repairs begin.",
+    "Water stains, rusty connections, inconsistent hot water, strange sounds, and moisture around the unit can reveal important clues. We examine these signs to understand what is happening before recommending service.",
   ],
   investigationHeading: "Local case work",
-  investigation:
-    "Bellevue homes have different plumbing layouts and hot water demands. We assess each system individually, considering its condition and symptoms before recommending repair or replacement.",
+  investigation: "Every Bellevue property has different plumbing conditions. We inspect the tankless water heater, surrounding connections, valves, and lines to determine whether a repair can restore performance or replacement makes better sense.",
   solutionHeading: "Closing the file",
-  solution:
-    "After completing approved repairs, we check relevant connections and system operation. We also explain maintenance considerations that may help homeowners reduce future plumbing problems.",
+  solution: "After identifying the cause, Private I Plumbing completes the appropriate work, checks the system, explains the outcome, and closes your Bellevue case with dependable hot water restored.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading:
-        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Bellevue WA?",
+      heading: "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Bellevue WA?",
       paragraphs: [
-        "A tankless water heater problem can start with a small drip, an unexplained change in water temperature, or reduced hot water performance. Private I Plumbing helps homeowners in Bellevue, WA, investigate these symptoms and understand what their plumbing system needs. Our residential plumbing team examines accessible connections, valves, piping, and other relevant components to identify potential causes. If you need tankless water heater repair or replacement in Bellevue, we explain the available options and help you understand the difference between repairing an existing unit and installing a new one.",
-        "A local tankless water heater maintenance contractor should look beyond the visible symptom. Our investigative approach focuses on the source of the problem, the condition of the equipment, and the practical needs of your household. Whether your tankless unit has a leaking connection or requires a more extensive assessment, Private I Plumbing brings a clear process to the job. Every leak tells a story, and careful diagnosis helps determine how the case should be resolved.",
+        "A tankless water heater that leaks, struggles to produce hot water, or develops unusual symptoms deserves more than a quick patch. Private I Plumbing investigates the situation to determine what is actually happening inside your Bellevue home. Our team provides skilled tankless water heater repair or replacement services for residential properties, including problems involving leaking lines, worn fittings, faulty valves, corrosion, and aging equipment. We also handle tankless water heater maintenance repairing needs when regular attention can help prevent larger failures.",
+        "Whether the issue is affecting a bathroom, kitchen, utility area, or another part of your property, we examine the system before deciding what work is appropriate. If replacement becomes necessary, we help identify a practical option based on your home's needs. If the problem can be repaired, we focus on the affected component rather than recommending unnecessary replacement. With Private I Plumbing, Bellevue homeowners receive a clear investigation, straightforward explanation, and professional tankless water heater repairing service built around the actual evidence.",
       ],
       image: "/images/services/tankless-systems.jpg",
       imageAlt: "Tankless water heater work in Bellevue",
@@ -34,131 +29,117 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading:
-        "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Bellevue WA",
+      heading: "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Bellevue WA",
       paragraphs: [
-        "When a tankless water heater begins leaking, replacing the entire system may not always be necessary. The first step is to determine what failed and whether the problem can be corrected safely and effectively. Private I Plumbing helps Bellevue homeowners make that distinction through a careful assessment. Our team examines the visible leak, checks accessible fittings and piping, and considers the unit's age, condition, and performance.",
-        "A damaged connection may require a targeted repair, while recurring failures or extensive component damage may make replacement worth considering. We explain our findings and discuss the options before approved work begins. Private I Plumbing approaches every service call as a case to solve. We focus on the evidence, recommend practical solutions, and explain relevant maintenance considerations. Contact us when a leak, temperature problem, or equipment concern interrupts your home's hot water supply.",
+        "A tankless water heater replacement should solve the original problem rather than simply remove the damaged equipment. Private I Plumbing takes a closer look at every Bellevue case before recommending installation, repair, or replacement. Our skilled technicians investigate leaking or blocked tankless water heater lines, inspect connected components, and identify signs of deterioration that may affect performance. When repair is practical, we focus on restoring the affected part.",
+        "When the system has reached the point where replacement makes more sense, we explain why and help determine an appropriate solution. Our premier plumber services are designed for residential properties where dependable hot water is essential. From a leaking connection to a failing tank, we approach the work with careful attention and clear communication. The objective is simple: find the evidence, understand the failure, complete the right work, and leave your Bellevue home with a tankless water heater solution you can depend on.",
       ],
-      image: "/images/services/water-heaters.jpg",
+      image: "/images/services/hot-water-recirculation.jpg",
       imageAlt: "On-site tankless water heater investigation in Bellevue",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading:
-        "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Bellevue WA?",
+      heading: "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Bellevue WA?",
       paragraphs: [
-        "Your tankless water heater plays an important role in everyday comfort. When it leaks, produces inconsistent temperatures, or stops working, the cause may involve a connection, valve, internal component, or another system issue. Private I Plumbing helps Bellevue homeowners investigate the problem and choose an appropriate response. We begin by reviewing the symptoms and inspecting accessible components. After evaluating the evidence, we explain whether repair, maintenance, or replacement appears most appropriate.",
-        "If a new unit is needed, we can discuss installation considerations based on your home's hot water requirements and existing plumbing setup. Our team explains the recommended work and gives you an opportunity to ask questions before proceeding. Private I Plumbing combines professional residential plumbing service with an investigative mindset. We look for the cause, explain the findings, and work toward a practical resolution. If your tankless water heater needs attention, contact us to discuss the issue and arrange an assessment.",
+        "Tankless water heater trouble can begin with a small symptom and become a major household inconvenience. Private I Plumbing uses an investigation-first approach to understand what is causing the problem in your Bellevue property. Our skilled and professional plumbing services specialists examine leaks, temperature changes, unusual noises, pressure concerns, corrosion, and visible damage before recommending a course of action. For repair work, we focus on identifying the failed component and correcting the underlying issue.",
+        "When installation or replacement is necessary, we help determine the right solution for the property's hot-water requirements. Our trusted tankless water heater repair or replacement services are built around accurate diagnosis and practical recommendations rather than assumptions. Whether your residential tankless water heater serves a bathroom, kitchen, or the entire home, we take the condition of the system seriously. Private I Plumbing combines careful investigation with professional workmanship to help Bellevue homeowners move from an uncertain plumbing problem to a clear, dependable solution.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/thermostatic-tempering-valves.jpg",
       imageAlt: "Closing a tankless water heater case in Bellevue",
     },
   ],
   faqs: {
     eyebrow: "Local questions",
     title: "Tankless water heater FAQs · Bellevue",
-    lede: "Straight answers for Bellevue homes dealing with tankless water heaters.",
+    lede: "Straight answers for Bellevue residences dealing with tankless water heaters.",
     items: [
       {
         id: "01",
-        question: "What Causes a Tankless Water Heater to Leak?",
-        answer:
-          "Common causes include loose fittings, worn seals, damaged valves, corrosion, or excessive pressure. A professional inspection can help identify the source and determine which repair is appropriate.",
+        question: "What are common signs of a failing tankless water heater?",
+        answer: "Common warning signs include visible leaks, rusty water, unusual noises, inconsistent temperatures, slow heating, moisture around connections, or noticeable corrosion around the unit.",
       },
       {
         id: "02",
-        question: "Can a Leaking Tankless Water Heater Be Repaired?",
-        answer:
-          "Many tankless water heater leaks can be repaired when the affected component remains serviceable. A plumber can inspect the system, identify the problem, and explain suitable options.",
+        question: "Can a leaking tankless water heater always be repaired?",
+        answer: "Not always. Some leaks come from repairable fittings, valves, or connections, while serious unit corrosion or structural damage may make replacement the more practical option..",
       },
       {
         id: "03",
-        question: "When Should I Replace My Tankless Water Heater?",
-        answer:
-          "Replacement may be worth considering when equipment has recurring failures, extensive damage, or costly repairs. A professional assessment can help compare repair options with replacement considerations.",
+        question: " How can I tell if my tankless water heater needs replacement?",
+        answer: "Frequent failures, significant corrosion, persistent leaks, poor heating, or an aging system can indicate replacement may provide a more dependable long-term solution for your household.",
       },
       {
         id: "04",
-        question: "How Quickly Should I Address a Water Heater Leak?",
-        answer:
-          "Arrange an assessment promptly to reduce potential water damage. If the leak is substantial or water reaches electrical components, keep clear and seek qualified assistance immediately.",
+        question: ". Does Private I Plumbing repair tankless water heater lines?",
+        answer: "Yes. Private I Plumbing can investigate tankless water heater line problems, identify damaged or failing connections, and determine whether repair or replacement is appropriate for the affected system.",
       },
       {
         id: "05",
-        question: "Does Private I Plumbing Offer Tankless Water Heater Repair in Bellevue?",
-        answer:
-          "Private I Plumbing helps homeowners address residential tankless water heater problems. Contact the company to discuss your symptoms, confirm service availability in Bellevue, and arrange an assessment.",
+        question: "Why is professional tankless water heater diagnosis important?",
+        answer: "A proper diagnosis helps identify the actual source of the problem instead of treating symptoms alone, allowing homeowners to make a more informed repair or replacement decision.",
       },
       {
         id: "06",
-        question: "How Can I Prevent Tankless Water Heater Leaks?",
-        answer:
-          "Follow manufacturer maintenance recommendations, monitor visible connections, and schedule professional servicing when needed. Routine attention can help identify developing problems before they cause unexpected disruption.",
+        question: "What should I do if my Bellevue tankless water heater is leaking?",
+        answer: "If your tankless water heater is leaking, address the situation promptly and contact a qualified professional to investigate the source before the problem causes additional property damage.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
     title: "Why Open a Tankless Water Heater Case with Us in Bellevue?",
-    lede: "A tankless water heater problem needs more than a quick fix. Private I Plumbing investigates the symptoms, explains the findings, and recommends a practical solution for your Bellevue home.",
+    lede: "Every Bellevue tankless water heater problem has clues. We investigate the evidence, identify the source, and determine the most practical solution for your property.",
     points: [
       {
         step: "01",
-        title: "Diagnosis Before Repair",
-        text: "We examine the reported symptoms and accessible system components before recommending repairs, helping homeowners understand the problem and the proposed solution.",
+        title: "Diagnosis before repair",
+        text: "We examine the heater, connections, valves, and visible warning signs before deciding which repair or replacement approach fits the case.",
       },
       {
         step: "02",
-        title: "Real Cause, Not Guesswork",
-        text: "From leaking connections to inconsistent heating, we investigate the available evidence instead of assuming every tankless water heater needs replacement.",
+        title: "Real cause, not guesswork",
+        text: "Rather than treating symptoms alone, we trace leaks, corrosion, pressure concerns, and component failures to understand the actual source.",
       },
       {
         step: "03",
-        title: "Documented Local Work",
-        text: "We explain the observed issue, recommended service, and completed work clearly, helping Bellevue homeowners understand what their tankless water heater required.",
+        title: "Documented local work",
+        text: "We explain what our Bellevue investigation discovers and what work was completed, helping homeowners understand the condition of their system.",
       },
       {
         step: "04",
-        title: "Bellevue Residential Focus",
-        text: "Every property has different plumbing arrangements and hot water demands. We consider your home's setup and symptoms before recommending appropriate next steps.",
+        title: "Bellevue residential focus",
+        text: "Our approach is tailored to Bellevue homes, considering the property's tankless water heater condition, household needs, and surrounding plumbing system.",
       },
     ],
   },
   callNow: {
-    heading:
-      "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Bellevue WA",
-    paragraphs: [
-      "A leak near your tankless water heater deserves attention before moisture damages surrounding surfaces or the problem worsens. Private I Plumbing helps Bellevue homeowners investigate leaks, identify possible causes, and understand whether repair or replacement is the better option. Our team assesses visible symptoms, checks accessible connections, and explains the recommended next steps. We focus on resolving the underlying problem instead of simply treating the visible evidence.",
-      "If the equipment has recurring issues or significant damage, we can discuss replacement considerations. Looking for an affordable tankless water heater leak repair contractor in Bellevue, WA? Contact Private I Plumbing to describe the problem and arrange professional service. We provide straightforward guidance so you can understand the work being considered and make an informed decision. Every leak tells a story. Let us investigate yours and help restore dependable hot water to your home.",
+    heading: "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Bellevue WA",
+    paragraphs: ["A tankless water heater leak can develop quietly before becoming impossible to ignore. If you notice moisture, corrosion, dripping connections, or reduced hot-water performance, Private I Plumbing can investigate the case. Our experienced team provides affordable tankless water heater leak repair or replacement services for Bellevue residential properties. We look beyond the visible symptom to determine where the problem began and whether the existing system can be repaired effectively.",
+      "If replacement is the better option, we explain the reason and help you understand the next step. Our process is built around careful inspection, honest recommendations, and professional service. You do not have to guess what caused the leak or whether your tankless water heater is still worth repairing. Call or book Private I Plumbing today, and let our team follow the evidence until your Bellevue tankless water heater case is properly resolved.",
     ],
-    image: "/images/services/electric-water-heaters.jpg",
+    image: "/images/services/heat-pump-hybrid-water-heaters.jpg",
     imageAlt: "Tankless water heater service call in Bellevue",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading:
-      "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
-    paragraphs: [
-      "Private I Plumbing serves homeowners across Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, Woodinville, and Arlington, WA. Our residential plumbing services address tankless water heater leaks, damaged connections, equipment concerns, and replacement needs.",
-      "We assess the reported symptoms and explain practical options before work begins. Service availability and scheduling depend on the location and project requirements. Contact Private I Plumbing to discuss your home's tankless water heater problem and confirm service availability in your area.",
+    heading: "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
+    paragraphs: ["Private I Plumbing serves Bellevue WA and surrounding communities with residential tankless water heater repair and replacement services. Our service areas include Arlington WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Each location receives the same investigation-led approach while every case is evaluated according to the property's individual plumbing conditions. Whether the issue involves a leaking tank, damaged line, faulty valve, corrosion, poor heating, or an aging system, we look for the evidence before recommending action. Our goal is to provide clear answers, appropriate service, and dependable hot water solutions for residential customers throughout the region."
     ],
   },
   whyChooseUsSummary: {
-    heading:
-      "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Bellevue WA?",
-    paragraphs: [
-      "A tankless water heater leak can have several possible causes, and the visible drip may not reveal the full problem. Private I Plumbing brings an investigative approach to residential plumbing service in Bellevue, WA, helping homeowners understand what needs attention before choosing a solution. We assess accessible fittings, valves, piping, and other relevant components based on the reported symptoms. Then we explain the findings and discuss whether repair, maintenance, or replacement makes the most sense for your equipment.",
-      "This process helps you evaluate your options without relying on guesswork. If your unit has recurring problems, we consider its condition and performance when discussing the next steps. When replacement is appropriate, we can explain the factors involved in selecting a suitable system for your household. With Private I Plumbing, the detective concept serves a real purpose: follow the clues, investigate the cause, and work toward a dependable resolution. Contact us when your tankless water heater needs professional attention in Bellevue.",
+    heading: "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Bellevue WA?",
+    paragraphs: ["Private I Plumbing gives Bellevue homeowners a different way to approach tankless water heater problems. Instead of assuming every leak requires the same repair, we investigate the evidence surrounding the failure. Our skilled and professional team provides tankless water heater repair, replacement, and maintenance services for residential properties experiencing leaks, blocked lines, corrosion, poor heating, or aging equipment. We inspect the system and explain what we find before recommending the next step. That could mean repairing a specific component, addressing a damaged connection, or replacing a tankless water heater that can no longer provide reliable service.",
+      "Our process keeps the homeowner informed while keeping unnecessary work off the table. We understand that dependable hot water affects everyday life, which is why our investigation focuses on reaching an accurate diagnosis and practical solution. With Private I Plumbing, your Bellevue tankless water heater is treated like a case worth investigating. Every leak tells a story. We follow the evidence until the problem has a clear resolution.",
     ],
-    image: "/images/services/water-heater-repair-replacement.jpg",
+    image: "/images/services/gas-water-heaters.jpg",
     imageAlt: "Why choose Private I Plumbing for tankless water heaters in Bellevue",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need a Tankless Water Heater Repair or Replace in Bellevue WA?",
-    text: "Noticed moisture around your tankless water heater? Contact Private I Plumbing to investigate the evidence, understand your options, and arrange professional repair or replacement in Bellevue.",
+    heading: "Need a Leaked Tankless Water Heater Repair or Replace in Bellevue WA?",
+    text: "A leaking tankless water heater should not be left unexplained. Contact Private I Plumbing to investigate the evidence and determine the right repair or replacement for your Bellevue home.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -166,8 +147,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to Close the Bellevue Case?",
-    text: "Found an unexplained tankless water heater leak? Contact Private I Plumbing to investigate the cause, review your repair or replacement options, and restore reliable hot water.",
+    heading: "Ready to close the Bellevue case?",
+    text: "Request service or call. We take tankless water heaters cases across Seattle & the Pacific Northwest, including Bellevue.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -177,7 +158,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Tankless water heaters nearby",
   backLabel: "← All tankless water heater areas",
   metaTitle:
-    "Certified Tankless Water Heater Leak Repair or Replacement in Bellevue, WA | Private I Plumbing",
+    "Residential Tankless Water Heater Repair, Installation & Replacement Contractor in Bellevue, WA | Private I Plumbing",
   metaDescription:
-    "Need tankless water heater leak repair or replacement in Bellevue, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
+    "Looking for a residential tankless water heater contractor in Bellevue, WA? Private I Plumbing provides reliable leak repair, installation, and replacement services. Book your plumbing service today!",
 };

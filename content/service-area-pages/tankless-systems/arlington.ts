@@ -2,31 +2,26 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/tankless-systems/arlington` */
 export const page: ServiceAreaPageContent = {
-  title:
-    "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Arlington WA",
+  title: "Certified & Professional #1 Tankless Water Heater Leak Repair or Replacement Services Contractor Arlington WA",
   eyebrow: "Open file · Arlington",
-  summary:
-    "Private I Plumbing investigates tankless water heater leaks, identifies their causes, and recommends practical repairs or replacement in Arlington, WA. Our residential plumbing team examines connections, valves, and system performance before choosing a solution. Every leak tells a story, and our evidence-led approach helps homeowners understand the problem, protect their property, and restore dependable hot water.",
+  summary: "A leaking tankless water heater leaves evidence, and Private I Plumbing knows how to investigate it. Our Arlington team identifies the cause, repairs damaged components, or recommends replacement with professional, affordable service for residential homes. From hidden leaks to failing units, we follow the clues carefully and deliver a practical solution designed for lasting performance with confidence today.",
   servingNote: "Serving Arlington as part of Seattle & the Pacific Northwest.",
   evidenceHeading: "Clues we see in Arlington",
   evidence: [
-    "Water around a tankless unit, dripping connections, unusual sounds, or inconsistent hot water can signal trouble. Our investigation identifies likely causes before repairs begin.",
+    "Arlington homes can reveal clues through rust, damp flooring, pooling water, unusual sounds, pressure changes, or inconsistent hot water. Each sign helps trace the underlying heater problem before recommending repairs.",
   ],
   investigationHeading: "Local case work",
-  investigation:
-    "Private I Plumbing assesses each Arlington home individually, checks accessible components, and explains whether a targeted repair, maintenance, or complete tankless water heater replacement makes sense.",
+  investigation: "Our local case work focuses on Arlington residential properties, where we inspect the heater, connections, valves, and lines before deciding whether repair or replacement makes sense for every case locally.",
   solutionHeading: "Closing the file",
-  solution:
-    "After approved work, we verify the repair, check system operation, and explain relevant maintenance steps. The goal is dependable hot water and a properly resolved case.",
+  solution: "Once the cause is confirmed, Private I Plumbing completes the appropriate repair or replacement, checks performance, and closes the file with your tankless water heater ready and operating safely again.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading:
-        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Arlington WA?",
+      heading: "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Tankless Water Heater Lines Repairing Services Contractor Arlington WA?",
       paragraphs: [
-        "A tankless water heater should deliver hot water without leaving unexplained moisture around the unit. When a connection leaks, a line becomes obstructed, or temperatures fluctuate, the cause deserves a careful investigation. Private I Plumbing provides tankless water heater repair and replacement services in Arlington, WA, for homeowners who need a clear diagnosis and practical next steps. Our residential plumbing team checks accessible piping, fittings, valves, and system performance to identify the source of the trouble.",
-        "We explain whether a repair, maintenance visit, or replacement is the appropriate option before proceeding. If you are looking for a local contractor for tankless water heater maintenance or repair, we focus on the actual evidence rather than guesswork. From utility-room installations to systems serving busy households, our approach prioritizes safe work, clear communication, and lasting solutions. Contact Private I Plumbing when a tankless water heater leaks or stops performing as expected. Every leak tells a story, and we help you understand it.",
+        "When a residential tankless water heater starts leaking, the visible water is only part of the case. Private I Plumbing investigates the source before recommending a repair or replacement. Our skilled team handles all types of tankless water heater repair or replacement services in Arlington WA, including issues involving clogged connections, leaking lines, worn valves, aging units, and failed components. We serve residential buildings, kitchens, bathrooms, and other areas where dependable hot water matters.",
+        "As a local and affordable tankless water heater maintenance repairing contractor, we focus on practical solutions rather than unnecessary work. Whether you need a trusted tankless water heater replacement contractor for a serious failure or routine maintenance to prevent future trouble, we examine the evidence first. From residential plumber services to complete tankless water heater repairing services Arlington WA homeowners can rely on, our process is clear, professional, and built around solving the actual problem efficiently for your home.",
       ],
       image: "/images/services/tankless-systems.jpg",
       imageAlt: "Tankless water heater work in Arlington",
@@ -34,25 +29,23 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading:
-        "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Arlington WA",
+      heading: "Hire Now Most Trusted Residential Leaked Tankless Water Heater Install or Replace Services Contractor Arlington WA",
       paragraphs: [
-        "A leaking tankless water heater can point to a worn connection, a failed component, excessive system pressure, or another issue that needs professional attention. Private I Plumbing helps Arlington homeowners investigate these warning signs and determine whether repair or replacement is the sensible next step. Our process starts with the evidence. We assess the visible leak, inspect accessible piping and fittings, and consider the unit’s age, condition, and performance. If a repair can address the underlying problem, we explain the recommended work.",
-        "When damage, recurring failures, or equipment condition make replacement more practical, we discuss suitable options for your household. Homeowners searching for a tankless water heater repair or replacement contractor in Arlington, WA, deserve more than a quick guess. We also identify maintenance concerns that may contribute to future problems. Choose Private I Plumbing for a careful investigation, straightforward recommendations, and professional residential plumbing service. We follow the clues, address the cause, and work toward a dependable hot water system.",
+        "Choosing the right tankless water heater contractor means more than finding someone who can replace a unit. Private I Plumbing approaches each Arlington case by investigating what caused the failure. Our team handles leaked or blocked tankless water heater repair or replacement services, including damaged connections, aging components, faulty valves, and compromised lines. We provide premier plumber services and recommend replacement when repair no longer makes sense.",
+        "Before closing the case, we inspect the system, explain our findings, and complete the required work with care. If a clogged or leaking tankless water heater piped line is affecting your home, our approach identifies the problem without guesswork. The goal: restore dependable hot water while giving Arlington homeowners a solution suited to the condition, age, performance, and needs of their tankless water heater for Arlington homeowners.",
       ],
-      image: "/images/services/water-heaters.jpg",
+      image: "/images/services/gas-water-heaters.jpg",
       imageAlt: "On-site tankless water heater investigation in Arlington",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading:
-        "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Arlington WA?",
+      heading: "Need to Hire a Certified or Trusted Tankless Water Heater Install or Repairing Services Contractor or Company Arlington WA?",
       paragraphs: [
-        "When a tankless water heater leaks, struggles to maintain temperature, or stops supplying hot water, the right next step depends on the cause. Private I Plumbing helps Arlington homeowners understand their options through a focused inspection and clear recommendations. Our residential plumbing specialists assess visible leaks, accessible connections, valves, and signs of system trouble. We explain whether the issue appears repairable or whether replacing the unit deserves consideration.",
-        "Searching for a trusted tankless water heater repair or replacement contractor in Arlington, WA? Choose a team that takes the time to investigate rather than recommend the same solution for every home. We prioritize practical advice, professional workmanship, and communication throughout the service. Every leak tells a story. Private I Plumbing follows the evidence, explains the diagnosis, and helps you choose a solution that fits your property's needs. Contact us to discuss your tankless water heater problem and arrange professional service.",
+        "A tankless water heater problem should not be treated as a mystery solved by guesswork. Private I Plumbing uses a focused investigation process to identify the evidence behind leaks, poor performance, unusual noises, and other warning signs. Our skilled and professional plumbing services team in Arlington WA examines the system, connections, valves, and surrounding lines before recommending the next step. Whether you need trusted tankless water heater repair or replacement services, we explain the condition clearly and help you choose a practical solution.",
+        "For installations, our certified team works carefully to ensure the replacement fits the property's needs. For repairs, we target the actual cause instead of masking symptoms. From a minor leak to a complete system failure, our approach is built around accurate diagnosis, quality workmanship, and dependable results for residential properties throughout Arlington and nearby communities for Arlington homeowners with precision for every home.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/tankless-systems.jpg",
       imageAlt: "Closing a tankless water heater case in Arlington",
     },
   ],
@@ -63,102 +56,93 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "What Causes a Tankless Water Heater to Leak?",
-        answer:
-          "Leaks may result from loose connections, worn seals, damaged valves, corrosion, or excessive pressure. A professional inspection helps identify the cause and determine the appropriate repair.",
+        question: "When does a leaking tankless water heater need repair?",
+        answer: "A leaking tankless water heater may need repair when the unit remains sound and the issue comes from a replaceable valve, fitting, connection, or another serviceable component after inspection.",
       },
       {
         id: "02",
-        question: "Can a Leaking Tankless Water Heater Be Repaired?",
-        answer:
-          "Yes, many tankless water heater leaks can be repaired, depending on the damaged component and system condition. A plumber can inspect the unit and explain suitable repair options.",
+        question: "When should I replace my leaking tankless water heater?",
+        answer: "Replacement may be better when the unit is severely corroded, repeatedly failing, extensively damaged, or no longer provides dependable performance for your household long-term.",
       },
       {
         id: "03",
-        question: "When Should I Replace My Tankless Water Heater?",
-        answer:
-          "Consider replacement when your unit experiences recurring failures, extensive damage, or costly repairs. A professional assessment can help compare replacement costs with the benefits of repairing existing equipment.",
+        question: "3. What should I do when my tankless water heater starts leaking?",
+        answer: "Start by shutting off the appropriate water supply if safe, limiting nearby water exposure, and contacting a qualified professional to investigate the leak promptly today.",
       },
       {
         id: "04",
-        question: "How Quickly Should I Address a Water Heater Leak?",
-        answer:
-          "Address a suspected leak promptly to reduce potential water damage. If water reaches electrical components or the leak is substantial, keep clear and seek qualified assistance immediately.",
+        question: "4. What can cause tankless water heater leaks?",
+        answer: "Yes. Leaking connections, pressure issues, corrosion, faulty valves, damaged lines, and aging components can contribute to tankless water heater leaks or poor performance in some cases at home.",
       },
       {
         id: "05",
-        question: "Does Private I Plumbing Repair Tankless Water Heaters in Arlington?",
-        answer:
-          "Private I Plumbing provides residential plumbing assistance for tankless water heater problems in Arlington, WA. Contact the team to discuss your symptoms, service needs, and available scheduling options.",
+        question: "5. Should I repair or replace my tankless water heater?",
+        answer: "A professional inspection helps determine whether the problem is repairable or whether replacement offers a safer, more dependable long-term solution for your home based on evidence clearly.",
       },
       {
         id: "06",
-        question: "How Can I Prevent Future Tankless Water Heater Problems?",
-        answer:
-          "Follow the manufacturer's maintenance recommendations, monitor water connections, and arrange professional servicing when needed. Regular attention can identify developing issues before they cause unexpected system failures.",
+        question: "6.How does Private I Plumbing investigate tankless water heater problems?",
+        answer: "Private I Plumbing investigates the evidence, identifies the likely cause, explains the findings, and recommends repair or replacement based on your Arlington home's needs before work begins for your property.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
     title: "Why Open a Tankless Water Heater Case with Us in Arlington?",
-    lede: "Every tankless water heater problem deserves a proper investigation. Private I Plumbing evaluates the evidence, explains the findings, and recommends a practical solution for your Arlington home.",
+    lede: "Every tankless water heater case starts with a reason. In Arlington, we investigate evidence, identify the cause, and deliver a solution.",
     points: [
       {
         step: "01",
-        title: "Diagnosis Before Repair",
-        text: "We inspect the reported symptoms and accessible components before recommending work, helping homeowners understand the problem and the reason behind the proposed repair.",
+        title: "Diagnosis before repair",
+        text: "We inspect the tankless water heater and components, identifying visible damage, performance issues, and warning signs before recommending repair or replacement.",
       },
       {
         step: "02",
-        title: "Real Cause, Not Guesswork",
-        text: "Drips, temperature changes, and connection problems can have different causes. We investigate the available evidence rather than assuming every issue needs replacement.",
+        title: "Real cause, not guesswork",
+        text: "We trace leaks, pressure changes, corrosion, and failing components to determine what actually caused the tankless water heater problem before repairs.",
       },
       {
         step: "03",
-        title: "Documented Local Work",
-        text: "We explain the observed problem, recommended solution, and completed work clearly, giving Arlington homeowners useful information about their tankless water heater service.",
+        title: "Documented local work",
+        text: "Our Arlington case work records the condition, solution, and completed service, giving homeowners a clear understanding of what was addressed.",
       },
       {
         step: "04",
-        title: "Arlington Residential Focus",
-        text: "Homes have different plumbing layouts and hot water demands. We consider each Arlington property's system, symptoms, and needs before recommending next steps.",
+        title: "Arlington residential focus",
+        text: "We understand Arlington residential plumbing needs, allowing our investigation to focus on systems, usage patterns, and conditions in local homes.",
       },
     ],
   },
   callNow: {
-    heading:
-      "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Arlington WA",
+    heading: "Call Now or Book Now Trusted Local No.1 Tankless Water Heater Leaked Repair Services Contractor Arlington WA",
     paragraphs: [
-      "A tankless water heater leak should not be left unexplained. Moisture around fittings, dripping pipes, or changing hot water performance may signal a problem that needs prompt attention. Private I Plumbing helps Arlington homeowners investigate the cause and understand the available repair or replacement options. Our team checks the visible evidence, assesses accessible connections, and explains the recommended next step before approved work begins.",
-      "We focus on the source of the leak instead of treating only its symptoms. If the system needs replacement, we can discuss the considerations involved in choosing a suitable solution for your home. Looking for an affordable tankless water heater leak repair contractor in Arlington, WA? Contact Private I Plumbing to arrange an assessment, ask questions, and get clear guidance. Let us investigate the problem and help bring your hot water system back to reliable operation.",
+      "When a tankless water heater leak appears, waiting can allow a small clue to become a larger property problem. Private I Plumbing provides qualified, affordable tankless water heater leak repair or replacement services in Arlington. We investigate the source, inspect affected components, and determine whether repair or replacement is the better path.",
+      "Our process covers common issues such as leaking units, worn connections, faulty valves, damaged lines, and aging equipment. Instead of recommending work without understanding the cause, we explain what we find and why it makes sense. Whether your home needs a repair or replacement, our team focuses on reliable service. Call or book now to open your Arlington case and let Private I Plumbing follow the evidence to the solution.",
     ],
-    image: "/images/services/electric-water-heaters.jpg",
+    image: "/images/services/thermostatic-tempering-valves.jpg",
     imageAlt: "Tankless water heater service call in Arlington",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading:
-      "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
+    heading: "Our Services Areas for All Types of Tankless Water Heater Repair or Replace Services Contractor",
     paragraphs: [
-      "Private I Plumbing provides residential plumbing services across communities throughout the greater Seattle area and surrounding parts of Washington. Our service areas include Arlington, Bellevue, Bothell, Edmonds, Everett, Issaquah, Kenmore, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville, WA.",
-      "Homeowners experiencing tankless water heater leaks, damaged connections, inconsistent hot water, or aging equipment can contact us to discuss their needs. We investigate the reported symptoms, explain appropriate repair or replacement options, and help customers understand the next steps before work begins. Service availability and scheduling may vary by location and project requirements. Wherever your home is located within our service area, our goal remains the same: identify the cause, recommend a practical solution, and close the case with clear communication.",
+      "Private I Plumbing provides tankless water heater repair and replacement services across Arlington WA and nearby communities, including Bellevue WA, Bothell WA, Edmonds WA, Everett WA, Issaquah WA, Kenmore WA, Kirkland WA, Lake Forest Park WA, Lynnwood WA, Marysville WA, Mercer Island WA, Mill Creek WA, Monroe WA, Mountlake Terrace WA, Mukilteo WA, Newcastle WA, Redmond WA, Sammamish WA, Seattle WA, Shoreline WA, Snohomish WA, and Woodinville WA.",
+      "Our team brings the same investigation-first approach to each location while recognizing every property's plumbing conditions. Whether the case involves a leaking tank, damaged connection, failing valve, blocked line, or aging tankless water heater, we look for evidence before recommending a solution. Local service stays focused on clear communication, diagnosis, and dependable residential results.",
     ],
   },
   whyChooseUsSummary: {
-    heading:
-      "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Arlington WA?",
+    heading: "Why Choose Private I Plumbing for Your Properties Tankless Water Heater Repair or Replace Services Contractor Arlington WA?",
     paragraphs: [
-      "Choosing a tankless water heater contractor should involve more than finding someone to stop a drip. Homeowners need to understand what failed, whether the equipment remains serviceable, and which solution makes sense for their property. Private I Plumbing brings an investigative mindset to residential plumbing throughout Arlington, WA. We begin by assessing the symptoms and examining accessible connections, fittings, valves, and other relevant components.",
-      "We then explain the findings and discuss repair, maintenance, or replacement options based on the system's condition. This approach helps you make an informed decision instead of committing to work without understanding the problem. Our communication stays straightforward throughout the process. We explain the recommended work, answer questions, and focus on addressing the cause rather than simply hiding the evidence. With Private I Plumbing, the detective concept has a practical purpose: investigate carefully, diagnose clearly, and resolve the plumbing issue professionally. Every leak tells a story. Let us help uncover yours.",
+      "Private I Plumbing brings a different mindset to tankless water heater service in Arlington. Instead of treating every leak as a routine repair, we investigate the evidence and identify the reason behind the problem. Our skilled and professional team handles leaking, blocked, aging, and underperforming tankless water heaters for residential properties, with repair or replacement recommendations based on the system's actual condition. We inspect relevant components, explain what we find, and help homeowners understand the available options before work begins.",
+      "This investigation-first process helps avoid unnecessary replacements while ensuring serious failures are not overlooked. From a minor connection leak to a failing tank, we focus on the cause, the appropriate solution, and reliable workmanship. With Private I Plumbing, your tankless water heater becomes a case to solve—not a problem to guess at. Every Leak Tells a Story, and we follow the evidence until the case is closed with confidence for Arlington homeowners locally.",
     ],
-    image: "/images/services/water-heater-repair-replacement.jpg",
+    image: "/images/services/expansion-tanks.jpg",
     imageAlt: "Why choose Private I Plumbing for tankless water heaters in Arlington",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need a Tankless Water Heater Repair or Replace in Arlington WA?",
-    text: "Found a leak near your tankless water heater? Contact Private I Plumbing to investigate the evidence, discuss your options, and arrange professional repair or replacement in Arlington.",
+    heading: "Need a Leaked Tankless Water Heater Repair or Replace in Arlington WA?",
+    text: "Need a leaking tankless water heater in Arlington? Call Private I Plumbing to investigate the evidence, identify the cause, and choose the right repair or replacement.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -167,7 +151,7 @@ export const page: ServiceAreaPageContent = {
   ctaSecondary: {
     eyebrow: "Direct line",
     heading: "Ready to Close the Arlington Case?",
-    text: "A tankless water heater leak leaves clues. Contact Private I Plumbing to investigate the cause, explore your repair or replacement options, and restore dependable hot water.",
+    text: "Ready to close the Arlington case? Let Private I Plumbing investigate, identify the evidence, and deliver the tankless water heater solution.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -177,7 +161,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Tankless water heaters nearby",
   backLabel: "← All tankless water heater areas",
   metaTitle:
-    "Certified Tankless Water Heater Leak Repair or Replacement in Arlington, WA | Private I Plumbing",
+    "Hire Now Residential Tankless Water Heater Leak Repair & Installation in Arlington, WA | Private I Plumbing",
   metaDescription:
-    "Need tankless water heater leak repair or replacement in Arlington, WA? Private I Plumbing investigates the cause and provides professional residential plumbing service. Contact us today.",
+    "Need residential tankless water heater leak repair or installation in Arlington, WA? Private I Plumbing offers professional and affordable plumbing services. Contact us today to schedule your service!",
 };
