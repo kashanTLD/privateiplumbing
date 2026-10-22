@@ -11,7 +11,6 @@ import { DossierCorners } from "@/components/graphics/DossierCorners";
 import { Container } from "@/components/layout/Container";
 import { ServiceBreadcrumb } from "@/components/services/ServiceBreadcrumb";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
   blogCategories,
   blogPage,
@@ -95,11 +94,14 @@ export function BlogIndex() {
           </div>
 
           <div className="mt-6 flex w-full flex-col items-center text-center sm:mt-8">
-            <SectionHeading
-              align="center"
-              title={blogPage.title}
-              lede={blogPage.lede}
-            />
+            <div className="mx-auto max-w-3xl text-center">
+              <h1 className="font-display text-5xl leading-[0.86] font-extrabold tracking-[-0.02em] text-paper uppercase sm:text-6xl lg:text-7xl">
+                {blogPage.title}
+              </h1>
+              <p className="mt-5 text-lg leading-relaxed text-muted">
+                {blogPage.lede}
+              </p>
+            </div>
 
             <div className="mt-10 flex w-full justify-center sm:mt-12">
               <BlogCategoryFilter

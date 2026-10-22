@@ -29,7 +29,8 @@ export function SectionHeading({
       mm.add(
         { screen: "screen", reduceMotion: "(prefers-reduced-motion: reduce)" },
         (context) => {
-          const heading = root.current?.querySelector<HTMLElement>("[data-heading]");
+          const heading =
+            root.current?.querySelector<HTMLElement>("[data-heading]");
           if (!heading) return;
 
           if (context.conditions?.reduceMotion) {
@@ -37,11 +38,13 @@ export function SectionHeading({
             return;
           }
 
+          // Keep a single SplitText instance; revert on cleanup to avoid Strict Mode ghosts.
           const split = SplitText.create(heading, {
             type: "lines",
             mask: "lines",
             linesClass: "pb-[0.08em]",
             autoSplit: true,
+            aria: "none",
             onSplit(self) {
               return gsap.from(self.lines, {
                 yPercent: 115,
@@ -66,10 +69,14 @@ export function SectionHeading({
             },
           );
 
-          return () => split.revert();
+          return () => {
+            split.revert();
+          };
         },
         root.current ?? undefined,
       );
+
+      return () => mm.revert();
     },
     { scope: root },
   );
