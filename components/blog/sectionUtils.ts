@@ -28,12 +28,15 @@ const CAUSE_MARKERS = new Set([
   "**Common Cause**",
   "**Potential Causes**",
   "**Why It Matters?**",
+  "**Why It Happens?**",
 ]);
-const ACTION_MARKER = "**Action Plan**";
+const ACTION_MARKERS = new Set(["**Action Plan**", "**The Fix**"]);
 
 export function hasCommonCause(section: BlogPostSection) {
   return (
-    section.paragraphs?.some((p) => CAUSE_MARKERS.has(p.trim())) ?? false
+    section.paragraphs?.some(
+      (p) => CAUSE_MARKERS.has(p.trim()) || ACTION_MARKERS.has(p.trim()),
+    ) ?? false
   );
 }
 
@@ -78,6 +81,7 @@ export function splitCommonCause(paragraphs: readonly string[]) {
   const action: string[] = [];
   let mode: "body" | "cause" | "action" = "body";
   let causeLabel = "Common cause";
+  let actionLabel = "Action plan";
 
   for (const paragraph of paragraphs) {
     const trimmed = paragraph.trim();
@@ -88,11 +92,14 @@ export function splitCommonCause(paragraphs: readonly string[]) {
           ? "Potential causes"
           : trimmed === "**Why It Matters?**"
             ? "Why it matters"
-            : "Common cause";
+            : trimmed === "**Why It Happens?**"
+              ? "Why it happens"
+              : "Common cause";
       continue;
     }
-    if (trimmed === ACTION_MARKER) {
+    if (ACTION_MARKERS.has(trimmed)) {
       mode = "action";
+      actionLabel = trimmed === "**The Fix**" ? "The fix" : "Action plan";
       continue;
     }
     if (mode === "body") body.push(paragraph);
@@ -100,7 +107,7 @@ export function splitCommonCause(paragraphs: readonly string[]) {
     else action.push(paragraph);
   }
 
-  return { body, cause, action, causeLabel };
+  return { body, cause, action, causeLabel, actionLabel };
 }
 
 export function splitChecklist(paragraphs: readonly string[]) {

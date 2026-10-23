@@ -116,7 +116,7 @@ function EvidenceCard({
   index: number;
   proseStart: number;
 }) {
-  const { body, cause, action, causeLabel } = splitCommonCause(
+  const { body, cause, action, causeLabel, actionLabel } = splitCommonCause(
     section.paragraphs ?? [],
   );
   const number = String(index + 1).padStart(2, "0");
@@ -169,7 +169,7 @@ function EvidenceCard({
           {action.length > 0 ? (
             <aside className="mt-4 border border-gold/25 bg-gold/5 px-4 py-4 sm:px-5">
               <p className="font-mono text-[0.65rem] tracking-[0.2em] text-gold uppercase">
-                Action plan
+                {actionLabel}
               </p>
               <div className="mt-3 space-y-3">
                 {action.map((paragraph, localIndex) => (
