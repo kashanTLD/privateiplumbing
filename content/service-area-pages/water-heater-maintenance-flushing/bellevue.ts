@@ -186,7 +186,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Bellevue, WA | Private I Plumbing",
+    "Experts for Water Heater Flushing in Bellevue, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Bellevue, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Looking for water heater flushing in Bellevue, WA? Contact Private I Plumbing for professional water heater maintenance and flushing services. Call today to request a quote and schedule your service with our plumbing team!",
 };

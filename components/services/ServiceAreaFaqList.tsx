@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { renderMarkdownLinks } from "@/components/services/serviceAreaRichText";
 import type { FaqItem } from "@/lib/types";
 
 /** Drop leading "1. " / "2." style prefixes; Q.01 labels already show the number. */
@@ -54,7 +55,9 @@ export function ServiceAreaFaqList({
                 aria-labelledby={`service-area-faq-trigger-${item.id}`}
                 className="max-w-2xl pb-6 pl-10 sm:pl-14"
               >
-                <p className="leading-relaxed text-muted">{item.answer}</p>
+                <p className="leading-relaxed text-muted">
+                  {renderMarkdownLinks(item.answer)}
+                </p>
               </div>
             ) : null}
           </li>

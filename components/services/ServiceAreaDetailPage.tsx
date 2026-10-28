@@ -1,10 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { Container } from "@/components/layout/Container";
 import { ServiceAreaFaqList } from "@/components/services/ServiceAreaFaqList";
 import { ServiceAreaFocusMap } from "@/components/services/ServiceAreaFocusMap";
 import { ServiceAreaGrid } from "@/components/services/ServiceAreaGrid";
 import { ServiceBreadcrumb } from "@/components/services/ServiceBreadcrumb";
+import {
+  createServiceAreaInterlinkRenderer,
+  type ServiceAreaInterlinkRenderer,
+} from "@/components/services/serviceAreaRichText";
 import { Button } from "@/components/ui/Button";
 import { serviceAreaPageUi } from "@/content/service-area-pages";
 import { site } from "@/content/site";
@@ -18,9 +23,11 @@ import { getServiceHref } from "@/lib/serviceRoutes";
 
 function ServiceAreaCtaBlock({
   cta,
+  renderProse,
   emphasize = false,
 }: {
   cta: ServiceAreaCta;
+  renderProse: (text: string) => ReactNode;
   emphasize?: boolean;
 }) {
   return (
@@ -48,7 +55,7 @@ function ServiceAreaCtaBlock({
           emphasize ? "mx-auto max-w-xl" : "max-w-2xl"
         }`}
       >
-        {cta.text}
+        {renderProse(cta.text)}
       </p>
       <div
         className={`mt-8 flex flex-wrap gap-3 ${emphasize ? "justify-center" : ""}`}
@@ -70,6 +77,7 @@ function ServiceAreaMediaCopy({
   paragraphs,
   image,
   imageAlt,
+  renderProse,
   imageOnRight = false,
   largeHeading = false,
 }: {
@@ -78,6 +86,7 @@ function ServiceAreaMediaCopy({
   paragraphs: readonly string[];
   image: string;
   imageAlt?: string;
+  renderProse: (text: string) => ReactNode;
   imageOnRight?: boolean;
   largeHeading?: boolean;
 }) {
@@ -114,7 +123,7 @@ function ServiceAreaMediaCopy({
         <div className="mt-6 space-y-4">
           {paragraphs.map((paragraph) => (
             <p key={paragraph} className="text-sm leading-relaxed text-muted sm:text-base">
-              {paragraph}
+              {renderProse(paragraph)}
             </p>
           ))}
         </div>
@@ -134,6 +143,10 @@ export function ServiceAreaDetailPage({
   content: ServiceAreaPageContent;
   otherAreas: ServiceArea[];
 }) {
+  const interlink: ServiceAreaInterlinkRenderer =
+    createServiceAreaInterlinkRenderer(service);
+  const { render: renderProse, inject } = interlink;
+
   return (
     <div className="pt-28 pb-24 sm:pt-36 sm:pb-32">
       <Container>
@@ -169,7 +182,7 @@ export function ServiceAreaDetailPage({
               {content.title}
             </h1>
             <p className="mt-5 text-base leading-relaxed text-muted sm:text-lg">
-              {content.summary}
+              {renderProse(content.summary)}
             </p>
             {content.caseTitle ? (
               <p className="mt-5 font-serif text-lg text-gold italic">{content.caseTitle}</p>
@@ -200,7 +213,7 @@ export function ServiceAreaDetailPage({
                   key={item}
                   className="border-l border-gold/30 pl-4 text-sm leading-relaxed text-muted"
                 >
-                  {item}
+                  {renderProse(item)}
                 </li>
               ))}
             </ul>
@@ -212,7 +225,9 @@ export function ServiceAreaDetailPage({
             <h2 className="mt-3 font-display text-3xl leading-[0.9] font-extrabold tracking-[-0.02em] text-paper uppercase">
               {content.investigationHeading}
             </h2>
-            <p className="mt-6 text-sm leading-relaxed text-muted">{content.investigation}</p>
+            <p className="mt-6 text-sm leading-relaxed text-muted">
+              {renderProse(content.investigation)}
+            </p>
           </div>
           <div>
             <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
@@ -221,11 +236,13 @@ export function ServiceAreaDetailPage({
             <h2 className="mt-3 font-display text-3xl leading-[0.9] font-extrabold tracking-[-0.02em] text-paper uppercase">
               {content.solutionHeading}
             </h2>
-            <p className="mt-6 text-sm leading-relaxed text-muted">{content.solution}</p>
+            <p className="mt-6 text-sm leading-relaxed text-muted">
+              {renderProse(content.solution)}
+            </p>
           </div>
         </section>
 
-        <ServiceAreaCtaBlock cta={content.ctaPrimary} />
+        <ServiceAreaCtaBlock cta={content.ctaPrimary} renderProse={renderProse} />
 
         <div className="mt-20 space-y-20 border-t border-gold/20 pt-14 sm:mt-24 sm:space-y-24 sm:pt-16">
           {content.sections.map((section, index) => {
@@ -266,7 +283,7 @@ export function ServiceAreaDetailPage({
                   <div className="mt-6 space-y-4">
                     {section.paragraphs.map((paragraph) => (
                       <p key={paragraph} className="text-sm leading-relaxed text-muted sm:text-base">
-                        {paragraph}
+                        {renderProse(paragraph)}
                       </p>
                     ))}
                   </div>
@@ -281,6 +298,7 @@ export function ServiceAreaDetailPage({
           paragraphs={content.callNow.paragraphs}
           image={content.callNow.image}
           imageAlt={content.callNow.imageAlt}
+          renderProse={renderProse}
           imageOnRight
           largeHeading
         />
@@ -294,7 +312,7 @@ export function ServiceAreaDetailPage({
           </h2>
           {content.whyChooseUs.lede ? (
             <p className="mt-5 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
-              {content.whyChooseUs.lede}
+              {renderProse(content.whyChooseUs.lede)}
             </p>
           ) : null}
           <ul className="mt-12 max-w-3xl space-y-0">
@@ -313,7 +331,9 @@ export function ServiceAreaDetailPage({
                 <h3 className="mt-2 font-display text-2xl leading-none font-extrabold tracking-wide text-paper uppercase sm:text-3xl">
                   {point.title}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted">{point.text}</p>
+                <p className="mt-3 text-sm leading-relaxed text-muted">
+                  {renderProse(point.text)}
+                </p>
               </li>
             ))}
           </ul>
@@ -324,6 +344,7 @@ export function ServiceAreaDetailPage({
           paragraphs={content.whyChooseUsSummary.paragraphs}
           image={content.whyChooseUsSummary.image}
           imageAlt={content.whyChooseUsSummary.imageAlt}
+          renderProse={renderProse}
           largeHeading
         />
 
@@ -336,13 +357,22 @@ export function ServiceAreaDetailPage({
           </h2>
           {content.faqs.lede ? (
             <p className="mt-5 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
-              {content.faqs.lede}
+              {renderProse(content.faqs.lede)}
             </p>
           ) : null}
-          <ServiceAreaFaqList items={content.faqs.items} />
+          <ServiceAreaFaqList
+            items={content.faqs.items.map((item) => ({
+              ...item,
+              answer: inject(item.answer),
+            }))}
+          />
         </section>
 
-        <ServiceAreaCtaBlock cta={content.ctaSecondary} emphasize />
+        <ServiceAreaCtaBlock
+          cta={content.ctaSecondary}
+          renderProse={renderProse}
+          emphasize
+        />
 
         <section className="mt-20 border-t border-gold/20 pt-14 sm:mt-24 sm:pt-16">
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
@@ -361,7 +391,7 @@ export function ServiceAreaDetailPage({
                     key={paragraph}
                     className="text-sm leading-relaxed text-muted sm:text-base"
                   >
-                    {paragraph}
+                    {renderProse(paragraph)}
                   </p>
                 ))}
               </div>

@@ -186,7 +186,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Arlington, WA | Private I Plumbing",
+    "Hire Water Heater Flushing | Private I Plumbing Arlington, WA",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Arlington, WA? Private I Plumbing inspects sediment, leaks, and tank wear, then restores reliable hot water. Book your service today!",
+    "Your water heater need maintenance or flushing in WA ? Private i plumbing contractor or plumber is a best choice for your water heater maintenance or flushing repairing in WA Call now or Text massage now book our plumber now!",
 };

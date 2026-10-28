@@ -186,7 +186,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Everett, WA | Private I Plumbing",
+    "Professional Water Heater Flushing Services in Everett, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Everett, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Looking for water heater maintenance in Everett, WA? Trust Private I Plumbing for professional flushing and maintenance services. Request a quote today or schedule an appointment to keep your water heater running efficiently!",
 };
