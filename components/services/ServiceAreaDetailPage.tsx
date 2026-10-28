@@ -145,8 +145,8 @@ export function ServiceAreaDetailPage({
           ]}
         />
 
-        <div className="mt-10 grid items-start gap-10 lg:mt-14 lg:grid-cols-2 lg:gap-16">
-          <div className="relative aspect-4/5 overflow-hidden bg-panel sm:aspect-square lg:aspect-4/5">
+        <div className="mt-10 grid gap-10 lg:mt-14 lg:grid-cols-2 lg:items-stretch lg:gap-16">
+          <div className="relative aspect-4/5 overflow-hidden bg-panel sm:aspect-square lg:aspect-auto lg:h-full lg:min-h-[32rem]">
             <Image
               src={service.image}
               alt=""
@@ -161,14 +161,16 @@ export function ServiceAreaDetailPage({
             />
           </div>
 
-          <div>
+          <div className="flex flex-col lg:h-full">
             <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
               {content.eyebrow}
             </p>
-            <h1 className="mt-3 font-display text-5xl leading-[0.86] font-extrabold tracking-[-0.02em] text-paper uppercase sm:text-6xl lg:text-7xl">
+            <h1 className="mt-3 font-display text-3xl leading-[0.92] font-extrabold tracking-[-0.02em] text-paper uppercase sm:text-4xl lg:text-[2.65rem] xl:text-5xl">
               {content.title}
             </h1>
-            <p className="mt-6 text-lg leading-relaxed text-muted">{content.summary}</p>
+            <p className="mt-5 text-base leading-relaxed text-muted sm:text-lg">
+              {content.summary}
+            </p>
             {content.caseTitle ? (
               <p className="mt-5 font-serif text-lg text-gold italic">{content.caseTitle}</p>
             ) : null}
@@ -178,7 +180,9 @@ export function ServiceAreaDetailPage({
                 {site.phoneDisplay}
               </Button>
             </div>
-            <p className="mt-6 text-sm leading-relaxed text-muted">{content.servingNote}</p>
+            <p className="mt-6 text-sm leading-relaxed text-muted lg:mt-auto lg:pt-6">
+              {content.servingNote}
+            </p>
           </div>
         </div>
 
