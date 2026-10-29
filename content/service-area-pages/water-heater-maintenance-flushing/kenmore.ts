@@ -182,7 +182,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Kenmore, WA | Private I Plumbing",
+    "Get Water Heater Maintenance in Kenmore, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Kenmore, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Need water heater flushing in Kenmore, WA? Choose Private I Plumbing for professional maintenance service. Call today to book an appointment, request service, and help keep your hot water system performing efficiently.",
 };

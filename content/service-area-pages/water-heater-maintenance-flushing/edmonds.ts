@@ -186,7 +186,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Edmonds, WA | Private I Plumbing",
+    "Hire Water Heater Experts in Edmonds, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Edmonds, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Get reliable water heater flushing and maintenance in Edmonds, WA with Private I Plumbing. Call now to book professional service, request an estimate, and keep your hot water system running smoothly.",
 };

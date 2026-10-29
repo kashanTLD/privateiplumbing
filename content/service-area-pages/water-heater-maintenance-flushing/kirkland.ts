@@ -183,7 +183,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Kirkland, WA | Private I Plumbing",
+    "Book Water Heater Flushing in Kirkland, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Kirkland, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Looking for water heater maintenance in Kirkland, WA? Contact Private I Plumbing to book professional flushing service, schedule an appointment, or request an estimate for your home's hot water system",
 };

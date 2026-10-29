@@ -181,7 +181,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Issaquah, WA | Private I Plumbing",
+    "Schedule Water Heater Flushing in Issaquah, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Issaquah, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Keep your hot water flowing with professional water heater maintenance in Issaquah, WA. Contact Private I Plumbing to book flushing service, request an estimate, and schedule your appointment today.",
 };
