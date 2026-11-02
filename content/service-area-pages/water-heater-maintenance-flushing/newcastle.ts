@@ -181,7 +181,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Newcastle, WA | Private I Plumbing",
+    "Private I Plumbing | Newcastle, WA Water Heater Flushing & Maintenance Services",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Newcastle, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Private I Plumbing provides professional water heater flushing, maintenance, inspection, and repair services in Newcastle, WA. Keep your hot water system running efficiently. Schedule your plumbing service today!",
 };

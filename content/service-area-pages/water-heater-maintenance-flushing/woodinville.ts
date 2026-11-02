@@ -184,7 +184,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Woodinville, WA | Private I Plumbing",
+    "Get Expert Water Heater Flushing & Cleaning in Woodinville, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Woodinville, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Enjoy dependable hot water with professional water heater cleaning and maintenance from Private I Plumbing in Woodinville, WA. Get expert tank flushing, routine inspections, and water heater replacement. Book your service today!",
 };

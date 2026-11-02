@@ -180,7 +180,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Monroe, WA | Private I Plumbing",
+    "Water Heater Flushing & Maintenance Monroe, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Monroe, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Experiencing sediment buildup or inconsistent hot water? Schedule professional water heater flushing and maintenance in Monroe, WA with Private I Plumbing. Call today!",
 };

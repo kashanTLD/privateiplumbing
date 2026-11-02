@@ -186,7 +186,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Mountlake Terrace, WA | Private I Plumbing",
+    "Water Heater Maintenance & Flushing Service in Mountlake Terrace, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Mountlake Terrace, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Looking for professional water heater maintenance and flushing in Mountlake Terrace, WA? Trust Private I Plumbing for reliable water heater cleaning, flushing, maintenance, and repair services. Schedule your service today!",
 };

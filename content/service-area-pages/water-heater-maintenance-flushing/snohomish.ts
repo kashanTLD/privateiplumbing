@@ -182,7 +182,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Snohomish, WA | Private I Plumbing",
+    "Residential Water Heater Maintenance & Flushing in Snohomish, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Snohomish, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Keep your water heater performing reliably with Private I Plumbing in Snohomish, WA. Get expert flushing, leak inspections, routine maintenance, and replacement services. Call now or book your service today!",
 };

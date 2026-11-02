@@ -181,7 +181,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Mill Creek, WA | Private I Plumbing",
+    "Water Heater Flushing & Maintenance Mill Creek, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Mill Creek, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Improve water heater efficiency with routine flushing and maintenance in Mill Creek, WA. Book professional service with Private I Plumbing today!",
 };

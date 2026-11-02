@@ -184,7 +184,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Lake Forest Park, WA | Private I Plumbing",
+    "Lake Forest Park Water Heater Care & Flushing Experts | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Lake Forest Park, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Maintain a reliable hot water supply with Private I Plumbing in Lake Forest Park, WA. We offer professional water heater flushing, routine maintenance, system inspections, and replacement services. Schedule an appointment today!",
 };

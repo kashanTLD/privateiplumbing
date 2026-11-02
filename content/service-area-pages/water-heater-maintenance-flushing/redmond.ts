@@ -182,7 +182,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Redmond, WA | Private I Plumbing",
+    "Private I Plumbing | Redmond, WA Water Heater Flushing & Maintenance Services",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Redmond, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Looking for reliable water heater services in Redmond, WA? Private I Plumbing offers professional water heater flushing, maintenance, leak inspections, and replacement. Contact us or schedule your service today!",
 };

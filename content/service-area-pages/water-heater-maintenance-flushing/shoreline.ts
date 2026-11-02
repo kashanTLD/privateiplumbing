@@ -183,7 +183,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Shoreline, WA | Private I Plumbing",
+    "Professional Water Heater Flushing & Maintenance in Shoreline, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Shoreline, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Need reliable water heater maintenance in Shoreline, WA? Private I Plumbing offers residential water heater flushing, leak inspections, routine maintenance, and replacement. Call today or request your service online!",
 };

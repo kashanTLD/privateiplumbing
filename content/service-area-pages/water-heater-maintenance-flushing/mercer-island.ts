@@ -186,7 +186,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Mercer Island, WA | Private I Plumbing",
+    "Water Heater Flushing & Maintenance Mercer Island, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Mercer Island, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Need water heater flushing or maintenance in Mercer Island, WA? Hire Private I Plumbing for professional water heater cleaning, repairs, and replacement. Call today!",
 };

@@ -180,7 +180,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Seattle, WA | Private I Plumbing",
+    "Reliable Water Heater Maintenance & Repair in Seattle, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Seattle, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Keep your home's hot water system working efficiently with Private I Plumbing. Get professional water heater flushing, leak inspections, routine maintenance, and replacement services in Seattle, WA. Request service today!",
 };

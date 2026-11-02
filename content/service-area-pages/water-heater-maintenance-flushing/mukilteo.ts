@@ -181,7 +181,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
   metaTitle:
-    "Hire Now Residential Water Heater Maintenance & Flushing in Mukilteo, WA | Private I Plumbing",
+    "Water Heater Maintenance & Flushing in Mukilteo, WA | Private I Plumbing",
   metaDescription:
-    "Need water heater maintenance, flushing, or replacement in Mukilteo, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
+    "Need water heater maintenance or flushing in Mukilteo, WA? Private I Plumbing provides residential water heater inspections, leak detection, flushing, maintenance, and replacement. Request service today!",
 };
