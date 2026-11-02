@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heater-maintenance-flushing/mukilteo` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heater maintenance & flushing in Mukilteo",
+  title:
+    "Certified & Professional #1 Water Heater Leak Maintenance & Flushing or Replacement Services Contractor Mukilteo WA",
   eyebrow: "Open file · Mukilteo",
-  summary: "Water heater maintenance & flushing cases in Mukilteo: Sediment, scale, and neglected anodes shorten tank life. Scheduled flushing and maintenance keep the unit working longer. Mukilteo WA residential plumbing investigations when fixtures, lines, or heaters stop telling a simple story.",
+  summary:
+    "Water heater deterioration can remain unnoticed until leaks or heating problems interrupt your household routine. Private I Plumbing provides professional residential water heater maintenance, flushing, leak inspections, and replacement services in Mukilteo, WA. We investigate corrosion, sediment accumulation, damaged fittings, and aging components to uncover the problem and recommend a suitable solution.",
   servingNote: "Serving Mukilteo as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Mukilteo",
+  evidenceHeading: "Clues We See in Mukilteo",
   evidence: [
-    "Rumbling or popping during heating cycles",
-    "Reduced hot water capacity",
-    "Discolored water from the heater",
-    "Never-flushed tanks with hard-water history",
-    "Anode rods past service interval",
+    "Visible corrosion, moisture near the tank, unusual heating noises, and changes in water temperature can indicate water heater problems.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We assess sediment load, anode condition, valves, and overall tank health before recommending flush, parts service, or replacement. For Mukilteo homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Flushing, anode service, and valve checks restore efficiency and extend service life when the tank is still sound. That close applies to Mukilteo files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "Our team investigates equipment condition, checks accessible connections, and determines whether the water heater needs maintenance, flushing, or replacement.",
+  solutionHeading: "Closing the File",
+  solution:
+    "We complete the agreed service, evaluate the system's operation, and help Mukilteo homeowners understand their water heater maintenance needs.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heater maintenance & flushing across Mukilteo",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Maintenance & Flushing Services Contractor Mukilteo WA?",
       paragraphs: [
-        "Mukilteo is part of our Seattle & the Pacific Northwest jurisdiction. When water heater maintenance & flushing symptoms show up in Mukilteo homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Mukilteo WA residential plumbing investigations when fixtures, lines, or heaters stop telling a simple story. That local context helps us ask better questions, but it never replaces a proper investigation of your water heater maintenance & flushing problem.",
+        "Water heater leaks and performance problems can create unnecessary stress for homeowners. Whether your system produces rusty water, struggles to maintain temperature, or shows moisture around its connections, finding the actual cause is essential. Private I Plumbing provides residential water heater maintenance, flushing, leak inspections, and replacement services in Mukilteo, WA. Our plumbing specialists investigate common concerns, including corrosion, mineral deposits, worn valves, and deteriorating water heater connections. We assess accessible components and evaluate the overall condition of the equipment before suggesting a service.",
+        "Suitable tank-style systems may benefit from professional flushing when sediment accumulates. However, a leaking or structurally damaged tank may need replacement. We also help homeowners investigate water heater line problems that affect kitchen, bathroom, and utility-room hot water supplies. Our approach focuses on identifying the issue instead of applying temporary solutions without understanding the cause. With Private I Plumbing, every service begins with an investigation and ends with a clear explanation of the recommended work.",
       ],
       image: "/images/services/water-heater-maintenance-flushing.jpg",
       imageAlt: "Water heater maintenance & flushing work in Mukilteo",
@@ -33,23 +34,25 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heater maintenance & flushing in Mukilteo",
+      heading:
+        "Hire Now Most Trusted Residential Water Heater Maintenance & Flushing or Replacement Services Contractor Mukilteo WA",
       paragraphs: [
-        "On a Mukilteo visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We assess sediment load, anode condition, valves, and overall tank health before recommending flush, parts service, or replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A water heater can show several warning signs before a major failure occurs. Mineral deposits, leaking valves, corrosion, and worn connections may affect its performance over time. Private I Plumbing provides professional residential water heater maintenance, flushing, and replacement services in Mukilteo, WA. Our team examines the equipment and investigates why it is not operating as expected. We inspect accessible connections, evaluate visible damage, and determine whether maintenance or replacement is the more practical option.",
+        "If a suitable tank-style system has accumulated sediment, professional flushing may help remove deposits and support normal operation. We understand that every property has different hot water requirements. That is why we assess the existing system before discussing replacement options. Our specialists explain the findings and help homeowners understand the next steps. Choose Private I Plumbing for residential water heater services in Mukilteo. We investigate the evidence and help you address the problem with a suitable plumbing solution.",
       ],
-      image: "/images/services/water-heaters.jpg",
+      image: "/images/services/water-heater-repair-replacement.jpg",
       imageAlt: "On-site water heater maintenance & flushing investigation in Mukilteo",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heater maintenance & flushing cases in Mukilteo",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Maintenance & Flushing Services Contractor or Company Mukilteo WA?",
       paragraphs: [
-        "Flushing, anode service, and valve checks restore efficiency and extend service life when the tank is still sound.",
-        "For Mukilteo homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A new water heater should meet your household's hot water requirements, while an existing system needs appropriate maintenance to remain in serviceable condition. Private I Plumbing provides residential water heater installation, flushing, maintenance, and replacement services in Mukilteo, WA. Our plumbing specialists evaluate equipment condition, inspect accessible connections, and investigate performance concerns. We look for signs of sediment accumulation, corrosion, and leaking components before recommending a service. When the system is suitable for continued use, maintenance may help address certain problems.",
+        "When the tank or essential components have sustained serious damage, replacement may be necessary. We focus on helping homeowners understand the available options. Whether you are planning a new installation or dealing with an older water heater, our team explains the findings and recommends a practical next step. Contact Private I Plumbing for professional residential water heater services in Mukilteo, WA. Let us investigate your system and help you make an informed decision.",
       ],
-      image: "/images/services/water-service-repair.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "Closing a water heater maintenance & flushing case in Mukilteo",
     },
   ],
@@ -60,74 +63,106 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heater maintenance & flushing in Mukilteo?",
-        answer: "Yes. Mukilteo is inside our service area. We investigate and complete water heater maintenance & flushing work for Mukilteo homes across Seattle & the Pacific Northwest.",
+        question: "Why Does My Water Heater Have Rusty Water?",
+        answer:
+          "Rusty water may indicate corrosion inside the tank, deteriorating plumbing connections, or issues elsewhere in the water supply. An inspection can help identify the source.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Mukilteo?",
-        answer: "Urgent water damage and active leaks get priority. Other water heater maintenance & flushing cases in Mukilteo are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can I Flush My Water Heater Myself?",
+        answer:
+          "Some homeowners perform basic maintenance, but flushing can involve hot water, pressure, and equipment-specific procedures. Professional service helps reduce the risk of improper handling.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heater maintenance & flushing, that early evidence helps us work the Mukilteo case faster.",
+        question: "What Does a Water Heater Maintenance Visit Include?",
+        answer:
+          "Depending on the system, maintenance may involve inspecting accessible connections, checking for leaks, assessing performance, and flushing a suitable tank-style water heater.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Mukilteo, water heater maintenance & flushing calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "How Do I Know If My Water Heater Needs Replacement?",
+        answer:
+          "Repeated failures, severe corrosion, persistent leaks, and inadequate hot water can indicate replacement is necessary. A professional assessment helps determine the best option.",
+      },
+      {
+        id: "05",
+        question: "Does Water Heater Flushing Help With Mineral Buildup?",
+        answer:
+          "Yes. Flushing can remove accumulated sediment from suitable tank-style systems. However, it cannot reverse corrosion or repair damaged equipment.",
+      },
+      {
+        id: "06",
+        question:
+          "Can Private I Plumbing Inspect a Leaking Water Heater in Mukilteo?",
+        answer:
+          "Private I Plumbing provides residential water heater leak inspections, maintenance, and replacement services in Mukilteo, WA. Contact the team to discuss your plumbing concern.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heater maintenance & flushing case with us in Mukilteo",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Mukilteo homes.",
+    title:
+      "Why Open a Water Heater Leak Maintenance & Flushing Case with Us in Mukilteo?",
+    lede: "Private I Plumbing investigates water heater concerns carefully, helping Mukilteo homeowners understand the problem and choose suitable service solutions.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heater maintenance & flushing problem before the wrench turns. Mukilteo homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We assess visible damage, examine accessible fittings, and identify potential causes before recommending maintenance or replacement.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heater maintenance & flushing case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Our team investigates corrosion, sediment buildup, leaking valves, and other conditions affecting water heater performance.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Mukilteo homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We discuss inspection findings and service recommendations so homeowners understand the work planned for their property.",
       },
       {
         step: "04",
-        title: "Mukilteo residential focus",
-        text: "We work Mukilteo homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Mukilteo Residential Focus",
+        text: "We provide residential water heater maintenance, flushing, and replacement services based on the needs of Mukilteo households.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heater maintenance & flushing in Mukilteo",
-    paragraphs: ["If water heater maintenance & flushing clues are stacking up in Mukilteo, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/water-heater-repair-replacement.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Maintenance & Flushing Services Contractor Mukilteo WA",
+    paragraphs: [
+      "A water heater that leaks or struggles to provide hot water should receive proper attention. Private I Plumbing offers residential water heater leak inspections, maintenance, flushing, and replacement services in Mukilteo, WA. Our experienced plumbing specialists investigate the source of the problem before recommending the appropriate work. We examine accessible fittings, valves, and connections to identify visible signs of damage. We also assess whether mineral buildup may be affecting a suitable tank-style water heater.",
+      "If flushing can address the sediment problem, we explain the maintenance process. If corrosion or internal tank damage has compromised the unit, replacement may be the better choice. Our goal is to help homeowners understand their equipment's condition without unnecessary guesswork. When your water heater starts leaving clues, let our team investigate. Call Private I Plumbing or book an appointment for residential water heater assistance in Mukilteo, WA.",
+    ],
+    image: "/images/services/expansion-tanks.jpg",
     imageAlt: "Water heater maintenance & flushing service call in Mukilteo",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heater maintenance & flushing in Mukilteo & nearby",
-    paragraphs: ["We take water heater maintenance & flushing cases for Mukilteo homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Maintenance & Flushing or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing serves residential properties across Washington with water heater maintenance, flushing, leak inspection, and replacement services. Our service communities include Arlington, Edmonds, Bellevue, Bothell, Everett, Kenmore, Issaquah, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville, WA. We help homeowners investigate problems involving water heater leaks, mineral deposits, inconsistent heating, worn connections, and aging equipment.",
+      "Our team evaluates the condition of each system and explains the available service options. Whether you need preventive maintenance, tank flushing, or replacement of a damaged unit, we focus on finding the underlying issue before recommending work. Private I Plumbing brings an investigation-led approach to residential plumbing throughout these Washington communities. Contact our team to discuss your local water heater maintenance or replacement requirements.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heater maintenance & flushing in Mukilteo",
-    paragraphs: ["Private I Plumbing investigates water heater maintenance & flushing problems in Mukilteo before the wrench turns. Evidence first, then diagnosis, then the fix — so Mukilteo homes get a clear cause and a repair that holds."],
-    image: "/images/services/expansion-tanks.jpg",
-    imageAlt: "Why choose Private I Plumbing for water heater maintenance & flushing in Mukilteo",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Maintenance & Flushing or Replace Services Contractor Mukilteo WA?",
+    paragraphs: [
+      "When your water heater shows signs of trouble, understanding the source can make a difference in choosing the right service. Private I Plumbing provides professional residential water heater maintenance, flushing, leak inspections, and replacement services in Mukilteo, WA. We investigate visible leaks, unusual noises, mineral buildup, and declining heating performance. Our specialists evaluate the system and explain whether maintenance or flushing may address the issue. When the equipment has extensive corrosion or internal damage, we discuss replacement as a more suitable option.",
+      "Our approach is built around careful diagnosis rather than assumptions. We help homeowners understand the condition of their water heaters and the reasons behind our recommendations. From routine maintenance to replacing an aging residential unit, we focus on clear communication and professional plumbing service. Your water heater should not remain a mystery. Let Private I Plumbing investigate the evidence and help you determine the next step. Private I Plumbing – every leak tells a story.",
+    ],
+    image: "/images/services/water-heaters.jpg",
+    imageAlt:
+      "Why choose Private I Plumbing for water heater maintenance & flushing in Mukilteo",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heater maintenance & flushing help in Mukilteo?",
-    text: "Tell us what you are seeing. We will investigate water heater maintenance & flushing issues for Mukilteo homes and recommend the right fix.",
+    heading:
+      "Need a Water Heater Maintenance & Flushing or Replace in Mukilteo WA?",
+    text: "Protect your home's hot water supply by addressing warning signs early. Contact Private I Plumbing for water heater maintenance, flushing, inspections, or replacement in Mukilteo, WA.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,8 +170,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Mukilteo case?",
-    text: "Request service or call. We take water heater maintenance & flushing cases across Seattle & the Pacific Northwest, including Mukilteo.",
+    heading: "Ready to Close the Mukilteo Case?",
+    text: "Let Private I Plumbing investigate your water heater's warning signs. Book professional maintenance, flushing, or replacement in Mukilteo, WA, today.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -145,6 +180,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
-  metaTitle: "Water heater maintenance & flushing in Mukilteo",
-  metaDescription: "Water heater maintenance & flushing in Mukilteo. Sediment, scale, and neglected anodes shorten tank life. Scheduled flushing and maintenance keep the unit working longer. Serving Mukilteo and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Water Heater Maintenance & Flushing in Mukilteo, WA | Private I Plumbing",
+  metaDescription:
+    "Need water heater maintenance, flushing, or replacement in Mukilteo, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
 };

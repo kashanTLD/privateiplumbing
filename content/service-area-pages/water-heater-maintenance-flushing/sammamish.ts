@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heater-maintenance-flushing/sammamish` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heater maintenance & flushing in Sammamish",
+  title:
+    "Certified & Professional #1 Water Heater Leak Maintenance & Flushing or Replacement Services Contractor Sammamish WA",
   eyebrow: "Open file · Sammamish",
-  summary: "Water heater maintenance & flushing cases in Sammamish: Sediment, scale, and neglected anodes shorten tank life. Scheduled flushing and maintenance keep the unit working longer. Sammamish WA residential plumbing investigations across heaters, drains, leaks, and pressure cases.",
+  summary:
+    "A water heater that produces discolored water or struggles to maintain temperature may have an underlying problem. Private I Plumbing provides professional residential water heater maintenance, flushing, leak inspections, and replacement services in Sammamish, WA. We investigate mineral deposits, faulty connections, corrosion, and aging components to uncover the cause and recommend suitable solutions.",
   servingNote: "Serving Sammamish as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Sammamish",
+  evidenceHeading: "Clues We See in Sammamish",
   evidence: [
-    "Rumbling or popping during heating cycles",
-    "Reduced hot water capacity",
-    "Discolored water from the heater",
-    "Never-flushed tanks with hard-water history",
-    "Anode rods past service interval",
+    "Rust-colored water, inconsistent heating, dripping valves, and unfamiliar tank noises can signal developing problems inside residential water heater systems.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We assess sediment load, anode condition, valves, and overall tank health before recommending flush, parts service, or replacement. For Sammamish homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Flushing, anode service, and valve checks restore efficiency and extend service life when the tank is still sound. That close applies to Sammamish files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "We examine water heater tanks, inspect accessible connections, and evaluate whether sediment removal, maintenance, or replacement is necessary.",
+  solutionHeading: "Closing the File",
+  solution:
+    "Our team completes the recommended work, checks system operation, and provides homeowners with practical guidance for maintaining their water heaters.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heater maintenance & flushing across Sammamish",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Maintenance & Flushing Services Contractor Sammamish WA?",
       paragraphs: [
-        "Sammamish is part of our Seattle & the Pacific Northwest jurisdiction. When water heater maintenance & flushing symptoms show up in Sammamish homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Sammamish WA residential plumbing investigations across heaters, drains, leaks, and pressure cases. That local context helps us ask better questions, but it never replaces a proper investigation of your water heater maintenance & flushing problem.",
+        "A water heater problem can affect more than your hot water supply. Leaking connections, mineral accumulation, and deteriorating components may also create unexpected household plumbing concerns. Private I Plumbing provides professional residential water heater maintenance, flushing, leak inspections, and replacement services in Sammamish, WA. Our specialists investigate the equipment and its accessible plumbing connections to understand why the system is underperforming. We look for evidence of corrosion, sediment buildup, damaged valves, and inconsistent heating.",
+        "When deposits collect inside a suitable tank-style unit, professional flushing may help remove accumulated sediment. However, a leaking or structurally damaged tank may require replacement. We also help homeowners investigate problems involving water heater lines in bathrooms, kitchens, and utility spaces. Each recommendation depends on the equipment's condition and the symptoms identified during inspection. Private I Plumbing believes effective plumbing service starts with understanding the problem. We explain our findings and help Sammamish homeowners select an appropriate maintenance or replacement solution.",
       ],
       image: "/images/services/water-heater-maintenance-flushing.jpg",
       imageAlt: "Water heater maintenance & flushing work in Sammamish",
@@ -33,23 +34,26 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heater maintenance & flushing in Sammamish",
+      heading:
+        "Hire Now Most Trusted Residential Water Heater Maintenance & Flushing or Replacement Services Contractor Sammamish WA",
       paragraphs: [
-        "On a Sammamish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We assess sediment load, anode condition, valves, and overall tank health before recommending flush, parts service, or replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "Your residential water heater works regularly to provide hot water for everyday household activities. Without appropriate maintenance, mineral deposits, worn connections, and deteriorating components can affect its performance. Private I Plumbing provides professional water heater maintenance, flushing, and replacement services in Sammamish, WA. Our team investigates the condition of your equipment before recommending any work. We examine accessible plumbing connections, check for visible leaks, and assess signs of sediment accumulation.",
+        "If flushing is appropriate for your tank-style system, we can help address the buildup. If the equipment has serious corrosion or repeated failures, replacement may be the more practical choice. We understand that every water heater has different maintenance requirements. That is why our specialists consider the system's condition instead of automatically recommending the same service for every homeowner. Contact Private I Plumbing when your hot water system needs attention. We follow the evidence and help Sammamish homeowners understand their residential plumbing options.",
       ],
       image: "/images/services/water-heater-repair-replacement.jpg",
-      imageAlt: "On-site water heater maintenance & flushing investigation in Sammamish",
+      imageAlt:
+        "On-site water heater maintenance & flushing investigation in Sammamish",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heater maintenance & flushing cases in Sammamish",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Maintenance & Flushing Services Contractor or Company Sammamish WA?",
       paragraphs: [
-        "Flushing, anode service, and valve checks restore efficiency and extend service life when the tank is still sound.",
-        "For Sammamish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "Whether you are installing a new water heater or maintaining an existing system, proper assessment is essential. Private I Plumbing provides residential water heater installation, maintenance, flushing, and replacement services in Sammamish, WA. Our plumbing specialists investigate signs of leaking connections, sediment accumulation, corrosion, and inconsistent water temperatures. We assess the equipment and consider household hot water requirements before recommending a suitable service. A tank-style water heater may benefit from periodic flushing when mineral deposits accumulate.",
+        "However, a damaged tank or severely deteriorated system may need replacement. We help homeowners understand the condition of their equipment and the work required to address identified problems. Our approach focuses on practical recommendations, professional residential plumbing, and clear communication. When you need a trusted water heater contractor in Sammamish, contact Private I Plumbing. Let our team investigate your system and help you determine the appropriate next step.",
       ],
-      image: "/images/services/emergency-plumbing-repairs.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "Closing a water heater maintenance & flushing case in Sammamish",
     },
   ],
@@ -60,74 +64,106 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heater maintenance & flushing in Sammamish?",
-        answer: "Yes. Sammamish is inside our service area. We investigate and complete water heater maintenance & flushing work for Sammamish homes across Seattle & the Pacific Northwest.",
+        question: "What Are Common Signs of Water Heater Sediment Buildup?",
+        answer:
+          "Popping noises, slower heating, reduced hot water availability, and inconsistent performance may indicate sediment accumulation inside a tank-style water heater.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Sammamish?",
-        answer: "Urgent water damage and active leaks get priority. Other water heater maintenance & flushing cases in Sammamish are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Should I Flush My Water Heater Every Year?",
+        answer:
+          "Annual flushing is common guidance for many tank-style systems. However, manufacturer instructions, local water conditions, and equipment age should determine the appropriate schedule.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heater maintenance & flushing, that early evidence helps us work the Sammamish case faster.",
+        question: "What Causes Water Heater Connections to Leak?",
+        answer:
+          "Connections may leak because of loose fittings, worn seals, deteriorating valves, or corrosion. An inspection can help identify the source and suitable repair.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Sammamish, water heater maintenance & flushing calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Can Maintenance Extend a Water Heater's Service Life?",
+        answer:
+          "Appropriate maintenance can help manage sediment buildup and identify developing issues. However, it cannot prevent every failure or reverse existing structural damage.",
+      },
+      {
+        id: "05",
+        question: "When Is Water Heater Replacement Necessary?",
+        answer:
+          "Replacement may be necessary when the tank has severe corrosion, persistent leaks, repeated failures, or declining performance that cannot be addressed effectively.",
+      },
+      {
+        id: "06",
+        question:
+          "Does Private I Plumbing Offer Water Heater Maintenance in Sammamish?",
+        answer:
+          "Private I Plumbing provides residential water heater maintenance, flushing, inspections, and replacement services in Sammamish, WA. Contact the team to discuss your home's requirements.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heater maintenance & flushing case with us in Sammamish",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Sammamish homes.",
+    title:
+      "Why Open a Water Heater Leak Maintenance & Flushing Case with Us in Sammamish?",
+    lede: "We investigate water heater problems carefully, helping Sammamish homeowners understand the evidence and choose appropriate plumbing solutions.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heater maintenance & flushing problem before the wrench turns. Sammamish homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We assess water heater condition and inspect accessible plumbing components before recommending a service.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heater maintenance & flushing case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "We investigate sediment, corrosion, damaged valves, and leaking connections to identify potential sources of equipment problems.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Sammamish homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We explain inspection findings and service recommendations so homeowners understand the work planned for their property.",
       },
       {
         step: "04",
-        title: "Sammamish residential focus",
-        text: "We work Sammamish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Sammamish Residential Focus",
+        text: "Our residential plumbing services address the water heater maintenance, flushing, and replacement needs of Sammamish households.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heater maintenance & flushing in Sammamish",
-    paragraphs: ["If water heater maintenance & flushing clues are stacking up in Sammamish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Maintenance & Flushing Services Contractor Sammamish WA",
+    paragraphs: [
+      "A water heater leak can leave evidence around the tank, nearby flooring, and plumbing connections. Finding the source is essential because a loose fitting and a damaged tank require different solutions. Private I Plumbing provides residential water heater inspections, maintenance, flushing, and replacement services in Sammamish, WA. Our experienced plumbing specialists investigate visible moisture, corrosion, and changes in equipment performance. We assess whether maintenance or flushing may resolve the identified issue.",
+      "If the tank has significant structural damage, we explain why replacement may be necessary. We also help homeowners understand how sediment buildup affects suitable tank-style systems and why regular maintenance matters. Our recommendations are based on equipment condition rather than guesswork. Do not leave water heater warning signs unexplained. Call Private I Plumbing or book an appointment for professional residential water heater service in Sammamish, WA.",
+    ],
     image: "/images/services/expansion-tanks.jpg",
     imageAlt: "Water heater maintenance & flushing service call in Sammamish",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heater maintenance & flushing in Sammamish & nearby",
-    paragraphs: ["We take water heater maintenance & flushing cases for Sammamish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Maintenance & Flushing or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing offers residential water heater maintenance, flushing, leak inspection, and replacement services throughout our Washington service areas. We serve Arlington, Edmonds, Bellevue, Bothell, Everett, Kenmore, Issaquah, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville, WA.",
+      "Our team investigates water heater problems involving mineral deposits, inconsistent temperatures, leaking connections, and aging equipment. We assess the system's condition before recommending an appropriate service. Homeowners can contact us for routine maintenance, suitable tank flushing, or replacement of damaged equipment. Every recommendation is based on the identified issue and the needs of the residential property. Private I Plumbing follows an evidence-based approach to help homeowners understand their plumbing problems and available solutions. Contact us to discuss water heater services in your community.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heater maintenance & flushing in Sammamish",
-    paragraphs: ["Private I Plumbing investigates water heater maintenance & flushing problems in Sammamish before the wrench turns. Evidence first, then diagnosis, then the fix — so Sammamish homes get a clear cause and a repair that holds."],
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Maintenance & Flushing or Replace Services Contractor Sammamish WA?",
+    paragraphs: [
+      "A reliable water heater depends on appropriate maintenance and timely attention to developing problems. Private I Plumbing provides residential water heater maintenance, flushing, leak inspections, and replacement services in Sammamish, WA. Our team investigates performance changes and examines the equipment before recommending a solution. We look for signs of sediment accumulation, worn fittings, corrosion, and leaking connections. When the tank remains suitable for continued use, appropriate maintenance or flushing may help address certain problems.",
+      "When internal damage or severe deterioration affects the unit, replacement may be more practical. Our investigation-led approach helps homeowners understand what is happening with their equipment. We explain the findings, discuss available service options, and focus on recommendations based on the system's condition. From preventive maintenance to replacing a failing water heater, Private I Plumbing keeps the focus on professional residential plumbing and clear communication. Private I Plumbing – every leak tells a story.",
+    ],
     image: "/images/services/water-heaters.jpg",
-    imageAlt: "Why choose Private I Plumbing for water heater maintenance & flushing in Sammamish",
+    imageAlt:
+      "Why choose Private I Plumbing for water heater maintenance & flushing in Sammamish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heater maintenance & flushing help in Sammamish?",
-    text: "Tell us what you are seeing. We will investigate water heater maintenance & flushing issues for Sammamish homes and recommend the right fix.",
+    heading:
+      "Need a Water Heater Maintenance & Flushing or Replace in Sammamish WA?",
+    text: "Is your water heater showing signs of deterioration? Contact Private I Plumbing for professional maintenance, flushing, leak inspections, or replacement services in Sammamish, WA.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,8 +171,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Sammamish case?",
-    text: "Request service or call. We take water heater maintenance & flushing cases across Seattle & the Pacific Northwest, including Sammamish.",
+    heading: "Ready to Close the Sammamish Case?",
+    text: "Let Private I Plumbing investigate your water heater concerns. Schedule residential maintenance, flushing, or replacement in Sammamish, WA, and get the problem properly assessed.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -145,6 +181,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
-  metaTitle: "Water heater maintenance & flushing in Sammamish",
-  metaDescription: "Water heater maintenance & flushing in Sammamish. Sediment, scale, and neglected anodes shorten tank life. Scheduled flushing and maintenance keep the unit working longer. Serving Sammamish and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Water Heater Maintenance & Flushing in Sammamish, WA | Private I Plumbing",
+  metaDescription:
+    "Need water heater maintenance, flushing, or replacement in Sammamish, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
 };

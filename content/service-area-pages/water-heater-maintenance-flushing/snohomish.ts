@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/water-heater-maintenance-flushing/snohomish` */
 export const page: ServiceAreaPageContent = {
-  title: "Water heater maintenance & flushing in Snohomish",
+  title:
+    "Certified & Professional #1 Water Heater Leak Maintenance & Flushing or Replacement Services Contractor Snohomish WA",
   eyebrow: "Open file · Snohomish",
-  summary: "Water heater maintenance & flushing cases in Snohomish: Sediment, scale, and neglected anodes shorten tank life. Scheduled flushing and maintenance keep the unit working longer. Snohomish WA residential plumbing: when water, pressure, or drainage does not add up, we open the file.",
+  summary:
+    "A residential water heater can develop hidden faults that affect heating performance and plumbing reliability. Private I Plumbing provides professional water heater maintenance, flushing, leak inspections, and replacement services in Snohomish, WA. We investigate sediment accumulation, aging valves, corroded components, and leaking connections to identify the source and recommend suitable solutions.",
   servingNote: "Serving Snohomish as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Snohomish",
+  evidenceHeading: "Clues We See in Snohomish",
   evidence: [
-    "Rumbling or popping during heating cycles",
-    "Reduced hot water capacity",
-    "Discolored water from the heater",
-    "Never-flushed tanks with hard-water history",
-    "Anode rods past service interval",
+    "Unusual tank noises, rusty hot water, damp areas, and longer heating times can indicate water heater maintenance concerns.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We assess sediment load, anode condition, valves, and overall tank health before recommending flush, parts service, or replacement. For Snohomish homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Flushing, anode service, and valve checks restore efficiency and extend service life when the tank is still sound. That close applies to Snohomish files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "Our team evaluates the tank, examines accessible plumbing connections, and determines whether maintenance, flushing, or replacement is appropriate.",
+  solutionHeading: "Closing the File",
+  solution:
+    "We complete the recommended work, review equipment performance, and explain useful maintenance steps for Snohomish homeowners.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Water heater maintenance & flushing across Snohomish",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Water Heater Lines Maintenance & Flushing Services Contractor Snohomish WA?",
       paragraphs: [
-        "Snohomish is part of our Seattle & the Pacific Northwest jurisdiction. When water heater maintenance & flushing symptoms show up in Snohomish homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Snohomish WA residential plumbing: when water, pressure, or drainage does not add up, we open the file. That local context helps us ask better questions, but it never replaces a proper investigation of your water heater maintenance & flushing problem.",
+        "A residential water heater may experience several problems as its components age and mineral deposits accumulate. These issues can lead to inconsistent temperatures, reduced heating performance, or unexpected leaks. Private I Plumbing provides professional residential water heater maintenance, flushing, leak inspections, and replacement services in Snohomish, WA. Our specialists investigate the system's condition by examining accessible connections, valves, and visible equipment components. We look for signs of corrosion, sediment accumulation, and leaking plumbing lines.",
+        "If a suitable tank-style water heater contains excessive sediment, professional flushing may help remove the deposits. If the tank has significant corrosion or structural damage, replacement may be necessary. We also help homeowners identify water heater problems affecting bathroom, kitchen, and utility-room plumbing. Private I Plumbing focuses on accurate diagnosis and practical residential plumbing solutions. We help Snohomish homeowners understand their equipment and make informed decisions about maintenance or replacement.",
       ],
       image: "/images/services/water-heater-maintenance-flushing.jpg",
       imageAlt: "Water heater maintenance & flushing work in Snohomish",
@@ -33,23 +34,26 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for water heater maintenance & flushing in Snohomish",
+      heading:
+        "Hire Now Most Trusted Residential Water Heater Maintenance & Flushing or Replacement Services Contractor Snohomish WA",
       paragraphs: [
-        "On a Snohomish visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We assess sediment load, anode condition, valves, and overall tank health before recommending flush, parts service, or replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "A water heater that repeatedly struggles to deliver hot water may have an underlying issue that requires professional attention. Private I Plumbing provides residential water heater maintenance, flushing, leak inspections, and replacement services in Snohomish, WA. Our plumbing specialists investigate performance problems by checking accessible fittings, examining visible leaks, and evaluating equipment condition. We look for signs of mineral buildup, corrosion, and deteriorating components that may affect the system.",
+        "When suitable tank-style equipment contains sediment, flushing may help remove the deposits. If the tank has serious damage or repeated failures, replacement may be a better solution. We understand that homeowners need clear explanations before arranging plumbing work. Our team discusses the inspection findings and helps determine which service best addresses the problem. Whether you need scheduled water heater maintenance or assistance with a leaking system, Private I Plumbing is ready to investigate. Contact us for professional residential water heater services in Snohomish, WA.",
       ],
-      image: "/images/services/expansion-tanks.jpg",
-      imageAlt: "On-site water heater maintenance & flushing investigation in Snohomish",
+      image: "/images/services/water-heater-repair-replacement.jpg",
+      imageAlt:
+        "On-site water heater maintenance & flushing investigation in Snohomish",
     },
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close water heater maintenance & flushing cases in Snohomish",
+      heading:
+        "Need to Hire a Certified or Trusted Water Heater Install or Maintenance & Flushing Services Contractor or Company Snohomish WA?",
       paragraphs: [
-        "Flushing, anode service, and valve checks restore efficiency and extend service life when the tank is still sound.",
-        "For Snohomish homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A reliable hot water system begins with appropriate installation and continued maintenance. Private I Plumbing provides residential water heater installation, maintenance, flushing, and replacement services in Snohomish, WA. Our plumbing specialists assess existing equipment and investigate signs of corrosion, sediment buildup, leaking connections, and inconsistent heating. We recommend maintenance when the system remains suitable for continued operation. If the tank has developed severe damage or the equipment repeatedly fails, replacement may be the more practical choice.",
+        "We also help homeowners understand important installation considerations when selecting a new water heater. Our recommendations consider the property's hot water needs, existing plumbing connections, and equipment requirements. From new water heater installations to routine maintenance, we focus on careful evaluation and professional residential plumbing work. Contact Private I Plumbing when your Snohomish property needs water heater assistance. We are ready to investigate the problem and explain the next steps.",
       ],
-      image: "/images/services/gas-water-heaters.jpg",
+      image: "/images/services/water-heaters.jpg",
       imageAlt: "Closing a water heater maintenance & flushing case in Snohomish",
     },
   ],
@@ -60,74 +64,106 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle water heater maintenance & flushing in Snohomish?",
-        answer: "Yes. Snohomish is inside our service area. We investigate and complete water heater maintenance & flushing work for Snohomish homes across Seattle & the Pacific Northwest.",
+        question: "Why Does My Water Heater Produce Less Hot Water Than Before?",
+        answer:
+          "Reduced hot water availability can result from sediment accumulation, faulty heating components, thermostat problems, or increased household demand. An inspection helps identify the cause.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Snohomish?",
-        answer: "Urgent water damage and active leaks get priority. Other water heater maintenance & flushing cases in Snohomish are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can I Flush an Older Water Heater?",
+        answer:
+          "An older water heater should be assessed before flushing. Its condition, sediment buildup, and manufacturer guidance help determine whether flushing is appropriate.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For water heater maintenance & flushing, that early evidence helps us work the Snohomish case faster.",
+        question: "What Causes Corrosion Around Water Heater Connections?",
+        answer:
+          "Corrosion can develop because of moisture, deteriorating fittings, incompatible materials, or prolonged leakage. A professional inspection can identify the affected components.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Snohomish, water heater maintenance & flushing calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Does Water Heater Maintenance Reduce Unexpected Breakdowns?",
+        answer:
+          "Regular inspections can identify developing concerns such as leaks, worn connections, and sediment accumulation. Maintenance helps address certain problems before they become more disruptive.",
+      },
+      {
+        id: "05",
+        question: "When Should I Replace a Leaking Water Heater?",
+        answer:
+          "A leaking valve or fitting may be repairable, but internal tank corrosion generally requires replacement. Professional diagnosis helps distinguish between these conditions.",
+      },
+      {
+        id: "06",
+        question:
+          "Does Private I Plumbing Offer Water Heater Replacement in Snohomish?",
+        answer:
+          "Private I Plumbing provides residential water heater replacement, maintenance, flushing, and inspection services in Snohomish, WA. Contact the team to discuss your home's requirements.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a water heater maintenance & flushing case with us in Snohomish",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Snohomish homes.",
+    title:
+      "Why Open a Water Heater Leak Maintenance & Flushing Case with Us in Snohomish?",
+    lede: "Our investigation process helps Snohomish homeowners identify water heater concerns and understand the service needed to address them.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the water heater maintenance & flushing problem before the wrench turns. Snohomish homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We inspect the water heater and evaluate visible warning signs before recommending maintenance, flushing, or replacement.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the water heater maintenance & flushing case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "We investigate corrosion, mineral deposits, damaged valves, and leaking connections to determine possible sources of failure.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Snohomish homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "We explain inspection results and recommended services, keeping homeowners informed about their residential plumbing work.",
       },
       {
         step: "04",
-        title: "Snohomish residential focus",
-        text: "We work Snohomish homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Snohomish Residential Focus",
+        text: "We provide residential water heater maintenance, flushing, and replacement services that address Snohomish household plumbing requirements.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for water heater maintenance & flushing in Snohomish",
-    paragraphs: ["If water heater maintenance & flushing clues are stacking up in Snohomish, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
-    image: "/images/services/water-heaters.jpg",
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Water Heater Leaked Maintenance & Flushing Services Contractor Snohomish WA",
+    paragraphs: [
+      "A leaking water heater can leave behind evidence of a developing plumbing problem. Moisture near valves, dripping connections, and corrosion around the tank should not be ignored. Private I Plumbing provides professional residential water heater maintenance, flushing, leak inspections, and replacement services in Snohomish, WA. Our experienced plumbing specialists investigate the source of visible leakage and assess the system's condition.",
+      "We determine whether a connection needs attention, whether maintenance is appropriate, or whether the tank requires replacement. For suitable tank-style systems, flushing may help remove mineral sediment that affects performance. We explain the identified problem and discuss the available solutions before proceeding with the agreed work. Our goal is to help homeowners understand the condition of their equipment rather than rely on temporary assumptions. Call Private I Plumbing or book an appointment for residential water heater service in Snohomish, WA. Let us investigate the evidence and help close the case.",
+    ],
+    image: "/images/services/expansion-tanks.jpg",
     imageAlt: "Water heater maintenance & flushing service call in Snohomish",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Water heater maintenance & flushing in Snohomish & nearby",
-    paragraphs: ["We take water heater maintenance & flushing cases for Snohomish homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Water Heater Maintenance & Flushing or Replace Services Contractor",
+    paragraphs: [
+      "Private I Plumbing provides residential water heater maintenance, flushing, inspections, and replacement services throughout our Washington service communities. Our coverage includes Arlington, Edmonds, Bellevue, Bothell, Everett, Kenmore, Issaquah, Kirkland, Lake Forest Park, Lynnwood, Marysville, Mercer Island, Mill Creek, Monroe, Mountlake Terrace, Mukilteo, Newcastle, Redmond, Sammamish, Seattle, Shoreline, Snohomish, and Woodinville, WA. We help homeowners investigate water heater concerns involving sediment buildup, rusty hot water, leaking valves, inconsistent temperatures, and aging equipment.",
+      "Our specialists assess the condition of each system and explain the available maintenance or replacement options. Whether you need routine flushing for a suitable tank-style unit or assistance with a damaged water heater, we focus on identifying the cause before recommending work. Private I Plumbing brings an evidence-based approach to residential plumbing throughout these Washington communities. Contact us to discuss your water heater service requirements.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for water heater maintenance & flushing in Snohomish",
-    paragraphs: ["Private I Plumbing investigates water heater maintenance & flushing problems in Snohomish before the wrench turns. Evidence first, then diagnosis, then the fix — so Snohomish homes get a clear cause and a repair that holds."],
-    image: "/images/services/water-heater-repair-replacement.jpg",
-    imageAlt: "Why choose Private I Plumbing for water heater maintenance & flushing in Snohomish",
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Water Heater Maintenance & Flushing or Replace Services Contractor Snohomish WA?",
+    paragraphs: [
+      "Water heater problems can become more disruptive when their underlying causes remain unidentified. Private I Plumbing provides residential water heater maintenance, flushing, leak inspections, and replacement services in Snohomish, WA. Our specialists investigate equipment concerns and explain the findings before recommending the appropriate work. We examine signs of corrosion, mineral accumulation, leaking connections, and inconsistent heating. When a suitable tank-style water heater needs sediment removal, professional flushing may help address the buildup.",
+      "When the tank has significant damage or the system repeatedly fails, replacement may be a more suitable option. Our team focuses on practical recommendations and clear communication. We help homeowners understand whether their water heater needs routine maintenance or more extensive attention. Every service begins with an assessment of the actual equipment rather than assumptions. When you need professional residential plumbing assistance, choose Private I Plumbing to investigate your water heater concerns in Snohomish. Private I Plumbing – every leak tells a story.",
+    ],
+    image: "/images/services/water-heaters.jpg",
+    imageAlt:
+      "Why choose Private I Plumbing for water heater maintenance & flushing in Snohomish",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need water heater maintenance & flushing help in Snohomish?",
-    text: "Tell us what you are seeing. We will investigate water heater maintenance & flushing issues for Snohomish homes and recommend the right fix.",
+    heading:
+      "Need a Water Heater Maintenance & Flushing or Replace in Snohomish WA?",
+    text: "Don't overlook the warning signs of a failing water heater. Contact Private I Plumbing for professional inspections, maintenance, flushing, or replacement in Snohomish, WA.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,8 +171,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Snohomish case?",
-    text: "Request service or call. We take water heater maintenance & flushing cases across Seattle & the Pacific Northwest, including Snohomish.",
+    heading: "Ready to Close the Snohomish Case?",
+    text: "Let Private I Plumbing investigate your water heater problem. Schedule professional maintenance, flushing, or replacement in Snohomish, WA, and get a clear path forward.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -145,6 +181,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Water heater maintenance & flushing nearby",
   backLabel: "← All water heater maintenance & flushing areas",
-  metaTitle: "Water heater maintenance & flushing in Snohomish",
-  metaDescription: "Water heater maintenance & flushing in Snohomish. Sediment, scale, and neglected anodes shorten tank life. Scheduled flushing and maintenance keep the unit working longer. Serving Snohomish and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Hire Now Residential Water Heater Maintenance & Flushing in Snohomish, WA | Private I Plumbing",
+  metaDescription:
+    "Need water heater maintenance, flushing, or replacement in Snohomish, WA? Private I Plumbing inspects leaks, sediment, and tank wear, then restores reliable hot water. Book your service today!",
 };
