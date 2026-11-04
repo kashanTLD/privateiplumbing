@@ -8,19 +8,34 @@ export type ParsedMarkdown = {
 
 const HEADING_RE = /^(#{2,3})\s*(.+)$/;
 
+/** Split "Heading? Body continues..." / "Heading. Body..." into heading + body. */
+function splitHeadingAndBody(raw: string): { heading: string; body?: string } {
+  const text = raw.trim();
+  // Prefer sentence end that looks like end of a title (question/period) then capital letter.
+  const split = text.match(/^(.+?[.?])\s+([A-ZÀ-ÖØ-Þ].+)$/);
+  if (split) {
+    return { heading: split[1].trim(), body: split[2].trim() };
+  }
+  return { heading: text };
+}
+
+function normalizeMarkdown(markdown: string): string {
+  return (
+    markdown
+      .replace(/\r\n/g, "\n")
+      // "##Heading" → "## Heading"
+      .replace(/^(#{2,3})([^\s#])/gm, "$1 $2")
+      // "...text ##Heading" → newline before heading (with or without space after #)
+      .replace(/([^\n])\s+(#{2,3})\s*/g, "$1\n\n$2 ")
+      .trim()
+  );
+}
+
 /**
  * Convert pasted Markdown into the site's BlogPostSection shape.
- * - Text block before the first ## heading becomes lede
- * - ## / ### headings start sections (space after # optional)
- * - Embedded "## Heading" mid-paragraph is split into a new section
- * - Paragraphs and • / - / * list lines become paragraphs
  */
 export function parseMarkdownToSections(markdown: string): ParsedMarkdown {
-  const normalized = markdown
-    .replace(/\r\n/g, "\n")
-    // Turn inline "## Heading" into real line breaks so paste-from-Word still works.
-    .replace(/([^\n])\s+(#{2,3})\s+/g, "$1\n\n$2 ")
-    .trim();
+  const normalized = normalizeMarkdown(markdown);
   if (!normalized) {
     return { sections: [] };
   }
@@ -37,9 +52,9 @@ export function parseMarkdownToSections(markdown: string): ParsedMarkdown {
     buffer = "";
     if (!text) return;
     if (currentHeading === null) {
-      ledeParagraphs.push(text);
+      ledeParagraphs.push(stripMarkdownHeadingPrefix(text));
     } else {
-      currentParagraphs.push(text);
+      currentParagraphs.push(stripMarkdownHeadingPrefix(text));
     }
   };
 
@@ -58,7 +73,11 @@ export function parseMarkdownToSections(markdown: string): ParsedMarkdown {
     const headingMatch = HEADING_RE.exec(rawLine.trim());
     if (headingMatch) {
       flushSection();
-      currentHeading = headingMatch[2].trim();
+      const { heading, body } = splitHeadingAndBody(headingMatch[2]);
+      currentHeading = heading;
+      if (body) {
+        currentParagraphs.push(body);
+      }
       continue;
     }
 
@@ -85,11 +104,9 @@ export function parseMarkdownToSections(markdown: string): ParsedMarkdown {
 
   flushSection();
 
-  // If the author pasted only body text with no headings, keep one readable section.
   if (sections.length === 0 && ledeParagraphs.length > 0) {
     const [first, ...rest] = ledeParagraphs;
     return {
-      lede: undefined,
       sections: [
         {
           heading: "Overview",
@@ -116,6 +133,70 @@ export function parseMarkdownToSections(markdown: string): ParsedMarkdown {
     ledeParagraphs.length > 0 ? ledeParagraphs.join("\n\n") : undefined;
 
   return { lede, sections, closing };
+}
+
+export function stripMarkdownHeadingPrefix(text: string): string {
+  return text.replace(/^#{1,6}\s*/, "").trim();
+}
+
+export function normalizeHeadingKey(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/^#+\s*/, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+/**
+ * Drop a body section that repeats the page title (hero already shows it).
+ * Its paragraphs become the lede when no separate lede exists.
+ */
+export function dedupeTitleSection(
+  title: string,
+  parsed: ParsedMarkdown,
+): ParsedMarkdown {
+  if (parsed.sections.length === 0) return parsed;
+
+  const titleKey = normalizeHeadingKey(title);
+  const [first, ...rest] = parsed.sections;
+  const firstKey = normalizeHeadingKey(first.heading);
+
+  if (!titleKey || firstKey !== titleKey) {
+    return {
+      ...parsed,
+      lede: parsed.lede
+        ? stripTitlePrefixFromLede(parsed.lede, title)
+        : parsed.lede,
+    };
+  }
+
+  const fromSection = (first.paragraphs ?? []).join("\n\n").trim();
+  const lede = parsed.lede
+    ? stripTitlePrefixFromLede(parsed.lede, title)
+    : fromSection || undefined;
+
+  return {
+    lede: lede || undefined,
+    sections: rest,
+    closing: parsed.closing,
+  };
+}
+
+function stripTitlePrefixFromLede(lede: string, title: string): string {
+  let text = stripMarkdownHeadingPrefix(lede);
+  const titleKey = normalizeHeadingKey(title);
+  // Remove a leading copy of the title (with optional ##).
+  const prefix = text.match(/^(#{1,6}\s*)?(.+?)([.?!])(\s+|$)/);
+  if (prefix && normalizeHeadingKey(prefix[2] + prefix[3]) === titleKey) {
+    text = text.slice(prefix[0].length).trim();
+  } else if (normalizeHeadingKey(text).startsWith(titleKey)) {
+    // Fallback: strip raw title string from the start.
+    const escaped = title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    text = text
+      .replace(new RegExp(`^(#{1,6}\\s*)?${escaped}\\s*`, "i"), "")
+      .trim();
+  }
+  return text;
 }
 
 export function slugifyTitle(title: string): string {
