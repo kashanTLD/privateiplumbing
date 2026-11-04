@@ -55,6 +55,24 @@ export function validateBlogPostInput(
   }
   if (!image) throw new Error("Featured image is required");
   if (!imageAlt) throw new Error("Featured image alt text is required");
+  const isLocalImage =
+    image.startsWith("/images/") || image.startsWith("/api/blog/media?");
+  const isRemoteImage = /^https:\/\//i.test(image);
+  if (!isLocalImage && !isRemoteImage) {
+    throw new Error(
+      "Featured image must be an uploaded file or a direct https:// image URL",
+    );
+  }
+  if (
+    isRemoteImage &&
+    /(google\.|bing\.|brave\.|yahoo\.|duckduckgo\.|pinterest\.|search\?)/i.test(
+      image,
+    )
+  ) {
+    throw new Error(
+      "Use Upload featured image instead of a search-page link. Search URLs are not real image files.",
+    );
+  }
   if (!markdownSource.trim()) throw new Error("Blog content is required");
 
   const parsed = parseMarkdownToSections(markdownSource);

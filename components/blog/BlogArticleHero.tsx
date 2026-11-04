@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { BlogImage } from "@/components/blog/BlogImage";
 import { DossierCorners } from "@/components/graphics/DossierCorners";
 import { Container } from "@/components/layout/Container";
 import { ServiceBreadcrumb } from "@/components/services/ServiceBreadcrumb";
@@ -7,7 +7,7 @@ import type { BlogPost } from "@/lib/types";
 export function BlogArticleHero({ post }: { post: BlogPost }) {
   return (
     <header className="relative isolate min-h-[70svh] overflow-hidden bg-ink sm:min-h-[78svh]">
-      <Image
+      <BlogImage
         src={post.image}
         alt={post.imageAlt}
         fill

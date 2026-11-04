@@ -447,13 +447,40 @@ export async function uploadBlogImage(
   }
 
   const ext = file.name.split(".").pop()?.toLowerCase() || "jpg";
-  const pathname = `blog/images/${id}/${crypto.randomUUID()}.${ext}`;
-  const result = await put(pathname, file, {
-    access: "public",
+  const safeExt = ext.replace(/[^a-z0-9]/gi, "") || "jpg";
+  const pathname = `blog/images/${id}/${crypto.randomUUID()}.${safeExt}`;
+
+  // Store is private — must use private access, then serve via /api/blog/media.
+  await put(pathname, file, {
+    access: "private",
     addRandomSuffix: false,
+    allowOverwrite: true,
     contentType: file.type || undefined,
   });
-  return result.url;
+
+  return `/api/blog/media?path=${encodeURIComponent(pathname)}`;
+}
+
+export async function readBlogMedia(
+  pathname: string,
+): Promise<{ stream: ReadableStream<Uint8Array>; contentType: string } | null> {
+  if (!isBlobConfigured()) return null;
+  if (!pathname.startsWith("blog/images/")) return null;
+  if (pathname.includes("..")) return null;
+
+  try {
+    const result = await get(pathname, {
+      access: "private",
+      useCache: false,
+    });
+    if (!result?.stream || result.statusCode !== 200) return null;
+    return {
+      stream: result.stream,
+      contentType: result.blob.contentType || "application/octet-stream",
+    };
+  } catch {
+    return null;
+  }
 }
 
 export { isBlobConfigured };

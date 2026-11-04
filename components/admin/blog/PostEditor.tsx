@@ -340,17 +340,11 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
             </label>
 
             <label className={label}>
-              Featured image URL
-              <input
-                className={field}
-                value={form.image}
-                onChange={(event) => update("image", event.target.value)}
-                required
-              />
-            </label>
-
-            <label className={label}>
               Upload featured image
+              <span className="mt-1 block text-xs text-muted">
+                Prefer upload. Do not paste Google/Brave search links — they
+                will not display on the live site.
+              </span>
               <input
                 type="file"
                 accept="image/*"
@@ -360,6 +354,17 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
                   const file = event.target.files?.[0];
                   if (file) void onUpload(file);
                 }}
+              />
+            </label>
+
+            <label className={label}>
+              Featured image URL
+              <input
+                className={field}
+                value={form.image}
+                onChange={(event) => update("image", event.target.value)}
+                required
+                placeholder="Filled automatically after upload"
               />
             </label>
 

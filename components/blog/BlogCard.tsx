@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { BlogImage } from "@/components/blog/BlogImage";
 import type { BlogPost } from "@/lib/types";
 import { getBlogHref } from "@/content/blog";
 
@@ -25,7 +25,7 @@ export function BlogCard({
         className={`group flex h-full flex-col overflow-hidden ${focus}`}
       >
         <span className="relative block aspect-16/10 overflow-hidden">
-          <Image
+          <BlogImage
             src={post.image}
             alt={post.imageAlt}
             fill
