@@ -5,8 +5,10 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { blogCategories } from "@/content/blog";
 import { slugifyTitle } from "@/lib/blog/parseMarkdown";
+import { BlogCardPreview } from "@/components/admin/blog/BlogCardPreview";
 import {
   BLOG_TIMEZONES,
+  formatDisplayDate,
   getDefaultTimezone,
   zonedDateTimeToUtcIso,
 } from "@/lib/blog/timezone";
@@ -82,6 +84,19 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
   const [uploading, setUploading] = useState(false);
 
   const history = post?.history ?? [];
+
+  const previewDate = useMemo(() => {
+    try {
+      const iso = zonedDateTimeToUtcIso(
+        form.dateLocal,
+        form.timeLocal || "09:00",
+        form.timezone,
+      );
+      return formatDisplayDate(iso, form.timezone);
+    } catch {
+      return form.dateLocal || post?.date || "";
+    }
+  }, [form.dateLocal, form.timeLocal, form.timezone, post?.date]);
 
   const payloadBase = useMemo(
     () => ({
@@ -210,6 +225,15 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
           </p>
         ) : null}
       </div>
+
+      <BlogCardPreview
+        title={form.title}
+        excerpt={form.excerpt}
+        category={form.category}
+        image={form.image}
+        imageAlt={form.imageAlt}
+        date={previewDate}
+      />
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_280px]">
         <div className="space-y-5 border border-hairline bg-panel p-5 sm:p-6">
@@ -349,14 +373,6 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
               />
             </label>
 
-            {form.image ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                src={form.image}
-                alt={form.imageAlt || "Preview"}
-                className="mt-2 aspect-video w-full object-cover"
-              />
-            ) : null}
           </div>
 
           <div className="space-y-4 border border-hairline bg-panel p-5">
