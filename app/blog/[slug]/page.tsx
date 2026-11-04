@@ -1,11 +1,9 @@
 import { permanentRedirect } from "next/navigation";
-import {
-  getBlogHref,
-  getBlogPostBySlug,
-  getBlogStaticParams,
-} from "@/content/blog";
+import { getBlogHref, getBlogStaticParams } from "@/content/blog";
+import { getPublicBlogPostBySlug } from "@/lib/blog/queries";
 
 export const dynamicParams = true;
+export const revalidate = 60;
 
 export function generateStaticParams() {
   return getBlogStaticParams();
@@ -18,7 +16,7 @@ export default async function BlogSlugRedirect({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const post = getBlogPostBySlug(slug);
+  const post = await getPublicBlogPostBySlug(slug);
 
   if (!post) {
     permanentRedirect("/blog");

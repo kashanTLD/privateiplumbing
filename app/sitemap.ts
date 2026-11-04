@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
-import { getBlogStaticParams } from "@/content/blog";
 import { getRecentCaseStaticParams } from "@/content/cases";
+import { getAllPublicBlogPosts } from "@/lib/blog/queries";
 import {
   getServiceAreaHref,
   getServiceAreas,
@@ -9,10 +9,13 @@ import {
 } from "@/lib/serviceRoutes";
 import { absoluteUrl } from "@/lib/seo";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export const revalidate = 60;
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const services = getServices();
   const areas = getServiceAreas();
+  const blogPosts = await getAllPublicBlogPosts();
 
   const staticEntries: MetadataRoute.Sitemap = [
     {
@@ -63,14 +66,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }),
   );
 
-  const blogEntries: MetadataRoute.Sitemap = getBlogStaticParams().map(
-    ({ slug }) => ({
-      url: absoluteUrl(`/${slug}`),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.65,
-    }),
-  );
+  const blogEntries: MetadataRoute.Sitemap = blogPosts.map((post) => ({
+    url: absoluteUrl(`/${post.slug}`),
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.65,
+  }));
 
   const serviceEntries: MetadataRoute.Sitemap = services.map((service) => ({
     url: absoluteUrl(getServiceHref(service)),

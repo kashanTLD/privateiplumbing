@@ -1,0 +1,93 @@
+const DEFAULT_TIMEZONE = "America/Los_Angeles";
+
+export const BLOG_TIMEZONES = [
+  "America/Los_Angeles",
+  "America/Denver",
+  "America/Chicago",
+  "America/New_York",
+  "UTC",
+] as const;
+
+export function getDefaultTimezone(): string {
+  return DEFAULT_TIMEZONE;
+}
+
+/**
+ * Combine a calendar date (YYYY-MM-DD), time (HH:mm), and IANA timezone into UTC ISO.
+ */
+export function zonedDateTimeToUtcIso(
+  date: string,
+  time: string,
+  timeZone: string,
+): string {
+  const [year, month, day] = date.split("-").map(Number);
+  const [hour, minute] = time.split(":").map(Number);
+
+  if (
+    !year ||
+    !month ||
+    !day ||
+    Number.isNaN(hour) ||
+    Number.isNaN(minute)
+  ) {
+    throw new Error("Invalid date or time");
+  }
+
+  // Iterate to find the UTC instant that formats to the desired local wall time.
+  let guess = Date.UTC(year, month - 1, day, hour, minute, 0);
+  for (let i = 0; i < 3; i += 1) {
+    const parts = getZonedParts(new Date(guess), timeZone);
+    const asUtc = Date.UTC(
+      parts.year,
+      parts.month - 1,
+      parts.day,
+      parts.hour,
+      parts.minute,
+      parts.second,
+    );
+    const desired = Date.UTC(year, month - 1, day, hour, minute, 0);
+    const diff = desired - asUtc;
+    guess += diff;
+    if (diff === 0) break;
+  }
+
+  return new Date(guess).toISOString();
+}
+
+export function formatDisplayDate(
+  isoUtc: string,
+  timeZone = DEFAULT_TIMEZONE,
+): string {
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone,
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+  }).format(new Date(isoUtc));
+}
+
+function getZonedParts(date: Date, timeZone: string) {
+  const formatter = new Intl.DateTimeFormat("en-US", {
+    timeZone,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hourCycle: "h23",
+  });
+  const parts = formatter.formatToParts(date);
+  const map: Record<string, string> = {};
+  for (const part of parts) {
+    if (part.type !== "literal") map[part.type] = part.value;
+  }
+  return {
+    year: Number(map.year),
+    month: Number(map.month),
+    day: Number(map.day),
+    hour: Number(map.hour),
+    minute: Number(map.minute),
+    second: Number(map.second),
+  };
+}

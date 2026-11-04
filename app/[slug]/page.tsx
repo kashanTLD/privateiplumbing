@@ -3,15 +3,17 @@ import { notFound } from "next/navigation";
 import { BlogArticlePage } from "@/components/blog/BlogArticlePage";
 import { CaseArticlePage } from "@/components/cases/CaseArticlePage";
 import { JsonLd } from "@/components/seo/JsonLd";
-import {
-  getBlogHref,
-  getBlogPostBySlug,
-  getBlogStaticParams,
-} from "@/content/blog";
+import { getBlogHref, getBlogStaticParams } from "@/content/blog";
 import {
   getRecentCaseBySlug,
   getRecentCaseStaticParams,
 } from "@/content/cases";
+import {
+  getPublicBlogPostBySlug,
+  getPublicMetaDescription,
+  getPublicMetaTitle,
+  getPublicRelatedBlogPosts,
+} from "@/lib/blog/queries";
 import {
   blogPostingJsonLd,
   breadcrumbJsonLd,
@@ -19,6 +21,7 @@ import {
 } from "@/lib/seo";
 
 export const dynamicParams = true;
+export const revalidate = 60;
 
 export function generateStaticParams() {
   const caseParams = getRecentCaseStaticParams();
@@ -36,12 +39,12 @@ export async function generateMetadata({
   params,
 }: PageProps<"/[slug]">): Promise<Metadata> {
   const { slug } = await params;
-  const blogPost = getBlogPostBySlug(slug);
+  const blogPost = await getPublicBlogPostBySlug(slug);
 
   if (blogPost) {
     return buildPageMetadata({
-      title: blogPost.title,
-      description: blogPost.excerpt,
+      title: getPublicMetaTitle(blogPost),
+      description: getPublicMetaDescription(blogPost),
       path: getBlogHref(blogPost.slug),
       image: blogPost.image,
       keywords: [
@@ -70,10 +73,11 @@ export default async function RootSlugPage({
   params,
 }: PageProps<"/[slug]">) {
   const { slug } = await params;
-  const blogPost = getBlogPostBySlug(slug);
+  const blogPost = await getPublicBlogPostBySlug(slug);
 
   if (blogPost) {
     const path = getBlogHref(blogPost.slug);
+    const related = await getPublicRelatedBlogPosts(blogPost.slug, 3);
 
     return (
       <>
@@ -87,7 +91,7 @@ export default async function RootSlugPage({
             blogPostingJsonLd(blogPost),
           ]}
         />
-        <BlogArticlePage post={blogPost} />
+        <BlogArticlePage post={blogPost} related={related} />
       </>
     );
   }

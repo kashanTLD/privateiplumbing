@@ -3,7 +3,10 @@ import { BlogIndex } from "@/components/blog/BlogIndex";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { blogPage } from "@/content/blog";
 import { site } from "@/content/site";
+import { getAllPublicBlogPosts } from "@/lib/blog/queries";
 import { breadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
+
+export const revalidate = 60;
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Blog",
@@ -18,7 +21,9 @@ export const metadata: Metadata = buildPageMetadata({
   ],
 });
 
-export default function BlogPage() {
+export default async function BlogPage() {
+  const posts = await getAllPublicBlogPosts();
+
   return (
     <>
       <JsonLd
@@ -27,7 +32,7 @@ export default function BlogPage() {
           { name: "Blog", path: "/blog" },
         ])}
       />
-      <BlogIndex />
+      <BlogIndex posts={posts} />
     </>
   );
 }

@@ -1,9 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Alumni_Sans, IBM_Plex_Mono, Instrument_Serif, Outfit } from "next/font/google";
-import { Footer } from "@/components/layout/Footer";
-import { Header } from "@/components/layout/Header";
-import { PageTransition } from "@/components/layout/PageTransition";
-import { SmoothScroll } from "@/components/layout/SmoothScroll";
+import { SiteChrome } from "@/components/layout/SiteChrome";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/content/site";
 import {
@@ -125,14 +122,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         className="flex min-h-full flex-col font-sans"
       >
         <JsonLd data={[localBusinessJsonLd(), websiteJsonLd()]} />
-        <SmoothScroll />
-        <PageTransition />
-        <div aria-hidden className="grain-overlay pointer-events-none fixed inset-0 z-50 opacity-[0.05]" />
-        <Header />
-        <main data-barba="container" data-barba-namespace="site" className="flex-1">
-          {children}
-        </main>
-        <Footer />
+        <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
   );

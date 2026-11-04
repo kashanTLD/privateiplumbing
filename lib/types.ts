@@ -71,6 +71,9 @@ export type BlogPost = {
   inlineImages?: readonly BlogInlineImage[];
   sections: readonly BlogPostSection[];
   closing?: string;
+  /** Optional SEO overrides used by managed (scheduled) posts. */
+  metaTitle?: string;
+  metaDescription?: string;
 };
 
 export type WhyPoint = {

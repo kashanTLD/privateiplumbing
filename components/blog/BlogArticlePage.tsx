@@ -26,7 +26,6 @@ import { GoldRule } from "@/components/graphics/GoldRule";
 import { Container } from "@/components/layout/Container";
 import { Button } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { getRelatedBlogPosts } from "@/content/blog";
 import type { BlogPost, BlogPostSection } from "@/lib/types";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
@@ -475,9 +474,14 @@ function ClosingCallout({
   );
 }
 
-export function BlogArticlePage({ post }: { post: BlogPost }) {
+export function BlogArticlePage({
+  post,
+  related = [],
+}: {
+  post: BlogPost;
+  related?: readonly BlogPost[];
+}) {
   const root = useRef<HTMLElement>(null);
-  const related = getRelatedBlogPosts(post.slug, 3);
 
   const classified = useMemo<Classified[]>(
     () =>

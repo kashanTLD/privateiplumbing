@@ -11,25 +11,22 @@ import { DossierCorners } from "@/components/graphics/DossierCorners";
 import { Container } from "@/components/layout/Container";
 import { ServiceBreadcrumb } from "@/components/services/ServiceBreadcrumb";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import {
-  blogCategories,
-  blogPage,
-  blogPosts,
-} from "@/content/blog";
+import { blogCategories, blogPage } from "@/content/blog";
+import type { BlogPost } from "@/lib/types";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 /** Dedicated hero asset — replace file to swap imagery without code changes. */
 const BLOG_HERO_IMAGE = "/images/blog/blog-index-hero.jpg";
 
-export function BlogIndex() {
+export function BlogIndex({ posts }: { posts: readonly BlogPost[] }) {
   const root = useRef<HTMLElement>(null);
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
 
   const filtered = useMemo(() => {
-    if (!activeCategory) return blogPosts;
-    return blogPosts.filter((post) => post.category === activeCategory);
-  }, [activeCategory]);
+    if (!activeCategory) return posts;
+    return posts.filter((post) => post.category === activeCategory);
+  }, [activeCategory, posts]);
 
   useGSAP(
     () => {

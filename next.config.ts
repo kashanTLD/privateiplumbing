@@ -23,6 +23,15 @@ const legacyCaseSlugs: Record<string, string> = {
 };
 
 const nextConfig: NextConfig = {
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "*.public.blob.vercel-storage.com",
+        pathname: "/**",
+      },
+    ],
+  },
   async redirects() {
     const serviceAreaRedirects = services.flatMap((service) =>
       areas.list.map((area) => ({
