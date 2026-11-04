@@ -1,5 +1,9 @@
 import { blogCategories } from "@/content/blog";
 import { parseMarkdownToSections } from "@/lib/blog/parseMarkdown";
+import {
+  calendarDateInTimeZone,
+  getDefaultTimezone,
+} from "@/lib/blog/timezone";
 import type { BlogPostInput, BlogPostStatus } from "@/lib/blog/types";
 
 const STATUSES: BlogPostStatus[] = [
@@ -68,8 +72,11 @@ export function validateBlogPostInput(
     if (!scheduledAt || Number.isNaN(Date.parse(scheduledAt))) {
       throw new Error("Scheduled posts require a valid publication datetime");
     }
-    if (Date.parse(scheduledAt) <= Date.now()) {
-      throw new Error("Publication time must be in the future");
+    const zone = timezone || getDefaultTimezone();
+    const scheduledDate = calendarDateInTimeZone(scheduledAt, zone);
+    const today = calendarDateInTimeZone(new Date(), zone);
+    if (scheduledDate < today) {
+      throw new Error("Publication date must be today or a future date");
     }
   }
 

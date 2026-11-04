@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/blog/auth";
 import { setManagedPostStatus } from "@/lib/blog/store";
+import {
+  calendarDateInTimeZone,
+  getDefaultTimezone,
+} from "@/lib/blog/timezone";
 
 type RouteContext = { params: Promise<{ id: string }> };
 
@@ -19,16 +23,22 @@ export async function POST(request: Request, context: RouteContext) {
         { status: 400 },
       );
     }
-    if (Date.parse(scheduledAt) <= Date.now()) {
+
+    const timezone = body.timezone
+      ? String(body.timezone)
+      : getDefaultTimezone();
+    const scheduledDate = calendarDateInTimeZone(scheduledAt, timezone);
+    const today = calendarDateInTimeZone(new Date(), timezone);
+    if (scheduledDate < today) {
       return NextResponse.json(
-        { error: "Publication time must be in the future" },
+        { error: "Publication date must be today or a future date" },
         { status: 400 },
       );
     }
 
     const post = await setManagedPostStatus(id, "scheduled", {
       scheduledAt,
-      timezone: body.timezone ? String(body.timezone) : undefined,
+      timezone,
       error: null,
       action: "scheduled",
     });

@@ -66,6 +66,36 @@ export function formatDisplayDate(
   }).format(new Date(isoUtc));
 }
 
+/** Calendar date (YYYY-MM-DD) for an instant in the given IANA timezone. */
+export function calendarDateInTimeZone(
+  isoOrDate: string | Date,
+  timeZone = DEFAULT_TIMEZONE,
+): string {
+  const date = typeof isoOrDate === "string" ? new Date(isoOrDate) : isoOrDate;
+  if (Number.isNaN(date.getTime())) {
+    throw new Error("Invalid datetime");
+  }
+  const parts = getZonedParts(date, timeZone);
+  const month = String(parts.month).padStart(2, "0");
+  const day = String(parts.day).padStart(2, "0");
+  return `${parts.year}-${month}-${day}`;
+}
+
+/**
+ * Hobby daily cron: a post is due when its scheduled calendar date
+ * (in the post timezone) is today or earlier — clock time is ignored.
+ */
+export function isScheduledDateDue(
+  scheduledAt: string,
+  timeZone = DEFAULT_TIMEZONE,
+  now: Date = new Date(),
+): boolean {
+  if (Number.isNaN(Date.parse(scheduledAt))) return false;
+  const scheduledDate = calendarDateInTimeZone(scheduledAt, timeZone);
+  const today = calendarDateInTimeZone(now, timeZone);
+  return scheduledDate <= today;
+}
+
 function getZonedParts(date: Date, timeZone: string) {
   const formatter = new Intl.DateTimeFormat("en-US", {
     timeZone,

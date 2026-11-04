@@ -360,6 +360,12 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
           </div>
 
           <div className="space-y-4 border border-hairline bg-panel p-5">
+            <p className="text-xs leading-relaxed text-muted">
+              Automatic publishing uses the <span className="text-paper">date</span>{" "}
+              only (Hobby plan runs Cron once daily at 08:00 UTC). Clock time is
+              kept for your records. Use <span className="text-paper">Publish now</span>{" "}
+              to go live immediately.
+            </p>
             <label className={label}>
               Publication date
               <input

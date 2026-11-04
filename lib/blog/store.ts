@@ -10,6 +10,7 @@ import { parseMarkdownToSections } from "@/lib/blog/parseMarkdown";
 import {
   formatDisplayDate,
   getDefaultTimezone,
+  isScheduledDateDue,
 } from "@/lib/blog/timezone";
 import type {
   BlogHistoryEntry,
@@ -357,20 +358,25 @@ export async function publishDueScheduledPosts(): Promise<{
 }> {
   const published: string[] = [];
   const failed: { id: string; error: string }[] = [];
-  const now = Date.now();
+  const now = new Date();
   const { data } = await readIndex();
   const due = data.posts.filter(
     (entry) =>
       entry.status === "scheduled" &&
       entry.scheduledAt &&
-      Date.parse(entry.scheduledAt) <= now,
+      isScheduledDateDue(
+        entry.scheduledAt,
+        entry.timezone || getDefaultTimezone(),
+        now,
+      ),
   );
 
   for (const entry of due) {
     try {
       const post = await readPost(entry.id);
       if (!post || post.status !== "scheduled") continue;
-      if (!post.scheduledAt || Date.parse(post.scheduledAt) > Date.now()) {
+      const zone = post.timezone || getDefaultTimezone();
+      if (!post.scheduledAt || !isScheduledDateDue(post.scheduledAt, zone, now)) {
         continue;
       }
 

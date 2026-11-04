@@ -1,6 +1,6 @@
-# Blog Scheduler Setup
+# Blog Scheduler Setup (Vercel Hobby)
 
-Automated blog scheduling without a database. Content and schedules live in **Vercel Blob**. **Vercel Cron** publishes due posts every 5 minutes. No GitHub commit or production redeploy is required to publish.
+Automated blog scheduling without a database. Content and schedules live in **Vercel Blob**. **Vercel Cron** runs **once per day** (Hobby plan limit). No GitHub commit or production redeploy is required to publish.
 
 ## Architecture
 
@@ -8,7 +8,17 @@ Automated blog scheduling without a database. Content and schedules live in **Ve
 - **Managed posts:** JSON in Vercel Blob (`blog/index.json`, `blog/posts/{id}.json`)
 - **Images:** public Blob URLs under `blog/images/`
 - **Dashboard:** `/admin/blog` (password gated)
-- **Cron:** `GET /api/cron/publish-blog` every 5 minutes (`vercel.json`)
+- **Cron:** `GET /api/cron/publish-blog` once daily — `0 8 * * *` (08:00 UTC)
+
+## Publishing rules
+
+| Method | Behavior |
+|---|---|
+| **Schedule Blog** | Auto-publish on the **calendar date** in the post timezone. Clock time is ignored by Cron. |
+| **Daily Cron** | Publishes every `scheduled` post whose date is today or earlier (catch-up for missed days). Future dates stay scheduled. |
+| **Publish now** | Goes live immediately; does not wait for Cron. |
+
+Example: posts set for Nov 10 at 9:00, 14:00, and 19:00 all publish on the Nov 10 daily Cron run.
 
 ## One-time setup
 
@@ -23,7 +33,7 @@ Automated blog scheduling without a database. Content and schedules live in **Ve
 | `CRON_SECRET` | Long random string; Cron sends `Authorization: Bearer <value>` |
 
 3. Copy the same values into local `.env.local` for development (see `.env.example`).
-4. Deploy once so Cron and admin routes exist. Hobby plans support Cron at most once/day; **Pro** is required for `*/5 * * * *`. On Hobby, change `vercel.json` schedule or call the cron URL manually with the bearer token.
+4. Deploy once so Cron and admin routes exist. Hobby allows **one** Cron expression per day — do **not** use `*/5 * * * *`.
 
 ## Daily workflow
 
@@ -31,9 +41,9 @@ Automated blog scheduling without a database. Content and schedules live in **Ve
 2. Sign in with `BLOG_ADMIN_PASSWORD`
 3. **New post** → paste Markdown (use `##` section headings)
 4. Set slug, meta, category, featured image
-5. Pick date, time, and timezone (`America/Los_Angeles` default)
+5. Pick publication **date** (and optional time for your records) + timezone (`America/Los_Angeles` default)
 6. Click **Schedule Blog** (or **Save as Draft** / **Publish now**)
-7. When `scheduledAt` passes, Cron flips status to `published` and revalidates `/blog`, `/{slug}`, and the sitemap
+7. On that calendar date, the daily Cron flips status to `published` and revalidates `/blog`, `/{slug}`, and the sitemap
 
 Draft and scheduled posts are never shown on the public site.
 
