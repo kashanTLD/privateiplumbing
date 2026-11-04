@@ -71,6 +71,23 @@ export function getServiceAreaHref(
   return `/areas/${getServiceAreaSlug(service, area)}`;
 }
 
+/** City jurisdiction page, e.g. `/areas/arlington-wa`. */
+export function getAreaHref(area: Pick<ServiceArea, "slug">): string {
+  return `/areas/${area.slug}-${getServiceAreaStateSlug()}`;
+}
+
+export function resolveAreaHubFromPathSlug(slug: string): ServiceArea | null {
+  if (slug.includes("-service-in-")) return null;
+
+  const suffix = `-${getServiceAreaStateSlug()}`;
+  if (!slug.endsWith(suffix)) return null;
+
+  const areaSlug = slug.slice(0, -suffix.length);
+  if (!areaSlug) return null;
+
+  return getServiceAreaBySlug(areaSlug) ?? null;
+}
+
 export function resolveServiceAreaFromPathSlug(slug: string): {
   service: Service;
   area: ServiceArea;
@@ -96,4 +113,10 @@ export function getServiceAreaStaticParams(): { slug: string }[] {
       slug: getServiceAreaSlug(service, area),
     })),
   );
+}
+
+export function getAreaHubStaticParams(): { slug: string }[] {
+  return areas.list.map((area) => ({
+    slug: `${area.slug}-${getServiceAreaStateSlug()}`,
+  }));
 }

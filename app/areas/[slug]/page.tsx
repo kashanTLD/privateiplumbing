@@ -1,25 +1,32 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { AreaHubPage } from "@/components/services/AreaHubPage";
 import { ServiceAreaDetailPage } from "@/components/services/ServiceAreaDetailPage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
   breadcrumbJsonLd,
+  buildPageMetadata,
   buildServiceAreaMetadata,
   serviceJsonLd,
 } from "@/lib/seo";
+import { site } from "@/content/site";
 import {
+  getAreaHref,
+  getAreaHubStaticParams,
   getServiceAreaHref,
   getServiceAreaPageContent,
   getServiceAreas,
   getServiceAreaStaticParams,
   getServiceHref,
+  getServices,
+  resolveAreaHubFromPathSlug,
   resolveServiceAreaFromPathSlug,
 } from "@/lib/serviceRoutes";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return getServiceAreaStaticParams();
+  return [...getServiceAreaStaticParams(), ...getAreaHubStaticParams()];
 }
 
 export async function generateMetadata({
@@ -28,6 +35,23 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  const areaHub = resolveAreaHubFromPathSlug(slug);
+
+  if (areaHub) {
+    return buildPageMetadata({
+      title: `Plumbing in ${areaHub.name}, WA`,
+      description: areaHub.summary,
+      path: getAreaHref(areaHub),
+      keywords: [
+        `${areaHub.name} plumber`,
+        `${areaHub.name} plumbing`,
+        `plumbing in ${areaHub.name} WA`,
+        site.name,
+        ...site.keywords,
+      ],
+    });
+  }
+
   const resolved = resolveServiceAreaFromPathSlug(slug);
 
   if (!resolved) {
@@ -50,6 +74,23 @@ export default async function AreaServicePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const areaHub = resolveAreaHubFromPathSlug(slug);
+
+  if (areaHub) {
+    return (
+      <>
+        <JsonLd
+          data={breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Areas", path: "/#areas" },
+            { name: `${areaHub.name} WA`, path: getAreaHref(areaHub) },
+          ])}
+        />
+        <AreaHubPage area={areaHub} services={getServices()} />
+      </>
+    );
+  }
+
   const resolved = resolveServiceAreaFromPathSlug(slug);
 
   if (!resolved) {

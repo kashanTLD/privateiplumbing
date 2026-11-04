@@ -4,6 +4,7 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
+import Link from "next/link";
 import { EvidenceMarker } from "@/components/graphics/EvidenceMarker";
 import { Container } from "@/components/layout/Container";
 import { JurisdictionMap } from "@/components/sections/JurisdictionMap";
@@ -11,6 +12,7 @@ import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { areas } from "@/content/areas";
 import { site } from "@/content/site";
+import { getAreaHref } from "@/lib/serviceRoutes";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -95,16 +97,18 @@ export function ServiceAreas() {
               className="grid grid-cols-2 gap-3 sm:grid-cols-2 sm:gap-4"
             >
               {areas.list.map((area) => (
-                <li
-                  key={area.slug}
-                  data-areas-tag
-                  className="flex min-h-12 items-center gap-2 bg-panel px-3 py-3 font-mono text-[0.68rem] leading-snug tracking-[0.12em] text-paper uppercase sm:text-[0.72rem] sm:tracking-[0.16em]"
-                >
-                  <EvidenceMarker className="size-3.5 shrink-0 text-gold" />
-                  <span>
-                    {area.name}
-                    <span className="text-muted"> WA</span>
-                  </span>
+                <li key={area.slug}>
+                  <Link
+                    href={getAreaHref(area)}
+                    data-areas-tag
+                    className="flex min-h-12 items-center gap-2 bg-panel px-3 py-3 font-mono text-[0.68rem] leading-snug tracking-[0.12em] text-paper uppercase transition-colors hover:bg-gold/10 hover:text-gold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold sm:text-[0.72rem] sm:tracking-[0.16em]"
+                  >
+                    <EvidenceMarker className="size-3.5 shrink-0 text-gold" />
+                    <span>
+                      {area.name}
+                      <span className="text-muted"> WA</span>
+                    </span>
+                  </Link>
                 </li>
               ))}
             </ul>

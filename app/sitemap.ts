@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { getRecentCaseStaticParams } from "@/content/cases";
 import { getAllPublicBlogPosts } from "@/lib/blog/queries";
 import {
+  getAreaHref,
   getServiceAreaHref,
   getServiceAreas,
   getServiceHref,
@@ -81,6 +82,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     images: [absoluteUrl(service.image)],
   }));
 
+  const areaHubEntries: MetadataRoute.Sitemap = areas.map((area) => ({
+    url: absoluteUrl(getAreaHref(area)),
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.75,
+  }));
+
   const areaEntries: MetadataRoute.Sitemap = services.flatMap((service) =>
     areas.map((area) => ({
       url: absoluteUrl(getServiceAreaHref(service, area)),
@@ -95,6 +103,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...recentCaseEntries,
     ...blogEntries,
     ...serviceEntries,
+    ...areaHubEntries,
     ...areaEntries,
   ];
 }
