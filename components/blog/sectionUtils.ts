@@ -44,6 +44,14 @@ export function hasBullets(section: BlogPostSection) {
   return section.paragraphs?.some(isBulletParagraph) ?? false;
 }
 
+function isShortMaintenanceStep(section: BlogPostSection) {
+  const paragraphs = section.paragraphs ?? [];
+  if (paragraphs.length === 0 || paragraphs.length > 2) return false;
+  const totalChars = paragraphs.reduce((sum, p) => sum + p.length, 0);
+  // Trio cards are for short tips only — long pasted blog sections must stay full-width.
+  return totalChars <= 420;
+}
+
 export function classifySection(section: BlogPostSection): SectionKind {
   if (section.table) return "table";
   if (hasCommonCause(section)) return "evidence";
@@ -55,9 +63,10 @@ export function classifySection(section: BlogPostSection): SectionKind {
     return "maintenance-intro";
   }
   if (
-    h.includes("flush the tank") ||
-    h.includes("anode rod") ||
-    h.includes("tpr valve")
+    (h.includes("flush the tank") ||
+      h.includes("anode rod") ||
+      h.includes("tpr valve")) &&
+    isShortMaintenanceStep(section)
   ) {
     return "maintenance-step";
   }

@@ -6,15 +6,21 @@ export type ParsedMarkdown = {
   closing?: string;
 };
 
+const HEADING_RE = /^(#{2,3})\s*(.+)$/;
+
 /**
  * Convert pasted Markdown into the site's BlogPostSection shape.
  * - Text block before the first ## heading becomes lede
- * - ## / ### headings start sections
+ * - ## / ### headings start sections (space after # optional)
+ * - Embedded "## Heading" mid-paragraph is split into a new section
  * - Paragraphs and • / - / * list lines become paragraphs
- * - Trailing ## Closing (case-insensitive) or a final short callout can be closing
  */
 export function parseMarkdownToSections(markdown: string): ParsedMarkdown {
-  const normalized = markdown.replace(/\r\n/g, "\n").trim();
+  const normalized = markdown
+    .replace(/\r\n/g, "\n")
+    // Turn inline "## Heading" into real line breaks so paste-from-Word still works.
+    .replace(/([^\n])\s+(#{2,3})\s+/g, "$1\n\n$2 ")
+    .trim();
   if (!normalized) {
     return { sections: [] };
   }
@@ -49,7 +55,7 @@ export function parseMarkdownToSections(markdown: string): ParsedMarkdown {
   };
 
   for (const rawLine of lines) {
-    const headingMatch = /^(#{2,3})\s+(.+)$/.exec(rawLine.trim());
+    const headingMatch = HEADING_RE.exec(rawLine.trim());
     if (headingMatch) {
       flushSection();
       currentHeading = headingMatch[2].trim();
@@ -79,10 +85,28 @@ export function parseMarkdownToSections(markdown: string): ParsedMarkdown {
 
   flushSection();
 
+  // If the author pasted only body text with no headings, keep one readable section.
+  if (sections.length === 0 && ledeParagraphs.length > 0) {
+    const [first, ...rest] = ledeParagraphs;
+    return {
+      lede: undefined,
+      sections: [
+        {
+          heading: "Overview",
+          paragraphs: [first, ...rest],
+        },
+      ],
+    };
+  }
+
   let closing: string | undefined;
   if (sections.length > 0) {
     const last = sections[sections.length - 1];
-    if (/^closing$/i.test(last.heading) || /^don'?t wait/i.test(last.heading)) {
+    if (
+      /^closing$/i.test(last.heading) ||
+      /^conclusion$/i.test(last.heading) ||
+      /^don'?t wait/i.test(last.heading)
+    ) {
       closing = (last.paragraphs ?? []).join(" ").trim() || last.heading;
       sections.pop();
     }

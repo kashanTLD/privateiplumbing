@@ -397,12 +397,21 @@ function MaintenanceTrio({
   }
 
   return (
-    <div className="grid gap-4 sm:grid-cols-3 sm:gap-5" data-blog-block>
+    <div
+      className={`grid gap-4 sm:gap-5 ${
+        steps.length >= 3
+          ? "sm:grid-cols-3"
+          : steps.length === 2
+            ? "sm:grid-cols-2"
+            : "sm:grid-cols-1"
+      }`}
+      data-blog-block
+    >
       {steps.map((item, index) => (
         <article
           key={item.id}
           id={item.id}
-          className="scroll-mt-28 relative flex h-full flex-col border border-gold/25 bg-panel px-5 py-6 transition-colors duration-500 hover:border-gold/50 hover:bg-gold/5 sm:px-6"
+          className="scroll-mt-28 relative flex h-full min-w-0 flex-col border border-gold/25 bg-panel px-5 py-6 transition-colors duration-500 hover:border-gold/50 hover:bg-gold/5 sm:px-6"
         >
           <span className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
             Step {String(index + 1).padStart(2, "0")}

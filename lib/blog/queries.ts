@@ -4,6 +4,8 @@ import {
   getBlogHref,
   getBlogCategories,
 } from "@/content/blog";
+import { getDefaultInlineImages } from "@/lib/blog/defaultInlineImages";
+import { parseMarkdownToSections } from "@/lib/blog/parseMarkdown";
 import { BLOG_CACHE_TAG } from "@/lib/blog/revalidate";
 import {
   getManagedPostBySlug,
@@ -21,6 +23,11 @@ const getCachedPublishedManagedPosts = unstable_cache(
 );
 
 function toPublicPost(post: ManagedBlogPost): BlogPost {
+  // Re-parse markdown on read so older posts pick up parser/layout improvements.
+  const parsed = post.markdownSource
+    ? parseMarkdownToSections(post.markdownSource)
+    : null;
+
   return {
     slug: post.slug,
     title: post.title,
@@ -30,10 +37,14 @@ function toPublicPost(post: ManagedBlogPost): BlogPost {
     category: post.category,
     image: post.image,
     imageAlt: post.imageAlt,
-    lede: post.lede,
-    inlineImages: post.inlineImages,
-    sections: post.sections,
-    closing: post.closing,
+    lede: parsed?.lede || post.lede,
+    inlineImages:
+      post.inlineImages && post.inlineImages.length > 0
+        ? post.inlineImages
+        : getDefaultInlineImages(post.category),
+    sections:
+      parsed && parsed.sections.length > 0 ? parsed.sections : post.sections,
+    closing: parsed?.closing || post.closing,
     metaTitle: post.metaTitle,
     metaDescription: post.metaDescription,
   };
