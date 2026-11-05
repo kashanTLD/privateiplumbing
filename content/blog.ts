@@ -11,7 +11,7 @@ function toBlogCategoryLabel(name: string): string {
   return name.replace(/\b[a-z]/g, (char) => char.toUpperCase());
 }
 
-/** All site services as blog categories, plus editorial Maintenance / Tips. */
+/** Full list for the admin scheduler (all services + editorial). */
 export const blogCategories: readonly string[] = [
   ...Array.from(
     new Set(services.map((service) => toBlogCategoryLabel(service.name))),
@@ -19,6 +19,14 @@ export const blogCategories: readonly string[] = [
   "Maintenance",
   "Tips",
 ];
+
+/** Public /blog filter chips — keep to the main topics only. */
+export const blogFilterCategories = [
+  "Water Heaters",
+  "Drains",
+  "Maintenance",
+  "Tips",
+] as const;
 
 export const blogPosts: readonly BlogPost[] = [
   {
@@ -1653,6 +1661,10 @@ export function getBlogPostBySlug(slug: string): BlogPost | undefined {
 
 export function getBlogCategories(): readonly string[] {
   return blogCategories;
+}
+
+export function getBlogFilterCategories(): readonly string[] {
+  return blogFilterCategories;
 }
 
 export function getBlogStaticParams(): { slug: string }[] {

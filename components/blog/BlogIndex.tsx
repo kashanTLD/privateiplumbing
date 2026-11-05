@@ -11,7 +11,7 @@ import { DossierCorners } from "@/components/graphics/DossierCorners";
 import { Container } from "@/components/layout/Container";
 import { ServiceBreadcrumb } from "@/components/services/ServiceBreadcrumb";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { blogCategories, blogPage } from "@/content/blog";
+import { blogFilterCategories, blogPage } from "@/content/blog";
 import type { BlogPost } from "@/lib/types";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
@@ -102,7 +102,7 @@ export function BlogIndex({ posts }: { posts: readonly BlogPost[] }) {
 
             <div className="mt-10 flex w-full justify-center sm:mt-12">
               <BlogCategoryFilter
-                categories={blogCategories}
+                categories={blogFilterCategories}
                 active={activeCategory}
                 onChange={setActiveCategory}
                 align="center"
