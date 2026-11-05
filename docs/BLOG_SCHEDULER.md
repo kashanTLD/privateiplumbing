@@ -41,7 +41,7 @@ Example: posts set for Nov 10 at 9:00, 14:00, and 19:00 all publish on the Nov 1
 2. Sign in with `BLOG_ADMIN_PASSWORD`
 3. **New post** → paste Markdown (use `##` section headings)
 4. Set slug, meta, category, featured image
-5. Pick publication **date** (and optional time for your records) + timezone (`America/New_York` / Eastern default)
+5. Pick publication **date** (and optional time for your records) + timezone (`Asia/Karachi` / Pakistan default)
 6. Click **Schedule Blog** (or **Save as Draft** / **Publish now**)
 7. On that calendar date, the daily Cron flips status to `published` and revalidates `/blog`, `/{slug}`, and the sitemap
 

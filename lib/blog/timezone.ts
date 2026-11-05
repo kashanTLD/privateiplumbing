@@ -1,6 +1,7 @@
-const DEFAULT_TIMEZONE = "America/New_York";
+const DEFAULT_TIMEZONE = "Asia/Karachi";
 
 export const BLOG_TIMEZONES = [
+  "Asia/Karachi",
   "America/New_York",
   "America/Chicago",
   "America/Denver",
@@ -9,6 +10,7 @@ export const BLOG_TIMEZONES = [
 ] as const;
 
 export const BLOG_TIMEZONE_LABELS: Record<(typeof BLOG_TIMEZONES)[number], string> = {
+  "Asia/Karachi": "Pakistan (Asia/Karachi)",
   "America/New_York": "Eastern (America/New_York)",
   "America/Chicago": "Central (America/Chicago)",
   "America/Denver": "Mountain (America/Denver)",
