@@ -7,6 +7,7 @@ import { blogCategories } from "@/content/blog";
 import { slugifyTitle } from "@/lib/blog/parseMarkdown";
 import { BlogCardPreview } from "@/components/admin/blog/BlogCardPreview";
 import {
+  BLOG_TIMEZONE_LABELS,
   BLOG_TIMEZONES,
   formatDisplayDate,
   getDefaultTimezone,
@@ -414,7 +415,7 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
               >
                 {BLOG_TIMEZONES.map((zone) => (
                   <option key={zone} value={zone}>
-                    {zone}
+                    {BLOG_TIMEZONE_LABELS[zone]}
                   </option>
                 ))}
               </select>

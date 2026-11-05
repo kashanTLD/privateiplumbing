@@ -1,12 +1,20 @@
-const DEFAULT_TIMEZONE = "America/Los_Angeles";
+const DEFAULT_TIMEZONE = "America/New_York";
 
 export const BLOG_TIMEZONES = [
-  "America/Los_Angeles",
-  "America/Denver",
-  "America/Chicago",
   "America/New_York",
+  "America/Chicago",
+  "America/Denver",
+  "America/Los_Angeles",
   "UTC",
 ] as const;
+
+export const BLOG_TIMEZONE_LABELS: Record<(typeof BLOG_TIMEZONES)[number], string> = {
+  "America/New_York": "Eastern (America/New_York)",
+  "America/Chicago": "Central (America/Chicago)",
+  "America/Denver": "Mountain (America/Denver)",
+  "America/Los_Angeles": "Pacific (America/Los_Angeles)",
+  UTC: "UTC",
+};
 
 export function getDefaultTimezone(): string {
   return DEFAULT_TIMEZONE;
