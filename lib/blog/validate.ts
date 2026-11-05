@@ -50,7 +50,7 @@ export function validateBlogPostInput(
   }
   if (!excerpt) throw new Error("Excerpt / meta description is required");
   if (!category) throw new Error("Category is required");
-  if (!(blogCategories as readonly string[]).includes(category)) {
+  if (!blogCategories.includes(category)) {
     throw new Error("Invalid category");
   }
   if (!image) throw new Error("Featured image is required");

@@ -1,3 +1,4 @@
+import { services } from "@/content/services";
 import type { BlogPost } from "@/lib/types";
 
 export const blogPage = {
@@ -6,12 +7,18 @@ export const blogPage = {
   lede: "Practical plumbing guidance from Private I Plumbing—warning signs, maintenance habits, and clear next steps for Seattle-area homes.",
 } as const;
 
-export const blogCategories = [
-  "Water Heaters",
-  "Drains",
+function toBlogCategoryLabel(name: string): string {
+  return name.replace(/\b[a-z]/g, (char) => char.toUpperCase());
+}
+
+/** All site services as blog categories, plus editorial Maintenance / Tips. */
+export const blogCategories: readonly string[] = [
+  ...Array.from(
+    new Set(services.map((service) => toBlogCategoryLabel(service.name))),
+  ),
   "Maintenance",
   "Tips",
-] as const;
+];
 
 export const blogPosts: readonly BlogPost[] = [
   {
