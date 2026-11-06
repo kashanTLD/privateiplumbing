@@ -8,6 +8,7 @@ import {
   getRecentCaseBySlug,
   getRecentCaseStaticParams,
 } from "@/content/cases";
+import { enqueuePublishDueJobs } from "@/lib/blog/publishDue";
 import {
   getPublicBlogPostBySlug,
   getPublicMetaDescription,
@@ -72,6 +73,7 @@ export async function generateMetadata({
 export default async function RootSlugPage({
   params,
 }: PageProps<"/[slug]">) {
+  enqueuePublishDueJobs();
   const { slug } = await params;
   const blogPost = await getPublicBlogPostBySlug(slug);
 

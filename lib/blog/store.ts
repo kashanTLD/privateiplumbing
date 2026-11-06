@@ -10,7 +10,7 @@ import { parseMarkdownToSections } from "@/lib/blog/parseMarkdown";
 import {
   formatDisplayDate,
   getDefaultTimezone,
-  isScheduledDateDue,
+  isScheduledDue,
 } from "@/lib/blog/timezone";
 import type {
   BlogHistoryEntry,
@@ -252,7 +252,7 @@ export async function createManagedPost(
   });
 
   await writePost(post);
-  return post;
+  return maybePublishIfDue(post);
 }
 
 export async function updateManagedPost(
@@ -282,6 +282,24 @@ export async function updateManagedPost(
   });
 
   await writePost(post);
+  return maybePublishIfDue(post);
+}
+
+/** If a scheduled post's time has already passed, publish it immediately. */
+async function maybePublishIfDue(
+  post: ManagedBlogPost,
+): Promise<ManagedBlogPost> {
+  if (
+    post.status === "scheduled" &&
+    post.scheduledAt &&
+    isScheduledDue(post.scheduledAt)
+  ) {
+    return setManagedPostStatus(post.id, "published", {
+      scheduledAt: post.scheduledAt,
+      error: null,
+      action: "auto-publish-due",
+    });
+  }
   return post;
 }
 
@@ -364,19 +382,14 @@ export async function publishDueScheduledPosts(): Promise<{
     (entry) =>
       entry.status === "scheduled" &&
       entry.scheduledAt &&
-      isScheduledDateDue(
-        entry.scheduledAt,
-        entry.timezone || getDefaultTimezone(),
-        now,
-      ),
+      isScheduledDue(entry.scheduledAt, now),
   );
 
   for (const entry of due) {
     try {
       const post = await readPost(entry.id);
       if (!post || post.status !== "scheduled") continue;
-      const zone = post.timezone || getDefaultTimezone();
-      if (!post.scheduledAt || !isScheduledDateDue(post.scheduledAt, zone, now)) {
+      if (!post.scheduledAt || !isScheduledDue(post.scheduledAt, now)) {
         continue;
       }
 

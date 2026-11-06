@@ -8,17 +8,18 @@ Automated blog scheduling without a database. Content and schedules live in **Ve
 - **Managed posts:** JSON in Vercel Blob (`blog/index.json`, `blog/posts/{id}.json`)
 - **Images:** public Blob URLs under `blog/images/`
 - **Dashboard:** `/admin/blog` (password gated)
-- **Cron:** `GET /api/cron/publish-blog` once daily — `0 8 * * *` (08:00 UTC)
+- **Cron:** `GET /api/cron/publish-blog` once daily — `0 0 * * *` (00:00 UTC / 05:00 Pakistan)
 
 ## Publishing rules
 
 | Method | Behavior |
 |---|---|
-| **Schedule Blog** | Auto-publish on the **calendar date** in the post timezone. Clock time is ignored by Cron. |
-| **Daily Cron** | Publishes every `scheduled` post whose date is today or earlier (catch-up for missed days). Future dates stay scheduled. |
+| **Schedule Blog** | Saves as `scheduled`. If the date/time is already past, it publishes immediately. |
+| **Daily Cron** | Hobby plan: once per day (`0 0 * * *` UTC). Publishes every post whose scheduled date+time has passed. |
+| **Dashboard / site visits** | Opening `/admin/blog` (and public blog pages) also publishes overdue scheduled posts. |
 | **Publish now** | Goes live immediately; does not wait for Cron. |
 
-Example: posts set for Nov 10 at 9:00, 14:00, and 19:00 all publish on the Nov 10 daily Cron run.
+Example: a post set for today at 10:30 AM publishes after that time via Cron, dashboard open, or site visit — not before.
 
 ## One-time setup
 

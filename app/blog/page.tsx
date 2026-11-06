@@ -3,6 +3,7 @@ import { BlogIndex } from "@/components/blog/BlogIndex";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { blogPage } from "@/content/blog";
 import { site } from "@/content/site";
+import { enqueuePublishDueJobs } from "@/lib/blog/publishDue";
 import { getAllPublicBlogPosts } from "@/lib/blog/queries";
 import { breadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 
@@ -22,6 +23,7 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 export default async function BlogPage() {
+  enqueuePublishDueJobs();
   const posts = await getAllPublicBlogPosts();
 
   return (

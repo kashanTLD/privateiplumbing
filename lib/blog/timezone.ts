@@ -92,9 +92,19 @@ export function calendarDateInTimeZone(
 }
 
 /**
- * Hobby daily cron: a post is due when its scheduled calendar date
- * (in the post timezone) is today or earlier — clock time is ignored.
+ * A post is due when its scheduled instant has arrived (date + time in UTC).
+ * Used by daily Cron and by dashboard/schedule auto-publish of overdue posts.
  */
+export function isScheduledDue(
+  scheduledAt: string,
+  now: Date = new Date(),
+): boolean {
+  const at = Date.parse(scheduledAt);
+  if (Number.isNaN(at)) return false;
+  return at <= now.getTime();
+}
+
+/** @deprecated Prefer isScheduledDue — kept for calendar-date comparisons in validation. */
 export function isScheduledDateDue(
   scheduledAt: string,
   timeZone = DEFAULT_TIMEZONE,

@@ -6,6 +6,8 @@ import { useRouter } from "next/navigation";
 import { blogCategories } from "@/content/blog";
 import { slugifyTitle } from "@/lib/blog/parseMarkdown";
 import { BlogCardPreview } from "@/components/admin/blog/BlogCardPreview";
+import { compressImageForUpload } from "@/lib/blog/compressImage";
+import { readJsonResponse } from "@/lib/blog/readJsonResponse";
 import {
   BLOG_TIMEZONE_LABELS,
   BLOG_TIMEZONES,
@@ -157,10 +159,10 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
           body: JSON.stringify(body),
         },
       );
-      const data = (await response.json()) as {
+      const data = await readJsonResponse<{
         error?: string;
         post?: ManagedBlogPost;
-      };
+      }>(response);
       if (!response.ok) throw new Error(data.error || "Save failed");
 
       setMessage(
@@ -187,14 +189,17 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
     setUploading(true);
     setError(null);
     try {
+      const compressed = await compressImageForUpload(file);
       const formData = new FormData();
-      formData.set("file", file);
+      formData.set("file", compressed);
       formData.set("postId", post?.id || "draft");
       const response = await fetch("/api/admin/blog/upload", {
         method: "POST",
         body: formData,
       });
-      const data = (await response.json()) as { error?: string; url?: string };
+      const data = await readJsonResponse<{ error?: string; url?: string }>(
+        response,
+      );
       if (!response.ok || !data.url) {
         throw new Error(data.error || "Upload failed");
       }
@@ -343,8 +348,9 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
             <label className={label}>
               Upload featured image
               <span className="mt-1 block text-xs text-muted">
-                Prefer upload. Do not paste Google/Brave search links — they
-                will not display on the live site.
+                Prefer upload (auto-compressed under 3MB). Do not paste
+                Google/Brave search links — they will not display on the live
+                site.
               </span>
               <input
                 type="file"
@@ -383,10 +389,10 @@ export function PostEditor({ post }: { post?: ManagedBlogPost }) {
 
           <div className="space-y-4 border border-hairline bg-panel p-5">
             <p className="text-xs leading-relaxed text-muted">
-              Automatic publishing uses the <span className="text-paper">date</span>{" "}
-              only (Hobby plan runs Cron once daily at 08:00 UTC). Clock time is
-              kept for your records. Use <span className="text-paper">Publish now</span>{" "}
-              to go live immediately.
+              Posts publish when the selected date and time have passed (Pakistan
+              timezone by default). Hobby Cron runs once daily; opening this
+              dashboard also publishes any overdue posts. Use{" "}
+              <span className="text-paper">Publish now</span> for immediate live.
             </p>
             <label className={label}>
               Publication date

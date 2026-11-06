@@ -1,9 +1,11 @@
 import { NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/blog/auth";
+import { revalidateBlog } from "@/lib/blog/revalidate";
 import { setManagedPostStatus } from "@/lib/blog/store";
 import {
   calendarDateInTimeZone,
   getDefaultTimezone,
+  isScheduledDue,
 } from "@/lib/blog/timezone";
 
 type RouteContext = { params: Promise<{ id: string }> };
@@ -36,12 +38,22 @@ export async function POST(request: Request, context: RouteContext) {
       );
     }
 
-    const post = await setManagedPostStatus(id, "scheduled", {
+    let post = await setManagedPostStatus(id, "scheduled", {
       scheduledAt,
       timezone,
       error: null,
       action: "scheduled",
     });
+
+    // If the chosen time is already past, publish immediately.
+    if (isScheduledDue(scheduledAt)) {
+      post = await setManagedPostStatus(id, "published", {
+        scheduledAt,
+        error: null,
+        action: "auto-publish-due",
+      });
+      revalidateBlog([post.slug]);
+    }
 
     return NextResponse.json({ post });
   } catch (error) {

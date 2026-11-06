@@ -20,9 +20,13 @@ export async function POST(request: Request) {
       );
     }
 
-    if (file.size > 8 * 1024 * 1024) {
+    // Vercel Hobby request body limit is ~4.5MB — keep a safe margin.
+    if (file.size > 4 * 1024 * 1024) {
       return NextResponse.json(
-        { error: "Image must be under 8MB" },
+        {
+          error:
+            "Image must be under 4MB. Choose a smaller file — the uploader also compresses automatically.",
+        },
         { status: 400 },
       );
     }

@@ -98,12 +98,13 @@ export async function requireAdmin(): Promise<void> {
 }
 
 export function verifyCronSecret(authHeader: string | null): boolean {
-  const secret = process.env.CRON_SECRET;
+  const secret = process.env.CRON_SECRET?.trim();
   if (!secret || !authHeader) return false;
   const expected = `Bearer ${secret}`;
   try {
-    return timingSafeEqual(sha256(authHeader), sha256(expected));
+    return timingSafeEqual(sha256(authHeader.trim()), sha256(expected));
   } catch {
     return false;
   }
 }
+
