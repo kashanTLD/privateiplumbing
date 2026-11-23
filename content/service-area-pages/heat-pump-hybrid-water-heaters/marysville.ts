@@ -180,7 +180,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Marysville, WA",
+    "Private I Plumbing – Expert Residential Heat Pump Hybrid Water Heater Repair in Marysville, WA",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Marysville, WA. Private I Plumbing investigates leaks, failing connections, and equipment deterioration before recommending a fix.",
+    "Get dependable hybrid water heater repair in Marysville, WA. Private I Plumbing identifies plumbing leaks, condensate drainage problems, temperature fluctuations, and equipment failures to help restore consistent hot water.",
 };

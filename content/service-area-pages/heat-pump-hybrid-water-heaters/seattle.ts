@@ -178,7 +178,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
-  metaTitle: "Heat-Pump Water Heater Repair | Private I Plumbing Seattle, WA",
+  metaTitle:
+    "Professional Heat Pump Hybrid Water Heater Repair & Replacement Specialists in Seattle, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Seattle, WA. Private I Plumbing investigates leaks, condensate drainage issues, and equipment failures before recommending a fix.",
+    "Need reliable heat pump water heater repair in Seattle, WA? Private I Plumbing provides detailed system diagnosis, leak investigation, heating performance troubleshooting, and replacement guidance.",
 };

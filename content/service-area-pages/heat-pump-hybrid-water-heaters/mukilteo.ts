@@ -178,7 +178,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
-  metaTitle: "Heat-Pump Water Heater Repair | Private I Plumbing Mukilteo, WA",
+  metaTitle:
+    "Reliable Residential Heat Pump Water Heater Repair in Mukilteo, WA – Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Mukilteo, WA. Private I Plumbing investigates leaks, deteriorating fittings, and equipment concerns before recommending a fix.",
+    "Searching for dependable heat pump water heater services in Mukilteo, WA? Private I Plumbing helps homeowners address leaking connections, inconsistent hot water, condensate problems, and equipment performance concerns.",
 };

@@ -181,7 +181,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Woodinville, WA",
+    "Reliable Heat Pump Hybrid Water Heater Repair by Private I Plumbing – Woodinville, WA",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Woodinville, WA. Private I Plumbing investigates leaks, airflow restrictions, and heating concerns before recommending a fix.",
+    "Get professional heat pump hybrid water heater assistance in Woodinville, WA. Private I Plumbing investigates leaks, weak heating, unusual noises, and condensate problems to help restore dependable hot water.",
 };

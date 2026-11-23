@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Bellevue, WA",
+    "Professional Hybrid Water Heater Troubleshooting in Bellevue, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Bellevue, WA. Private I Plumbing investigates leaks, inconsistent heating, and equipment failures before recommending a fix.",
+    "Experiencing hot water problems in Bellevue, WA? Private I Plumbing offers expert heat pump water heater diagnosis, plumbing leak investigation, system repairs, and replacement solutions to keep your home comfortable.",
 };

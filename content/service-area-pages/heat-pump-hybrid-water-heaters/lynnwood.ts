@@ -178,7 +178,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
-  metaTitle: "Heat-Pump Water Heater Repair | Private I Plumbing Lynnwood, WA",
+  metaTitle:
+    "Professional Hybrid Water Heater Leak Diagnosis & Repair | Private I Plumbing in Lynnwood, WA",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Lynnwood, WA. Private I Plumbing investigates leaks, blocked drainage, and unreliable heating before recommending a fix.",
+    "Need reliable heat pump water heater solutions in Lynnwood, WA? Private I Plumbing investigates leaking connections, weak hot water recovery, system noises, and performance issues to recommend suitable repairs.",
 };

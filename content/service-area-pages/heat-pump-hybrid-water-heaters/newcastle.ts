@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Newcastle, WA",
+    "Private I Plumbing | Expert Hybrid Water Heater Diagnosis & Professional Repair in Newcastle, WA",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Newcastle, WA. Private I Plumbing investigates leaks, heating interruptions, and equipment sizing concerns before recommending a fix.",
+    "Get reliable hybrid water heater troubleshooting in Newcastle, WA. Private I Plumbing investigates equipment faults, water leakage, unusual operating sounds, and heating problems to recommend suitable repairs.",
 };

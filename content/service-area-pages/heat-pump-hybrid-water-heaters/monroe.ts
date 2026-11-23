@@ -178,7 +178,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
-  metaTitle: "Heat-Pump Water Heater Repair | Private I Plumbing Monroe, WA",
+  metaTitle:
+    "Professional Heat Pump Hybrid Water Heater Solutions by Private I Plumbing in Monroe, WA",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Monroe, WA. Private I Plumbing investigates leaks, damaged connections, and unreliable hot water before recommending a fix.",
+    "Improve your home's hot water reliability with hybrid water heater services in Monroe, WA. Private I Plumbing investigates system malfunctions, plumbing leaks, weak heating, and condensate issues.",
 };

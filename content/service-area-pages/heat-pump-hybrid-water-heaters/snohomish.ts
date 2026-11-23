@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Snohomish, WA",
+    "Complete Heat Pump Hybrid Water Heater Diagnosis & Repair Services in Snohomish, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Snohomish, WA. Private I Plumbing investigates leaks, corrosion, and recurring equipment problems before recommending a fix.",
+    "Searching for professional hybrid water heater services in Snohomish, WA? Private I Plumbing identifies system faults, water leaks, heating problems, and drainage issues while recommending practical repairs.",
 };

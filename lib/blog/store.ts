@@ -1,8 +1,9 @@
 import {
+  BlobNotFoundError,
   BlobPreconditionFailedError,
+  BlobStoreSuspendedError,
   del,
   get,
-  head,
   put,
 } from "@vercel/blob";
 import { blogPosts as staticBlogPosts } from "@/content/blog";
@@ -33,7 +34,21 @@ function isBlobConfigured(): boolean {
   return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
 }
 
-async function readIndex(): Promise<{
+function blobUnavailableMessage(error: unknown): string {
+  if (error instanceof BlobStoreSuspendedError) {
+    return "Vercel Blob store is suspended (plan limits exceeded). Managed blog posts are preserved in storage but temporarily inaccessible.";
+  }
+  return error instanceof Error ? error.message : "Blob read failed";
+}
+
+/**
+ * Read the catalog index.
+ * - Missing index → empty list (first-time setup only).
+ * - Suspended / network / corrupt → throw (never pretend the catalog is empty).
+ */
+async function readIndex(options?: {
+  fresh?: boolean;
+}): Promise<{
   data: BlogIndexFile;
   etag: string | null;
 }> {
@@ -42,22 +57,33 @@ async function readIndex(): Promise<{
   }
 
   try {
-    const meta = await head(INDEX_PATH);
     const result = await get(INDEX_PATH, {
       access: "private",
-      useCache: false,
+      // Cache hits do not burn Hobby Simple Operations; mutations pass fresh.
+      useCache: options?.fresh === true ? false : true,
     });
     if (!result?.stream) {
-      return { data: emptyIndex(), etag: meta.etag };
+      // get() returns null when the pathname does not exist yet.
+      return { data: emptyIndex(), etag: null };
     }
     const text = await new Response(result.stream).text();
-    const data = JSON.parse(text) as BlogIndexFile;
-    if (!data.posts || !Array.isArray(data.posts)) {
-      return { data: emptyIndex(), etag: meta.etag };
+    let data: BlogIndexFile;
+    try {
+      data = JSON.parse(text) as BlogIndexFile;
+    } catch {
+      throw new Error("blog/index.json is corrupt (invalid JSON)");
     }
-    return { data, etag: meta.etag };
-  } catch {
-    return { data: emptyIndex(), etag: null };
+    if (!data.posts || !Array.isArray(data.posts)) {
+      throw new Error("blog/index.json is corrupt (missing posts array)");
+    }
+    return { data, etag: result.blob.etag };
+  } catch (error) {
+    if (error instanceof BlobNotFoundError) {
+      return { data: emptyIndex(), etag: null };
+    }
+    throw error instanceof Error
+      ? error
+      : new Error(blobUnavailableMessage(error));
   }
 }
 
@@ -67,6 +93,13 @@ async function writeIndex(
 ): Promise<void> {
   if (!isBlobConfigured()) {
     throw new Error("BLOB_READ_WRITE_TOKEN is not configured");
+  }
+
+  // Never create a brand-new index blob that is empty — that overwrites a
+  // temporarily unreadable catalog if etag was lost. First create always
+  // adds at least one post before writeIndex runs.
+  if (!etag && data.posts.length === 0) {
+    throw new Error("Refusing to write empty blog index without an etag");
   }
 
   const body = JSON.stringify(data, null, 2);
@@ -84,10 +117,15 @@ async function withIndexMutation<T>(
 ): Promise<T> {
   let lastError: unknown;
   for (let attempt = 0; attempt < MAX_RETRIES; attempt += 1) {
-    const { data, etag } = await readIndex();
+    const { data, etag } = await readIndex({ fresh: true });
     try {
+      const before = JSON.stringify(data);
       const result = await mutator(data);
-      await writeIndex(data, etag);
+      // Skip no-op writes (e.g. publishDue early return) — avoids clobbering
+      // the live index and burns fewer Advanced Operations.
+      if (JSON.stringify(data) !== before) {
+        await writeIndex(data, etag);
+      }
       return result;
     } catch (error) {
       lastError = error;
@@ -100,18 +138,23 @@ async function withIndexMutation<T>(
     : new Error("Failed to update blog index after retries");
 }
 
-async function readPost(id: string): Promise<ManagedBlogPost | null> {
+async function readPost(
+  id: string,
+  options?: { fresh?: boolean },
+): Promise<ManagedBlogPost | null> {
   if (!isBlobConfigured()) return null;
   try {
     const result = await get(POST_PATH(id), {
       access: "private",
-      useCache: false,
+      useCache: options?.fresh === true ? false : true,
     });
     if (!result?.stream) return null;
     const text = await new Response(result.stream).text();
     return JSON.parse(text) as ManagedBlogPost;
-  } catch {
-    return null;
+  } catch (error) {
+    if (error instanceof BlobNotFoundError) return null;
+    // Suspended / rate-limited / network — do not pretend the post is missing.
+    throw error;
   }
 }
 
@@ -221,7 +264,7 @@ export async function listManagedIndex(): Promise<BlogIndexEntry[]> {
 export async function getManagedPost(
   id: string,
 ): Promise<ManagedBlogPost | null> {
-  return readPost(id);
+  return readPost(id, { fresh: true });
 }
 
 export async function getManagedPostBySlug(
@@ -231,6 +274,10 @@ export async function getManagedPostBySlug(
   const entry = data.posts.find((post) => post.slug === slug);
   if (!entry) return null;
   return readPost(entry.id);
+}
+
+export function isBlobStoreSuspended(error: unknown): boolean {
+  return error instanceof BlobStoreSuspendedError;
 }
 
 export async function createManagedPost(
@@ -259,7 +306,7 @@ export async function updateManagedPost(
   id: string,
   input: BlogPostInput,
 ): Promise<ManagedBlogPost> {
-  const existing = await readPost(id);
+  const existing = await readPost(id, { fresh: true });
   if (!existing) throw new Error("Post not found");
 
   if (slugTakenByStatic(input.slug) && input.slug !== existing.slug) {
@@ -313,7 +360,7 @@ export async function setManagedPostStatus(
     action?: string;
   },
 ): Promise<ManagedBlogPost> {
-  const existing = await readPost(id);
+  const existing = await readPost(id, { fresh: true });
   if (!existing) throw new Error("Post not found");
 
   const now = new Date().toISOString();
@@ -377,7 +424,8 @@ export async function publishDueScheduledPosts(): Promise<{
   const published: string[] = [];
   const failed: { id: string; error: string }[] = [];
   const now = new Date();
-  const { data } = await readIndex();
+  // Fresh read — must not publish from a stale CDN-cached index.
+  const { data } = await readIndex({ fresh: true });
   const due = data.posts.filter(
     (entry) =>
       entry.status === "scheduled" &&
@@ -387,7 +435,7 @@ export async function publishDueScheduledPosts(): Promise<{
 
   for (const entry of due) {
     try {
-      const post = await readPost(entry.id);
+      const post = await readPost(entry.id, { fresh: true });
       if (!post || post.status !== "scheduled") continue;
       if (!post.scheduledAt || !isScheduledDue(post.scheduledAt, now)) {
         continue;
@@ -406,6 +454,7 @@ export async function publishDueScheduledPosts(): Promise<{
       await writePost(post);
 
       // Conditional index update — skip if another worker already published.
+      // No-op early returns no longer rewrite the index (see withIndexMutation).
       let didPublish = false;
       await withIndexMutation((index) => {
         const current = index.posts.find((item) => item.id === entry.id);
@@ -423,6 +472,8 @@ export async function publishDueScheduledPosts(): Promise<{
 
       if (didPublish) published.push(post.slug);
     } catch (error) {
+      // Store-wide outages must abort the whole run — do not mark posts failed.
+      if (error instanceof BlobStoreSuspendedError) throw error;
       const message =
         error instanceof Error ? error.message : "Unknown publish error";
       failed.push({ id: entry.id, error: message });
@@ -496,4 +547,4 @@ export async function readBlogMedia(
   }
 }
 
-export { isBlobConfigured };
+export { isBlobConfigured, blobUnavailableMessage };

@@ -178,7 +178,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
-  metaTitle: "Heat-Pump Water Heater Repair | Private I Plumbing Edmonds, WA",
+  metaTitle:
+    "Trusted Heat Pump Hybrid Water Heater Repair Solutions for Homes in Edmonds, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Edmonds, WA. Private I Plumbing investigates leaks, drainage issues, and heating problems before recommending a fix.",
+    "Keep your hot water system working efficiently with heat pump water heater services in Edmonds, WA. Private I Plumbing provides professional troubleshooting, leak diagnosis, and dependable plumbing repair solutions.",
 };

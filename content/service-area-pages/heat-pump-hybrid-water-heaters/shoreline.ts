@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Shoreline, WA",
+    "Private I Plumbing – Affordable Heat Pump Hybrid Water Heater Repair Solutions in Shoreline, WA",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Shoreline, WA. Private I Plumbing investigates leaks, aging connections, and unreliable hot water before recommending a fix.",
+    "Experiencing hybrid water heater issues in Shoreline, WA? Private I Plumbing investigates leaking connections, blocked condensate drains, inconsistent hot water, and equipment problems to recommend dependable solutions.",
 };

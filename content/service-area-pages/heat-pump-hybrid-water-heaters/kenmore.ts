@@ -179,7 +179,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
-  metaTitle: "Heat-Pump Water Heater Repair | Private I Plumbing Kenmore, WA",
+  metaTitle:
+    "Local Heat Pump Hybrid Water Heater Repair Specialists Serving Kenmore, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Kenmore, WA. Private I Plumbing investigates leaks, faulty connections, and hot water interruptions before recommending a fix.",
+    "Looking for hybrid water heater repair in Kenmore, WA? Private I Plumbing helps homeowners resolve heating failures, leaking connections, blocked condensate drains, and other water heater performance problems.",
 };

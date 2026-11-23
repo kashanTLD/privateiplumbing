@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Issaquah, WA",
+    "Residential Heat Pump Water Heater Diagnosis & Repair in Issaquah, WA – Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Issaquah, WA. Private I Plumbing investigates leaks, drainage concerns, and equipment deterioration before recommending a fix.",
+    "Restore reliable hot water with professional heat pump hybrid water heater services in Issaquah, WA. Private I Plumbing addresses system faults, inconsistent temperatures, drainage concerns, and plumbing connection leaks.",
 };

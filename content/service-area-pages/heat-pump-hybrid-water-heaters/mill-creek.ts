@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Mill Creek, WA",
+    "Residential Hybrid Water Heater Troubleshooting & Repair Specialists – Mill Creek, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Mill Creek, WA. Private I Plumbing investigates leaks, heating problems, and damaged connections before recommending a fix.",
+    "Experiencing hybrid water heater problems in Mill Creek, WA? Private I Plumbing investigates unusual noises, water leaks, heating failures, and drainage issues to find the right solution for your home.",
 };

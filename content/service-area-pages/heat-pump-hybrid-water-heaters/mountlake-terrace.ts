@@ -182,7 +182,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Mountlake Terrace, WA",
+    "Specialized Heat Pump Hybrid Water Heater Repair & System Diagnosis in Mountlake Terrace, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Mountlake Terrace, WA. Private I Plumbing investigates leaks, restricted airflow, and heating problems before recommending a fix.",
+    "Need expert hybrid water heater troubleshooting in Mountlake Terrace, WA? Private I Plumbing examines system performance, electrical supply, plumbing connections, and drainage concerns to recommend practical solutions.",
 };

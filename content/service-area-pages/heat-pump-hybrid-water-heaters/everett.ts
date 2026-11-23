@@ -178,7 +178,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
-  metaTitle: "Heat-Pump Water Heater Repair | Private I Plumbing Everett, WA",
+  metaTitle:
+    "Private I Plumbing | Reliable Hybrid Water Heater Repair & Replacement Services in Everett, WA",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Everett, WA. Private I Plumbing investigates leaks, damaged connections, and declining performance before recommending a fix.",
+    "Searching for dependable water heater services in Everett, WA? Private I Plumbing specializes in hybrid water heater troubleshooting, heating performance issues, plumbing leaks, and replacement solutions.",
 };

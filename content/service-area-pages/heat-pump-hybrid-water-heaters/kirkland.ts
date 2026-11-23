@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Kirkland, WA",
+    "Complete Hybrid Water Heater Troubleshooting by Private I Plumbing in Kirkland, WA",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Kirkland, WA. Private I Plumbing investigates leaks, damaged connections, and inconsistent hot water before recommending a fix.",
+    "Get professional heat pump water heater assistance in Kirkland, WA. Private I Plumbing provides system diagnosis, leak investigation, performance troubleshooting, and practical replacement recommendations.",
 };

@@ -180,7 +180,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Arlington, WA",
+    "Reliable Heat Pump Hybrid Water Heater Repair & Replacement in Arlington, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Arlington, WA. Private I Plumbing investigates leaks, temperature issues, and system failures before recommending a fix.",
+    "Looking for reliable heat pump water heater services in Arlington, WA? Private I Plumbing provides professional hybrid water heater troubleshooting, leak diagnosis, repair, and replacement solutions for dependable hot water.",
 };

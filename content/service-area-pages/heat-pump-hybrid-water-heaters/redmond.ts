@@ -178,7 +178,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
-  metaTitle: "Heat-Pump Water Heater Repair | Private I Plumbing Redmond, WA",
+  metaTitle:
+    "Heat Pump Hybrid Water Heater Repair & Performance Restoration in Redmond, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Redmond, WA. Private I Plumbing investigates leaks, operating faults, and unreliable heating before recommending a fix.",
+    "Looking for expert hybrid water heater repair in Redmond, WA? Private I Plumbing diagnoses poor heating performance, plumbing leaks, condensate drainage issues, and system malfunctions.",
 };

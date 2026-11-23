@@ -183,7 +183,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Mercer Island, WA",
+    "Quality Heat Pump Water Heater Repair & Replacement Solutions in Mercer Island, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement on Mercer Island, WA. Private I Plumbing investigates leaks, declining efficiency, and installation concerns before recommending a fix.",
+    "Looking for professional heat pump hybrid water heater services in Mercer Island, WA? Private I Plumbing offers careful system diagnosis, leak investigation, performance troubleshooting, and replacement recommendations.",
 };

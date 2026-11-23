@@ -178,7 +178,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
-  metaTitle: "Heat-Pump Water Heater Repair | Private I Plumbing Bothell, WA",
+  metaTitle:
+    "Affordable Heat Pump Water Heater Repair by Private I Plumbing in Bothell, WA",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Bothell, WA. Private I Plumbing investigates leaks, drainage concerns, and declining performance before recommending a fix.",
+    "Need professional hybrid water heater services in Bothell, WA? Private I Plumbing helps identify heating problems, water leaks, drainage issues, and system failures with reliable repair and replacement solutions.",
 };

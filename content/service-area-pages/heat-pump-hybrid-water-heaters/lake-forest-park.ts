@@ -181,7 +181,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Lake Forest Park, WA",
+    "Dependable Heat Pump Hybrid Water Heater Repair & Maintenance Solutions in Lake Forest Park, WA | Private I Plumbing",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Lake Forest Park, WA. Private I Plumbing investigates leaks, condensate drainage problems, and heating interruptions before recommending a fix.",
+    "Having trouble with your hybrid water heater in Lake Forest Park, WA? Private I Plumbing examines plumbing connections, condensate drainage, heating performance, and system problems to recommend effective solutions.",
 };

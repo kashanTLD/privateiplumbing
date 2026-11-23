@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Heat-pump / hybrid water heaters nearby",
   backLabel: "← All heat-pump / hybrid water heaters areas",
   metaTitle:
-    "Heat-Pump Water Heater Repair | Private I Plumbing Sammamish, WA",
+    "Residential Hybrid Water Heater Repair & Replacement – Private I Plumbing in Sammamish, WA",
   metaDescription:
-    "Heat-pump/hybrid water heater leak repair and replacement in Sammamish, WA. Private I Plumbing investigates leaks, drainage problems, and equipment failures before recommending a fix.",
+    "Keep your water heating system reliable with professional services in Sammamish, WA. Private I Plumbing investigates hybrid water heater leaks, temperature problems, drainage concerns, and equipment failures.",
 };
