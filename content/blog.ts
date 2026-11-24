@@ -30,6 +30,133 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "what-causes-low-hot-water-pressure-everett-wa-homes",
+    title: "What Causes Low Hot-Water Pressure in Everett, WA Homes?",
+    excerpt:
+      "Sediment, shut-off valves, galvanized pipes, PRVs, clogged fixtures, and dip tubes—common causes of weak hot water in Everett homes.",
+    date: "November 24, 2026",
+    author: "Private I Plumbing",
+    category: "Water Pressure",
+    image: "/images/blog/hot-water-running-out-quickly.jpg",
+    imageAlt:
+      "Hot water plumbing and pressure issues in a residential Everett home",
+    inlineImages: [
+      {
+        src: "/images/blog/hot-water-running-out/08-pressure.jpg",
+        alt: "Water pressure diagnosis for residential hot water lines",
+      },
+      {
+        src: "/images/blog/popping-rumbling/01-flush.jpg",
+        alt: "Flushing sediment from a water heater tank",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
+        alt: "Corroded galvanized pipes that restrict hot water flow",
+      },
+      {
+        src: "/images/blog/article/03-pressure-reducing-valves.jpg",
+        alt: "Pressure reducing valve near a home water service",
+      },
+      {
+        src: "/images/blog/repair-or-replace/09-prv.jpg",
+        alt: "Household pressure regulator inspection",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/02-electric.jpg",
+        alt: "Water heater components related to hot water delivery",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/05-shutoff.jpg",
+        alt: "Water shut-off valve that can restrict hot water supply",
+      },
+      {
+        src: "/images/blog/article/07-main-shutoff.jpg",
+        alt: "Main water shutoff used when diagnosing pressure problems",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/09-inspect.jpg",
+        alt: "Plumbing inspection for low hot-water pressure",
+      },
+      {
+        src: "/images/blog/common-problems/02-water-pressure.jpg",
+        alt: "Residential water pressure testing and troubleshooting",
+      },
+      {
+        src: "/images/blog/popping-rumbling/05-pressure.jpg",
+        alt: "Diagnosing pressure loss in a home plumbing system",
+      },
+    ],
+    lede: "Few things throw a wrench into a morning routine faster than stepping into the shower, turning on the hot tap, and being met with a weak, lukewarm trickle. If your cold water comes out at full force but your hot water barely trickles, you are dealing with a localized hot-water pressure issue. For homeowners in Everett, Washington—from historic properties in Bayside and Riverside to newer developments near Silver Lake—this problem is surprisingly common. Understanding the primary causes of low hot-water pressure, along with local water conditions and home construction factors in Snohomish County, can help you address the issue effectively or know when it’s time to call a professional plumber.",
+    sections: [
+      {
+        heading: "Sediment and Mineral Buildup in the Water Heater",
+        paragraphs: [
+          "The single most common culprit behind lost hot-water pressure is sediment accumulation inside the water heater tank. While Western Washington is known for relatively soft surface water sourced from the Sultan River basin (Spada Lake), minerals, fine sand, and naturally occurring rust still make their way into residential plumbing lines. Over time, as water is continually heated inside your tank, dissolved minerals separate and settle at the bottom.",
+          "**How It Affects Pressure?**",
+          "The sediment layer builds up at the bottom of the tank, eventually reaching the hot water outlet pipe or shutting down cold-water inlet flow. Flakes of calcified scale can break off and travel into your hot-water supply lines, blocking narrow pipes, shut-off valves, and mixing valves.",
+        ],
+      },
+      {
+        heading: "A Partially Closed Hot Water Shut-Off Valve",
+        paragraphs: [
+          "Water heaters are equipped with a shut-off valve located on the cold inlet line and, in some systems, on the hot outlet line. If you recently had home repairs, an HVAC tune-up, or routine plumbing maintenance, a technician or family member may have turned off the valve and forgotten to open it completely. Even a slightly misaligned lever or gate valve can restrict the volume of hot water entering your living spaces, causing a noticeable drop in fixture pressure.",
+        ],
+      },
+      {
+        heading: "Corroded or Aging Pipes (Galvanized Steel)",
+        paragraphs: [
+          "Many older Everett homes built before the late 1970s—particularly in historic neighborhoods like Northwest Everett or Pinehurst—originally used galvanized iron or steel pipes. Galvanized steel reacts with hot water over time, causing internal corrosion (rust) that builds up inside the pipe walls.",
+          '**The "Straw" Effect**',
+          "As rust scales inside the pipe, the interior diameter shrinks. What was once a 3/4-inch pipe can narrow down to the size of a drinking straw, severely choking hot-water delivery while cold lines (which corrode slower) remain relatively functional.",
+        ],
+      },
+      {
+        heading:
+          "Failing Pressure Reducing Valve (PRV) or Pressure Regulator",
+        paragraphs: [
+          "Most homes in Everett have a Pressure Reducing Valve (PRV) installed near the main water shut-off. The City of Everett’s municipal water supply operates at high pressures to move water across varying elevations, and the PRV scales that pressure down to a safe 40 to 60 PSI for household appliances. When a PRV begins to fail, it can restrict overall pressure or cause erratic fluctuations. While a failing PRV often impacts both hot and cold water, the thermal expansion and extra friction in hot water lines often make the drop far more noticeable on the hot side.",
+        ],
+      },
+      {
+        heading: "Clogged Faucet Aerators and Showerheads",
+        paragraphs: [
+          "If low hot-water pressure is isolated to just one room—like your master bathroom shower or kitchen sink—the issue is likely at the fixture level rather than the central heater. Debris and mineral scale dislodged from the water heater often travel down the line and collect directly behind:",
+          "• Faucet aerators (the small mesh screens at the tip of the spout)",
+          "• Showerhead flow restrictors",
+          "• Thermostatic mixing valves behind single-handle shower controls",
+        ],
+      },
+      {
+        heading: "A Damaged Water Heater Dip Tube",
+        paragraphs: [
+          "Tank-style water heaters rely on a plastic pipe called a dip tube to direct incoming cold water straight to the bottom of the tank so it can be heated efficiently. If the dip tube cracks, disintegrates, or breaks away due to age, cold water mixes prematurely at the top of the tank near the hot outlet. Plastic particles from a disintegrating dip tube can also break off and jam your hot water lines, causing both lukewarm water temperatures and a sudden drop in hot-water pressure.",
+        ],
+      },
+      {
+        heading:
+          "How to Troubleshoot Low Hot-Water Pressure? (Step-by-Step)",
+        paragraphs: [
+          "Before scheduling a service call, run through this quick checklist to pinpoint the source:",
+          "• Is the issue at ONE fixture or ALL fixtures?",
+          "• ONE FIXTURE ONLY: Clean the aerator/showerhead or check under-sink shut-off valves.",
+          "• ALL FIXTURES ACROSS THE HOME: Is cold water pressure low too? Check the main water valve or municipal PRV. Is only hot water pressure low? Check the water heater shut-off valve, flush tank sediment, or inspect for pipe corrosion.",
+          "**Test Multiple Taps**",
+          "Check bathroom sinks, kitchen faucets, and tub spouts. If only one fixture has low flow, unscrew the aerator or showerhead and soak it in white vinegar to dissolve debris.",
+          "**Inspect Under-Sink Valves**",
+          "Ensure the local hot-water shut-off valve beneath the affected sink is fully turned counterclockwise.",
+          "**Check the Water Heater**",
+          "Inspect the supply valve above your water heater to confirm it is fully open. Look for visible leaks, rust, or corrosion around the inlet and outlet pipes.",
+        ],
+      },
+    ],
+    closing:
+      "Low hot-water pressure in your Everett home usually stems from sediment buildup, a partially closed valve, aging galvanized pipes, or fixture clogs. Identifying whether the issue affects one tap or your entire house is key. For minor clogs, a quick cleanup works—but for persistent pressure drops or aging water heaters, contact a licensed local plumber to protect your system.",
+    metaTitle:
+      "Causes of Low Hot-Water Pressure in Everett, WA | Private I Plumbing",
+    metaDescription:
+      "Learn why Everett homes lose hot-water pressure—sediment, shut-off valves, galvanized pipes, PRVs, clogged fixtures, and dip tubes—plus a quick troubleshooting checklist.",
+  },
+  {
     slug: "should-everett-wa-homeowners-repair-or-replace-aging-gas-water-heater",
     title:
       "Should Everett, WA Homeowners Repair or Replace an Aging Gas Water Heater?",
