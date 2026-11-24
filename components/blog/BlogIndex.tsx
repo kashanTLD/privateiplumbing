@@ -43,6 +43,8 @@ export function BlogIndex({ posts }: { posts: readonly BlogPost[] }) {
           gsap.utils
             .toArray<HTMLElement>("[data-blog-card]", root.current)
             .forEach((card) => {
+              // immediateRender:false so cards stay visible if ScrollTrigger
+              // never fires (common when the grid is already in view).
               gsap.fromTo(
                 card,
                 { autoAlpha: 0, y: 28 },
@@ -51,10 +53,17 @@ export function BlogIndex({ posts }: { posts: readonly BlogPost[] }) {
                   y: 0,
                   duration: 0.7,
                   ease: "power3.out",
-                  scrollTrigger: { trigger: card, start: "top 88%" },
+                  immediateRender: false,
+                  scrollTrigger: {
+                    trigger: card,
+                    start: "top 92%",
+                    once: true,
+                    toggleActions: "play none none none",
+                  },
                 },
               );
             });
+          ScrollTrigger.refresh();
         },
         root.current ?? undefined,
       );

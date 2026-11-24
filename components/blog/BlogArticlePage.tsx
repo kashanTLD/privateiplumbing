@@ -553,10 +553,17 @@ export function BlogArticlePage({
                   y: 0,
                   duration: 0.65,
                   ease: "power3.out",
-                  scrollTrigger: { trigger: block, start: "top 90%" },
+                  immediateRender: false,
+                  scrollTrigger: {
+                    trigger: block,
+                    start: "top 92%",
+                    once: true,
+                    toggleActions: "play none none none",
+                  },
                 },
               );
             });
+          ScrollTrigger.refresh();
         },
         root.current ?? undefined,
       );
