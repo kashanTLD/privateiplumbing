@@ -30,6 +30,139 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "why-edmonds-wa-electric-water-heater-not-heating-properly",
+    title:
+      "Why Is Your Edmonds, WA Home’s Electric Water Heater Not Heating Properly?",
+    excerpt:
+      "Tripped breakers, failed elements, sediment, thermostats, and dip tubes—common reasons Edmonds electric water heaters stop heating and when to call a plumber.",
+    date: "November 24, 2026",
+    author: "Private I Plumbing",
+    category: "Water Heaters",
+    image: "/images/blog/common-water-heater-problems-washington.jpg",
+    imageAlt:
+      "Electric water heater troubleshooting for Edmonds, WA homeowners",
+    inlineImages: [
+      {
+        src: "/images/blog/hot-water-running-out/02-electric.jpg",
+        alt: "Electric water heater heating elements that can fail",
+      },
+      {
+        src: "/images/blog/before-installing/03-electric.jpg",
+        alt: "Electric water heater equipment in a residential utility room",
+      },
+      {
+        src: "/images/blog/common-problems/05-electric-water-heaters.jpg",
+        alt: "Electric water heater service and diagnosis",
+      },
+      {
+        src: "/images/blog/popping-rumbling/03-electric.jpg",
+        alt: "Electric water heater elements affected by mineral scale",
+      },
+      {
+        src: "/images/blog/popping-rumbling/01-flush.jpg",
+        alt: "Flushing sediment from an electric water heater tank",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/01-flush.jpg",
+        alt: "Water heater flushing to restore heating performance",
+      },
+      {
+        src: "/images/blog/before-installing/09-inspection.jpg",
+        alt: "Professional inspection of a residential water heater",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/09-inspect.jpg",
+        alt: "Plumbing inspection when hot water stops heating properly",
+      },
+      {
+        src: "/images/blog/popping-rumbling/08-leak.jpg",
+        alt: "Checking for leaks around an electric water heater base",
+      },
+      {
+        src: "/images/blog/water-heater-warning-signs.jpg",
+        alt: "Warning signs of electric water heater problems",
+      },
+      {
+        src: "/images/blog/before-installing/10-flushing.jpg",
+        alt: "Maintenance flushing for electric water heater tanks",
+      },
+    ],
+    lede: "Stepping into the shower on a crisp Puget Sound morning only to be greeted by a blast of icy water is every Edmonds homeowner’s nightmare. Electric water heaters are generally reliable appliances, but when yours stops producing hot water—or only gives you a few lukewarm minutes—it can quickly disrupt your daily routine. Living in the Pacific Northwest comes with its own unique home maintenance realities, from seasonal temperature drops to local water profile characteristics. If your Edmonds home’s electric water heater isn't heating properly, here is a breakdown of the most likely culprits and what you can do about them.",
+    sections: [
+      {
+        heading:
+          "A Tripped Circuit Breaker or High-Limit Reset Switch",
+        paragraphs: [
+          "Before assuming the worst, check your electrical panel. Electric water heaters run on high-voltage 240-volt dedicated circuits. A minor power surge in Snohomish County or an temporary overload can trip the breaker.",
+          "**The Fix**",
+          "Locate your home's main electrical panel and check for the double-pole switch labeled \"Water Heater\". If it has flipped off or to the middle position, push it fully off and then turn it back on.",
+          "**High-Limit Reset Switch**",
+          "Electric water heaters also have a built-in safety feature—a red reset button located on the upper thermostat inside the unit’s access panel. If the water gets dangerously hot, this switch trips to cut power.",
+          "**Safety First**",
+          "Always shut off power at the main circuit panel before opening any panel covers on your water heater to avoid electrical shock risks.",
+        ],
+      },
+      {
+        heading: "Failed Heating Elements",
+        paragraphs: [
+          "Standard tank-style electric water heaters utilize two heating elements: an upper element and a lower element. Each plays a specific role in keeping your water hot:",
+          "**Upper Element Failure**",
+          "If the top element burns out, you will typically experience no hot water at all, as it controls the primary heating phase.",
+          "**Lower Element Failure**",
+          "If the lower element fails, you will usually notice lukewarm water or water that runs out very quickly during a single shower.",
+        ],
+      },
+      {
+        heading: "Sediment and Mineral Buildup at the Bottom of the Tank",
+        paragraphs: [
+          "While soft water is common across many areas of Western Washington, local mineral profiles and aging municipal or well water infrastructure can still introduce sediment into your tank over time. As minerals settle at the bottom of the tank, they form an insulating layer of crust over the lower heating element. The element ends up heating the layer of sediment instead of the water, leading to:",
+          "• Insufficient or inconsistent hot water",
+          "• Popping, knocking, or rumbling noises coming from the tank",
+          "• Burned-out lower heating elements due to overheating",
+        ],
+      },
+      {
+        heading: "Thermostat Malfunction or Mismatched Settings",
+        paragraphs: [
+          "Your water heater utilizes upper and lower thermostats to regulate the temperature of the water. If one of the thermostats fails or drifts out of calibration, the heating elements won't receive the signal to turn on.",
+          "**Temperature Settings**",
+          "Ensure both upper and lower thermostats are set to the same temperature—ideally 120°F (49°C). This is the industry sweet spot for preventing scalding, minimizing energy bills, and slowing down mineral buildup.",
+          "**Faulty Units**",
+          "If one thermostat dies, it often breaks the circuit to the heating elements entirely. Replacing a faulty thermostat is a straightforward repair for an experienced professional.",
+        ],
+      },
+      {
+        heading: "Broken or Deteriorated Dip Tube",
+        paragraphs: [
+          "If your water heater stays warm for only a minute or two before turning completely cold, the culprit might not be electrical at all. Inside the tank, a plastic pipe called a dip tube directs incoming cold water directly to the bottom of the tank so the lower element can heat it. If the dip tube cracks or breaks off, incoming cold water mixes directly with the hot water sitting at the top of the tank, diluting your hot water supply as soon as you turn on a faucet.",
+        ],
+      },
+      {
+        heading: "Cold Winters and Incoming Water Temperatures",
+        paragraphs: [
+          "During winter in Western Washington, the temperature of municipal cold water entering your home drops significantly. Your water heater has to work much harder and take longer to elevate incoming water from near-freezing temperatures to 120°F. If your home has a high demand for hot water during winter mornings, your tank may simply struggle to keep up.",
+        ],
+      },
+      {
+        heading: "When to Call a Professional Local Plumber in Edmonds?",
+        paragraphs: [
+          "While resetting a breaker is a simple DIY fix, working with 240-volt electrical circuits and pressurized hot water tanks poses real safety hazards. You should contact a licensed local plumbing contractor in Edmonds if:",
+          "• The circuit breaker trips repeatedly after being reset.",
+          "• You notice water pooling or leaking around the base of the tank.",
+          "• The water heater produces scorching hot water unpredictably.",
+          "• You hear loud popping, cracking, or boiling sounds coming from inside the unit.",
+          "• Your water heater is over 10 to 12 years old and showing continuous performance issues.",
+        ],
+      },
+    ],
+    closing:
+      "A malfunctioning electric water heater can quickly disrupt your Edmonds home’s daily comfort. Whether caused by a tripped circuit breaker, worn-out heating elements, or mineral buildup at the bottom of the tank, pinpointing the issue early saves time and money. Try basic troubleshooting first, but if the problem persists, contact a licensed local Edmonds plumber to safely restore your hot water supply and protect your home’s plumbing system.",
+    metaTitle:
+      "Electric Water Heater Not Heating in Edmonds, WA | Private I Plumbing",
+    metaDescription:
+      "Find out why Edmonds electric water heaters stop heating—breakers, elements, sediment, thermostats, dip tubes, and cold winter inlet temps—and when to call a plumber.",
+  },
+  {
     slug: "why-kenmore-wa-home-takes-so-long-to-get-hot-water",
     title: "Why Does Your Kenmore, WA Home Take So Long to Get Hot Water?",
     excerpt:
