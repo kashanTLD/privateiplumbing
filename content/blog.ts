@@ -30,6 +30,128 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "should-everett-wa-homeowners-repair-or-replace-aging-gas-water-heater",
+    title:
+      "Should Everett, WA Homeowners Repair or Replace an Aging Gas Water Heater?",
+    excerpt:
+      "Age, the 50% repair rule, efficiency, and Snohomish County water conditions—how Everett homeowners can decide repair vs replacement.",
+    date: "November 24, 2026",
+    author: "Private I Plumbing",
+    category: "Water Heaters",
+    image: "/images/blog/repair-or-replace-water-heater.jpg",
+    imageAlt:
+      "Gas water heater repair versus replacement decision for Everett homes",
+    inlineImages: [
+      {
+        src: "/images/blog/repair-or-replace/01-gas-line.jpg",
+        alt: "Gas line connections for a residential water heater",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/03-gas.jpg",
+        alt: "Gas water heater serving a Pacific Northwest home",
+      },
+      {
+        src: "/images/blog/common-problems/01-gas-water-heaters.jpg",
+        alt: "Gas water heater inspection and service in a utility room",
+      },
+      {
+        src: "/images/blog/popping-rumbling/04-gas.jpg",
+        alt: "Gas water heater burner area related to aging unit issues",
+      },
+      {
+        src: "/images/blog/popping-rumbling/01-flush.jpg",
+        alt: "Flushing sediment from a gas water heater tank",
+      },
+      {
+        src: "/images/blog/popping-rumbling/08-leak.jpg",
+        alt: "Water heater leak detection at the base of the tank",
+      },
+      {
+        src: "/images/blog/before-installing/09-inspection.jpg",
+        alt: "Professional inspection before repairing or replacing a water heater",
+      },
+      {
+        src: "/images/blog/arlington-replace/07-emergency.jpg",
+        alt: "Emergency response for a failing residential water heater",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/06-heat-pump.jpg",
+        alt: "High-efficiency water heater upgrade options",
+      },
+      {
+        src: "/images/blog/before-installing/04-heat-pump.jpg",
+        alt: "Modern water heater alternatives for long-term savings",
+      },
+      {
+        src: "/images/blog/water-heater-warning-signs.jpg",
+        alt: "Warning signs that an aging gas water heater needs attention",
+      },
+    ],
+    lede: "Dealing with a failing water heater is never convenient, especially during the chilly, damp Pacific Northwest winters we experience here in Everett, WA. When your gas water heater starts acting up—whether it is rumbling, leaking, or failing to deliver that morning hot shower—you face a crucial decision: should you repair it or replace the entire unit? Choosing between a water heater repair and a brand-new installation depends on several key factors, including the age of your unit, the cost of the fix, your home's energy efficiency goals, and Everett’s local water conditions.",
+    sections: [
+      {
+        heading: "How Old Is Your Gas Water Heater?",
+        paragraphs: [
+          "Age is the single most important factor when deciding whether to repair or replace your appliance.",
+          "**Under 6 Years Old**",
+          "If your water heater is relatively new and still within its manufacturer warranty, a repair is almost always the best route. Most minor issues—such as a faulty thermocouple, a pilot light assembly problem, or a malfunctioning pressure relief valve—are quick fixes.",
+          "**Over 8 to 12 Years Old**",
+          "Standard tank gas water heaters have a typical lifespan of 8 to 12 years. If your unit is reaching or has exceeded this threshold, sinking money into a major repair (like replacing a gas control valve or fixing a leaking tank) is usually a poor investment. Water heaters near the end of their lifecycle are prone to secondary failures down the road.",
+        ],
+      },
+      {
+        heading: "Weighing Repair Costs vs. Replacement Value",
+        paragraphs: [
+          "A good rule of thumb for home plumbing appliances is the 50% Rule: If the cost of the repair is more than 50% of the price of a brand-new water heater—or if the unit is past its halfway point in life—replacement is the smarter financial choice.",
+          "**When to Repair**",
+          "• Faulty thermocouple or pilot assembly",
+          "• Minor igniter or burner issues",
+          "• Anode rod replacement (if the tank itself is still in sound structural condition)",
+          "**When to Replace**",
+          "• Tank leaks or rust perforation (a leaking tank cannot be repaired and requires immediate replacement to prevent catastrophic water damage)",
+          "• Repeated breakdowns over a short period",
+          "• A cracked internal glass lining",
+        ],
+      },
+      {
+        heading:
+          "Energy Efficiency and Long-Term Savings in Everett, WA",
+        paragraphs: [
+          "Everett homeowners face fluctuating utility costs, making energy efficiency a priority. If your aging gas water heater requires frequent servicing, it is likely operating at a lower efficiency level, driving up your monthly gas bills.",
+          "**Upgrading to Modern Standard Tanks**",
+          "Today's standard tank gas water heaters feature improved insulation and more efficient burners, providing immediate energy savings over a 10-to-15-year-old model.",
+          "**Considering Tankless Water Heaters**",
+          "Many Pacific Northwest homeowners are upgrading to tankless gas water heaters. While the upfront installation cost is higher, tankless units heat water on demand, eliminate standby energy losses, provide endless hot water, and often qualify for energy-efficiency rebates or tax credits.",
+        ],
+      },
+      {
+        heading: "Local Factors: Water Quality in Snohomish County",
+        paragraphs: [
+          "The water in Everett and surrounding Snohomish County is generally soft, which is beneficial for plumbing systems compared to hard-water regions. However, sediment and mineral buildup can still accumulate at the bottom of a gas water heater tank over time, especially if annual flushing has been neglected. If sediment buildup has caused overheating, rumbling noises (known as \"kettling\"), or localized tank stress in an older unit, repairs will only offer a temporary band-aid.",
+        ],
+      },
+      {
+        heading: "Making Your Final Decision",
+        paragraphs: [
+          "To recap, you should lean toward a repair if:",
+          "• The unit is under 6 years old.",
+          "• The issue is minor (thermocouple, thermostat, or valve).",
+          "• The repair cost is low and extends the appliance's life significantly.",
+          "You should opt for a replacement if:",
+          "• The water heater is over 10 years old.",
+          "• You notice water pooling around the base of the tank or active rust.",
+          "• You are tired of inconsistent hot water and high monthly energy bills.",
+        ],
+      },
+    ],
+    closing:
+      "For Everett homeowners, the repair-or-replace call usually comes down to age, repair cost, and how reliable you need hot water to be through a Pacific Northwest winter. If your gas water heater is still young and the fix is minor, repair makes sense. If the tank is leaking, repeatedly failing, or past a decade of service, replacement is typically the safer long-term move. A licensed plumber can inspect the unit, check for sediment stress, and give you a clear recommendation before a small problem turns into a flooded utility room.",
+    metaTitle:
+      "Repair or Replace a Gas Water Heater in Everett, WA? | Private I Plumbing",
+    metaDescription:
+      "Use age, the 50% rule, efficiency, and Snohomish County water conditions to decide whether to repair or replace an aging gas water heater in Everett, WA.",
+  },
+  {
     slug: "is-tankless-water-heater-worth-installing-bellevue-wa",
     title:
       "Is a Tankless Water Heater Worth Installing in Your Bellevue, WA Home?",
