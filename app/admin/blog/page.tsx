@@ -44,7 +44,7 @@ export default async function AdminBlogPage() {
   } catch (error) {
     if (isBlobStoreSuspended(error)) {
       storeError =
-        "Vercel Blob store is suspended (Hobby usage limits exceeded). Your managed posts are still in storage (not deleted) but cannot be read or published until the store is active again. Upgrade to Pro, or wait for the Hobby pause window to end (~30 days), then redeploy.";
+        "Vercel Blob store is suspended (Hobby usage limits exceeded). Your managed posts are still in storage (not deleted) but cannot be read or published until the store is active again. Upgrade to Pro, or wait until access resumes (see Vercel Storage), then reload. Workaround while locked: add the post to content/blog.ts and deploy (Path B in docs/BLOG_SCHEDULER.md).";
     } else {
       enqueuePublishDueJobs();
     }
@@ -56,9 +56,9 @@ export default async function AdminBlogPage() {
       posts = await listManagedIndex();
     } catch (error) {
       storeError = isBlobStoreSuspended(error)
-        ? "Vercel Blob store is suspended (Hobby usage limits exceeded). Your managed posts are still in storage (not deleted) but cannot be listed until the store is active again."
+        ? "Vercel Blob store is suspended (Hobby usage limits exceeded). Your managed posts are still in storage (not deleted) but cannot be listed until the store is active again. Workaround: add the post to content/blog.ts and deploy (docs/BLOG_SCHEDULER.md)."
         : error instanceof Error
-          ? error.message
+          ? `${error.message} If Blob is locked (Hobby limits), use Path B: add the post to content/blog.ts and deploy — see docs/BLOG_SCHEDULER.md.`
           : "Failed to load blog index";
     }
   }
