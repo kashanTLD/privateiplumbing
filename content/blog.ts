@@ -30,6 +30,219 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "how-know-bothell-wa-home-needs-whole-house-repiping",
+    title: "How Do You Know If Your Bothell, WA Home Needs Whole-House Repiping?",
+    excerpt:
+      "Frequent leaks, discolored water, low pressure, and rising bills—signs Bothell homeowners should watch for before aging pipes cause major damage.",
+    date: "November 24, 2026",
+    author: "Private I Plumbing",
+    category: "Repiping",
+    image: "/images/blog/plumbing-pipe-failure-arlington.jpg",
+    imageAlt:
+      "Residential piping and whole-house repiping assessment for Bothell homes",
+    inlineImages: [
+      {
+        src: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
+        alt: "Galvanized steel pipes common in older Bothell homes",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/01-copper.jpg",
+        alt: "Copper piping used in residential water distribution",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/06-pex.jpg",
+        alt: "PEX repiping as a modern whole-house upgrade",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
+        alt: "Whole-house repiping work in a residential home",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/04-leak-detect.jpg",
+        alt: "Leak detection for hidden pipe failures behind walls",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/03-water-line.jpg",
+        alt: "Water line leak repair on residential supply piping",
+      },
+      {
+        src: "/images/blog/article/06-copper-pipes.jpg",
+        alt: "Copper pipe installation and repair for home plumbing",
+      },
+      {
+        src: "/images/blog/article/10-pex-repiping.jpg",
+        alt: "PEX repiping routed through walls and crawl spaces",
+      },
+      {
+        src: "/images/blog/repair-or-replace/04-pex.jpg",
+        alt: "Flexible PEX piping for efficient whole-house repiping",
+      },
+      {
+        src: "/images/blog/repair-or-replace/05-galvanized.jpg",
+        alt: "Aging galvanized pipes that often require full replacement",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/05-shutoff.jpg",
+        alt: "Main water shutoff used during a repiping project",
+      },
+    ],
+    lede: "As a homeowner in Bothell, Washington, maintaining your home’s infrastructure is essential to protecting your property value and comfort. While minor plumbing issues like a leaky faucet or a running toilet are easy to fix, aging or deteriorating pipes beneath your floors and inside your walls can lead to major, costly disasters. Whole-house repiping is one of the most significant plumbing upgrades you can make. But how do you know when simple repairs are no longer enough and it’s time to replace your home’s entire piping system? Below, we break down the top signs your Bothell home needs repiping, the common pipe materials found in local homes, and what to expect during the repiping process.",
+    sections: [
+      {
+        heading: "What Are the Key Signs Your Home Needs Whole-House Repiping?",
+        paragraphs: [
+          "If your plumbing system is failing, it usually gives off several warning signs before a catastrophic pipe burst occurs. Keep an eye out for these red flags.",
+        ],
+      },
+      {
+        heading: "Frequent Plumbing Leaks",
+        paragraphs: [
+          "Fixing an occasional leak is normal over the lifespan of a home. However, if you find yourself calling a plumber multiple times a year for pinhole leaks, slab leaks, or pipe joint failure, your pipes have reached the end of their useful life. Patching individual sections of deteriorating pipes only delays the inevitable.",
+        ],
+      },
+      {
+        heading: "Discolored or Foul-Tasting Water",
+        paragraphs: [
+          "Turn on your tap. Is the water coming out brown, yellow, or reddish-brown?",
+          "**Rust and Sedimentation**",
+          "Discolored water—especially when using hot water—is a primary indicator that metal pipes are rusting and corroding from the inside out.",
+          "**Health and Safety Concerns**",
+          "Flaking rust particles and mineral build-up ruin water clarity and can taint drinking water.",
+        ],
+      },
+      {
+        heading: "Persistent Low Water Pressure",
+        paragraphs: [
+          "If your shower head lacks pressure or water slows to a trickle when the washing machine is running, mineral scaling or internal pipe corrosion may be choking your water lines. Over decades, galvanized steel and iron pipes collect heavy mineral deposits that narrow the internal diameter of the pipes, severely restricting water flow.",
+        ],
+      },
+      {
+        heading: "Unexplained Spikes in Water Bills",
+        paragraphs: [
+          "An unexplained increase in your monthly city water bill often points to hidden leaks behind drywall, in crawl spaces, or underground beneath your foundation.",
+        ],
+      },
+      {
+        heading: "Water Damage, Damp Spots, or Mold Growth",
+        paragraphs: [
+          "Visible water stains on ceilings, warped floorboards, damp carpets, or a persistent musty smell near walls usually point to slow, concealed pipe leaks.",
+        ],
+      },
+      {
+        heading:
+          "Common Pipe Materials in Bothell Homes (And Their Lifespans)",
+        paragraphs: [
+          "Bothell features a blend of historic mid-century homes, classic Pacific Northwest split-levels built in the 1970s and 80s, and newer developments. The age of your property often determines the type of piping installed inside your walls.",
+        ],
+        table: {
+          headers: [
+            "Pipe Material",
+            "Common Era",
+            "Expected Lifespan",
+            "Common Failure Points",
+          ],
+          rows: [
+            [
+              "Galvanized Steel",
+              "Pre-1960s",
+              "40–50 Years",
+              "Heavy internal rust, severe mineral build-up, leaks at threaded joints",
+            ],
+            [
+              "Polybutylene (PB)",
+              "1978–1995",
+              "10–15 Years",
+              "Micro-fractures caused by water treatment chemicals leading to sudden bursts",
+            ],
+            [
+              "Copper",
+              "1960s–Present",
+              "50+ Years",
+              "Pinhole leaks caused by acidic soil or high water velocity",
+            ],
+            [
+              "PEX / CPVC",
+              "1990s–Present",
+              "40–50+ Years",
+              "Highly durable; fails primarily due to improper fitting installation",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Note for Local Homeowners",
+        paragraphs: [
+          "If your Bothell home was constructed between the late 1970s and mid-1990s, check if you have Polybutylene (grey plastic) pipes. Polybutylene is notorious for sudden, catastrophic failure, and many insurance providers require full replacement.",
+        ],
+      },
+      {
+        heading:
+          "Why Bothell’s Climate & Local Conditions Impact Your Pipes",
+        paragraphs: [
+          "Plumbing systems in King and Snohomish Counties face specific regional factors.",
+          "**Pacific Northwest Freeze-Thaw Cycles**",
+          "Bothell winters regularly bring freezing temperatures. Older, brittle galvanized or polybutylene pipes in uninsulated crawl spaces or exterior walls are particularly vulnerable to cracking during a cold snap.",
+          "**Corrosive Soil & Soil Settling**",
+          "Moisture-rich soil conditions in Western Washington can accelerate external pipe corrosion and ground movement over time, stressing underground supply lines.",
+        ],
+      },
+      {
+        heading: "Repiping Materials: PEX vs. Copper",
+        paragraphs: [
+          "When undertaking a whole-home repiping project, you generally have two high-quality materials to choose from.",
+        ],
+      },
+      {
+        heading: "PEX (Cross-Linked Polyethylene)",
+        paragraphs: [
+          "PEX is a flexible, highly durable plastic piping option that has become the modern standard for residential repiping. It resists scale build-up, won't pit or corrode over time, and delivers clean water quietly throughout your home. PEX provides a long-lasting, dependable solution for modernizing aging plumbing systems efficiently.",
+          "**Flexible**",
+          "One of PEX’s greatest advantages is its remarkable flexibility. Unlike rigid copper or steel pipes, PEX can bend easily around corners and through structural framing. This eliminates the need for excess elbow fittings, reducing potential leak points while making installation significantly faster. Plumbers can fish it through existing walls, minimizing drywall damage and lowering overall restoration costs.",
+          "**Freeze-Resistant**",
+          "In regions like Bothell where winter temperatures drop below freezing, PEX offers superior freeze resistance compared to traditional metal pipes. Because PEX is slightly elastic, it expands to accommodate expanding ice before contracting back to its original shape. This unique flexibility significantly reduces the risk of disastrous pipe bursts during unexpected cold snaps, protecting your home from winter water damage.",
+          "**Cost-Effective**",
+          "PEX is one of the most budget-friendly materials available for whole-house repiping projects. The raw material costs are substantially lower than copper, and its flexible nature allows for a much quicker installation process. Faster labor times mean significantly reduced overall project expenses, giving homeowners a top-tier, long-lasting plumbing upgrade without straining their budget or sacrificing reliability and quality.",
+        ],
+      },
+      {
+        heading: "Copper",
+        paragraphs: [
+          "Copper remains a classic, high-performance material widely used in residential and commercial plumbing systems. Renowned for its natural strength, corrosion resistance, and inherent antimicrobial properties, copper piping reliably delivers clean drinking water while withstanding extreme pressures. It offers homeowners a proven, durable solution that stands the test of time.",
+          "**Time-Tested**",
+          "Copper has been the gold standard in residential plumbing for over half a century, earning an unmatched reputation for long-term reliability. Its proven track record spans decades of consistent performance across millions of homes. Homeowners choose copper because it offers complete peace of mind, known to easily last 50 years or more without deteriorating, leaking, or degrading water quality.",
+          "**UV & Heat Tolerant**",
+          "Unlike synthetic plastic piping that breaks down under direct sunlight, copper boasts exceptional UV and heat resistance. It retains structural integrity under extreme thermal conditions, making it the ideal choice for exposed outdoor pipe runs, hot water supply lines, and high-temperature boiler connections. Copper will not crack, warp, or degrade when exposed to prolonged sunlight or high heat.",
+          "**Higher Investment**",
+          "While copper piping requires a higher initial financial outlay compared to plastic alternatives, its long-term value is undeniable. Premium raw material costs and skilled labor requirements increase upfront expenses, but copper’s exceptional longevity, durability, and potential to boost home resale value make it a worthwhile investment for property owners seeking long-lasting performance and reliable quality for their plumbing.",
+        ],
+      },
+      {
+        heading: "What to Expect During a Whole-House Repiping Project?",
+        paragraphs: [
+          "Repiping your home sounds like a daunting process, but experienced plumbing professionals work systematically to minimize disruptions.",
+          "**Initial Inspection & Assessment**",
+          "A licensed plumber inspects your current piping, maps out the layout, and provides a clear project scope and quote.",
+          "**System Design & Permitting**",
+          "The team acquires necessary permits from the City of Bothell or county authorities to ensure compliance with local building codes.",
+          "**Protection & Preparation**",
+          "Floors, furniture, and work areas are covered to protect your living space.",
+          "**Pipe Installation**",
+          "New PEX or copper lines are routed through walls, ceilings, and crawl spaces.",
+          "**Connection & Testing**",
+          "The new system is tied into the main water line, pressure-tested for leaks, and inspected by local officials.",
+          "**Drywall Patching & Cleanup**",
+          "Wall cutouts are patched and restored, leaving your home clean and fully functional.",
+        ],
+      },
+    ],
+    closing:
+      "Upgrading your Bothell home’s plumbing system with a whole-house repiping project protects your property from catastrophic water damage while restoring water pressure and quality. If your pipes are aging or failing, don't wait for a costly leak. Contact a trusted local plumber today to schedule your expert inspection and quote!",
+    metaTitle:
+      "Whole-House Repiping Signs for Bothell, WA Homes | Private I Plumbing",
+    metaDescription:
+      "Learn the warning signs Bothell homeowners should watch for—frequent leaks, discolored water, low pressure, and more—and what to expect from whole-house repiping.",
+  },
+  {
     slug: "how-bellevue-wa-homeowners-prevent-water-heater-breakdowns",
     title:
       "How Can Bellevue, WA Homeowners Prevent Unexpected Water Heater Breakdowns?",
