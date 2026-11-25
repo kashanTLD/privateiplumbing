@@ -30,6 +30,97 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "underground-water-line-repair-mercer-island-wa-detect-hidden-leaks",
+    title:
+      "Underground Water Line Repair in Mercer Island, WA: How to Detect Hidden Plumbing Leaks?",
+    excerpt:
+      "Meter tests, shutoff checks, and property inspection steps—how Mercer Island homeowners can detect hidden underground water line leaks.",
+    date: "November 25, 2026",
+    author: "Private I Plumbing",
+    category: "Water Service",
+    image: "/images/blog/article/05-water-line-leak.jpg",
+    imageAlt:
+      "Underground water line leak detection for Mercer Island, WA homes",
+    inlineImages: [
+      {
+        src: "/images/blog/pipe-failure-arlington/03-water-line.jpg",
+        alt: "Residential underground water service line inspection",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/04-leak-detect.jpg",
+        alt: "Professional leak detection for buried water lines",
+      },
+      {
+        src: "/images/blog/common-problems/02-water-pressure.jpg",
+        alt: "Whole-house water pressure loss from an underground leak",
+      },
+      {
+        src: "/images/blog/article/07-main-shutoff.jpg",
+        alt: "Main water shutoff used during underground line diagnosis",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/05-shutoff.jpg",
+        alt: "Service shutoff near the meter during water line work",
+      },
+      {
+        src: "/images/blog/repair-or-replace/11-water-service.jpg",
+        alt: "Water service line repair and replacement planning",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
+        alt: "Corroded aging pipes that fail underground",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/06-pex.jpg",
+        alt: "Modern piping materials for underground water line replacement",
+      },
+      {
+        src: "/images/blog/before-installing/09-inspection.jpg",
+        alt: "Professional assessment before underground water line repair",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
+        alt: "Full underground water line replacement for residential homes",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/01-copper.jpg",
+        alt: "Copper water service piping evaluation",
+      },
+    ],
+    lede: "Underground water line leaks can remain unnoticed for weeks or even months, wasting water, increasing utility bills, and potentially damaging your property. Unlike visible plumbing leaks, underground pipe damage occurs beneath lawns, driveways, walkways, or other surfaces, making it difficult for homeowners to identify the exact source. Homeowners who need underground water line repair in Mercer Island, WA, should look for warning signs such as unexplained increases in water bills, reduced water pressure, unusually wet landscaping, and running water sounds when plumbing fixtures are turned off.",
+    sections: [
+      {
+        heading: "What Is an Underground Water Line Leak?",
+        paragraphs: [
+          "An underground water line leak occurs when a buried water supply pipe develops a crack, hole, damaged connection, or structural failure that allows water to escape into the surrounding soil. Your residential water service line typically carries water from the public water distribution system to your home. Because this pipe is buried underground, damage may develop without producing immediately visible symptoms. Depending on the location and severity of the leak, escaping water can saturate the soil, undermine paved surfaces, affect water pressure, and contribute to foundation-related problems. Professional underground leak detection helps identify the damaged section before unnecessary excavation begins.",
+        ],
+      },
+      {
+        heading:
+          "How to Detect a Hidden Underground Water Leak at Home?",
+        paragraphs: [
+          "Homeowners can perform several basic checks before scheduling professional underground water line leak detection in Mercer Island, WA. These steps may help confirm whether unexplained water loss is occurring.",
+          "**Step 1: Turn Off All Water-Using Fixtures**",
+          "Make sure faucets, showers, washing machines, dishwashers, irrigation systems, and other water-consuming equipment are not operating. Automatic water-using devices should also be considered when performing this test.",
+          "**Step 2: Check Your Water Meter**",
+          "Locate your water meter and record the current reading. If the meter has a leak indicator, observe whether it moves while no water is being used.",
+          "**Step 3: Wait and Compare the Readings**",
+          "Avoid using water for approximately 30 to 60 minutes. Check the meter again and compare the new reading with your original measurement. A change in the reading may indicate an active plumbing leak.",
+          "**Step 4: Check the Main House Shutoff Valve**",
+          "If your home's main water shutoff valve is accessible and functioning properly, close it and observe the water meter again. If the meter continues registering water consumption, the leak may be located between the meter and the house shutoff valve, assuming no other active water connections exist along that section.",
+          "**Step 5: Inspect Your Property**",
+          "Look for damp soil, unusual vegetation growth, sinking ground, standing water, or unexplained moisture near the suspected water line route.",
+        ],
+      },
+    ],
+    closing:
+      "Detecting hidden underground plumbing leaks early is essential for protecting your property, controlling water expenses, and maintaining a dependable residential water supply. Warning signs such as rising utility bills, saturated soil, reduced water pressure, and unexplained water meter activity should never be overlooked. If you suspect an underground water line leak in Mercer Island, WA, Private I Plumbing can help investigate the problem and determine an appropriate repair or replacement solution. Identifying the cause today can help prevent a more complicated plumbing failure tomorrow.",
+    metaTitle:
+      "Underground Water Line Repair in Mercer Island, WA | Private I Plumbing",
+    metaDescription:
+      "How Mercer Island homeowners can detect hidden underground water line leaks—meter tests, shutoff checks, property signs, and when to call for repair.",
+  },
+  {
     slug: "50-gallon-water-heater-replacement-kirkland-wa-costs-benefits-guide",
     title:
       "50 Gallon Water Heater Replacement in Kirkland, WA: Costs, Benefits, and Installation Guide",
