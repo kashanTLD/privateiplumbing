@@ -30,6 +30,131 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "warning-signs-home-needs-complete-pex-a-repiping-service",
+    title:
+      "What Are the Warning Signs That Your Home Needs a Complete PEX-A Repiping Service?",
+    excerpt:
+      "Recurring leaks, discolored water, low pressure, and outdated pipe materials—clear signs it’s time for whole-house PEX-A repiping instead of more patches.",
+    date: "November 25, 2026",
+    author: "Private I Plumbing",
+    category: "Repiping",
+    image: "/images/blog/plumbing-pipe-failure-arlington.jpg",
+    imageAlt:
+      "Residential plumbing pipes that may need complete PEX-A repiping",
+    inlineImages: [
+      {
+        src: "/images/blog/pipe-failure-arlington/06-pex.jpg",
+        alt: "PEX-A piping used for whole-house repiping",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
+        alt: "Whole-house PEX-A repiping project in a residential home",
+      },
+      {
+        src: "/images/blog/repair-or-replace/04-pex.jpg",
+        alt: "Flexible PEX-A lines routed through framing",
+      },
+      {
+        src: "/images/blog/article/10-pex-repiping.jpg",
+        alt: "PEX-A repiping installation for updated water lines",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
+        alt: "Corroded galvanized steel pipes needing replacement",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/01-copper.jpg",
+        alt: "Aging copper pipes with pinhole leak risk",
+      },
+      {
+        src: "/images/blog/repair-or-replace/05-galvanized.jpg",
+        alt: "Galvanized pipe corrosion common in older homes",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/04-leak-detect.jpg",
+        alt: "Leak detection for hidden plumbing failures",
+      },
+      {
+        src: "/images/blog/article/06-copper-pipes.jpg",
+        alt: "Copper plumbing that may need PEX-A replacement",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/03-water-line.jpg",
+        alt: "Water line issues that lead to whole-house repiping",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/05-shutoff.jpg",
+        alt: "Main water shutoff used during a repiping project",
+      },
+    ],
+    lede: "Your home’s plumbing system operates behind walls and beneath floors, making it easy to overlook until something goes wrong. While minor issues like a dripping faucet only require a quick repair, systemic pipe failure demands a comprehensive solution. Knowing when to stop patching old lines and invest in a complete PEX-A repiping service can save you from catastrophic water damage, mold growth, and sky-high utility bills. Below are the clearest indicators that your residential plumbing system has reached the end of its lifespan.",
+    sections: [
+      {
+        heading: "Frequent or Recurring Pipe Leaks",
+        paragraphs: [
+          "One isolated leak might be an accident, but multiple leaks across different rooms indicate widespread deterioration. If you are calling a plumber every few months to patch pinhole leaks in copper pipes or replace cracked joints, your entire system is likely compromised. Continuing to pay for temporary spot repairs quickly adds up, making whole-house repiping the more cost-effective long-term choice.",
+        ],
+      },
+      {
+        heading: "Discolored, Rusty, or Foul-Tasting Water",
+        paragraphs: [
+          "Turn on your cold water tap after the plumbing has sat unused overnight. If the water comes out yellow, brown, or reddish, your pipes are corroding from the inside out. Galvanized steel pipes are notorious for internal rust buildup, which flakes off into your drinking water. Beyond staining your laundry and porcelain fixtures, corroded pipes introduce metallic tastes, unpleasant odors, and potential contaminants into your household water supply.",
+        ],
+      },
+      {
+        heading: "Noticeable Drops in Water Pressure",
+        paragraphs: [
+          "Weak water flow from your showerheads and faucets is a classic symptom of aging pipes. Over decades, mineral deposits, scale, and rust accumulate along the interior walls of metal pipes, severely restricting water volume. If cleaning your faucet aerators does not restore pressure—and the issue affects multiple fixtures simultaneously—internal pipe constriction is the likely culprit.",
+        ],
+      },
+      {
+        heading: "Outdated Plumbing Materials",
+        paragraphs: [
+          "The age of your home and the material of its original pipes play a major role in deciding when to repipe. Certain legacy materials have known failure rates and safety concerns.",
+          "**Galvanized Steel**",
+          "Installed heavily before the 1960s, galvanized steel pipes feature a protective zinc coating that gradually erodes over time. Once compromised, the underlying steel rusts from the inside out, restricting water flow, causing severe pressure drops, and contaminating tap water with brown discoloration. After 40 to 50 years, these aging lines become prone to sudden bursts and require full replacement.",
+          "**Polybutylene**",
+          "Used widely between 1978 and 1995, polybutylene gray plastic pipes were once praised as an affordable alternative to copper. However, oxidants like chlorine in public water supplies react negatively with the material, causing the pipes to flake internally and become dangerously brittle. Because they fracture unexpectedly from the inside, polybutylene systems carry an extreme risk of catastrophic flooding.",
+          "**Aging Copper**",
+          "Although copper is renowned for durability, it is not immune to wear. Over 50 years of continuous use, slightly acidic water, high water velocity, and natural electrolysis slowly thin the pipe walls from within. This gradual deterioration eventually triggers recurring pinhole leaks, greenish-blue corrosion buildup, and hidden moisture damage behind drywall, signaling the need for modern PEX-A repiping.",
+        ],
+      },
+      {
+        heading: "Visible Corrosion, Flaking, or Water Stains",
+        paragraphs: [
+          "Take a flashlight and inspect exposed pipes in your basement, crawlspace, utility room, or under sinks. Look for greenish-blue oxidation on copper, bumpy rust blisters on steel, or moisture buildup along pipe joints. Additionally, unexplained damp spots, peeling paint, or yellow water stains on your drywall and ceilings point to hidden leaks behind the walls.",
+        ],
+      },
+      {
+        heading: "Extreme Temperature Fluctuations",
+        paragraphs: [
+          "If flushing a toilet or running the washing machine causes someone in the shower to get scalded by hot water, your supply lines are struggling to maintain balanced pressure. Narrowed, corroded pipes cannot deliver consistent cold water volume when multiple appliances draw water at the same time.",
+        ],
+      },
+      {
+        heading:
+          "Why Homeowners Choose PEX-A for Whole-House Repiping?",
+        paragraphs: [
+          "When replacing an entire plumbing network, PEX-A (cross-linked polyethylene) has become the gold standard for modern residential repiping. Compared to traditional copper or rigid PVC, PEX-A offers distinct advantages:",
+          "**Superior Flexibility**",
+          "PEX-A bends smoothly around corners, reducing the need for elbows and fittings—which means fewer potential leak points behind your walls.",
+          "**Freeze Resistance**",
+          "Unlike rigid metal or PVC pipes that split when water freezes, PEX-A expands to accommodate ice formation and contracts back to its original shape once thawed.",
+          "**Corrosion and Scale Immunity**",
+          "Plastic cross-linked tubing will never rust, pit, or accumulate mineral scale, ensuring clean water and consistent pressure for decades.",
+          "**Faster Installation**",
+          "Because PEX-A requires fewer joints and cuts, plumbers can complete a whole-house repipe in a fraction of the time it takes to install copper, minimizing drywall disruption.",
+        ],
+      },
+    ],
+    closing:
+      "Recognizing plumbing warning signs early protects your property from costly water damage, mold growth, and ongoing repair bills. If your home suffers from discolored water, low pressure, or recurring leaks, patching outdated pipes is only a temporary fix. Investing in a complete PEX-A repiping service restores clean water flow, prevents unexpected bursts, and delivers long-term reliability. Schedule a professional inspection today to secure your home’s plumbing for decades ahead.",
+    metaTitle:
+      "Warning Signs You Need PEX-A Repiping | Private I Plumbing",
+    metaDescription:
+      "Learn the warning signs your home needs complete PEX-A repiping—recurring leaks, rusty water, low pressure, outdated pipe materials, stains, and temperature swings.",
+  },
+  {
     slug: "how-often-should-you-flush-water-heater-prevent-sediment",
     title:
       "How Often Should You Flush a Water Heater to Prevent Sediment Buildup?",
