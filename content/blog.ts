@@ -30,6 +30,206 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "main-water-line-replacement-marysville-wa-repair-or-replace",
+    title:
+      "Main Water Line Replacement in Marysville, WA: Repair or Replace Your Damaged Water Line?",
+    excerpt:
+      "Bill spikes, soggy yards, pressure loss, rusty water, and meter movement—when Marysville homes should repair vs replace the main water line.",
+    date: "November 25, 2026",
+    author: "Private I Plumbing",
+    category: "Water Service",
+    image: "/images/blog/repair-or-replace/11-water-service.jpg",
+    imageAlt:
+      "Main water line repair or replacement for Marysville, WA homes",
+    inlineImages: [
+      {
+        src: "/images/blog/pipe-failure-arlington/03-water-line.jpg",
+        alt: "Residential water service line inspection and repair",
+      },
+      {
+        src: "/images/blog/article/05-water-line-leak.jpg",
+        alt: "Underground water line leak affecting a residential yard",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/04-leak-detect.jpg",
+        alt: "Leak detection for main water line problems",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
+        alt: "Aging galvanized water service pipes",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/06-pex.jpg",
+        alt: "Modern PEX water line replacement materials",
+      },
+      {
+        src: "/images/blog/common-problems/02-water-pressure.jpg",
+        alt: "Whole-house water pressure loss from a failing main line",
+      },
+      {
+        src: "/images/blog/article/07-main-shutoff.jpg",
+        alt: "Main water shutoff during service line replacement",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/05-shutoff.jpg",
+        alt: "Service shutoff used during water line work",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
+        alt: "Full water line replacement for aging residential systems",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/01-copper.jpg",
+        alt: "Copper water service piping evaluation",
+      },
+      {
+        src: "/images/blog/before-installing/09-inspection.jpg",
+        alt: "Professional inspection before main water line replacement",
+      },
+    ],
+    lede: "A damaged main water line disrupts everything in your home, from morning showers to laundry and drinking water. When a leak or drop in water pressure strikes, homeowners in Marysville face an immediate question: should you pay for a targeted spot repair, or is it time for a full main water line replacement in Marysville, WA? Making the right call depends on your pipe material, the extent of the damage, and local Pacific Northwest soil conditions. Here is how to recognize a failing water line and decide between repairing or replacing it.",
+    sections: [
+      {
+        heading: "5 Warning Signs Your Main Water Line Is Damaged",
+        paragraphs: [
+          "Because your main water line runs underground from the city meter to your home, early leaks often go unnoticed until they cause property damage. Watch for these common red flags:",
+        ],
+      },
+      {
+        heading: "Unexplained Spike in Water Bills",
+        paragraphs: [
+          "A sudden jump in your monthly water bill without any changes in household usage is often the first sign of a hidden underground leak. Even a tiny crack in your main water line can waste hundreds of gallons daily. Comparing recent bills helps catch these silent leaks early before they cause costly property damage or high utility charges.",
+        ],
+      },
+      {
+        heading: "Soggy Patches or Sinkholes in the Yard",
+        paragraphs: [
+          "Pooling water, muddy spots, or unusually green strips of grass during dry weather strongly suggest water is escaping beneath your lawn. Over time, pressurized water washes away surrounding soil, creating dangerous sinkholes or uneven ground along your pipe's path. Addressing these wet areas quickly protects your landscaping, driveway, and home foundation from serious erosion.",
+        ],
+      },
+      {
+        heading: "Sudden Drop in Water Pressure",
+        paragraphs: [
+          "When every faucet, toilet, and showerhead in your home loses water pressure simultaneously, the problem usually stems from your main supply line rather than an indoor fixture. Cracks, severe pipe corrosion, or intruding tree roots restrict water flow before it even reaches your house. Calling a plumber promptly restores normal flow and prevents a complete line rupture.",
+        ],
+      },
+      {
+        heading: "Discolored or Rusty Water",
+        paragraphs: [
+          "Brown, yellow, or cloudy water flowing from your cold taps signals trouble inside your supply line. Aging galvanized steel pipes corrode from the inside out, releasing rust flakes into your drinking water. Cracked underground lines also allow dirt and sediment to enter, making prompt inspection essential for safe household water.",
+        ],
+      },
+      {
+        heading: "Spinning Water Meter When Taps Are Off",
+        paragraphs: [
+          "You can confirm a hidden main line leak using your home's water meter. Shut off all indoor faucets, appliances, and outdoor hoses, then check the meter dial. If the small leak indicator triangle or numbers continue moving, pressurized water is actively escaping underground and requires immediate professional repair.",
+        ],
+      },
+      {
+        heading: "Why Marysville Homes Face Unique Water Line Stress?",
+        paragraphs: [
+          "Local environmental factors in Snohomish County play a major role in how long underground plumbing lasts. Marysville experiences heavy seasonal rainfall, shifting wet soils, and widespread mature tree growth—especially in established neighborhoods near downtown and along State Avenue. Tree roots naturally seek out moisture and can wrap around or crack aging pipes. Additionally, many older homes in the Marysville area were originally plumbed with galvanized steel pipes, which corrode from the inside out after 40 to 50 years. Ground movement during wet winters further stresses rigid, aging joints until they finally give way.",
+        ],
+      },
+      {
+        heading: "When to Repair Your Main Water Line?",
+        paragraphs: [
+          "A spot repair is often the fastest and most budget-friendly solution when the damage is isolated and the rest of the pipe is in solid condition. Consider a repair if:",
+        ],
+      },
+      {
+        heading: "The Pipe Is Relatively New",
+        paragraphs: [
+          "If your home has modern copper, PEX, or HDPE water lines installed within the last 15 to 20 years, the pipe material itself likely remains strong and reliable. Damage in newer systems usually stems from isolated external events, such as accidental digging or shifting rocks. Replacing just the damaged section restores full performance without wasting money on unnecessary upgrades.",
+        ],
+      },
+      {
+        heading: "This Is Your First Leak",
+        paragraphs: [
+          "A single leak on an otherwise healthy main water line rarely justifies the expense of a complete replacement. When plumbing systems experience their first isolated failure, targeted patching or coupling resolves the immediate issue effectively. Unless an inspection reveals widespread corrosion or structural weakness, a professional repair keeps your water flowing reliably for many more years.",
+        ],
+      },
+      {
+        heading: "The Damage Is Easy to Access",
+        paragraphs: [
+          "When a leak occurs near your main shut-off valve, close to the meter box, or beneath an open section of grass, plumbers can reach the pipe quickly without heavy excavation. Straightforward access keeps labor hours, digging costs, and yard restoration minimal, making a localized spot repair a fast, practical, and budget-friendly choice for Marysville homeowners.",
+        ],
+      },
+      {
+        heading:
+          "When Main Water Line Replacement Is the Smarter Investment?",
+        paragraphs: [
+          "Patching an aging, deteriorating pipe often leads to a cycle of repeated emergency calls. Full replacement makes more financial and practical sense in these scenarios:",
+        ],
+      },
+      {
+        heading: "You Have Galvanized Steel or Lead Pipes",
+        paragraphs: [
+          "Older Marysville homes often rely on aging galvanized steel or lead supply lines that deteriorate over time. Galvanized pipes rust from the inside out, severely restricting water pressure and discoloring tap water, while lead poses serious health risks. Full replacement upgrades your system to modern PEX or copper, protecting your family's health and restoring strong, clean water flow.",
+        ],
+      },
+      {
+        heading: "Repeated Leaks Are Occurring",
+        paragraphs: [
+          "If you have already paid for one or two main line repairs in recent years, your pipe is signaling system-wide failure. Patching a single weak spot simply shifts water pressure to the next fragile section, leading to endless emergency plumbing bills. Investing in a full replacement ends the repair cycle and delivers decades of dependable, leak-free performance.",
+        ],
+      },
+      {
+        heading: "Widespread Corrosion or Root Intrusion",
+        paragraphs: [
+          "When tree roots wrap around and crush underground pipes or widespread corrosion weakens long stretches of metal, spot repairs cannot hold. Compromised pipe walls will continue cracking under normal water pressure and shifting Snohomish County soils. Replacing the entire line eliminates structural vulnerabilities and prevents sudden, catastrophic yard flooding or foundation water damage.",
+        ],
+      },
+      {
+        heading: "You Are Remodeling or Upgrading",
+        paragraphs: [
+          "Major home renovations or bathroom additions increase your household's daily water demand. Upgrading an undersized, aging main line during construction ensures consistent pressure across modern fixtures and appliances. Combining water line replacement with active remodeling also saves money on excavation and site restoration costs later.",
+        ],
+      },
+      {
+        heading: "Repair vs. Replace: Quick Comparison",
+        paragraphs: [
+          "Use this side-by-side view to weigh a spot repair against a full main water line replacement.",
+        ],
+        table: {
+          headers: [
+            "Factor",
+            "Spot Water Line Repair",
+            "Full Water Line Replacement",
+          ],
+          rows: [
+            [
+              "Upfront Cost",
+              "Lower ($350–$1,700 average)",
+              "Higher ($1,500–$5,000+ depending on length)",
+            ],
+            [
+              "Best For",
+              "Newer pipes with isolated physical damage",
+              "Pipes 40+ years old, galvanized steel, or repeat leaks",
+            ],
+            [
+              "Long-Term Reliability",
+              "Fixes current leak; other weak spots may fail later",
+              "30–50+ years of worry-free service",
+            ],
+            [
+              "Yard Disruption",
+              "Minimal, single small excavation point",
+              "Minimal with trenchless pull-through; moderate with open trench",
+            ],
+          ],
+        },
+      },
+    ],
+    closing:
+      "Deciding between a quick repair and a full main water line replacement in Marysville, WA comes down to your pipe's age, condition, and repair history. While isolated leaks on newer lines respond well to targeted fixes, aging or corroded pipes demand complete replacement to protect your property and water pressure. Schedule a professional inspection today to get an accurate diagnosis and lasting solution for your home.",
+    metaTitle:
+      "Main Water Line Replacement in Marysville, WA | Private I Plumbing",
+    metaDescription:
+      "Repair or replace? Warning signs, Marysville-specific pipe stress, and a cost comparison for damaged main water lines.",
+  },
+  {
     slug: "water-heater-replacement-near-me-lake-forest-park-wa-choose-plumber",
     title:
       "Water Heater Replacement Near Me in Lake Forest Park, WA: How to Choose the Right Plumber?",
