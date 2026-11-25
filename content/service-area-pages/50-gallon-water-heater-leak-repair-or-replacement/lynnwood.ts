@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Lynnwood, WA | Private I Plumbing",
+    "Compare Expert 50 Gallon Water Heater Leak Repair & Replacement Services in Lynnwood, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Lynnwood, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Get your leaking 50 gallon water heater checked in Lynnwood. Private I Plumbing offers professional leak assessment, repair solutions and complete tank replacement services. Contact us!",
 };

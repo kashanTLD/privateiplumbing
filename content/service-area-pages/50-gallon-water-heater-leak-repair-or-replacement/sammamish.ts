@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Sammamish, WA | Private I Plumbing",
+    "Request Expert 50 Gallon Water Heater Leak Repair & Professional Replacement in Sammamish, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Sammamish, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Get dependable plumbing assistance for a leaking 50 gallon water heater in Sammamish. Private I Plumbing provides tank assessment, repair solutions and replacement services.",
 };

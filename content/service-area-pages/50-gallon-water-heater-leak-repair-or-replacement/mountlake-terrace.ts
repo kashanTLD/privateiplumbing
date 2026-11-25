@@ -180,7 +180,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Mountlake Terrace, WA | Private I Plumbing",
+    "Get Professional 50 Gallon Water Heater Leak Diagnosis & Replacement in Mountlake Terrace, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Mountlake Terrace, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Water heater leaking in Mountlake Terrace? Arrange a professional 50 gallon tank inspection and discover suitable repair or replacement options with Private I Plumbing.",
 };

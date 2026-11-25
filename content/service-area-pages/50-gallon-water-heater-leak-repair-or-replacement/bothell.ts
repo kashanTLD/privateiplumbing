@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Bothell, WA | Private I Plumbing",
+    "Get Fast 50 Gallon Water Heater Leak Repair and Tank Replacement Services in Bothell, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Bothell, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Restore your hot water with expert 50 gallon water heater leak repair in Bothell. Choose Private I Plumbing for tank troubleshooting, replacement options and professional installation.",
 };

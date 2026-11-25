@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Everett, WA | Private I Plumbing",
+    "Schedule Emergency 50 Gallon Water Heater Leak Repair & Replacement in Everett, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Everett, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Don't ignore a leaking water heater in Everett. Arrange expert 50 gallon tank inspection, leak repair and replacement services through Private I Plumbing. Contact our team today!",
 };

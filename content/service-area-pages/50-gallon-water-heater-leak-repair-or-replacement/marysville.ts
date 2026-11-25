@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Marysville, WA | Private I Plumbing",
+    "Call Skilled Plumbers for 50 Gallon Water Heater Leak Repair in Marysville, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Marysville, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Need dependable water heater help in Marysville? Arrange expert 50 gallon tank inspection, leakage troubleshooting and replacement recommendations with Private I Plumbing.",
 };

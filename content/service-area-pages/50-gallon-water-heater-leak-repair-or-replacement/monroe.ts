@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Monroe, WA | Private I Plumbing",
+    "Explore Affordable 50 Gallon Water Heater Leak Repair & Replacement in Monroe, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Monroe, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Dealing with a leaking water heater in Monroe? Find professional 50 gallon tank inspection, repair and replacement solutions through Private I Plumbing. Request an appointment today!",
 };

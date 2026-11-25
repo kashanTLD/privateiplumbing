@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Mercer Island, WA | Private I Plumbing",
+    "Arrange Expert 50 Gallon Water Heater Leak Repair & Tank Replacement in Mercer Island, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Mercer Island, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Resolve water heater leakage concerns in Mercer Island with professional 50 gallon tank repair and replacement services. Contact Private I Plumbing to arrange an inspection!",
 };

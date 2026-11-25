@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Mill Creek, WA | Private I Plumbing",
+    "Experience Professional 50 Gallon Water Heater Leak Repair Services in Mill Creek, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Mill Creek, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Keep your hot water system dependable in Mill Creek. Get 50 gallon water heater leak diagnosis, repair guidance and replacement options from Private I Plumbing.",
 };

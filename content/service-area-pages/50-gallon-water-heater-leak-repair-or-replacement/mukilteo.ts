@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Mukilteo, WA | Private I Plumbing",
+    "Book Specialized 50 Gallon Water Heater Leak Repair & Installation in Mukilteo, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Mukilteo, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Restore your water heater's performance in Mukilteo. Request 50 gallon tank leak inspection, professional repairs and replacement installation from Private I Plumbing.",
 };

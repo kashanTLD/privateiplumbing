@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Edmonds, WA | Private I Plumbing",
+    "Choose Trusted Plumbers for 50 Gallon Water Heater Leak Repair in Edmonds, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Edmonds, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Is your 50 gallon water heater leaking in Edmonds? Request professional plumbing assistance for leak assessment, repair recommendations and dependable tank replacement from Private I Plumbing.",
 };

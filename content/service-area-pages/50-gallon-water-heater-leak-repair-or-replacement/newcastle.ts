@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Newcastle, WA | Private I Plumbing",
+    "Choose Affordable 50 Gallon Water Heater Leak Repair & Tank Replacement in Newcastle, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Newcastle, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Looking for a solution to water heater leaks in Newcastle? Get expert 50 gallon tank troubleshooting, repair and replacement assistance from Private I Plumbing. Contact us today!",
 };

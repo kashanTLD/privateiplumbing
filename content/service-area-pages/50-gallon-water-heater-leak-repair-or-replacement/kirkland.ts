@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Kirkland, WA | Private I Plumbing",
+    "Discover Expert 50 Gallon Water Heater Tank Leak Repair & Replacement in Kirkland, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Kirkland, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "A leaking 50 gallon tank needs proper attention. Get water heater inspection, repair and replacement solutions in Kirkland with Private I Plumbing. Call to discuss your plumbing needs!",
 };

@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Shoreline, WA | Private I Plumbing",
+    "Schedule Dependable 50 Gallon Water Heater Leak Repair & Tank Replacement in Shoreline, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Shoreline, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Get professional help for a leaking 50 gallon water heater in Shoreline. Arrange tank leak diagnosis, repair recommendations and replacement services through Private I Plumbing.",
 };

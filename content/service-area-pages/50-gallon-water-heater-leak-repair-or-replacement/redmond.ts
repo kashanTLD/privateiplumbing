@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Redmond, WA | Private I Plumbing",
+    "Find Reliable 50 Gallon Water Heater Repair, Leak Detection & Replacement in Redmond, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Redmond, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "A leaking water heater can disrupt your daily routine. Book 50 gallon tank leak inspection, repair and replacement services in Redmond with Private I Plumbing.",
 };

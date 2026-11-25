@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "50 gallon water heater leak repair or replacement nearby",
   backLabel: "← All 50 gallon water heater leak repair or replacement areas",
   metaTitle:
-    "50 Gallon Water Heater Leak Repair & Replacement in Seattle, WA | Private I Plumbing",
+    "Hire Experienced 50 Gallon Water Heater Leak Repair & Emergency Replacement Experts in Seattle, WA",
   metaDescription:
-    "Need 50-gallon water heater leak repair or replacement in Seattle, WA? Private I Plumbing investigates tank leaks, failing components, and heating problems and recommends the right repair or replacement.",
+    "Searching for water heater leak repair in Seattle? Contact Private I Plumbing for 50 gallon tank inspections, professional leak repairs and replacement solutions. Schedule service today!",
 };
