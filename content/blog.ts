@@ -30,6 +30,142 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "galvanized-pipe-replacement-issaquah-wa-older-homes-modern-pipes",
+    title:
+      "Galvanized Pipe Replacement in Issaquah, WA: Why Older Homes Need Modern Plumbing Pipes?",
+    excerpt:
+      "Low pressure, discolored water, recurring leaks, and aging galvanized steel—why Issaquah homes need modern pipe replacement.",
+    date: "November 25, 2026",
+    author: "Private I Plumbing",
+    category: "Repiping",
+    image: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
+    imageAlt:
+      "Galvanized pipe replacement for older homes in Issaquah, WA",
+    inlineImages: [
+      {
+        src: "/images/blog/repair-or-replace/05-galvanized.jpg",
+        alt: "Corroded galvanized steel plumbing common in older homes",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/06-pex.jpg",
+        alt: "Modern PEX piping used to replace galvanized steel",
+      },
+      {
+        src: "/images/blog/article/10-pex-repiping.jpg",
+        alt: "PEX repiping installation throughout a residential home",
+      },
+      {
+        src: "/images/blog/repair-or-replace/04-pex.jpg",
+        alt: "Flexible PEX lines for updated hot and cold water distribution",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/01-copper.jpg",
+        alt: "Copper plumbing as a modern alternative to galvanized pipes",
+      },
+      {
+        src: "/images/blog/article/06-copper-pipes.jpg",
+        alt: "Copper pipe evaluation during a galvanized replacement assessment",
+      },
+      {
+        src: "/images/blog/common-problems/02-water-pressure.jpg",
+        alt: "Low water pressure caused by internally corroded galvanized pipes",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/04-leak-detect.jpg",
+        alt: "Leak detection before galvanized pipe replacement",
+      },
+      {
+        src: "/images/blog/before-installing/09-inspection.jpg",
+        alt: "Professional plumbing inspection for Issaquah homeowners",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
+        alt: "Whole-home plumbing upgrade replacing outdated galvanized pipes",
+      },
+      {
+        src: "/images/blog/plumbing-pipe-failure-arlington.jpg",
+        alt: "Residential plumbing system ready for galvanized pipe replacement",
+      },
+    ],
+    lede: "Galvanized pipe replacement in Issaquah, WA, is an important plumbing upgrade for homeowners experiencing low water pressure, discolored water, recurring leaks, or deteriorating water supply pipes. Although galvanized steel pipes were once considered a reliable plumbing material, decades of internal corrosion can restrict water flow, weaken pipe walls, and increase the risk of water damage. Replacing outdated pipes with modern plumbing materials can improve water distribution, reliability, and overall plumbing performance. If you own an older home in Issaquah, understanding the condition of your plumbing system can help you determine whether pipe replacement is necessary before more expensive problems develop.",
+    sections: [
+      {
+        heading: "What Are Galvanized Plumbing Pipes?",
+        paragraphs: [
+          "Galvanized pipes are steel pipes coated with a protective layer of zinc to reduce corrosion and rust. They were commonly installed in residential plumbing systems before the 1960s, although some later homes may also contain galvanized piping. While the zinc coating initially protects the steel, it gradually deteriorates over time. Once this protective layer breaks down, the underlying metal becomes vulnerable to corrosion. Rust and mineral deposits can accumulate inside the pipes, reducing the available space for water to flow. Unlike visible plumbing damage, internal pipe deterioration can continue for years without homeowners noticing the underlying problem.",
+        ],
+      },
+      {
+        heading:
+          "Why Do Older Homes in Issaquah Need Galvanized Pipe Replacement?",
+        paragraphs: [
+          "Older residential properties in Issaquah may still rely on original plumbing infrastructure that has been in service for several decades. Even when these pipes appear functional from the outside, their internal condition may be significantly compromised. Replacing galvanized pipes addresses several common concerns associated with aging plumbing systems, including:",
+          "• Internal rust and corrosion",
+          "• Restricted water flow",
+          "• Inconsistent water pressure",
+          "• Discolored tap water",
+          "• Recurring plumbing leaks",
+          "• Deteriorating pipe connections",
+          "• Increased potential for water damage",
+        ],
+      },
+      {
+        heading: "7 Signs Your Galvanized Pipes Need Replacement",
+        paragraphs: [
+          "Aging galvanized pipes often show warning signs before serious plumbing problems develop. Homeowners in Issaquah, WA, should pay attention to changes in water pressure, water quality, and recurring leaks. Recognizing these seven common signs can help you determine when galvanized pipe replacement is necessary and prevent potentially costly water damage.",
+        ],
+      },
+      {
+        heading: "Low Water Pressure Throughout Your Home",
+        paragraphs: [
+          "One of the most common signs of deteriorating galvanized pipes is gradually declining water pressure. As corrosion and mineral deposits accumulate inside the pipes, the internal diameter becomes smaller. You may notice weak shower pressure, slow-filling washing machines, or reduced water flow when multiple fixtures operate simultaneously. If several fixtures are affected, the problem may originate within your water supply piping rather than an individual faucet.",
+        ],
+      },
+      {
+        heading: "Brown, Yellow, or Rust-Colored Water",
+        paragraphs: [
+          "Discolored water may indicate corrosion inside aging steel pipes. Rust particles can enter the water supply as the internal pipe surfaces deteriorate. Homeowners may notice discoloration when turning on a faucet after several hours of inactivity. However, discolored water can also originate from municipal water mains or water heaters, making professional diagnosis important.",
+        ],
+      },
+      {
+        heading: "Frequent Plumbing Leaks",
+        paragraphs: [
+          "As galvanized steel corrodes, pipe walls and threaded connections can become increasingly vulnerable to leaks. Repairing individual leaks may temporarily resolve the immediate problem, but it does not address deterioration elsewhere in the plumbing system. Multiple leaks in different locations may indicate that broader pipe replacement is necessary.",
+        ],
+      },
+      {
+        heading: "Uneven Water Flow Between Fixtures",
+        paragraphs: [
+          "If your kitchen faucet delivers adequate water flow while your bathroom shower struggles, internal pipe restrictions could be responsible. Galvanized pipes do not always deteriorate uniformly. Certain sections may experience more significant corrosion or buildup, resulting in inconsistent water distribution throughout the property.",
+        ],
+      },
+      {
+        heading: "Visible Rust on Exposed Pipes",
+        paragraphs: [
+          "Exposed galvanized pipes in basements, crawl spaces, utility rooms, or near water heaters may show visible signs of deterioration. Rust, flaking metal, corrosion around fittings, and moisture near pipe connections can indicate declining pipe integrity. However, pipes without visible exterior damage may still contain substantial internal corrosion.",
+        ],
+      },
+      {
+        heading: "Aging Plumbing Infrastructure",
+        paragraphs: [
+          "Galvanized water supply pipes commonly have an estimated service life of approximately 40 to 70 years, depending on installation quality, water chemistry, and operating conditions. If your Issaquah home still contains its original galvanized plumbing from several decades ago, a professional inspection can help determine whether replacement should be considered.",
+        ],
+      },
+      {
+        heading: "Increasing Plumbing Repair Expenses",
+        paragraphs: [
+          "Repeated service calls, leaking connections, and ongoing water pressure problems can make maintaining outdated plumbing increasingly expensive. When deterioration affects multiple sections of the system, investing in modern plumbing pipes may provide better long-term value than continuing to repair individual failures.",
+        ],
+      },
+    ],
+    closing:
+      "Galvanized pipe replacement in Issaquah, WA, can be a valuable investment for homeowners dealing with outdated plumbing infrastructure. Internal corrosion, restricted water flow, discolored water, and recurring leaks are warning signs that should not be overlooked. Modern plumbing materials such as PEX and copper can offer improved reliability and resistance to the deterioration associated with aging galvanized steel. A professional plumbing inspection can help determine whether targeted repairs or complete repiping is the most suitable solution. Addressing deteriorating pipes before a significant failure occurs can help protect your home, reduce unexpected repair expenses, and support dependable plumbing performance for years to come.",
+    metaTitle:
+      "Galvanized Pipe Replacement in Issaquah, WA | Private I Plumbing",
+    metaDescription:
+      "Why Issaquah older homes need galvanized pipe replacement—low pressure, rusty water, leaks, uneven flow, visible rust, age, and rising repair costs.",
+  },
+  {
     slug: "whole-house-repiping-everett-wa-signs-plumbing-needs-upgrade",
     title:
       "Whole House Repiping in Everett, WA: Signs Your Plumbing System Needs an Upgrade",
