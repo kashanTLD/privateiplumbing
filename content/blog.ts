@@ -30,6 +30,177 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "water-line-replacement-near-me-bellevue-wa-signs",
+    title:
+      "Water Line Replacement Near Me in Bellevue, WA: Signs Your Home Needs a New Water Line",
+    excerpt:
+      "Meter movement, bill spikes, whole-house pressure loss, rusty water, and soggy yards—signs Bellevue homeowners need main water line replacement.",
+    date: "November 25, 2026",
+    author: "Private I Plumbing",
+    category: "Water Service",
+    image: "/images/blog/pipe-failure-arlington/03-water-line.jpg",
+    imageAlt:
+      "Residential water service line replacement for Bellevue, WA homes",
+    inlineImages: [
+      {
+        src: "/images/blog/pipe-failure-arlington/03-water-line.jpg",
+        alt: "Water line leak repair on residential supply piping",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
+        alt: "Aging galvanized steel water service lines",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/01-copper.jpg",
+        alt: "Copper water service piping inspection",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/06-pex.jpg",
+        alt: "PEX water line upgrade for residential service replacement",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/04-leak-detect.jpg",
+        alt: "Leak detection for underground water service lines",
+      },
+      {
+        src: "/images/blog/article/05-water-line-leak.jpg",
+        alt: "Water line leak affecting yard and foundation areas",
+      },
+      {
+        src: "/images/blog/article/07-main-shutoff.jpg",
+        alt: "Main water shutoff used during service line diagnosis",
+      },
+      {
+        src: "/images/blog/common-problems/02-water-pressure.jpg",
+        alt: "Whole-house water pressure loss from a failing main line",
+      },
+      {
+        src: "/images/blog/repair-or-replace/11-water-service.jpg",
+        alt: "Water service replacement planning for residential properties",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/05-shutoff.jpg",
+        alt: "Service shutoff near the meter during water line work",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
+        alt: "Full water line replacement for aging residential systems",
+      },
+    ],
+    lede: "If your Bellevue home is experiencing a sudden drop in whole-house water pressure, unexplained spikes in your Bellevue Utilities bill, rusty tap water, or soggy patches in your yard, your main water service line is likely failing. In Bellevue—where neighborhoods like Bridle Trails, Clyde Hill, Lake Hills, and West Bellevue feature mature tree roots and aging 1960s–1980s galvanized steel or polybutylene pipes—replacing a compromised main line prevents catastrophic foundation damage and wasted water.",
+    sections: [
+      {
+        heading:
+          "Who Is Responsible for a Broken Water Line in Bellevue, WA?",
+        paragraphs: [
+          "In Bellevue, the property owner is legally and financially responsible for the private water service line running from the street-side water meter into the home. Bellevue Utilities maintains the public water main and the meter box itself, meaning any leak, root intrusion, or pipe collapse between the meter and your interior shut-off valve requires hiring a licensed local plumber. Understanding this boundary is critical before searching for \"water line replacement near me in Bellevue, WA.\" If you spot water pooling near the sidewalk or inside the meter box, contact Bellevue Utilities first. If the leak is on your side of the meter, you must arrange private repair—though Bellevue Utilities does offer a one-time leak billing adjustment once you submit proof of a completed repair.",
+        ],
+      },
+      {
+        heading:
+          "7 Warning Signs Your Bellevue Home Needs a New Water Line",
+        paragraphs: [
+          "A failing main water line rarely bursts without warning; instead, it exhibits gradual symptoms like continuous meter movement, pressure loss across every fixture, and exterior yard saturation. Catching these seven indicators early allows you to schedule a planned replacement rather than paying emergency excavation rates.",
+        ],
+      },
+      {
+        heading:
+          "Your Water Meter Moves When All Fixtures Are Off",
+        paragraphs: [
+          "If your water meter’s flow indicator spins or ticks upward while every faucet, appliance, and irrigation zone is shut off, you have an active leak. You can verify this in two ways:",
+          "**Digital Portal Check**",
+          "Log into the Bellevue Utilities Customer Service Portal and check the Usage Insight tab for 24/7 continuous hourly water flow.",
+          "**Physical Meter Test**",
+          "Locate your meter box near the street (often marked by a white paint line on the curb), turn off your home's main interior shut-off valve, and watch the meter display for 5–10 minutes. If the FLOW icon stays active, the underground service line between the street and your house is leaking.",
+        ],
+      },
+      {
+        heading: "Unexplained Spikes in Your Bellevue Utilities Bill",
+        paragraphs: [
+          "A steady, unexplained rise in your water and sewer charges over two or more billing cycles is often the earliest financial sign of an underground service line split. Even a pinhole leak in a pressurized 60–80 PSI main line can waste hundreds of gallons per day without ever surfacing above ground.",
+        ],
+      },
+      {
+        heading: "Whole-House Drop in Water Pressure",
+        paragraphs: [
+          "Low water pressure affecting every shower, sink, and hose bib simultaneously points directly to a main supply line restriction or breach. While a single weak faucet indicates a clogged aerator or localized cartridge issue, system-wide pressure loss means either water is escaping underground before reaching your home or internal mineral buildup has choked the pipe.",
+        ],
+      },
+      {
+        heading: "Rusty, Brown, or Sediment-Filled Tap Water",
+        paragraphs: [
+          "Persistent discolored or gritty water across all cold-water taps signals internal corrosion inside an aging metal service line. Many mid-century Bellevue homes were plumbed with galvanized steel pipes that rust from the inside out over 40–60 years. Unlike temporary discoloration caused by city hydrant flushing, pipe-failure rust lingers and often leaves metallic staining on fixtures.",
+        ],
+      },
+      {
+        heading: "Soggy Patches or Lush Green Strips in Your Yard",
+        paragraphs: [
+          "A perpetually muddy spot, sinkhole, or unusually vibrant green strip of grass along the path between your street meter and foundation indicates pressurized water saturating the soil. In the Pacific Northwest, this is frequently caused by mature Douglas fir, cedar, or maple roots wrapping around and cracking older pipes, or by soil shifting during heavy winter rains.",
+        ],
+      },
+      {
+        heading:
+          "Dampness or Mineral Crust at the Crawlspace Entry",
+        paragraphs: [
+          "Water stains, damp vapor barriers, or white mineral scale where the main pipe penetrates your foundation wall or crawlspace indicate a joint failure at the entry point. Because Bellevue’s clay-heavy glacial till soil shifts seasonally, rigid copper or galvanized pipes frequently shear right where they meet concrete foundations.",
+        ],
+      },
+      {
+        heading: "Your Service Line Has Already Been Patched Once",
+        paragraphs: [
+          "If your water line already has a repair clamp or spliced section, a second failure means the entire pipe run has reached the end of its service life. Spot-patching brittle galvanized or polybutylene pipe simply shifts water pressure to the next weakest point along the line, making full replacement far more economical than repeated dig-ups.",
+        ],
+      },
+      {
+        heading:
+          "Water Line Repair vs. Full Replacement: How to Decide?",
+        paragraphs: [
+          "Spot repair is only cost-effective when a relatively modern copper or PEX pipe suffers isolated physical damage, whereas full replacement is required for corroded galvanized lines, polybutylene pipes, or repeat leaks.",
+        ],
+        table: {
+          headers: [
+            "Factor",
+            "Spot Water Line Repair",
+            "Full Water Line Replacement",
+          ],
+          rows: [
+            [
+              "Best Pipe Material",
+              "Newer Copper, PEX, or HDPE",
+              "Galvanized Steel, Lead, or Polybutylene",
+            ],
+            [
+              "Pipe Age",
+              "Under 20 years old",
+              "35–50+ years old",
+            ],
+            [
+              "Leak History",
+              "First-time isolated puncture or joint slip",
+              "Multiple leaks or prior repair clamps",
+            ],
+            [
+              "Water Quality",
+              "Clear water, normal pressure",
+              "Rusty water or whole-house low pressure",
+            ],
+            [
+              "Long-Term ROI",
+              "Lower upfront cost, higher future risk",
+              "50–100 year lifespan, full warranty",
+            ],
+          ],
+        },
+      },
+    ],
+    closing:
+      "Ignoring early warning signs of a failing main water line—from low pressure to rising Bellevue Utilities bills—can lead to costly property damage. Choosing a timely trenchless replacement protects your home, preserves your landscaping, and restores reliable water flow. Contact a licensed Bellevue plumber today for an upfront inspection and safeguard your property before a minor leak becomes an emergency.",
+    metaTitle:
+      "Water Line Replacement Near Me in Bellevue, WA | Private I Plumbing",
+    metaDescription:
+      "Learn the signs Bellevue homes need water line replacement—meter movement, bill spikes, pressure loss, rusty water, soggy yards—and when to repair vs replace.",
+  },
+  {
     slug: "water-heater-leaking-arlington-wa-7-common-causes",
     title:
       "Water Heater Leaking in Arlington, WA? 7 Common Causes and When to Call a Professional Plumber",
