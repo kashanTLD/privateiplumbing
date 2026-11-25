@@ -30,6 +30,161 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "main-water-line-replacement-bothell-wa-complete-guide",
+    title:
+      "Main Water Line Replacement in Bothell, WA: Complete Guide for Homeowners",
+    excerpt:
+      "When Bothell homes need main water line replacement—pressure loss, bill spikes, wet yards, rusty water—and what the full replacement process involves.",
+    date: "November 25, 2026",
+    author: "Private I Plumbing",
+    category: "Water Service",
+    image: "/images/blog/repair-or-replace/11-water-service.jpg",
+    imageAlt:
+      "Main water line replacement for residential homes in Bothell, WA",
+    inlineImages: [
+      {
+        src: "/images/blog/pipe-failure-arlington/03-water-line.jpg",
+        alt: "Residential water service line inspection and repair",
+      },
+      {
+        src: "/images/blog/article/05-water-line-leak.jpg",
+        alt: "Underground water line leak affecting a residential yard",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/04-leak-detect.jpg",
+        alt: "Leak detection for main water line problems",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
+        alt: "Aging galvanized water service pipes",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/06-pex.jpg",
+        alt: "Modern PEX water line replacement materials",
+      },
+      {
+        src: "/images/blog/common-problems/02-water-pressure.jpg",
+        alt: "Whole-house water pressure loss from a failing main line",
+      },
+      {
+        src: "/images/blog/article/07-main-shutoff.jpg",
+        alt: "Main water shutoff during service line replacement",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/05-shutoff.jpg",
+        alt: "Service shutoff used during water line work",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
+        alt: "Full water line replacement for aging residential systems",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/01-copper.jpg",
+        alt: "Copper water service piping evaluation",
+      },
+      {
+        src: "/images/blog/before-installing/09-inspection.jpg",
+        alt: "Professional inspection before main water line replacement",
+      },
+    ],
+    lede: "Main water line replacement in Bothell, WA, may be necessary when your home's underground water supply pipe develops recurring leaks, severe corrosion, structural damage, or persistent water pressure problems. Replacing a deteriorating water line can restore a reliable water supply, reduce water loss, and prevent costly property damage. Your main water line delivers fresh water from the public water distribution system to your home. Because most of this pipe is buried underground, damage can remain unnoticed until you experience unusually high water bills, wet spots in your yard, or reduced water pressure. Understanding how water lines fail, when replacement is necessary, and what the replacement process involves can help you make an informed decision about protecting your home's plumbing system.",
+    sections: [
+      {
+        heading: "What Is a Main Water Line?",
+        paragraphs: [
+          "A main water line, also known as a water service line, is the pipe that connects your home's plumbing system to the public water supply. It delivers clean water to your faucets, showers, toilets, water heater, and household appliances. Unlike individual plumbing pipes that serve specific fixtures, the main water line supplies water to your entire property. When this pipe becomes damaged, multiple areas of your home may experience plumbing problems simultaneously. In Bothell, responsibility for repairing or replacing a water service line depends on the water utility serving your property and the location of the damaged pipe. Homeowners should confirm their responsibilities with their water provider before arranging replacement work.",
+        ],
+      },
+      {
+        heading: "7 Signs Your Home Needs Main Water Line Replacement",
+        paragraphs: [
+          "Underground water line problems often develop gradually. Recognizing the following warning signs can help you address damage before it becomes more extensive.",
+        ],
+      },
+      {
+        heading: "Low Water Pressure Throughout Your Home",
+        paragraphs: [
+          "If water pressure decreases across multiple faucets, showers, and appliances, your main water line could be leaking, restricted, or deteriorating. Although faulty pressure regulators and other plumbing problems can cause similar symptoms, widespread pressure loss deserves professional investigation.",
+        ],
+      },
+      {
+        heading: "Unexplained Increases in Water Bills",
+        paragraphs: [
+          "A sudden increase in your monthly water bill without a corresponding change in household water consumption may indicate an underground leak. Even a relatively small leak can waste substantial amounts of water when it continues unnoticed for weeks or months.",
+        ],
+      },
+      {
+        heading: "Unusual Wet Spots in Your Yard",
+        paragraphs: [
+          "Persistent puddles, soft soil, or unusually green patches of grass may indicate water escaping from a damaged underground supply pipe. Bothell's rainy weather can make underground leaks more difficult to identify. Pay particular attention to areas that remain wet even after several dry days.",
+        ],
+      },
+      {
+        heading: "Discolored Water",
+        paragraphs: [
+          "Brown, reddish, or cloudy water may result from corrosion, sediment buildup, or disturbances within the water distribution system. If discoloration occurs throughout your home and continues after temporary utility-related issues have been ruled out, your water service line may require inspection.",
+        ],
+      },
+      {
+        heading: "Frequent Water Line Leaks",
+        paragraphs: [
+          "Repeated leaks in different sections of an aging water line can indicate widespread deterioration rather than an isolated defect. Replacing the entire affected line may provide a more practical long-term solution than paying for repeated repairs.",
+        ],
+      },
+      {
+        heading: "Unusual Sounds Coming From Your Plumbing",
+        paragraphs: [
+          "Hissing, rushing, or bubbling sounds when no water fixtures are operating may indicate a concealed plumbing leak. A professional plumber can investigate whether the sound originates from the main water line or another part of your plumbing system.",
+        ],
+      },
+      {
+        heading: "Aging or Deteriorating Pipe Materials",
+        paragraphs: [
+          "Older homes with galvanized steel or other aging water supply pipes may experience internal corrosion, restricted water flow, and structural deterioration. If an inspection reveals extensive damage, replacing the existing pipe with a suitable modern material may improve the reliability of your water supply.",
+        ],
+      },
+      {
+        heading: "What Causes Main Water Lines to Fail in Bothell, WA?",
+        paragraphs: [
+          "Several environmental and structural factors can contribute to underground water line damage.",
+          "• Aging pipes",
+          "• Soil movement",
+          "• Tree roots",
+          "• Corrosion",
+          "• Freezing temperatures",
+          "• Excessive water pressure",
+          "• Construction damage",
+        ],
+      },
+      {
+        heading: "What Happens During Main Water Line Replacement?",
+        paragraphs: [
+          "Understanding the replacement process can help homeowners prepare for temporary water interruptions and property access requirements.",
+          "**Step 1: Water Line Inspection and Leak Detection**",
+          "A plumber evaluates the water supply system, investigates reported symptoms, and determines the location and extent of the damage.",
+          "**Step 2: Replacement Planning**",
+          "The contractor identifies an appropriate pipe material, installation route, replacement method, and connection requirements.",
+          "**Step 3: Utility Locating and Permit Preparation**",
+          "Underground utilities must be identified before excavation begins. The contractor also determines which permits, approvals, and inspections are required for the property.",
+          "**Step 4: Water Supply Shutoff**",
+          "The water supply is temporarily disconnected through the appropriate authorized procedure so replacement work can proceed safely.",
+          "**Step 5: New Water Line Installation**",
+          "The replacement pipe is installed using the selected excavation or trenchless method and connected to the appropriate water supply and residential plumbing connections.",
+          "**Step 6: Testing and Inspection**",
+          "The new water line is tested for leaks, connection integrity, and proper operation. Required flushing, disinfection, and inspections are completed as applicable.",
+          "**Step 7: Property Restoration**",
+          "Excavated areas are backfilled, and affected surfaces are restored according to the agreed project scope.",
+        ],
+      },
+    ],
+    closing:
+      "Main water line replacement in Bothell, WA, is an important investment when an underground water supply pipe becomes extensively damaged or unreliable. Recognizing early warning signs, understanding replacement methods, and selecting suitable pipe materials can help homeowners prevent unnecessary expenses and prolonged water interruptions. Whether you are experiencing recurring underground leaks, declining water pressure, or unexplained increases in water consumption, a professional inspection can help uncover the source of the problem. Private I Plumbing can help investigate your water line concerns and determine an appropriate repair or replacement solution.",
+    metaTitle:
+      "Main Water Line Replacement in Bothell, WA | Private I Plumbing",
+    metaDescription:
+      "A complete guide to main water line replacement in Bothell—warning signs, common causes, and the step-by-step process from inspection through restoration.",
+  },
+  {
     slug: "water-line-replacement-near-me-bellevue-wa-signs",
     title:
       "Water Line Replacement Near Me in Bellevue, WA: Signs Your Home Needs a New Water Line",
