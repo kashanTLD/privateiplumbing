@@ -30,6 +30,175 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "water-heater-leaking-arlington-wa-7-common-causes",
+    title:
+      "Water Heater Leaking in Arlington, WA? 7 Common Causes and When to Call a Professional Plumber",
+    excerpt:
+      "T&P valves, loose fittings, drain valves, high pressure, element gaskets, tank rust, and condensation—how Arlington homeowners can tell repair from replacement.",
+    date: "November 25, 2026",
+    author: "Private I Plumbing",
+    category: "Water Heaters",
+    image: "/images/blog/arlington-water-heater-replacement.jpg",
+    imageAlt:
+      "Leaking residential water heater inspection for Arlington, WA homeowners",
+    inlineImages: [
+      {
+        src: "/images/blog/popping-rumbling/08-leak.jpg",
+        alt: "Water heater leak detection at the base of the tank",
+      },
+      {
+        src: "/images/blog/arlington-replace/07-emergency.jpg",
+        alt: "Emergency response for a leaking water heater",
+      },
+      {
+        src: "/images/blog/before-installing/09-inspection.jpg",
+        alt: "Professional inspection of a leaking water heater",
+      },
+      {
+        src: "/images/blog/popping-rumbling/02-expansion.jpg",
+        alt: "Expansion tank that helps control water heater pressure",
+      },
+      {
+        src: "/images/blog/article/11-valves.jpg",
+        alt: "Temperature and pressure relief valve on a water heater",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/02-electric.jpg",
+        alt: "Electric water heater heating element access panels",
+      },
+      {
+        src: "/images/blog/popping-rumbling/01-flush.jpg",
+        alt: "Flushing sediment related to drain valve leaks",
+      },
+      {
+        src: "/images/blog/arlington-replace/08-inspect.jpg",
+        alt: "Plumbing inspection of a residential water heater in Arlington",
+      },
+      {
+        src: "/images/blog/water-heater-warning-signs.jpg",
+        alt: "Warning signs of water heater leaks and failure",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/04-leak-detect.jpg",
+        alt: "Leak detection diagnostics for Arlington plumbing systems",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/09-inspect.jpg",
+        alt: "Assessing whether a leaking water heater needs repair or replacement",
+      },
+    ],
+    lede: "A leaking water heater is typically caused by a faulty temperature and pressure (T&P) relief valve, loose pipe fittings, a worn drain valve, excessive water pressure, or internal tank corrosion. While minor valve or fitting drips can often be repaired in a single service visit, water seeping directly from the outer tank shell means internal rust has compromised the unit—requiring full water heater replacement to prevent flooding. For homeowners across Arlington—from historic properties near Old Town to newer builds in Smokey Point and Gleneagle—spotting a puddle in the garage or utility closet requires fast action. Because standard tank units hold 40 to 80 gallons of water, ignoring even a slow drip can quickly lead to warped subflooring, drywall rot, and mold growth in the damp Pacific Northwest climate.",
+    sections: [
+      {
+        heading: "Immediate Safety Steps: What to Do First",
+        paragraphs: [
+          "Before diagnosing where the water is coming from, secure the unit to minimize property damage and eliminate electrical or gas hazards.",
+          "**Shut Off the Power Supply**",
+          "For an electric water heater, switch off the dedicated double-pole breaker at your main electrical panel. For a gas water heater, turn the gas control dial on the tank to the OFF position.",
+          "**Close the Cold-Water Inlet Valve**",
+          "Locate the shutoff valve on the cold-water pipe entering the top of the tank and turn it clockwise (or a quarter-turn perpendicular to the pipe for ball valves) to stop fresh water from refilling the tank.",
+          "**Relieve System Pressure**",
+          "Open a hot water faucet inside your home to release built-up pressure inside the lines.",
+          "**Contain the Water**",
+          "Use towels, a wet/dry shop vacuum, or a shallow pan to protect surrounding flooring and baseboards while you inspect the tank.",
+        ],
+      },
+      {
+        heading: "Quick Diagnostic Guide: Leak Location vs. Likely Cause",
+        table: {
+          headers: [
+            "Where You See Water",
+            "Most Likely Cause",
+            "Typical Resolution",
+          ],
+          rows: [
+            [
+              "Top of the tank",
+              "Loose inlet/outlet pipe fittings or failing dielectric unions",
+              "Tighten or replace pipe connectors",
+            ],
+            [
+              "Side discharge pipe",
+              "Faulty T&P relief valve or high household water pressure",
+              "Replace T&P valve; install or adjust pressure regulator / expansion tank",
+            ],
+            [
+              "Access panels (Electric)",
+              "Worn rubber gasket around upper or lower heating element",
+              "Drain tank and replace heating element gasket",
+            ],
+            [
+              "Bottom spigot",
+              "Damaged, loose, or sediment-clogged drain valve",
+              "Flush sediment and install a brass replacement drain valve",
+            ],
+            [
+              "Pooled underneath",
+              "Internal tank corrosion (rust-through) or condensate runoff",
+              "Full unit replacement (if corroded); dry-test to rule out condensation",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "7 Common Causes of a Leaking Water Heater",
+        paragraphs: [
+          "Water heater leaks stem from loose top fittings, failing valves, excessive water pressure, or internal rust. Identifying the exact source helps you determine whether a quick repair or replacement is needed.",
+        ],
+      },
+      {
+        heading:
+          "Faulty Temperature and Pressure (T&P) Relief Valve",
+        paragraphs: [
+          "The T&P valve is a critical safety device mounted on the top or upper side of your water heater. If water temperature or internal pressure climbs too high, the valve opens automatically to release water through a vertical discharge pipe running down the side of the tank. Mineral scale or worn internal springs can cause the valve to drip continuously. Never cap or plug the T&P discharge pipe—doing so creates a severe tank-rupture hazard.",
+        ],
+      },
+      {
+        heading:
+          "Loose Cold-Water Inlet or Hot-Water Outlet Connections",
+        paragraphs: [
+          "The two main pipes attached to the top of your water heater expand and contract every time the system heats up. Over years of thermal cycling, flexible supply lines, threaded nipples, or dielectric unions can loosen and drip down the outer jacket, mimicking a bottom leak.",
+        ],
+      },
+      {
+        heading: "Damaged or Sediment-Clogged Drain Valve",
+        paragraphs: [
+          "Positioned near the base of the tank, the drain valve allows homeowners and plumbers to flush out mineral buildup. Factory-installed plastic drain valves frequently become brittle with age, while tiny pieces of sediment can wedge inside the washer and prevent a tight seal.",
+        ],
+      },
+      {
+        heading: "Excessive Water Pressure or Thermal Expansion",
+        paragraphs: [
+          "Municipal water pressure in parts of Snohomish County—or homes with closed plumbing systems lacking a thermal expansion tank—can push internal tank pressure above safe operating limits (typically 80 psi). When cold water heats up, its volume expands; without an expansion tank or working pressure-reducing valve (PRV), that excess pressure forces water out of the T&P valve.",
+        ],
+      },
+      {
+        heading: "Worn Heating Element Gaskets (Electric Models)",
+        paragraphs: [
+          "Electric water heaters use one or two internal heating elements bolted through the side wall of the tank. Each element relies on a rubber gasket to maintain a watertight seal. High heat and age cause these gaskets to flatten and crack, resulting in moisture seeping out from behind the metal side access covers.",
+        ],
+      },
+      {
+        heading: "Internal Tank Corrosion and Depleted Anode Rod",
+        paragraphs: [
+          "Every storage water heater relies on a sacrificial anode rod—made of magnesium or aluminum—to attract corrosive minerals in the water before they eat away at the steel tank lining. Once that rod dissolves completely (usually within 4 to 6 years if unmaintained), rust attacks the inner tank wall. If water is seeping directly from the tank's seams or outer metal shell, the inner lining has failed and cannot be patched.",
+        ],
+      },
+      {
+        heading: "Normal Tank Condensation (False Alarm)",
+        paragraphs: [
+          "In cooler Arlington garages, basements, and crawlspaces, incoming groundwater from the Stillaguamish watershed can drop below 45°F during fall and winter. When cold water fills a tank in a damp space, condensation forms on the outer metal shell and drips onto the floor—similar to a cold glass of water on a humid day. Wipe the tank completely dry and check back in one hour; if the moisture disappears once the water heats up, your tank isn't leaking.",
+        ],
+      },
+    ],
+    closing:
+      "A leaking water heater requires quick action to protect your Arlington home from costly water damage. While loose fittings or faulty valves are simple fixes, internal tank rust demands full replacement. Shut off your water and power immediately, and contact a licensed local plumber to restore safe, reliable hot water.",
+    metaTitle:
+      "Water Heater Leaking in Arlington, WA: 7 Causes | Private I Plumbing",
+    metaDescription:
+      "Find the cause of a leaking water heater in Arlington—T&P valves, fittings, drain valves, pressure, element gaskets, tank rust, or condensation—and when to call a plumber.",
+  },
+  {
     slug: "what-is-water-heater-expansion-tank-why-plumbing-needs-one",
     title:
       "What Is a Water Heater Expansion Tank and Why Does Your Plumbing System Need One?",
