@@ -30,6 +30,183 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "whole-house-repiping-everett-wa-signs-plumbing-needs-upgrade",
+    title:
+      "Whole House Repiping in Everett, WA: Signs Your Plumbing System Needs an Upgrade",
+    excerpt:
+      "Frequent leaks, rusty water, low pressure, outdated pipe materials, and rising repair costs—when Everett homes need whole-house repiping.",
+    date: "November 25, 2026",
+    author: "Private I Plumbing",
+    category: "Repiping",
+    image: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
+    imageAlt:
+      "Whole-house repiping upgrade for residential plumbing in Everett, WA",
+    inlineImages: [
+      {
+        src: "/images/blog/pipe-failure-arlington/06-pex.jpg",
+        alt: "PEX piping used for whole-house repiping upgrades",
+      },
+      {
+        src: "/images/blog/article/10-pex-repiping.jpg",
+        alt: "PEX repiping installation throughout a residential home",
+      },
+      {
+        src: "/images/blog/repair-or-replace/04-pex.jpg",
+        alt: "Flexible PEX lines for updated hot and cold water distribution",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
+        alt: "Aging galvanized pipes that often require full repiping",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/01-copper.jpg",
+        alt: "Aging copper pipes with pinhole leak risk",
+      },
+      {
+        src: "/images/blog/repair-or-replace/05-galvanized.jpg",
+        alt: "Corroded galvanized steel plumbing common in older homes",
+      },
+      {
+        src: "/images/blog/pipe-failure-arlington/04-leak-detect.jpg",
+        alt: "Leak detection before deciding on whole-house repiping",
+      },
+      {
+        src: "/images/blog/common-problems/02-water-pressure.jpg",
+        alt: "Inconsistent water pressure from deteriorated supply pipes",
+      },
+      {
+        src: "/images/blog/article/06-copper-pipes.jpg",
+        alt: "Copper plumbing evaluation during a repiping assessment",
+      },
+      {
+        src: "/images/blog/before-installing/09-inspection.jpg",
+        alt: "Professional plumbing inspection for Everett homeowners",
+      },
+      {
+        src: "/images/blog/plumbing-pipe-failure-arlington.jpg",
+        alt: "Residential plumbing system ready for a whole-house upgrade",
+      },
+    ],
+    lede: "Whole house repiping in Everett, WA, involves replacing aging, damaged, or deteriorating water supply pipes throughout a residential property. Frequent plumbing leaks, rusty water, inconsistent water pressure, unusual pipe noises, and recurring repairs are common signs that your plumbing system may need an upgrade. Replacing outdated pipes can improve water distribution, reduce the risk of water damage, and provide greater long-term plumbing reliability. Whether you own an older home near downtown Everett or a newer residential property elsewhere in the city, understanding the condition of your plumbing system can help you avoid unexpected problems and make informed decisions about pipe replacement.",
+    sections: [
+      {
+        heading: "What Is Whole House Repiping?",
+        paragraphs: [
+          "Whole house repiping is the process of replacing all or most of the existing water supply pipes inside a home with new plumbing materials. Unlike individual pipe repairs, which address isolated problems, repiping provides a comprehensive solution for widespread plumbing deterioration. A typical whole house repiping project may involve replacing:",
+          "• Hot and cold water supply pipes",
+          "• Bathroom and kitchen supply lines",
+          "• Water heater supply connections",
+          "• Laundry room plumbing lines",
+          "• Deteriorated pipe fittings and connections",
+          "• Aging water supply shutoff valves",
+        ],
+      },
+      {
+        heading:
+          "8 Signs Your Everett Home Needs Whole House Repiping",
+        paragraphs: [
+          "Recognizing the early warning signs of plumbing deterioration can help homeowners determine whether individual repairs are sufficient or a complete plumbing upgrade is necessary.",
+        ],
+      },
+      {
+        heading: "Frequent Plumbing Leaks",
+        paragraphs: [
+          "Occasional plumbing leaks can occur in any home. However, repeated leaks in different areas of your property may indicate that your water supply pipes are approaching the end of their useful life. Aging pipes can develop corrosion, weakened joints, pinhole leaks, and structural deterioration. Repairing one damaged section may temporarily resolve the issue without addressing the underlying condition of the remaining pipes. If leaks continue appearing in different locations, a professional plumbing inspection can help determine whether whole house repiping is appropriate.",
+        ],
+      },
+      {
+        heading: "Low or Inconsistent Water Pressure",
+        paragraphs: [
+          "Reduced water pressure throughout your home may be caused by internal pipe corrosion, mineral accumulation, hidden leaks, or restricted water flow. Older galvanized steel pipes are particularly susceptible to internal corrosion, which gradually reduces the available space for water to travel. Common water pressure problems include:",
+          "• Weak water flow from multiple faucets",
+          "• Reduced shower pressure",
+          "• Significant pressure changes when multiple fixtures operate",
+          "• Slow-filling washing machines",
+          "• Inconsistent hot and cold water flow",
+        ],
+      },
+      {
+        heading: "Rusty or Discolored Water",
+        paragraphs: [
+          "Brown, reddish, or yellowish water coming from your faucets may indicate corrosion inside your plumbing system. When older metal pipes deteriorate, rust particles can enter the water supply and affect its appearance. Discoloration may become more noticeable after water has remained stationary inside the pipes for several hours. However, discolored water can also originate from a water heater or temporary disturbances in the public water supply. Identifying the source is essential before deciding whether repiping is necessary.",
+        ],
+      },
+      {
+        heading: "Your Home Has Outdated Plumbing Materials",
+        paragraphs: [
+          "Many older residential properties in Everett may contain plumbing materials that are more susceptible to age-related deterioration.",
+        ],
+        table: {
+          headers: ["Pipe Material", "Common Concerns"],
+          rows: [
+            [
+              "Galvanized steel",
+              "Internal corrosion, rust, and restricted water flow",
+            ],
+            [
+              "Polybutylene",
+              "Material degradation and unexpected pipe failures",
+            ],
+            [
+              "Aging copper",
+              "Pinhole leaks, corrosion, and deteriorated connections",
+            ],
+            ["Lead pipes", "Potential drinking water contamination"],
+            [
+              "Older plastic piping",
+              "Material-specific deterioration and connection failures",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Unusual Noises Coming from Your Pipes",
+        paragraphs: [
+          "Banging, rattling, whistling, or vibrating sounds inside walls may indicate plumbing problems that require attention. These noises can result from excessive water pressure, loose pipe supports, water hammer, restricted water flow, or deteriorated plumbing components. While some problems can be corrected without replacing pipes, persistent noises combined with leaks, corrosion, or reduced water pressure may indicate more extensive plumbing deterioration.",
+        ],
+      },
+      {
+        heading: "Unexplained Increases in Water Bills",
+        paragraphs: [
+          "An unexpected increase in your monthly water bill without a corresponding change in household water consumption could indicate a hidden plumbing leak. Water supply pipes located behind walls, beneath floors, or inside crawl spaces can leak without producing immediately visible signs. Additional warning signs include damp flooring, peeling paint, moisture accumulation, and musty odors. Identifying hidden leaks early can help prevent structural damage and unnecessary water consumption. When multiple deteriorated pipes are responsible, whole house repiping may provide a more practical long-term solution.",
+        ],
+      },
+      {
+        heading: "Visible Pipe Corrosion or Deterioration",
+        paragraphs: [
+          "Exposed plumbing pipes in basements, garages, utility rooms, and crawl spaces can provide useful evidence of your plumbing system's condition. Look for visible signs such as green or blue deposits around copper connections, rust accumulation, recurring moisture, damaged fittings, and deteriorated pipe surfaces. Visible corrosion does not necessarily establish the condition of every concealed pipe. However, widespread deterioration should not be ignored, particularly when accompanied by other plumbing problems.",
+        ],
+      },
+      {
+        heading:
+          "You Are Spending Too Much on Repeated Plumbing Repairs",
+        paragraphs: [
+          "When plumbing repairs become increasingly frequent, homeowners should consider whether maintaining an aging system remains financially practical. Replacing individual pipe sections may make sense when the damage is isolated. However, repeatedly repairing deteriorated pipes throughout a property can result in ongoing expenses and household disruption. A comprehensive repiping project may be more cost-effective over time when the existing plumbing system has widespread material deterioration.",
+        ],
+      },
+      {
+        heading:
+          "Why Older Homes in Everett, WA, May Need Repiping?",
+        paragraphs: [
+          "Everett features a mixture of historic residences, established neighborhoods, and modern residential developments. Older homes in areas such as Riverside, Bayside, and the Northwest neighborhood may still contain original or partially upgraded plumbing systems. The age of a property alone does not determine whether repiping is necessary. However, several factors can contribute to plumbing deterioration over time, including:",
+          "• Natural aging of plumbing materials",
+          "• Internal pipe corrosion",
+          "• Repeated water pressure fluctuations",
+          "• Improper previous plumbing modifications",
+          "• Mineral accumulation, depending on water chemistry",
+          "• Exposure to freezing temperatures in unprotected areas",
+          "• Deteriorating pipe connections",
+        ],
+      },
+    ],
+    closing:
+      "Whole house repiping in Everett, WA, can be an effective long-term solution for residential properties experiencing widespread plumbing deterioration. Recognizing warning signs such as recurring leaks, rusty water, reduced water pressure, and visible corrosion can help homeowners address plumbing problems before they become more expensive. Rather than repeatedly treating individual symptoms, a comprehensive plumbing inspection can reveal whether the underlying problem requires targeted repairs or a complete system upgrade. Understanding your plumbing system's condition and selecting appropriate replacement materials can help protect your property, improve water distribution, and establish a more reliable residential plumbing system for years to come.",
+    metaTitle:
+      "Whole House Repiping in Everett, WA | Private I Plumbing",
+    metaDescription:
+      "Learn the signs Everett homes need whole-house repiping—frequent leaks, rusty water, low pressure, outdated materials, pipe noises, and rising repair costs.",
+  },
+  {
     slug: "water-service-replacement-bothell-wa-when-to-replace",
     title:
       "Water Service Replacement in Bothell, WA: When Should You Replace Your Main Water Supply?",
