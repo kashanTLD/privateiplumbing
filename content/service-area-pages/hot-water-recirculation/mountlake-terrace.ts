@@ -180,7 +180,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Mountlake Terrace, WA | Private I Plumbing",
+    "Hot Water Recirculation & Plumbing Repair Experts in Mountlake Terrace, WA | Private I Plumbing",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Mountlake Terrace, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Residents of Mountlake Terrace, WA can benefit from professional hot water recirculation and plumbing services. Private I Plumbing provides pump installation, system troubleshooting, maintenance and repairs to improve hot water delivery and residential convenience.",
 };

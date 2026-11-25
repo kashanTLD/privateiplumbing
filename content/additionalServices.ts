@@ -25,6 +25,24 @@ export const additionalServices: Service[] = [
       "Repair when the evidence supports it. Replace when the heater can no longer be trusted. Either way, the goal is dependable hot water and a clean close to the case.",
   },
   {
+    slug: "50-gallon-water-heater-leak-repair-or-replacement",
+    name: "50 gallon water heater leak repair or replacement",
+    summary:
+      "A leaking or failing 50 gallon tank needs a clear diagnosis — repair the failed part when the tank is sound, or replace the unit when it is not.",
+    image: "/images/services/50-gallon-water-heater-leak-repair-or-replacement.jpg",
+    evidence: [
+      "Water pooling under a 50 gallon tank",
+      "Rust, corrosion, or damp fittings",
+      "Inconsistent or no hot water",
+      "Rumbling, popping, or T&P discharge",
+      "Age and prior repair history on the tank",
+    ],
+    investigation:
+      "We inspect the 50 gallon tank, valves, anode, heating path, and supply connections to separate a failed component from a unit that has reached the end of reliable service.",
+    solution:
+      "Repair when the evidence supports it. Replace the 50 gallon water heater when leaks or age make further repair unreliable.",
+  },
+  {
     slug: "gas-water-heaters",
     name: "Gas water heaters",
     summary:

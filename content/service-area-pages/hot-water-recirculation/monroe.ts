@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Monroe, WA | Private I Plumbing",
+    "Faster Hot Water Solutions in Monroe, WA – Private I Plumbing Recirculation Services",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Monroe, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Enhance your home's hot water performance in Monroe, WA with professional recirculation services. Private I Plumbing handles pump installation, hot water system repairs, plumbing maintenance and troubleshooting to make everyday water usage more convenient.",
 };

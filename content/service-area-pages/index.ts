@@ -13,6 +13,7 @@ import { gasPipingPages } from "./gas-piping";
 import { codeCorrectionsPages } from "./code-corrections";
 import { unusualProblemsPages } from "./unusual-problems";
 import { waterHeaterRepairReplacementPages } from "./water-heater-repair-replacement";
+import { fiftyGallonWaterHeaterLeakRepairOrReplacementPages } from "./50-gallon-water-heater-leak-repair-or-replacement";
 import { gasWaterHeatersPages } from "./gas-water-heaters";
 import { electricWaterHeatersPages } from "./electric-water-heaters";
 import { heatPumpHybridWaterHeatersPages } from "./heat-pump-hybrid-water-heaters";
@@ -92,6 +93,7 @@ export const serviceAreaPages = {
   ...codeCorrectionsPages,
   ...unusualProblemsPages,
   ...waterHeaterRepairReplacementPages,
+  ...fiftyGallonWaterHeaterLeakRepairOrReplacementPages,
   ...gasWaterHeatersPages,
   ...electricWaterHeatersPages,
   ...heatPumpHybridWaterHeatersPages,

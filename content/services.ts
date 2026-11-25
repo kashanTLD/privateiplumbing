@@ -214,13 +214,14 @@ const coreServices: Service[] = [
 /** Core case types plus the extended residential catalog. */
 export const services: Service[] = [...coreServices, ...additionalServices];
 
-/** Water heater family shown as related service cards (5). */
+/** Water heater family shown as related service cards. */
 export const waterHeaterServiceSlugs = [
   "gas-water-heaters",
   "electric-water-heaters",
   "heat-pump-hybrid-water-heaters",
   "tankless-systems",
   "water-heater-repair-replacement",
+  "50-gallon-water-heater-leak-repair-or-replacement",
 ] as const;
 
 export function getWaterHeaterServiceCards(excludeSlug?: string): Service[] {

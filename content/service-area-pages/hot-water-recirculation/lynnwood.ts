@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Lynnwood, WA | Private I Plumbing",
+    "Professional Hot Water Recirculation Installation & Repair in Lynnwood, WA – Private I Plumbing",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Lynnwood, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Stop waiting longer than necessary for hot water in Lynnwood, WA. Private I Plumbing delivers residential recirculation pump installation, maintenance, system repairs and plumbing troubleshooting to help improve hot water convenience and reduce unnecessary water waste.",
 };

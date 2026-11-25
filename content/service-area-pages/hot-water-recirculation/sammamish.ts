@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Sammamish, WA | Private I Plumbing",
+    "Residential Hot Water Recirculation Services in Sammamish, WA – Private I Plumbing",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Sammamish, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Make your Sammamish, WA home's plumbing more convenient with professional recirculation solutions. Private I Plumbing offers hot water pump installation, maintenance, troubleshooting and system repairs to improve water delivery and support your household's everyday needs.",
 };

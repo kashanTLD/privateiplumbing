@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Everett, WA | Private I Plumbing",
+    "Get Faster Hot Water in Everett, WA with Private I Plumbing Recirculation Services",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Everett, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Private I Plumbing helps Everett, WA homeowners improve their hot water systems with professional recirculation pump installation, repair and maintenance. Discover practical plumbing solutions that reduce waiting time and improve everyday hot water access.",
 };

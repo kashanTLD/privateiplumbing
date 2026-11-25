@@ -1,5 +1,6 @@
 /** All service imagery available under /public/images/services. */
 export const SERVICE_IMAGES = [
+  "/images/services/50-gallon-water-heater-leak-repair-or-replacement.jpg",
   "/images/services/angle-stop-replacement.jpg",
   "/images/services/backflow-dcva-installation-replacement.jpg",
   "/images/services/bathroom-plumbing.jpg",
@@ -69,6 +70,7 @@ export const SERVICE_IMAGES = [
 const RELATED_BY_SERVICE: Record<string, readonly string[]> = {
   "water-heaters": [
     "water-heater-repair-replacement",
+    "50-gallon-water-heater-leak-repair-or-replacement",
     "gas-water-heaters",
     "electric-water-heaters",
     "heat-pump-hybrid-water-heaters",
@@ -78,8 +80,17 @@ const RELATED_BY_SERVICE: Record<string, readonly string[]> = {
     "water-heater-maintenance-flushing",
     "thermostatic-tempering-valves",
   ],
+  "50-gallon-water-heater-leak-repair-or-replacement": [
+    "water-heaters",
+    "water-heater-repair-replacement",
+    "gas-water-heaters",
+    "electric-water-heaters",
+    "expansion-tanks",
+    "water-heater-maintenance-flushing",
+  ],
   "water-heater-repair-replacement": [
     "water-heaters",
+    "50-gallon-water-heater-leak-repair-or-replacement",
     "gas-water-heaters",
     "electric-water-heaters",
     "tankless-systems",

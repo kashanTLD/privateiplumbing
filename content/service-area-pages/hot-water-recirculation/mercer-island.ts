@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Mercer Island, WA | Private I Plumbing",
+    "Hot Water Recirculation Solutions by Private I Plumbing in Mercer Island, WA",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Mercer Island, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Enjoy greater residential plumbing convenience in Mercer Island, WA with expert hot water recirculation services. Private I Plumbing provides pump installation, system diagnostics, repairs and maintenance to improve hot water circulation and household comfort.",
 };

@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Newcastle, WA | Private I Plumbing",
+    "Private I Plumbing – Newcastle, WA Hot Water Recirculation Installation & Repair Experts",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Newcastle, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Get dependable hot water recirculation solutions for your Newcastle, WA property. From installing circulation pumps to diagnosing system issues and completing repairs, Private I Plumbing helps improve residential hot water delivery and everyday plumbing convenience.",
 };

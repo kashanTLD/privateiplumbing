@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Bothell, WA | Private I Plumbing",
+    "Bothell, WA Hot Water Recirculation Services – Private I Plumbing Installation & Repair",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Bothell, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Upgrade your home's plumbing convenience in Bothell, WA with professional hot water recirculation solutions. From pump installation and system inspections to troubleshooting and repairs, Private I Plumbing helps homeowners achieve faster hot water delivery and reduce unnecessary water waste.",
 };

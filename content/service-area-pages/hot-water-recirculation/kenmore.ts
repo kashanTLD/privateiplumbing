@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Kenmore, WA | Private I Plumbing",
+    "Private I Plumbing Experts for Hot Water Recirculation Systems in Kenmore, WA",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Kenmore, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Homeowners in Kenmore, WA can enjoy more convenient hot water access with professional recirculation solutions. Choose Private I Plumbing for pump installation, plumbing repairs, system maintenance and troubleshooting tailored to your household's hot water needs.",
 };

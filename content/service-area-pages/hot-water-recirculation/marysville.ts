@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Marysville, WA | Private I Plumbing",
+    "Marysville, WA Hot Water Recirculation Specialists – Installation, Maintenance & Repair",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Marysville, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "For professional hot water recirculation in Marysville, WA, turn to Private I Plumbing. Our plumbing solutions include pump installation, system maintenance, recirculation repairs and troubleshooting to support dependable hot water delivery throughout your home.",
 };

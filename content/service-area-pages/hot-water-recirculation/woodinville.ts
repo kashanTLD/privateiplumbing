@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Woodinville, WA | Private I Plumbing",
+    "Complete Hot Water Recirculation Solutions for Woodinville, WA Homes | Private I Plumbing",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Woodinville, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Looking to improve hot water convenience in Woodinville, WA? Private I Plumbing delivers professional recirculation pump installation, plumbing repairs, system maintenance and troubleshooting to help homeowners enjoy reliable hot water delivery and a more comfortable living environment.",
 };

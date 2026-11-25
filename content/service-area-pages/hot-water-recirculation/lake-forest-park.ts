@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Lake Forest Park, WA | Private I Plumbing",
+    "Improve Hot Water Delivery in Lake Forest Park, WA | Private I Plumbing Recirculation",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Lake Forest Park, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Make everyday hot water access easier in Lake Forest Park, WA with professional plumbing solutions. Private I Plumbing provides recirculation pump installation, system inspections, troubleshooting and repairs to help homeowners improve their hot water delivery experience.",
 };

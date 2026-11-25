@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Shoreline, WA | Private I Plumbing",
+    "Enjoy Convenient Hot Water in Shoreline, WA with Private I Plumbing Recirculation Experts",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Shoreline, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Upgrade your residential hot water system in Shoreline, WA with professional plumbing assistance. Private I Plumbing specializes in recirculation pump installation, system maintenance, troubleshooting and repairs to help improve hot water delivery and household comfort.",
 };

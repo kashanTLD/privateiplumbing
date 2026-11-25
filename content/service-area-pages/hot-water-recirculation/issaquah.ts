@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Issaquah, WA | Private I Plumbing",
+    "Hot Water Recirculation Pump Installation & Repair in Issaquah, WA | Private I Plumbing",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Issaquah, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Improve your residential plumbing experience in Issaquah, WA with dependable hot water recirculation services. Private I Plumbing provides pump installations, system repairs, maintenance and troubleshooting to support convenient and efficient hot water delivery.",
 };

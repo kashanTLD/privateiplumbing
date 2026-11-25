@@ -180,7 +180,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Arlington, WA | Private I Plumbing",
+    "Private I Plumbing – Hot Water Recirculation & Pump Installation in Arlington, WA",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Arlington, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Looking for professional hot water recirculation in Arlington, WA? Private I Plumbing provides residential pump installation, system repairs, maintenance and plumbing troubleshooting to improve hot water delivery, reduce waiting time and make everyday household activities more convenient.",
 };

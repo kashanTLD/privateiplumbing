@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Mill Creek, WA | Private I Plumbing",
+    "Mill Creek, WA Recirculation Pump Installation & Hot Water Plumbing Experts",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Mill Creek, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Need professional hot water system assistance in Mill Creek, WA? Private I Plumbing offers dependable recirculation pump installation, maintenance, troubleshooting and plumbing repairs to help homeowners enjoy convenient hot water access and improved water delivery.",
 };

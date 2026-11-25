@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Redmond, WA | Private I Plumbing",
+    "Redmond, WA Professional Hot Water Pump Repair & Recirculation System Installation",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Redmond, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Private I Plumbing provides reliable hot water recirculation services in Redmond, WA, including pump installation, maintenance, system repairs and plumbing troubleshooting. Improve water circulation, minimize waiting and enjoy more convenient hot water throughout your home.",
 };

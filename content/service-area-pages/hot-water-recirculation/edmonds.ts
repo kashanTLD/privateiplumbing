@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Edmonds, WA | Private I Plumbing",
+    "Professional Plumbing Solutions by Private I Plumbing – Hot Water Recirculation in Edmonds, WA",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Edmonds, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Need reliable hot water recirculation services in Edmonds, WA? Get professional pump installation, plumbing maintenance, system diagnostics and recirculation repairs designed to improve hot water availability and provide greater convenience throughout your home.",
 };

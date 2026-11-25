@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Mukilteo, WA | Private I Plumbing",
+    "Mukilteo, WA Homeowners Choose Professional Hot Water Recirculation Services",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Mukilteo, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Looking for a better way to access hot water in Mukilteo, WA? Private I Plumbing offers residential recirculation pump installation, system repairs, plumbing diagnostics and maintenance to help improve hot water availability throughout your property.",
 };

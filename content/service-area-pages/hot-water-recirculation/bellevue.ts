@@ -180,7 +180,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Bellevue, WA | Private I Plumbing",
+    "Hot Water Recirculation Experts in Bellevue, WA | Private I Plumbing",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Bellevue, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Enjoy convenient access to hot water throughout your Bellevue, WA home. Private I Plumbing offers recirculation pump installation, hot water system troubleshooting, professional repairs and maintenance to help improve water circulation and residential plumbing performance.",
 };

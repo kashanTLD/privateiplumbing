@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Seattle, WA | Private I Plumbing",
+    "Seattle, WA Hot Water Recirculation Installation, Pump Repair & Maintenance | Private I Plumbing",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Seattle, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Searching for expert hot water recirculation services in Seattle, WA? Private I Plumbing provides residential pump installation, system repairs, maintenance and troubleshooting to improve hot water availability, reduce unnecessary waiting and support a more convenient plumbing system.",
 };

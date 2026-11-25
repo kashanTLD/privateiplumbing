@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Snohomish, WA | Private I Plumbing",
+    "Snohomish, WA Hot Water Recirculation Pump Services & Professional Plumbing Solutions",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Snohomish, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Get professional hot water recirculation services for your Snohomish, WA home with Private I Plumbing. Our plumbing solutions cover pump installation, system repairs, maintenance and troubleshooting to improve water circulation and make hot water more accessible.",
 };

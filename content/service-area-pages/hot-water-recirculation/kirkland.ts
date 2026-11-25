@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Hot-water recirculation systems nearby",
   backLabel: "← All hot-water recirculation systems areas",
   metaTitle:
-    "Reliable Hot-Water Recirculation System Repair & Replacement in Kirkland, WA | Private I Plumbing",
+    "Kirkland, WA Hot Water Recirculation & Pump Repair – Professional Plumbing Services",
   metaDescription:
-    "Need hot-water recirculation system leak repair or replacement in Kirkland, WA? Private I Plumbing provides professional residential pump, return-line, and circulation services for dependable hot water.",
+    "Searching for experienced plumbing professionals in Kirkland, WA? Private I Plumbing specializes in hot water recirculation pump installation, system repairs, maintenance and troubleshooting to improve water circulation and reduce the time spent waiting for hot water.",
 };
