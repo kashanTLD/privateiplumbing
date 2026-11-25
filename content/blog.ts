@@ -30,6 +30,145 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "how-often-should-you-flush-water-heater-prevent-sediment",
+    title:
+      "How Often Should You Flush a Water Heater to Prevent Sediment Buildup?",
+    excerpt:
+      "Most homes need an annual flush—hard water and wells need it sooner. Learn schedules, warning signs, and when flushing an old tank can be risky.",
+    date: "November 25, 2026",
+    author: "Private I Plumbing",
+    category: "Maintenance",
+    image: "/images/blog/regular-water-heater-maintenance.jpg",
+    imageAlt:
+      "Flushing a residential water heater tank to remove sediment buildup",
+    inlineImages: [
+      {
+        src: "/images/blog/popping-rumbling/01-flush.jpg",
+        alt: "Water heater flushing to clear mineral sediment",
+      },
+      {
+        src: "/images/blog/common-problems/04-maintenance-flushing.jpg",
+        alt: "Annual water heater maintenance and tank flushing",
+      },
+      {
+        src: "/images/blog/before-installing/10-flushing.jpg",
+        alt: "Draining and flushing a tank water heater",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/01-flush.jpg",
+        alt: "Flushing sediment that reduces hot water capacity",
+      },
+      {
+        src: "/images/blog/popping-rumbling/04-gas.jpg",
+        alt: "Gas water heater burner area affected by sediment buildup",
+      },
+      {
+        src: "/images/blog/popping-rumbling/03-electric.jpg",
+        alt: "Electric water heater elements coated by mineral scale",
+      },
+      {
+        src: "/images/blog/before-installing/09-inspection.jpg",
+        alt: "Plumbing inspection before flushing an aging water heater",
+      },
+      {
+        src: "/images/blog/popping-rumbling/08-leak.jpg",
+        alt: "Checking for leaks after water heater sediment stress",
+      },
+      {
+        src: "/images/blog/water-heater-warning-signs.jpg",
+        alt: "Warning signs that a water heater needs flushing",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/09-inspect.jpg",
+        alt: "Professional water heater inspection and flush service",
+      },
+      {
+        src: "/images/blog/popping-rumbling/07-inspect.jpg",
+        alt: "Inspecting a residential water heater for sediment issues",
+      },
+    ],
+    lede: "Most homeowners should flush their water heater once every 12 months. An annual flush removes accumulated minerals before they harden at the bottom of the tank, keeping energy bills low and extending the lifespan of the unit. However, your exact maintenance schedule depends heavily on your local water quality, household usage, and the type of water heater you own.",
+    sections: [
+      {
+        heading: "Water Heater Flushing Schedule by Water Type",
+        paragraphs: [
+          "Not all water carries the same mineral load. Use the guidelines below to adjust your maintenance routine.",
+        ],
+        table: {
+          headers: [
+            "Water Quality / System Type",
+            "Recommended Flushing Frequency",
+            "Why It Matters?",
+          ],
+          rows: [
+            [
+              "Standard Municipal Water",
+              "Once every 12 months",
+              "Removes normal trace minerals before they form an insulating layer at the base of the tank.",
+            ],
+            [
+              "Hard Water (High Calcium/Magnesium)",
+              "Every 6 months",
+              "Hard water accelerates mineral scaling, which forces heating elements to work overtime.",
+            ],
+            [
+              "Well Water (Unfiltered)",
+              "Every 4 to 6 months",
+              "Well water contains higher concentrations of sand, silt, and dissolved minerals.",
+            ],
+            [
+              "Tankless Water Heaters",
+              "Once every 12 months (every 6 months in hard water areas)",
+              "Descaling prevents mineral buildup from clogging narrow heat exchanger channels.",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Why Sediment Buildup Is a Problem?",
+        paragraphs: [
+          "As water heats inside a storage tank, naturally occurring minerals—primarily calcium and magnesium—separate from the water and settle at the bottom. Over time, this layer of sediment creates several costly issues.",
+          "**Higher Energy Bills**",
+          "On gas water heaters, sediment sits directly between the burner and the water. The burner must heat through a thick layer of rock-like minerals first, driving up fuel consumption.",
+          "**Overheating and Tank Damage**",
+          "Trapped heat beneath a heavy sediment blanket causes the steel tank bottom to overheat, weakening the lining and leading to premature leaks.",
+          "**Reduced Hot Water Capacity**",
+          "Several inches of settled minerals physically displace water inside the tank, causing you to run out of hot water faster.",
+          "**Clogged Drain Valves and Pipes**",
+          "Loose sediment particles can break free, enter your home’s plumbing lines, and clog faucet aerators or showerhead screens.",
+        ],
+      },
+      {
+        heading: "5 Warning Signs Your Water Heater Needs Flushing Now",
+        paragraphs: [
+          "If you aren't sure when your unit was last serviced, check for these indicators of heavy sediment buildup.",
+          "**Popping, Rumbling, or Banging Noises**",
+          "Steam bubbles trapping and escaping beneath a layer of hardened sediment create distinct knocking sounds during heating cycles.",
+          "**Fluctuating Water Temperatures**",
+          "Water turns lukewarm quickly or swings between hot and cold during a single shower.",
+          "**Rusty or Discolored Hot Water**",
+          "Murky, brownish water coming exclusively from the hot tap indicates stirred-up sediment or early internal corrosion.",
+          "**Slow-Draining Hot Water Tap**",
+          "Mineral scale breaking loose can restrict flow rates on the hot water side of your fixtures.",
+          "**Longer Recovery Times**",
+          "The system takes noticeably longer to reheat after a load of laundry or back-to-back showers.",
+        ],
+      },
+      {
+        heading: "When You Should NOT Flush an Old Water Heater?",
+        paragraphs: [
+          "While annual flushing prevents damage, flushing a severely neglected tank can sometimes do more harm than good. If a tank water heater is over 10 years old and has never been flushed, a thick layer of calcified sediment may be the only thing sealing microscopic rust holes in the bottom of the tank. Flushing out that hardened crust can expose weakened steel and trigger an immediate leak. If your unit is past the decade mark with no maintenance history, have a licensed plumber inspect the tank and anode rod before attempting a full drain.",
+        ],
+      },
+    ],
+    closing:
+      "Knowing how often you should flush a water heater is the simplest way to prevent costly repairs and high energy bills. For most homes, an annual flush removes harmful mineral buildup, while hard water systems need servicing every six months. Stay ahead of rumbling noises and lukewarm showers by sticking to a consistent schedule, or contact a licensed plumber today to inspect and flush your unit safely.",
+    metaTitle:
+      "How Often to Flush a Water Heater for Sediment | Private I Plumbing",
+    metaDescription:
+      "Learn how often to flush a water heater by water type, why sediment raises bills and damages tanks, warning signs to watch for, and when not to flush an old unit.",
+  },
+  {
     slug: "tankless-vs-traditional-water-heaters-washington",
     title:
       "Tankless vs. Traditional Water Heaters: Which Is Better for Your Home in Washington?",
