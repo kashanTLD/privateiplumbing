@@ -30,6 +30,140 @@ export const blogFilterCategories = [
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "water-heater-replacement-mill-creek-wa-5-signs-old-unit",
+    title:
+      "Water Heater Replacement in Mill Creek, WA: 5 Signs Your Old Unit Needs Replacing",
+    excerpt:
+      "Age over 10 years, running out of hot water, leaks, rusty water, and unusual noises—when Mill Creek homes need water heater replacement.",
+    date: "November 25, 2026",
+    author: "Private I Plumbing",
+    category: "Water Heaters",
+    image: "/images/blog/arlington-water-heater-replacement.jpg",
+    imageAlt:
+      "Water heater replacement for a Mill Creek, WA home",
+    inlineImages: [
+      {
+        src: "/images/blog/repair-or-replace-water-heater.jpg",
+        alt: "Evaluating whether to repair or replace an aging water heater",
+      },
+      {
+        src: "/images/blog/before-installing-water-heater.jpg",
+        alt: "Preparing for a new residential water heater installation",
+      },
+      {
+        src: "/images/blog/common-water-heater-problems-washington.jpg",
+        alt: "Common water heater problems that lead to replacement",
+      },
+      {
+        src: "/images/blog/water-heater-popping-rumbling-noises.jpg",
+        alt: "Sediment buildup causing rumbling noises in a tank water heater",
+      },
+      {
+        src: "/images/blog/popping-rumbling/08-leak.jpg",
+        alt: "Water heater leak around the base of the storage tank",
+      },
+      {
+        src: "/images/blog/hot-water-running-out/02-electric.jpg",
+        alt: "Electric water heater heating elements and access panels",
+      },
+      {
+        src: "/images/blog/article/11-valves.jpg",
+        alt: "Temperature and pressure relief valve on a water heater",
+      },
+      {
+        src: "/images/blog/popping-rumbling/01-flush.jpg",
+        alt: "Flushing sediment from a residential water heater tank",
+      },
+      {
+        src: "/images/blog/before-installing/09-inspection.jpg",
+        alt: "Professional inspection before water heater replacement in Mill Creek",
+      },
+      {
+        src: "/images/blog/water-heater-warning-signs.jpg",
+        alt: "Warning signs a water heater needs replacement",
+      },
+      {
+        src: "/images/blog/arlington-replace/08-inspect.jpg",
+        alt: "Final assessment of a residential water heater system",
+      },
+    ],
+    lede: "A reliable water heater is essential for everyday activities, from taking a comfortable shower to washing dishes and doing laundry. However, as your water heater ages, it can become less efficient, develop mechanical problems, and struggle to meet your household's hot water needs. Ignoring these warning signs may lead to higher energy bills, unexpected breakdowns, and water damage. Homeowners considering water heater replacement in Mill Creek, WA, should understand when repairing an existing unit makes sense and when installing a new system is the better long-term solution. Here are five common signs that your old water heater may need replacing.",
+    sections: [
+      {
+        heading: "Your Water Heater Is More Than 10 Years Old",
+        paragraphs: [
+          "The age of your water heater is one of the most important factors when determining whether replacement is necessary. Most conventional tank water heaters last approximately 8 to 12 years, while properly maintained tankless water heaters can last 20 years or longer. As a water heater approaches the end of its expected lifespan, internal components may deteriorate, sediment can accumulate, and heating efficiency may decline. Common signs of an aging water heater include:",
+          "• Longer water heating times",
+          "• Reduced hot water availability",
+          "• Frequent maintenance requirements",
+          "• Declining energy efficiency",
+          "• Visible corrosion around the unit",
+        ],
+      },
+      {
+        heading: "You Frequently Run Out of Hot Water",
+        paragraphs: [
+          "Does your shower turn cold sooner than expected? Does your household struggle to maintain enough hot water when multiple appliances are running? Insufficient hot water is a common indication that your water heater is no longer performing efficiently. Sediment buildup inside the storage tank can interfere with heat transfer, while damaged heating elements or other worn components may reduce heating performance. Several factors can contribute to inconsistent hot water, including:",
+          "• Excessive sediment accumulation",
+          "• Damaged heating elements",
+          "• Malfunctioning thermostats",
+          "• An undersized water heater",
+          "• Deteriorating internal components",
+          "Although some of these problems can be repaired, persistent hot water shortages in an older system may indicate that replacement is the better option. A properly sized replacement water heater can help Mill Creek homeowners maintain a more consistent hot water supply based on their household's daily requirements.",
+        ],
+      },
+      {
+        heading: "Your Water Heater Is Leaking",
+        paragraphs: [
+          "Water pooling around the base of your water heater should never be ignored. Even a small leak can damage flooring, walls, and surrounding belongings if left unresolved. Water heater leaks can develop for several reasons, including loose plumbing connections, damaged drain valves, excessive pressure, or internal tank corrosion. Can a leaking water heater be repaired? The answer depends on where the leak originates.",
+        ],
+        table: {
+          headers: ["Leak Location", "Potential Solution"],
+          rows: [
+            ["Loose pipe connection", "Tightening or repair"],
+            ["Damaged drain valve", "Valve replacement"],
+            [
+              "Temperature and pressure relief valve",
+              "Professional diagnosis and repair",
+            ],
+            ["Corroded storage tank", "Water heater replacement"],
+            ["Cracked internal tank", "Water heater replacement"],
+          ],
+        },
+      },
+      {
+        heading: "Your Hot Water Looks Rusty or Discolored",
+        paragraphs: [
+          "Brown, reddish, or cloudy hot water may indicate corrosion or sediment accumulation inside your water heater. Traditional water heaters contain an anode rod that helps protect the storage tank from corrosion. Over time, this protective component deteriorates, leaving the tank more vulnerable to rust. Other possible causes of discolored water include:",
+          "• Corroded plumbing pipes",
+          "• Excessive mineral deposits",
+          "• A deteriorated anode rod",
+          "• Internal water heater corrosion",
+          "• Sediment buildup inside the tank",
+          "If discoloration appears only when using hot water, the water heater may be the source of the problem. However, if both hot and cold water are affected, the issue could originate elsewhere in your plumbing system or water supply. A professional plumbing inspection can identify the underlying cause and determine whether maintenance, component replacement, or complete water heater replacement is necessary.",
+        ],
+      },
+      {
+        heading: "Your Water Heater Makes Unusual Noises",
+        paragraphs: [
+          "While some operating sounds are normal, persistent popping, rumbling, banging, or crackling noises may indicate an underlying problem. Over time, minerals and sediment can settle at the bottom of a traditional water heater tank. As the unit heats water, trapped water beneath these deposits can produce unusual sounds. Excessive sediment accumulation may contribute to:",
+          "• Reduced heating efficiency",
+          "• Increased energy consumption",
+          "• Longer heating cycles",
+          "• Additional stress on the storage tank",
+          "• Premature equipment deterioration",
+          "Routine flushing may resolve sediment-related noises in some water heaters. However, if your unit is older, requires frequent repairs, and continues making unusual sounds, replacing it may provide a more dependable solution.",
+        ],
+      },
+    ],
+    closing:
+      "Recognizing the early warning signs of water heater failure can help you prevent unexpected breakdowns, costly repairs, and potential water damage. An aging unit, insufficient hot water, leaks, discoloration, and unusual noises are five important indicators that your system needs professional attention. If you are experiencing any of these problems, contact Private I Plumbing for a professional assessment and explore the most suitable water heater replacement services in Mill Creek, WA. Identifying the problem early can help restore reliable hot water and protect your home's plumbing system.",
+    metaTitle:
+      "Water Heater Replacement in Mill Creek, WA | Private I Plumbing",
+    metaDescription:
+      "5 signs Mill Creek homes need water heater replacement—age over 10 years, running out of hot water, leaks, rusty water, and unusual noises.",
+  },
+  {
     slug: "whole-house-repiping-monroe-wa-when-to-replace-home-plumbing",
     title:
       "Whole House Repiping in Monroe, WA: When Is It Time to Replace Your Home's Plumbing?",
