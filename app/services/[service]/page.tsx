@@ -8,7 +8,9 @@ import {
   serviceJsonLd,
 } from "@/lib/seo";
 import {
+  getMainWaterLineRelatedCards,
   getWaterHeaterServiceCards,
+  getWholeHouseRepipingOrReplacementRelatedCards,
   isWaterHeaterFamilyService,
 } from "@/content/services";
 import {
@@ -50,7 +52,17 @@ export default async function ServicePage({
   const areas = getServiceAreas();
   const relatedCards = isWaterHeaterFamilyService(service.slug)
     ? getWaterHeaterServiceCards()
-    : undefined;
+    : service.slug === "main-water-line-replacement-or-repair"
+      ? getMainWaterLineRelatedCards()
+      : service.slug === "whole-house-repiping-or-replacement"
+        ? getWholeHouseRepipingOrReplacementRelatedCards()
+        : undefined;
+  const relatedEyebrow =
+    service.slug === "main-water-line-replacement-or-repair"
+      ? "Water line services"
+      : service.slug === "whole-house-repiping-or-replacement"
+        ? "Repiping services"
+        : "Water heater services";
   const siblings = relatedCards
     ? []
     : getServices().filter((entry) => entry.slug !== service.slug);
@@ -72,6 +84,7 @@ export default async function ServicePage({
         areas={areas}
         siblings={siblings}
         relatedCards={relatedCards}
+        relatedEyebrow={relatedEyebrow}
       />
     </>
   );

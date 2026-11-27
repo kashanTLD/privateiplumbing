@@ -13,11 +13,13 @@ export function ServiceDetailPage({
   areas,
   siblings,
   relatedCards,
+  relatedEyebrow = "Water heater services",
 }: {
   service: Service;
   areas: ServiceArea[];
   siblings: Service[];
   relatedCards?: Service[];
+  relatedEyebrow?: string;
 }) {
   return (
     <div className="pt-28 pb-24 sm:pt-36 sm:pb-32">
@@ -123,7 +125,7 @@ export function ServiceDetailPage({
         {relatedCards && relatedCards.length > 0 ? (
           <section className="mt-20 border-t border-gold/20 pt-14 sm:mt-24 sm:pt-16">
             <p className="font-mono text-[0.68rem] tracking-[0.2em] text-gold uppercase">
-              Water heater services
+              {relatedEyebrow}
             </p>
             <h2 className="mt-3 font-display text-4xl leading-[0.9] font-extrabold tracking-[-0.02em] text-paper uppercase sm:text-5xl">
               Related investigations

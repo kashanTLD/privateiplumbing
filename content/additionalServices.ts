@@ -187,6 +187,24 @@ export const additionalServices: Service[] = [
       "When whole-house repiping is the right call, we plan and execute the work to restore a reliable distribution system.",
   },
   {
+    slug: "whole-house-repiping-or-replacement",
+    name: "Whole-house repiping or replacement",
+    summary:
+      "When aging or failing pipes keep producing leaks throughout the home, whole-house repiping or replacement restores a dependable distribution system — repair isolated runs when they are sound, or replace the piping when the pattern shows the system itself has become the case.",
+    image: "/images/services/whole-house-repiping-or-replacement.jpg",
+    evidence: [
+      "Recurring leaks in different rooms or floors",
+      "Widespread corrosion, pinholes, or failed joints",
+      "Chronic low flow from restricted or outdated pipe",
+      "Mixed or aging materials past reliable service",
+      "Repairs that no longer keep up with the failure pattern",
+    ],
+    investigation:
+      "We assess materials, access, failure pattern, and scope so you understand whether targeted repairs still make sense or whole-house repiping or replacement is the cleaner close.",
+    solution:
+      "Repair isolated runs when the evidence supports it. Plan and complete whole-house repiping or replacement when the piping system itself can no longer be trusted.",
+  },
+  {
     slug: "pex-a-repiping",
     name: "PEX-A repiping",
     summary:
@@ -275,6 +293,24 @@ export const additionalServices: Service[] = [
       "We confirm the service line is the source, assess routing and meter location, and scope a complete replacement path.",
     solution:
       "A new service line is installed and connected correctly so the home has a dependable supply from meter to foundation.",
+  },
+  {
+    slug: "main-water-line-replacement-or-repair",
+    name: "Main water line replacement or repair",
+    summary:
+      "A failing main water line needs a clear diagnosis — repair the damaged section when the rest of the line is sound, or replace it when age, corrosion, or repeated leaks make repair unreliable.",
+    image: "/images/services/main-water-line-replacement-or-repair.jpg",
+    evidence: [
+      "Wet ground or a sinkhole between the meter and the house",
+      "Sudden loss of pressure throughout the home",
+      "Meter movement with every fixture off",
+      "Repeated leaks on the same service line",
+      "Corroded, collapsed, or outdated main line material",
+    ],
+    investigation:
+      "We confirm the failure is on the main water line, locate the damage, and determine whether a section repair will hold or the line needs full replacement.",
+    solution:
+      "Repair the failed section when the evidence supports it. Replace the main water line when age, material, or repeated leaks make further repair unreliable.",
   },
   {
     slug: "main-water-shutoff-replacement",

@@ -238,6 +238,36 @@ export function isWaterHeaterFamilyService(slug: string): boolean {
   );
 }
 
+/** Related water-line cards for the main water line service page. */
+const mainWaterLineRelatedSlugs = [
+  "water-service",
+  "water-service-repair",
+  "water-service-replacement",
+  "main-water-shutoff-replacement",
+  "water-line-leak-repair",
+] as const;
+
+export function getMainWaterLineRelatedCards(): Service[] {
+  return mainWaterLineRelatedSlugs
+    .map((slug) => services.find((service) => service.slug === slug))
+    .filter((service): service is Service => Boolean(service));
+}
+
+/** Related repiping cards for the whole-house repiping or replacement service page. */
+const wholeHouseRepipingOrReplacementRelatedSlugs = [
+  "repiping",
+  "whole-house-repiping",
+  "pex-a-repiping",
+  "copper-pipe-repair-replacement",
+  "galvanized-pipe-replacement",
+] as const;
+
+export function getWholeHouseRepipingOrReplacementRelatedCards(): Service[] {
+  return wholeHouseRepipingOrReplacementRelatedSlugs
+    .map((slug) => services.find((service) => service.slug === slug))
+    .filter((service): service is Service => Boolean(service));
+}
+
 export const closingService: Service = {
   slug: "not-listed",
   name: "Tell us what you are seeing",

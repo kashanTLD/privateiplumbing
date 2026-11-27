@@ -22,11 +22,13 @@ import { hotWaterRecirculationPages } from "./hot-water-recirculation";
 import { thermostaticTemperingValvesPages } from "./thermostatic-tempering-valves";
 import { expansionTanksPages } from "./expansion-tanks";
 import { wholeHouseRepipingPages } from "./whole-house-repiping";
+import { wholeHouseRepipingOrReplacementPages } from "./whole-house-repiping-or-replacement";
 import { pexARepipingPages } from "./pex-a-repiping";
 import { copperPipeRepairReplacementPages } from "./copper-pipe-repair-replacement";
 import { galvanizedPipeReplacementPages } from "./galvanized-pipe-replacement";
 import { waterServiceRepairPages } from "./water-service-repair";
 import { waterServiceReplacementPages } from "./water-service-replacement";
+import { mainWaterLineReplacementOrRepairPages } from "./main-water-line-replacement-or-repair";
 import { mainWaterShutoffReplacementPages } from "./main-water-shutoff-replacement";
 import { pressureReducingValvesPages } from "./pressure-reducing-valves";
 import { waterPressureDiagnosisRepairPages } from "./water-pressure-diagnosis-repair";
@@ -102,11 +104,13 @@ export const serviceAreaPages = {
   ...thermostaticTemperingValvesPages,
   ...expansionTanksPages,
   ...wholeHouseRepipingPages,
+  ...wholeHouseRepipingOrReplacementPages,
   ...pexARepipingPages,
   ...copperPipeRepairReplacementPages,
   ...galvanizedPipeReplacementPages,
   ...waterServiceRepairPages,
   ...waterServiceReplacementPages,
+  ...mainWaterLineReplacementOrRepairPages,
   ...mainWaterShutoffReplacementPages,
   ...pressureReducingValvesPages,
   ...waterPressureDiagnosisRepairPages,
