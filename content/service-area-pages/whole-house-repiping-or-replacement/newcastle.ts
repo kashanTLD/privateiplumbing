@@ -183,7 +183,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Newcastle WA",
+    "Get Affordable Whole House Repiping & Complete Pipe Replacement in Newcastle, WA – Contact Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, repair, and replacement services in Newcastle, WA. Request service today.",
+    "Ready to upgrade your plumbing in Newcastle, WA? Choose Private I Plumbing for expert whole house repiping and reliable pipe replacement services. Contact our team today to schedule professional plumbing assistance and request your quote!",
 };

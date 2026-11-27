@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Monroe WA",
+    "Restore Your Water Supply with Professional Main Water Line Repair & Replacement in Monroe, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable main water line repair, replacement, and maintenance services in Monroe, WA. Request service today.",
+    "Looking for dependable main water line repair or replacement in Monroe, WA? Private I Plumbing provides expert plumbing solutions for damaged and leaking water lines. Call today to schedule your service and request a quote!",
 };

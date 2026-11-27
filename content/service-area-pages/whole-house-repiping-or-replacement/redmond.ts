@@ -185,7 +185,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Redmond WA",
+    "Schedule Expert Whole House Repiping or Pipe Replacement in Redmond, WA – Book Professional Plumbers | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable whole-house repiping, maintenance, and replacement services in Redmond, WA. Request service today.",
+    "Need dependable whole house repiping in Redmond, WA? Private I Plumbing provides professional pipe replacement and complete repiping solutions. Call today to arrange your plumbing service and request a personalized estimate!",
 };

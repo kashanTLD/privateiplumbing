@@ -183,7 +183,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Monroe WA",
+    "Transform Your Plumbing System with Whole House Repiping or Replacement in Monroe, WA – Get a Professional Quote | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, replacement, and maintenance services in Monroe, WA. Request service today.",
+    "Need dependable whole house repiping in Monroe, WA? Private I Plumbing provides professional pipe replacement and complete repiping solutions. Contact our experienced team today to book your service and request a free estimate!",
 };

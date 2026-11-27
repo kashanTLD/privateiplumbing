@@ -182,7 +182,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Seattle WA",
+    "Find Top-Rated Whole House Repiping & Pipe Replacement Services in Seattle, WA – Hire Local Plumbing Experts | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable whole-house repiping, replacement, and maintenance services in Seattle, WA. Request service today.",
+    "Searching for trusted whole house repiping in Seattle, WA? Private I Plumbing delivers professional pipe replacement and complete repiping solutions for homeowners. Call today to schedule your plumbing service and request a detailed estimate!",
 };

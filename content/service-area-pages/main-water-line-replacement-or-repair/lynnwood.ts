@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Lynnwood WA",
+    "Get Affordable Main Water Line Repair & Replacement in Lynnwood, WA – Schedule Professional Plumbing Services | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable main water line repair, replacement, and maintenance services in Lynnwood, WA. Request service today.",
+    "Dealing with water line leaks or damage in Lynnwood, WA? Trust Private I Plumbing for expert main water line repair and replacement solutions. Contact our team today to book an inspection and receive a service quote!",
 };

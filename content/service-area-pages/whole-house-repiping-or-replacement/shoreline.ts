@@ -183,7 +183,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Shoreline WA",
+    "Hire Experienced Plumbers for Whole House Repiping & Replacement in Shoreline, WA – Get Your Free Quote | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, replacement, and maintenance services in Shoreline, WA. Request service today.",
+    "Planning a whole house repiping in Shoreline, WA? Choose Private I Plumbing for dependable pipe replacement and professional plumbing solutions. Contact us today to schedule your service and receive a customized estimate!",
 };

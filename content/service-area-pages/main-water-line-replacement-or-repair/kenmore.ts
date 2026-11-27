@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Kenmore WA",
+    "Restore Your Home's Water Supply with Main Water Line Repair & Replacement in Kenmore, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing delivers professional and affordable main water line repair, replacement, and maintenance services in Kenmore, WA. Request service today.",
+    "Need expert main water line replacement or repair in Kenmore, WA? Rely on Private I Plumbing for reliable water line solutions and professional plumbing services. Call today to schedule your repair and request an estimate!",
 };

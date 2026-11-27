@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Everett WA",
+    "Hire Skilled Plumbers for Main Water Line Repair & Replacement in Everett, WA – Schedule Service Today | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable main water line repair, replacement, and maintenance services in Everett, WA. Request service today.",
+    "Dealing with a damaged main water line in Everett, WA? Trust Private I Plumbing for professional water line repair and replacement services. Call today to book an inspection and receive a personalized service estimate!",
 };

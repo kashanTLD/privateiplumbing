@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Newcastle WA",
+    "Upgrade Your Water Line System with Expert Repair & Replacement in Newcastle, WA – Book Professional Plumbers | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable main water line repair, replacement, and maintenance services in Newcastle, WA. Request service today.",
+    "Looking for dependable main water line repair or replacement in Newcastle, WA? Private I Plumbing provides professional solutions for leaking, damaged, and aging water lines. Contact us today to schedule an inspection and get a service quote!",
 };

@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Marysville WA",
+    "Book Expert Main Water Line Replacement & Repair in Marysville, WA – Get Trusted Local Plumbing Services | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line repair, replacement, and maintenance services in Marysville, WA. Request service today.",
+    "Need professional main water line repair or replacement in Marysville, WA? Private I Plumbing offers dependable water line solutions for residential properties. Call today to schedule an inspection and request your plumbing service estimate!",
 };

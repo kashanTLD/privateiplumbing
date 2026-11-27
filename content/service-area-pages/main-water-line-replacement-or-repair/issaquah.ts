@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Issaquah WA",
+    "Get Professional Main Water Line Repair & Replacement in Issaquah, WA – Book Experienced Plumbing Specialists | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line repair, replacement, and maintenance services in Issaquah, WA. Request service today.",
+    "Facing main water line problems in Issaquah, WA? Choose Private I Plumbing for dependable water line repair and replacement services. Contact our team today to schedule an inspection and request a plumbing service quote!",
 };

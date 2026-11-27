@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Arlington WA",
+    "Get Expert Main Water Line Replacement & Repair Services in Arlington, WA – Hire Trusted Plumbers | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line repair, replacement, and maintenance services in Arlington, WA. Request service today.",
+    "Need main water line repair or replacement in Arlington, WA? Trust Private I Plumbing for professional water line services and reliable plumbing solutions. Call today to schedule your service and request a competitive estimate!",
 };

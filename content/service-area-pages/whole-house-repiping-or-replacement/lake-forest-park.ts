@@ -183,7 +183,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Lake Forest Park WA",
+    "Replace Aging Pipes with Professional Whole House Repiping Services in Lake Forest Park, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, replacement, and maintenance services in Lake Forest Park, WA. Request service today.",
+    "Need whole house repiping or pipe replacement in Lake Forest Park, WA? Rely on Private I Plumbing for dependable plumbing solutions and expert workmanship. Call today to schedule your repiping service and get a quote!",
 };

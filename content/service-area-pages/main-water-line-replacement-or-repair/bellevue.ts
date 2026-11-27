@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Bellevue WA",
+    "Schedule Professional Main Water Line Repair & Replacement in Bellevue, WA – Book Local Plumbing Experts | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line repair, replacement, and maintenance services in Bellevue, WA. Request service today.",
+    "Experiencing water line issues in Bellevue, WA? Choose Private I Plumbing for reliable main water line repair and replacement services. Contact our experienced plumbers today to book your service and request an estimate!",
 };

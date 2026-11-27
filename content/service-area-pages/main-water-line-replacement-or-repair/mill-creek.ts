@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Mill Creek WA",
+    "Schedule Main Water Line Replacement & Repair in Mill Creek, WA – Get Professional Plumbing Assistance | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line maintenance, repair, and replacement services in Mill Creek, WA. Request service today.",
+    "Experiencing water line leaks or damage in Mill Creek, WA? Rely on Private I Plumbing for expert main water line repair and replacement services. Contact us today to book an inspection and request your service estimate!",
 };

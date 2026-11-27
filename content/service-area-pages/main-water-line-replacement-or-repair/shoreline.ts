@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Shoreline WA",
+    "Book Trusted Main Water Line Repair & Replacement Specialists in Shoreline, WA – Get Expert Plumbing Solutions | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable main water line repair, replacement, and maintenance services in Shoreline, WA. Request service today.",
+    "Experiencing main water line leaks or damage in Shoreline, WA? Choose Private I Plumbing for professional water line repair and replacement services. Contact us today to schedule an inspection and get a competitive service quote!",
 };

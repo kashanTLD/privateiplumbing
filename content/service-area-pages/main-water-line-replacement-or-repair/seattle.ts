@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Seattle WA",
+    "Hire Certified Plumbers for Main Water Line Repair & Replacement in Seattle, WA – Get Professional Service | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line repair, replacement, and maintenance services in Seattle, WA. Request service today.",
+    "Searching for expert main water line repair or replacement in Seattle, WA? Private I Plumbing delivers dependable water line solutions for residential properties. Call today to schedule an inspection and request your plumbing service quote!",
 };

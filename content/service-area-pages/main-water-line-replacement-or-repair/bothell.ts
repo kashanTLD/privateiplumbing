@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Bothell WA",
+    "Restore Your Water Supply with Expert Main Water Line Replacement & Repair in Bothell, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable main water line repair, replacement, and maintenance services in Bothell, WA. Request service today.",
+    "Need dependable main water line repair or replacement in Bothell, WA? Hire Private I Plumbing for professional water line solutions and quality plumbing services. Call today to schedule an inspection and request your service quote!",
 };

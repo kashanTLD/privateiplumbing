@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Mukilteo WA",
+    "Get Fast Main Water Line Repair & Replacement in Mukilteo, WA – Schedule Trusted Plumbing Services | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable main water line repair, replacement, and maintenance services in Mukilteo, WA. Request service today.",
+    "Facing water line leaks or damage in Mukilteo, WA? Choose Private I Plumbing for expert main water line repair and replacement services. Call our plumbing team today to book an inspection and request a service estimate!",
 };

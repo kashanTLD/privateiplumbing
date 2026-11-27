@@ -191,6 +191,10 @@ export const additionalServices: Service[] = [
     name: "Whole-house repiping or replacement",
     summary:
       "When aging or failing pipes keep producing leaks throughout the home, whole-house repiping or replacement restores a dependable distribution system — repair isolated runs when they are sound, or replace the piping when the pattern shows the system itself has become the case.",
+    metaTitle:
+      "Whole House Repiping & Complete Pipe Replacement Services – Hire Professional Plumbers | Private I Plumbing",
+    metaDescription:
+      "Looking for reliable whole house repiping and pipe replacement services? Hire Private I Plumbing for professional plumbing solutions. Get expert assistance and request your repiping service quote today!",
     image: "/images/services/whole-house-repiping-or-replacement.jpg",
     evidence: [
       "Recurring leaks in different rooms or floors",
@@ -299,6 +303,10 @@ export const additionalServices: Service[] = [
     name: "Main water line replacement or repair",
     summary:
       "A failing main water line needs a clear diagnosis — repair the damaged section when the rest of the line is sound, or replace it when age, corrosion, or repeated leaks make repair unreliable.",
+    metaTitle:
+      "Hire Professional Plumbers for Main Water Line Replacement & Repair Services | Private I Plumbing",
+    metaDescription:
+      "Experiencing main water line problems? Choose Private I Plumbing for expert water line repair and replacement services. Contact us today to schedule professional plumbing assistance and request a service estimate!",
     image: "/images/services/main-water-line-replacement-or-repair.jpg",
     evidence: [
       "Wet ground or a sinkhole between the meter and the house",

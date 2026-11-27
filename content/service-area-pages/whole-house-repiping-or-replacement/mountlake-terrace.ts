@@ -188,7 +188,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Mountlake Terrace WA",
+    "Book Reliable Whole House Repiping & Pipe Replacement Services in Mountlake Terrace, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable whole-house repiping, replacement, and maintenance services in Mountlake Terrace, WA. Request service today.",
+    "Searching for professional whole house repiping in Mountlake Terrace, WA? Trust Private I Plumbing for expert pipe replacement and dependable plumbing solutions. Contact us today to schedule your service and get a personalized quote!",
 };

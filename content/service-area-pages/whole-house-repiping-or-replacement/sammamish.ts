@@ -185,7 +185,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Sammamish WA",
+    "Upgrade Your Home's Plumbing with Whole House Repiping & Replacement in Sammamish, WA – Get Expert Help | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, repair, and replacement services in Sammamish, WA. Request service today.",
+    "Looking for professional whole house repiping in Sammamish, WA? Trust Private I Plumbing for complete pipe replacement and reliable plumbing services. Contact us today to book your repiping service and request a competitive estimate!",
 };

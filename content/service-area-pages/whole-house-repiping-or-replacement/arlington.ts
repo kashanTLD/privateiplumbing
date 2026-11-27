@@ -184,7 +184,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Arlington WA",
+    "Hire Professional Plumbers for Whole House Repiping or Replacement in Arlington, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, repair, and replacement services in Arlington, WA. Request service today.",
+    "Get reliable whole house repiping or replacement services in Arlington, WA. Contact Private I Plumbing to hire experienced plumbing professionals and schedule your pipe replacement service today!",
 };

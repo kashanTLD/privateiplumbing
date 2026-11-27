@@ -185,7 +185,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Bothell WA",
+    "Book Whole House Repiping or Replacement Services in Bothell, WA – Trusted Plumbing Professionals | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, replacement, and maintenance services in Bothell, WA. Request service today.",
+    "Need professional whole house repiping in Bothell, WA? Choose Private I Plumbing for dependable pipe replacement and repiping solutions. Contact our plumbing team today to schedule your service and get an estimate!",
 };

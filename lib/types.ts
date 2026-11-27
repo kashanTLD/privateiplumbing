@@ -4,6 +4,10 @@ export type Service = {
   summary: string;
   image: string;
   caseTitle?: string;
+  /** Optional SEO title for the service detail page. */
+  metaTitle?: string;
+  /** Optional SEO description for the service detail page. */
+  metaDescription?: string;
   /** Signs and clues that often open this case. */
   evidence: readonly string[];
   /** How we investigate and diagnose. */

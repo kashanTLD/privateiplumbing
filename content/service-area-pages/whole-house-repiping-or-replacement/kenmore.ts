@@ -181,7 +181,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Kenmore WA",
+    "Get Expert Whole House Repiping or Pipe Replacement in Kenmore, WA – Contact Private I Plumbing Today",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, repair, and replacement services in Kenmore, WA. Request service today.",
+    "Planning to replace old or damaged pipes in Kenmore, WA? Choose Private I Plumbing for professional whole house repiping and dependable pipe replacement services. Call today to book your plumbing service and request an estimate!",
 };

@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Redmond WA",
+    "Find Expert Main Water Line Replacement & Repair in Redmond, WA – Hire Professional Plumbing Specialists | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line repair, replacement, and maintenance services in Redmond, WA. Request service today.",
+    "Dealing with main water line problems in Redmond, WA? Trust Private I Plumbing for reliable water line repair and replacement services. Book your plumbing appointment today and request a professional estimate for your home!",
 };

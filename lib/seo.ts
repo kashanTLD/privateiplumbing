@@ -97,8 +97,10 @@ export function buildPageMetadata({
 
 export function buildServiceMetadata(service: Service): Metadata {
   return buildPageMetadata({
-    title: service.name,
-    description: `${service.summary} Serving ${site.serviceArea}.`,
+    title: service.metaTitle ?? service.name,
+    description:
+      service.metaDescription ??
+      `${service.summary} Serving ${site.serviceArea}.`,
     path: getServiceHref(service),
     image: service.image,
     keywords: [

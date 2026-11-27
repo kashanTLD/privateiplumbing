@@ -183,7 +183,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Snohomish WA",
+    "Get Professional Whole House Repiping & Pipe Replacement in Snohomish, WA – Book Skilled Plumbing Experts | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, repair, and replacement services in Snohomish, WA. Request service today.",
+    "Need reliable whole house repiping in Snohomish, WA? Private I Plumbing offers expert pipe replacement and complete repiping services to improve your home's plumbing system. Call today to schedule an appointment and request your service estimate!",
 };

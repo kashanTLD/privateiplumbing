@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Snohomish WA",
+    "Restore Your Property's Water Supply with Main Water Line Repair & Replacement in Snohomish, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line repair, replacement, and maintenance services in Snohomish, WA. Request service today.",
+    "Looking for reliable main water line repair or replacement in Snohomish, WA? Trust Private I Plumbing for professional plumbing services and effective water line solutions. Call today to schedule an inspection and request your service estimate!",
 };

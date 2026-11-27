@@ -184,7 +184,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Everett WA",
+    "Schedule Professional Whole House Repiping or Replacement in Everett, WA – Get Expert Plumbing Services | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, replacement, and maintenance services in Everett, WA. Request service today.",
+    "Searching for whole house repiping or pipe replacement in Everett, WA? Trust Private I Plumbing for quality repiping solutions and professional plumbing services. Contact us today to book your service and request an estimate!",
 };

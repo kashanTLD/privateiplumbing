@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Mercer Island WA",
+    "Hire Experienced Plumbers for Main Water Line Repair & Replacement in Mercer Island, WA – Get a Quote | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable main water line repair, replacement, and maintenance services in Mercer Island, WA. Request service today.",
+    "Facing main water line issues in Mercer Island, WA? Choose Private I Plumbing for reliable water line repair and replacement services. Schedule your plumbing service today and request a professional estimate!",
 };

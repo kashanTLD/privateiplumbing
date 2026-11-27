@@ -185,7 +185,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Marysville WA",
+    "Get Professional Whole House Repiping & Pipe Replacement in Marysville, WA – Schedule Expert Plumbing Today | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, replacement, and repair services in Marysville, WA. Request service today.",
+    "Looking to upgrade your home's plumbing in Marysville, WA? Hire Private I Plumbing for complete whole house repiping and pipe replacement services. Call today to schedule professional service and request your estimate!",
 };

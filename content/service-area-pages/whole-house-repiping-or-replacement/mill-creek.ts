@@ -185,7 +185,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Mill Creek WA",
+    "Request Expert Whole House Repiping or Replacement Services in Mill Creek, WA – Trusted Local Plumbers | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable whole-house repiping, maintenance, and replacement services in Mill Creek, WA. Request service today.",
+    "Planning a whole house repiping project in Mill Creek, WA? Choose Private I Plumbing for expert pipe replacement and dependable plumbing solutions. Call today to schedule your service and receive a customized estimate!",
 };

@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Edmonds WA",
+    "Book Reliable Main Water Line Replacement & Repair Services in Edmonds, WA – Get Expert Plumbing Help | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line repair, replacement, and maintenance services in Edmonds, WA. Request service today.",
+    "Looking for professional main water line repair in Edmonds, WA? Private I Plumbing provides expert water line replacement and repair solutions. Contact us today to schedule your plumbing service and get a competitive estimate!",
 };

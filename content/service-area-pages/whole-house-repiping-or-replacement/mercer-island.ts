@@ -184,7 +184,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Mercer Island WA",
+    "Restore Your Home's Plumbing with Expert Whole House Repiping or Replacement in Mercer Island, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, repair, and replacement services in Mercer Island, WA. Request service today.",
+    "Need reliable whole house repiping in Mercer Island, WA? Private I Plumbing specializes in complete pipe replacement and professional repiping services. Contact our team today to book an appointment and get a personalized estimate!",
 };

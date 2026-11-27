@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Sammamish WA",
+    "Get Reliable Main Water Line Repair & Replacement in Sammamish, WA – Schedule Expert Plumbing Services | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing delivers professional and affordable main water line repair, replacement, and maintenance services in Sammamish, WA. Request service today.",
+    "Need professional water line repair or replacement in Sammamish, WA? Private I Plumbing specializes in fixing damaged and leaking main water lines. Contact our team today to book an inspection and receive a customized service estimate!",
 };

@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Lake Forest Park WA",
+    "Find Reliable Main Water Line Repair & Replacement Services in Lake Forest Park, WA – Book Expert Plumbers | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line repair, replacement, and maintenance services in Lake Forest Park, WA. Request service today.",
+    "Looking for trusted main water line repair or replacement in Lake Forest Park, WA? Private I Plumbing delivers professional water line solutions to restore your home's water supply. Call today to schedule service and request an estimate!",
 };

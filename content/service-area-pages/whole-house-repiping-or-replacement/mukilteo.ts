@@ -184,7 +184,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Mukilteo WA",
+    "Hire Skilled Plumbers for Whole House Repiping or Replacement in Mukilteo, WA – Schedule Your Service Today | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable whole-house repiping, replacement, and maintenance services in Mukilteo, WA. Request service today.",
+    "Looking for trusted whole house repiping in Mukilteo, WA? Private I Plumbing offers professional pipe replacement and complete repiping solutions to improve your home's plumbing system. Call today to book an appointment and request an estimate!",
 };

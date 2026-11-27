@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Main water line replacement or repair nearby",
   backLabel: "← All main water line replacement or repair areas",
   metaTitle:
-    "Certified & Professional #1 Main Water Line Replacement or Repair Services Contractor Mountlake Terrace WA",
+    "Book Professional Main Water Line Repair & Replacement in Mountlake Terrace, WA – Hire Local Plumbing Experts | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides professional and affordable main water line repair, replacement, and maintenance services in Mountlake Terrace, WA. Request service today.",
+    "Need reliable main water line repair or replacement in Mountlake Terrace, WA? Private I Plumbing offers professional water line solutions to fix leaks and restore proper water flow. Contact us today to schedule service and get an estimate!",
 };

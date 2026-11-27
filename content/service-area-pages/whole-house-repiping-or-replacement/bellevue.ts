@@ -186,7 +186,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Bellevue WA",
+    "Get Whole House Repiping or Pipe Replacement in Bellevue, WA – Book Trusted Plumbing Experts | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable whole-house repiping, replacement, and maintenance services in Bellevue, WA. Request service today.",
+    "Searching for dependable repiping services in Bellevue, WA? Private I Plumbing provides whole-house repiping and pipe replacement solutions. Call now to book your plumbing service and request an estimate!",
 };

@@ -183,7 +183,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Whole-house repiping or replacement nearby",
   backLabel: "← All whole-house repiping or replacement areas",
   metaTitle:
-    "Certified & Professional #1 Whole-House Repiping or Replacement Services Contractor Kirkland WA",
+    "Hire Trusted Plumbers for Whole House Repiping or Replacement in Kirkland, WA – Get a Service Quote | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers professional and affordable whole-house repiping, maintenance, and replacement services in Kirkland, WA. Request service today.",
+    "Looking for reliable whole house repiping in Kirkland, WA? Private I Plumbing provides expert pipe replacement and complete repiping solutions for homeowners. Contact us today to book professional plumbing services and request an estimate!",
 };
