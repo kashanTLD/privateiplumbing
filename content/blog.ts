@@ -35,7 +35,7 @@ export const blogPosts: readonly BlogPost[] = [
       "How to Choose the Right Water Heater for Your Home in Arlington, WA? 50 Gallon Replacement Guide",
     excerpt:
       "A 50-gallon water heater fits most Arlington homes. Compare electric, gas, and heat pump options, First Hour Rating, codes, and installed costs.",
-    date: "December 1, 2026",
+    date: "November 25, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/arlington-water-heater-replacement.jpg",
@@ -204,7 +204,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Main Water Line Replacement in Monroe, WA: Common Warning Signs and Professional Solutions",
     excerpt:
       "Low pressure, rusty water, wet yards, and a moving meter—when Monroe homes need main water line replacement, plus trenchless vs open-trench options.",
-    date: "December 1, 2026",
+    date: "November 26, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/pipe-failure-arlington/03-water-line.jpg",
@@ -379,7 +379,7 @@ export const blogPosts: readonly BlogPost[] = [
       "What Homeowners Should Know Before Whole House Repiping in Mill Creek, WA?",
     excerpt:
       "Warning signs, PEX vs copper, $4,000–$15,000+ budgets, permits, and what to expect during a Mill Creek whole-house repipe.",
-    date: "December 1, 2026",
+    date: "November 27, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
@@ -584,7 +584,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Water Heater Replacement Near Me in Mercer Island, WA: Repair or Install a New Unit?",
     excerpt:
       "Repair or replace a Mercer Island water heater? See which parts are worth fixing, when the tank is done, and what local permits and seismic rules add.",
-    date: "December 1, 2026",
+    date: "November 28, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/repair-or-replace-water-heater.jpg",
@@ -759,7 +759,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Underground Water Line Repair in Marysville, WA: Signs of a Damaged Main Water Supply Pipe",
     excerpt:
       "Pressure loss, bill spikes, discolored water, and soggy yards—signs a Marysville main water line is leaking, plus a simple meter check.",
-    date: "December 1, 2026",
+    date: "November 29, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/article/05-water-line-leak.jpg",
@@ -931,7 +931,7 @@ export const blogPosts: readonly BlogPost[] = [
       "PEX Repiping vs. Galvanized Pipe Replacement in Lynnwood, WA: Which Is Better for Your Home?",
     excerpt:
       "PEX beats new galvanized pipe for most Lynnwood homes—no internal rust, faster install, and whole-home repipes typically from $4,500 to $12,000+.",
-    date: "December 1, 2026",
+    date: "November 30, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/article/10-pex-repiping.jpg",
@@ -1346,7 +1346,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Water Heater Leaking from the Bottom in Kirkland, WA: Causes and Replacement Options",
     excerpt:
       "A puddle under a Kirkland water heater may be a valve, condensation, or a failed tank. See causes, first steps, and when to repair or replace.",
-    date: "December 1, 2026",
+    date: "December 2, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/popping-rumbling/08-leak.jpg",
@@ -1515,7 +1515,7 @@ export const blogPosts: readonly BlogPost[] = [
       "How Long Does Whole House Repiping Take in Kenmore, WA? Understanding the Process",
     excerpt:
       "Kenmore whole-house repiping usually takes 2–5 days of plumbing plus 1–2 days of drywall. See the timeline by home size and what happens each day.",
-    date: "December 1, 2026",
+    date: "December 3, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
@@ -1680,7 +1680,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Water Service Line Problems in Issaquah, WA: Repair Options Every Homeowner Should Know",
     excerpt:
       "Issaquah water service line leaks, pressure loss, and repair choices—spot repair, trenchless replacement, open trench, permits, and leak-bill adjustments.",
-    date: "December 1, 2026",
+    date: "December 4, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/article/05-water-line-leak.jpg",
@@ -1879,7 +1879,7 @@ export const blogPosts: readonly BlogPost[] = [
       "50 Gallon Water Heater Installation in Everett, WA: Is It Right for Your Household?",
     excerpt:
       "A 50-gallon water heater often fits Everett homes with 3–4 people and 1.5–2 baths. See sizing trade-offs, installed costs, codes, and local rebates.",
-    date: "December 1, 2026",
+    date: "August 1, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/arlington-water-heater-replacement.jpg",
@@ -2006,7 +2006,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Is PEX Repiping Worth It in Edmonds, WA? Benefits, Costs, and Long-Term Value",
     excerpt:
       "PEX repiping in Edmonds often pays off for aging galvanized or polybutylene pipes—lower install cost, freeze tolerance, and about 40–50 years of service.",
-    date: "December 1, 2026",
+    date: "August 2, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/article/10-pex-repiping.jpg",
@@ -2199,7 +2199,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Galvanized Plumbing Pipe Problems in Bothell, WA: Signs You Need Pipe Replacement",
     excerpt:
       "Low pressure, rusty water, crusty joints, and repeat leaks—signs Bothell homes with aging galvanized pipes need a whole-home repipe.",
-    date: "December 1, 2026",
+    date: "August 3, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
@@ -2373,7 +2373,7 @@ export const blogPosts: readonly BlogPost[] = [
       "What Causes Underground Water Line Leaks in Arlington, WA? Prevention and Repair Tips",
     excerpt:
       "Tree roots, shifting soil, freeze-thaw, aging pipes, and high pressure—what causes hidden water line leaks in Arlington, plus warning signs and repair options.",
-    date: "December 1, 2026",
+    date: "August 4, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/article/05-water-line-leak.jpg",
@@ -2577,7 +2577,7 @@ export const blogPosts: readonly BlogPost[] = [
       "How Much Does Water Line Replacement Cost in Bellevue, WA? A Homeowner's Guide",
     excerpt:
       "Bellevue water line replacement typically runs $2,000–$5,500. See per-foot pricing, trenchless vs open-cut, materials, permits, and when to replace instead of repair.",
-    date: "December 1, 2026",
+    date: "August 5, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/pipe-failure-arlington/03-water-line.jpg",
@@ -2784,7 +2784,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Main Water Line Replacement in Marysville, WA: Repair or Replace Your Damaged Water Line?",
     excerpt:
       "Bill spikes, soggy yards, pressure loss, rusty water, and meter movement—when Marysville homes should repair vs replace the main water line.",
-    date: "November 25, 2026",
+    date: "August 6, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/repair-or-replace/11-water-service.jpg",
@@ -2984,7 +2984,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Water Heater Replacement Near Me in Lake Forest Park, WA: How to Choose the Right Plumber?",
     excerpt:
       "Licensing, experience, written estimates, reviews, diagnosis, warranties, and permits—how Lake Forest Park homeowners choose a water heater plumber.",
-    date: "November 25, 2026",
+    date: "August 7, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/arlington-water-heater-replacement.jpg",
@@ -3108,7 +3108,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Water Heater Replacement in Mill Creek, WA: 5 Signs Your Old Unit Needs Replacing",
     excerpt:
       "Age over 10 years, running out of hot water, leaks, rusty water, and unusual noises—when Mill Creek homes need water heater replacement.",
-    date: "November 25, 2026",
+    date: "August 8, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/arlington-water-heater-replacement.jpg",
@@ -3242,7 +3242,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Whole House Repiping in Monroe, WA: When Is It Time to Replace Your Home's Plumbing?",
     excerpt:
       "Frequent leaks, low pressure, rusty water, outdated materials, and moisture stains—when Monroe homes need whole-house repiping.",
-    date: "November 25, 2026",
+    date: "August 9, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
@@ -3374,7 +3374,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Underground Water Line Repair in Mercer Island, WA: How to Detect Hidden Plumbing Leaks?",
     excerpt:
       "Meter tests, shutoff checks, and property inspection steps—how Mercer Island homeowners can detect hidden underground water line leaks.",
-    date: "November 25, 2026",
+    date: "August 10, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/article/05-water-line-leak.jpg",
@@ -3465,7 +3465,7 @@ export const blogPosts: readonly BlogPost[] = [
       "50 Gallon Water Heater Replacement in Kirkland, WA: Costs, Benefits, and Installation Guide",
     excerpt:
       "Kirkland 50-gallon water heater costs ($1,500–$5,500), sizing, 7 replacement warning signs, benefits, and a step-by-step install guide.",
-    date: "November 25, 2026",
+    date: "August 11, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/arlington-water-heater-replacement.jpg",
@@ -3690,7 +3690,7 @@ export const blogPosts: readonly BlogPost[] = [
       "PEX Repiping Contractor in Kenmore, WA: Benefits of Replacing Old Pipes with PEX",
     excerpt:
       "Corrosion resistance, better pressure, fewer leaks, freeze tolerance, and less disruption—why Kenmore homes benefit from PEX repiping.",
-    date: "November 25, 2026",
+    date: "August 12, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/article/10-pex-repiping.jpg",
@@ -3826,7 +3826,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Galvanized Pipe Replacement in Issaquah, WA: Why Older Homes Need Modern Plumbing Pipes?",
     excerpt:
       "Low pressure, discolored water, recurring leaks, and aging galvanized steel—why Issaquah homes need modern pipe replacement.",
-    date: "November 25, 2026",
+    date: "August 13, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/pipe-failure-arlington/02-galvanized.jpg",
@@ -3962,7 +3962,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Whole House Repiping in Everett, WA: Signs Your Plumbing System Needs an Upgrade",
     excerpt:
       "Frequent leaks, rusty water, low pressure, outdated pipe materials, and rising repair costs—when Everett homes need whole-house repiping.",
-    date: "November 25, 2026",
+    date: "August 14, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/pipe-failure-arlington/07-repiping.jpg",
@@ -4139,7 +4139,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Water Service Replacement in Bothell, WA: When Should You Replace Your Main Water Supply?",
     excerpt:
       "Recurring leaks, low pressure, bill spikes, and aging pipes—when Bothell homeowners should replace the main water service instead of repairing it.",
-    date: "November 25, 2026",
+    date: "August 15, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/repair-or-replace/11-water-service.jpg",
@@ -4292,7 +4292,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Underground Water Line Repair in Edmonds, WA: Warning Signs, Causes, and Repair Solutions",
     excerpt:
       "Hidden leak signs, common causes, meter tests, leak detection methods, and repair options—from spot fixes to trenchless replacement in Edmonds.",
-    date: "November 25, 2026",
+    date: "August 16, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/article/05-water-line-leak.jpg",
@@ -4504,7 +4504,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Main Water Line Replacement in Bothell, WA: Complete Guide for Homeowners",
     excerpt:
       "When Bothell homes need main water line replacement—pressure loss, bill spikes, wet yards, rusty water—and what the full replacement process involves.",
-    date: "November 25, 2026",
+    date: "August 17, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/repair-or-replace/11-water-service.jpg",
@@ -4659,7 +4659,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Water Line Replacement Near Me in Bellevue, WA: Signs Your Home Needs a New Water Line",
     excerpt:
       "Meter movement, bill spikes, whole-house pressure loss, rusty water, and soggy yards—signs Bellevue homeowners need main water line replacement.",
-    date: "November 25, 2026",
+    date: "August 18, 2026",
     author: "Private I Plumbing",
     category: "Water Service",
     image: "/images/blog/pipe-failure-arlington/03-water-line.jpg",
@@ -4830,7 +4830,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Water Heater Leaking in Arlington, WA? 7 Common Causes and When to Call a Professional Plumber",
     excerpt:
       "T&P valves, loose fittings, drain valves, high pressure, element gaskets, tank rust, and condensation—how Arlington homeowners can tell repair from replacement.",
-    date: "November 25, 2026",
+    date: "August 19, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/arlington-water-heater-replacement.jpg",
@@ -4999,7 +4999,7 @@ export const blogPosts: readonly BlogPost[] = [
       "What Is a Water Heater Expansion Tank and Why Does Your Plumbing System Need One?",
     excerpt:
       "How expansion tanks absorb thermal expansion in closed plumbing systems—protecting heaters, pipes, TPR valves, and code compliance.",
-    date: "November 25, 2026",
+    date: "August 20, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/popping-rumbling/02-expansion.jpg",
@@ -5115,7 +5115,7 @@ export const blogPosts: readonly BlogPost[] = [
       "What Are the Warning Signs That Your Home Needs a Complete PEX-A Repiping Service?",
     excerpt:
       "Recurring leaks, discolored water, low pressure, and outdated pipe materials—clear signs it’s time for whole-house PEX-A repiping instead of more patches.",
-    date: "November 25, 2026",
+    date: "August 21, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/plumbing-pipe-failure-arlington.jpg",
@@ -5240,7 +5240,7 @@ export const blogPosts: readonly BlogPost[] = [
       "How Often Should You Flush a Water Heater to Prevent Sediment Buildup?",
     excerpt:
       "Most homes need an annual flush—hard water and wells need it sooner. Learn schedules, warning signs, and when flushing an old tank can be risky.",
-    date: "November 25, 2026",
+    date: "August 22, 2026",
     author: "Private I Plumbing",
     category: "Maintenance",
     image: "/images/blog/regular-water-heater-maintenance.jpg",
@@ -5379,7 +5379,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Tankless vs. Traditional Water Heaters: Which Is Better for Your Home in Washington?",
     excerpt:
       "Compare upfront cost, lifespan, cold PNW groundwater limits, and when tankless or a storage tank is the smarter upgrade for Washington homes.",
-    date: "November 25, 2026",
+    date: "August 23, 2026",
     author: "Private I Plumbing",
     category: "Tankless Water Heaters",
     image: "/images/blog/before-installing-water-heater.jpg",
@@ -5574,7 +5574,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Why Is Your Edmonds, WA Home’s Electric Water Heater Not Heating Properly?",
     excerpt:
       "Tripped breakers, failed elements, sediment, thermostats, and dip tubes—common reasons Edmonds electric water heaters stop heating and when to call a plumber.",
-    date: "November 24, 2026",
+    date: "November 22, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/common-water-heater-problems-washington.jpg",
@@ -5706,7 +5706,7 @@ export const blogPosts: readonly BlogPost[] = [
     title: "Why Does Your Kenmore, WA Home Take So Long to Get Hot Water?",
     excerpt:
       "Pipe distance, cold PNW temps, sediment, aging heaters, and low pressure—plus fixes like recirculation, insulation, and tankless upgrades for Kenmore homes.",
-    date: "November 24, 2026",
+    date: "November 23, 2026",
     author: "Private I Plumbing",
     category: "Hot Water Recirculation",
     image: "/images/blog/hot-water-running-out-quickly.jpg",
@@ -6010,7 +6010,7 @@ export const blogPosts: readonly BlogPost[] = [
     title: "What Causes Low Hot-Water Pressure in Everett, WA Homes?",
     excerpt:
       "Sediment, shut-off valves, galvanized pipes, PRVs, clogged fixtures, and dip tubes—common causes of weak hot water in Everett homes.",
-    date: "November 24, 2026",
+    date: "November 25, 2026",
     author: "Private I Plumbing",
     category: "Water Pressure",
     image: "/images/blog/hot-water-running-out-quickly.jpg",
@@ -6138,7 +6138,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Should Everett, WA Homeowners Repair or Replace an Aging Gas Water Heater?",
     excerpt:
       "Age, the 50% repair rule, efficiency, and Snohomish County water conditions—how Everett homeowners can decide repair vs replacement.",
-    date: "November 24, 2026",
+    date: "November 26, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/repair-or-replace-water-heater.jpg",
@@ -6260,7 +6260,7 @@ export const blogPosts: readonly BlogPost[] = [
       "Is a Tankless Water Heater Worth Installing in Your Bellevue, WA Home?",
     excerpt:
       "Pros, cons, costs, and Pacific Northwest factors—so Bellevue homeowners can decide if tankless hot water is worth the investment.",
-    date: "November 24, 2026",
+    date: "November 27, 2026",
     author: "Private I Plumbing",
     category: "Tankless Water Heaters",
     image: "/images/blog/before-installing-water-heater.jpg",
@@ -6442,7 +6442,7 @@ export const blogPosts: readonly BlogPost[] = [
     title: "What Are the Benefits of PEX-A Repiping for Bothell, WA Homeowners?",
     excerpt:
       "Freeze resistance, fewer leak points, quieter pipes, and lower cost—why PEX-A is the top whole-house repiping choice for Bothell homeowners.",
-    date: "November 24, 2026",
+    date: "November 28, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/article/10-pex-repiping.jpg",
@@ -6572,7 +6572,7 @@ export const blogPosts: readonly BlogPost[] = [
     title: "How Do You Know If Your Bothell, WA Home Needs Whole-House Repiping?",
     excerpt:
       "Frequent leaks, discolored water, low pressure, and rising bills—signs Bothell homeowners should watch for before aging pipes cause major damage.",
-    date: "November 24, 2026",
+    date: "November 29, 2026",
     author: "Private I Plumbing",
     category: "Repiping",
     image: "/images/blog/plumbing-pipe-failure-arlington.jpg",
@@ -6786,7 +6786,7 @@ export const blogPosts: readonly BlogPost[] = [
       "How Can Bellevue, WA Homeowners Prevent Unexpected Water Heater Breakdowns?",
     excerpt:
       "Flush sediment, check the anode rod, test the T&P valve, and catch early warning signs—practical steps Bellevue homeowners can take to avoid sudden water heater failures.",
-    date: "November 24, 2026",
+    date: "November 30, 2026",
     author: "Private I Plumbing",
     category: "Water Heaters",
     image: "/images/blog/regular-water-heater-maintenance.jpg",

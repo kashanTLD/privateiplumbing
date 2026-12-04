@@ -267,12 +267,32 @@ export function breadcrumbJsonLd(
   };
 }
 
+const SCHEMA_MONTHS: Record<string, string> = {
+  January: "01",
+  February: "02",
+  March: "03",
+  April: "04",
+  May: "05",
+  June: "06",
+  July: "07",
+  August: "08",
+  September: "09",
+  October: "10",
+  November: "11",
+  December: "12",
+};
+
+/** Keep the calendar day in "Month D, YYYY" instead of shifting it through UTC. */
+function toSchemaDate(display: string): string {
+  const match = /^([A-Za-z]+)\s+(\d{1,2}),\s+(\d{4})$/.exec(display.trim());
+  const month = match ? SCHEMA_MONTHS[match[1]] : undefined;
+  if (!match || !month) return display;
+  return `${match[3]}-${month}-${match[2].padStart(2, "0")}`;
+}
+
 export function blogPostingJsonLd(post: BlogPost) {
   const path = getBlogHref(post.slug);
-  const parsed = Date.parse(post.date);
-  const datePublished = Number.isNaN(parsed)
-    ? post.date
-    : new Date(parsed).toISOString().slice(0, 10);
+  const datePublished = toSchemaDate(post.date);
 
   return {
     "@context": "https://schema.org",
