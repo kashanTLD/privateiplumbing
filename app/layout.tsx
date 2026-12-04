@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Alumni_Sans, IBM_Plex_Mono, Instrument_Serif, Outfit } from "next/font/google";
+import Script from "next/script";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/content/site";
@@ -116,6 +117,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={`${instrumentSerif.variable} ${outfit.variable} ${ibmPlexMono.variable} ${alumniSans.variable} h-full antialiased`}
     >
+      <head>
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-SNQHDE05KP"
+          strategy="beforeInteractive"
+        />
+        <Script id="gtag-init" strategy="beforeInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-SNQHDE05KP');
+          `}
+        </Script>
+      </head>
       <body
         data-barba="wrapper"
         suppressHydrationWarning
