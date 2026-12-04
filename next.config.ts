@@ -23,6 +23,7 @@ const legacyCaseSlugs: Record<string, string> = {
 };
 
 const nextConfig: NextConfig = {
+  output: "standalone",
   images: {
     remotePatterns: [
       {
