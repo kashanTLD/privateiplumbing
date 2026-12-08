@@ -2,30 +2,31 @@ import type { ServiceAreaPageContent } from "@/lib/types";
 
 /** Content for `/services/toilet-repair/bothell` */
 export const page: ServiceAreaPageContent = {
-  title: "Toilet repair in Bothell",
+  title:
+    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Bothell WA",
   eyebrow: "Open file · Bothell",
-  summary: "Toilet repair cases in Bothell: Running toilets, weak flushes, and fill-valve failures are diagnosed and repaired without replacing the whole fixture when the evidence allows. Bothell WA residential calls for hidden leaks, water service, valves, and other plumbing problems that need a clear diagnosis.",
+  summary:
+    "A toilet that refills for a few seconds between uses may be losing water inside the fixture. A wet floor points to a different part of the investigation. Private I Plumbing offers toilet pipe leak repair and replacement in Bothell, WA, and checks both symptoms when they occur together so each problem gets the right fix.",
   servingNote: "Serving Bothell as part of Seattle & the Pacific Northwest.",
-  evidenceHeading: "Clues we see in Bothell",
+  evidenceHeading: "Clues We See in Bothell",
   evidence: [
-    "Toilet that runs intermittently",
-    "Weak or incomplete flush",
-    "Fill valve that will not shut off",
-    "Flapper or seal leaks into the bowl",
-    "Phantom flushing overnight",
+    "A brief refill sound in an empty bathroom is a timing clue. If the floor is also damp, note whether those symptoms started together or showed up on different days.",
   ],
-  investigationHeading: "Local case work",
-  investigation: "We identify whether the flapper, fill valve, flush valve, or supply is the failed component before recommending parts or replacement. For Bothell homes, we apply the same evidence-first method used across Seattle & the Pacific Northwest.",
-  solutionHeading: "Closing the file",
-  solution: "Failed toilet components are repaired or replaced so the fixture stops wasting water and flushes correctly. That close applies to Bothell files as well.",
+  investigationHeading: "Local Case Work",
+  investigation:
+    "When a Bothell toilet keeps topping off, we check whether tank water is escaping into the bowl while separately examining the pressurized inlet and connector for any visible external leakage.",
+  solutionHeading: "Closing the File",
+  solution:
+    "With the affected parts repaired, we check that the tank holds its water level between uses and look for new moisture around the connections that were wet during the visit.",
   sections: [
     {
       id: "local-file",
       eyebrow: "Local file",
-      heading: "Toilet repair across Bothell",
+      heading:
+        "Are You Looking for a Professional and Award-Winning Residential Building Leaked or Blocked Toilet Water Pipes Leaks Repair Lines Repairing Services Contractor Bothell WA?",
       paragraphs: [
-        "Bothell is part of our Seattle & the Pacific Northwest jurisdiction. When toilet repair symptoms show up in Bothell homes, we open a case the same way we would anywhere else — evidence first, then diagnosis, then the fix.",
-        "Bothell WA residential calls for hidden leaks, water service, valves, and other plumbing problems that need a clear diagnosis. That local context helps us ask better questions, but it never replaces a proper investigation of your toilet repair problem.",
+        "A toilet can refill periodically even when the floor is dry. The tank may slowly lose water into the bowl, triggering the fill valve when the level drops. An occasional refill is therefore useful information, especially if you have also spotted a wet patch. The sound and the puddle may come from different parts of the toilet. A steady drip below the tank inlet, for example, calls for a separate check of the external connection.",
+        "Private I Plumbing investigates Bothell toilet leaks by tracking water inside and outside the fixture. We look at the tank water level and inspect the connector and shutoff while the toilet refills. If you report weak or incomplete flushing, we also ask about bowl drainage and any similar symptoms elsewhere in the home. Those observations help identify whether you need toilet tank repair, replacement of a leaking water line component, or service for a blockage. We explain the findings before discussing the next step.",
       ],
       image: "/images/services/toilet-repair.jpg",
       imageAlt: "Toilet repair work in Bothell",
@@ -33,10 +34,11 @@ export const page: ServiceAreaPageContent = {
     {
       id: "what-to-expect",
       eyebrow: "On site",
-      heading: "What to expect for toilet repair in Bothell",
+      heading:
+        "Hire Now Most Trusted Residential Leaked Toilet Water Pipes Leaks Repair Install or Replace Services Contractor Bothell WA",
       paragraphs: [
-        "On a Bothell visit we gather what you have already noticed, inspect the system, and separate symptoms from cause. We identify whether the flapper, fill valve, flush valve, or supply is the failed component before recommending parts or replacement.",
-        "You leave with a clear explanation of what the evidence showed and what we recommend next — repair, replacement, or further investigation — before major work begins.",
+        "An older toilet may have had a fill valve, connector, and shutoff installed at different times. When a drip shows up beneath the tank, one component can get blamed simply because it was replaced most recently. The leak may begin at the tank inlet, at the end of the connector, or at a fitting closer to the wall. Private I Plumbing examines the assembly from both directions before proposing a repair in Bothell, WA.",
+        "When the connector is worn or damaged, replacing it may address the external leak. If moisture forms higher up around the fill valve’s mounting point, that connection deserves its own inspection. We explain which parts can be serviced and how the fixture’s condition affects the decision. When a blockage also comes up during the visit, we check how the bowl empties as a separate part of the diagnosis. This gives you a clear repair scope if several symptoms have appeared over time.",
       ],
       image: "/images/services/shower-valve-installation-replacement.jpg",
       imageAlt: "On-site toilet repair investigation in Bothell",
@@ -44,10 +46,11 @@ export const page: ServiceAreaPageContent = {
     {
       id: "how-we-close",
       eyebrow: "Case close",
-      heading: "How we close toilet repair cases in Bothell",
+      heading:
+        "Need to Hire a Certified or Trusted Toilet Water Pipes Leaks Repair Install or Repairing Services Contractor or Company Bothell WA?",
       paragraphs: [
-        "Failed toilet components are repaired or replaced so the fixture stops wasting water and flushes correctly.",
-        "For Bothell homes, that means a finished repair you can trust and a file you understand — not a quick patch that reopens next month.",
+        "A new toilet changes more than the look of a bathroom. Its tank inlet may sit higher or farther from the shutoff than the previous fixture, which affects how the supply connector reaches it. The existing valve needs to remain accessible, and the new connection must fit the space. If you are replacing a toilet that has been unreliable, it is also worth discussing what caused the earlier problems before the installation begins.",
+        "Private I Plumbing checks the water supply setup when installing or repairing toilet lines in Bothell. We consider whether the valve operates, whether the visible connection shows signs of leakage, and how the toilet will sit over the drain. If you have a history of intermittent refilling or water beneath the old fixture, mention both. These details help guide the inspection and make it easier to decide which components should be addressed with the new installation. We explain the plan before beginning work.",
       ],
       image: "/images/services/bathroom-plumbing.jpg",
       imageAlt: "Closing a toilet repair case in Bothell",
@@ -60,74 +63,102 @@ export const page: ServiceAreaPageContent = {
     items: [
       {
         id: "01",
-        question: "Do you handle toilet repair in Bothell?",
-        answer: "Yes. Bothell is inside our service area. We investigate and complete toilet repair work for Bothell homes across Seattle & the Pacific Northwest.",
+        question: "Why Does My Toilet Refill Without Being Flushed?",
+        answer:
+          "Tank water may be slipping into the bowl, causing the fill valve to open as the level falls. An inspection can identify which component is allowing the water to escape.",
       },
       {
         id: "02",
-        question: "How fast can you respond in Bothell?",
-        answer: "Urgent water damage and active leaks get priority. Other toilet repair cases in Bothell are scheduled so we can investigate properly. Tell us what you are seeing when you call.",
+        question: "Can a Running Toilet and a Wet Floor Have Separate Causes?",
+        answer:
+          "Yes. An internal tank leak can trigger refilling, while an external connector or seal can wet the floor. Each symptom needs to be traced to the point where water escapes.",
       },
       {
         id: "03",
-        question: "What should I prepare before the visit?",
-        answer: "Note when the symptoms started, which fixtures are affected, and any recent work nearby. For toilet repair, that early evidence helps us work the Bothell case faster.",
+        question: "Will Replacing the Connector Stop Random Refills?",
+        answer:
+          "A connector replacement addresses leakage at the external supply assembly. Random refills usually call for a tank inspection to determine why the water level falls between uses during the day.",
       },
       {
         id: "04",
-        question: "Is the approach different from other plumbers?",
-        answer: "We diagnose before we repair. In Bothell, toilet repair calls still follow evidence → investigation → solution — not guess-and-replace.",
+        question: "Why Mention the Last Repair When I Book?",
+        answer:
+          "Knowing what was replaced and how the toilet behaved afterward helps the plumber understand the sequence. That history can guide checks for a recurring issue or a separate newer leak.",
+      },
+      {
+        id: "05",
+        question: "Can the Same Visit Address Slow Flushing and a Supply Drip?",
+        answer:
+          "Both symptoms can be assessed during the visit. A slow flush leads to checks at the fixture and drain, while a supply drip calls for inspection of pressurized water connections.",
+      },
+      {
+        id: "06",
+        question: "What Does Checking a Toilet at Rest Reveal?",
+        answer:
+          "An observation period shows whether the tank level changes or the supply connection forms fresh drops between flushes. Those details can help narrow a leak that appears only on occasion.",
       },
     ],
   },
   whyChooseUs: {
     eyebrow: "The difference",
-    title: "Why open a toilet repair case with us in Bothell",
-    lede: "Don't guess. Investigate. The repair comes after the cause is clear — including for Bothell homes.",
+    title:
+      "Why Open a Toilet Pipes Leak Repair or Replacement Case with Us in Bothell?",
+    lede: "Private I Plumbing investigates unexpected refills and visible toilet leaks so Bothell homeowners can understand what each symptom points to.",
     points: [
       {
         step: "01",
-        title: "Diagnosis before repair",
-        text: "We name the toilet repair problem before the wrench turns. Bothell homes deserve a clear cause, not a hopeful swap.",
+        title: "Diagnosis Before Repair",
+        text: "We observe the toilet at rest and during refill to narrow down when the unwanted water movement occurs.",
       },
       {
         step: "02",
-        title: "Real cause, not guesswork",
-        text: "Symptoms are clues. We follow the evidence through your system until the failed part of the toilet repair case is identified.",
+        title: "Real Cause, Not Guesswork",
+        text: "Water escaping into the bowl and water appearing outside the fixture each lead us to a different inspection.",
       },
       {
         step: "03",
-        title: "Documented local work",
-        text: "Scope, findings, and the fix — left clear for Bothell homes so you know what was found and what was done.",
+        title: "Documented Local Work",
+        text: "Ask what changed during the refill test and which service was performed to address the condition we observed.",
       },
       {
         step: "04",
-        title: "Bothell residential focus",
-        text: "We work Bothell homes as part of Seattle & the Pacific Northwest. Residential plumbing, handled like a case file.",
+        title: "Bothell Residential Focus",
+        text: "We consider which bathroom is affected and whether the fixture has a history of repeated repairs or intermittent symptoms.",
       },
     ],
   },
   callNow: {
-    heading: "Call now for toilet repair in Bothell",
-    paragraphs: ["If toilet repair clues are stacking up in Bothell, call Private I Plumbing. Tell us what you are seeing — we will investigate the evidence and move the case toward a clear fix."],
+    heading:
+      "Call Now or Book Now Trusted Local No.1 Toilet Water Pipes Leaked Repair Services Contractor Bothell WA",
+    paragraphs: [
+      "When a Bothell toilet makes a refill sound on its own, note how often you hear it and whether water is visible anywhere outside the fixture. If you have already had work done, tell Private I Plumbing which part was replaced and whether the symptoms improved for a time. A rough timeline helps us decide which connections and tank components to inspect first.",
+      "At the appointment, we review when the toilet runs and where moisture has appeared. When the symptoms can be reproduced, we watch the fixture through a flush, refill, and period at rest. We explain what those observations reveal about the tank, supply connector, or drain connection. If two parts require separate work, you can see which repair addresses each problem. We can also explain how fixture condition and access affect the price before you make a decision about the work and arrange a time to complete it.",
+    ],
     image: "/images/services/valves.jpg",
     imageAlt: "Toilet repair service call in Bothell",
   },
   ourServiceArea: {
     eyebrow: "Our service area",
-    heading: "Toilet repair in Bothell & nearby",
-    paragraphs: ["We take toilet repair cases for Bothell homes as part of Seattle & the Pacific Northwest. Same jurisdiction, same evidence-first method — local context without shortcut diagnosis."],
+    heading:
+      "Our Services Areas for All Types of Toilet Repair or Replace Services Contractor",
+    paragraphs: [
+      "In Bothell, WA, Private I Plumbing helps homeowners with toilet water line leaks, unexpected tank refills, fixture replacement, and related drain concerns. Our residential service area includes Arlington, WA, Bellevue, WA, Edmonds, WA, Everett, WA, Issaquah, WA, Kenmore, WA, Kirkland, WA, Lake Forest Park, WA, Lynnwood, WA, Marysville, WA, and Mercer Island, WA. You can also request service in Mill Creek, WA, Monroe, WA, Mountlake Terrace, WA, Mukilteo, WA, Newcastle, WA, Redmond, WA, Sammamish, WA, Seattle, WA, Shoreline, WA, Snohomish, WA, and Woodinville, WA. Tell us whether the concern is constant or intermittent when you call. A toilet that loses tank water overnight presents different clues from a connector that drips while the bowl is refilling. If you have noticed both symptoms, mention each one and tell us which started first. We can then discuss an appropriate appointment for the specific toilet plumbing problem you are seeing in your bathroom.",
+    ],
   },
   whyChooseUsSummary: {
-    heading: "Why choose us for toilet repair in Bothell",
-    paragraphs: ["Private I Plumbing investigates toilet repair problems in Bothell before the wrench turns. Evidence first, then diagnosis, then the fix — so Bothell homes get a clear cause and a repair that holds."],
+    heading:
+      "Why Choose Private I Plumbing for Your Properties Toilet Repair or Replace Services Contractor Bothell WA?",
+    paragraphs: [
+      "A toilet that has already had a part replaced can be frustrating when the original symptom returns. Private I Plumbing asks what changed after the earlier visit and how long the improvement lasted. For Bothell homeowners, that history can help us distinguish a continuing tank problem from a second concern that appeared later. We explain what we observe in the bathroom and identify the connection or component associated with each symptom.",
+      "When the fixture can be serviced, we discuss a repair that preserves the parts still in good condition. If replacement is an option you want to consider, we cover the fixture, water supply, and drain connection so you can understand what the work involves. We also make clear which issue is most directly tied to water outside the toilet. The result is a service decision you can explain to anyone else in the household, with an account of which part was repaired and what we checked afterward. Every leak tells a story.",
+    ],
     image: "/images/services/water-pressure.jpg",
     imageAlt: "Why choose Private I Plumbing for toilet repair in Bothell",
   },
   ctaPrimary: {
     eyebrow: "Open the file",
-    heading: "Need toilet repair help in Bothell?",
-    text: "Tell us what you are seeing. We will investigate toilet repair issues for Bothell homes and recommend the right fix.",
+    heading: "Need a Toilet Pipes Leak Repair or Replacement in Bothell WA?",
+    text: "Tell Private I Plumbing whether your Bothell toilet runs, drips, or does both. We’ll check the tank and water lines and explain which repair addresses each symptom you have noticed.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -135,8 +166,8 @@ export const page: ServiceAreaPageContent = {
   },
   ctaSecondary: {
     eyebrow: "Direct line",
-    heading: "Ready to close the Bothell case?",
-    text: "Request service or call. We take toilet repair cases across Seattle & the Pacific Northwest, including Bothell.",
+    heading: "Ready to Close the Bothell Case?",
+    text: "Schedule your Bothell toilet service with Private I Plumbing and get an explanation for the sounds or moisture you’ve noticed.",
     primaryLabel: "Request Service",
     primaryHref: "/#contact",
     secondaryLabel: "(425) 220-9489",
@@ -145,6 +176,8 @@ export const page: ServiceAreaPageContent = {
   nearbyEyebrow: "Same case · other jurisdictions",
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
-  metaTitle: "Toilet repair in Bothell",
-  metaDescription: "Toilet repair in Bothell. Running toilets, weak flushes, and fill-valve failures are diagnosed and repaired without replacing the whole fixture when the evidence allows. Serving Bothell and Seattle & the Pacific Northwest.",
+  metaTitle:
+    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Bothell WA",
+  metaDescription:
+    "Private I Plumbing offers toilet pipe leak repair and replacement in Bothell, WA. We check unexpected refills and wet floors so each symptom gets the right fix.",
 };
