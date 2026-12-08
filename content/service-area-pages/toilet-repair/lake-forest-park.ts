@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Lake Forest Park WA",
+    "Lake Forest Park, WA Toilet Repair Specialists | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Lake Forest Park, WA. We check how moisture forms on the tank, connector, and shutoff before recommending work.",
+    "Experiencing phantom flushing or water leaking into the toilet bowl? Get professional toilet repair in Lake Forest Park, WA, with careful investigation and practical solutions. Contact Private I Plumbing today!",
 };

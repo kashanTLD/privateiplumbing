@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Monroe WA",
+    "Get Professional Toilet Repair Services in Monroe, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Monroe, WA. We check corroded valves and pipes for active seepage before explaining what needs repair or replacement.",
+    "Bring your bathroom plumbing back to proper working condition with toilet repair in Monroe, WA. Our evidence-first approach identifies the source of toilet failures before recommending a solution. Contact Private I Plumbing!",
 };

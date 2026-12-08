@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Mukilteo WA",
+    "Get Local & Affordable Toilet Repair in Mukilteo, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Mukilteo, WA. We trace drops at tank bolts, seams, and connectors before recommending repair or replacement.",
+    "Want affordable toilet repair in Mukilteo, WA? Choose Private I Plumbing for professional solutions to toilet leaks, weak flushing, and faulty internal components. Schedule your repair today!",
 };

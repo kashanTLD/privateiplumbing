@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Marysville WA",
+    "Need to Hire a Toilet Repair Specialist in Marysville, WA? | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers toilet pipe leak repair and replacement in Marysville, WA. If a leak started after a parts change, we check that connection and explain what needs repair or replacement.",
+    "Need a trusted toilet repair specialist in Marysville, WA? Get professional help with weak flushing, toilet leaks, and faulty components from Private I Plumbing. Request an appointment today!",
 };

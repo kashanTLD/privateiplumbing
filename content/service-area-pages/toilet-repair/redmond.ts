@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Redmond WA",
+    "Expert Plumbing Assistance for Running Toilet Repair in Redmond, WA",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Redmond, WA. We investigate fixtures that may be losing water without wetting the floor and explain whether the supply line or tank needs service.",
+    "Dealing with incomplete flushing or a toilet that will not stop running in Redmond, WA? Private I Plumbing investigates the underlying failure and provides targeted repair solutions. Book your service today!",
 };

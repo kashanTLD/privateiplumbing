@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Kenmore WA",
+    "Hire Local Toilet Repair Experts in Kenmore, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing repairs and replaces leaking toilet pipes in Kenmore, WA. We time the noise and trace moisture before explaining whether the tank, supply assembly, or upstream plumbing needs work.",
+    "Want to hire local toilet repair experts in Kenmore, WA? Private I Plumbing provides professional solutions for running toilets, water leaks, and faulty flushing systems. Contact us now!",
 };

@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Bothell WA",
+    "Want to Hire a Toilet Repair Expert in Bothell, WA? | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing offers toilet pipe leak repair and replacement in Bothell, WA. We check unexpected refills and wet floors so each symptom gets the right fix.",
+    "Looking for expert toilet repair in Bothell, WA? Hire Private I Plumbing for reliable solutions to running toilets, leaking flappers, and flushing problems. Call today!",
 };

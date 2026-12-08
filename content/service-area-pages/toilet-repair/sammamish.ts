@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Sammamish WA",
+    "Want to Hire Professional Toilet Repair Experts in Sammamish, WA? | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Sammamish, WA. We identify which bidet tee, hose, or seal leaks and explain how to restore the connection.",
+    "Searching for expert toilet repair in Sammamish, WA? Hire Private I Plumbing for reliable troubleshooting and practical repairs for running toilets, leaking valves, and flushing problems. Call today!",
 };

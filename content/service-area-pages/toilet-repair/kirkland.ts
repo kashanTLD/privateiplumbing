@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Kirkland WA",
+    "Get Affordable & Professional Toilet Repair in Kirkland, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Kirkland, WA, including concealed cisterns and wall-mounted bowls. We explain the repair and any access it requires.",
+    "Looking for affordable toilet repair in Kirkland, WA? Choose Private I Plumbing for reliable troubleshooting and repairs for leaking flappers, faulty fill valves, and running toilets. Book today!",
 };

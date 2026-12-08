@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Mill Creek WA",
+    "Dependable Toilet Repair & Component Replacement in Mill Creek, WA",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Mill Creek, WA. We find where moisture first reaches the floor and check the supply and drain before discussing repair options.",
+    "Looking for a lasting fix for toilet plumbing issues in Mill Creek, WA? Private I Plumbing investigates faulty flappers, flush valves, and fill valves to determine the appropriate repair. Get started today!",
 };

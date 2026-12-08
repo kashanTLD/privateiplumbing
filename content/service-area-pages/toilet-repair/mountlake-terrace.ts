@@ -179,7 +179,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Mountlake Terrace WA",
+    "Hire Trusted Toilet Repair Professionals in Mountlake Terrace, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Mountlake Terrace, WA. If a toilet shifted after a bump, we inspect the supply and drain connections before recommending a repair.",
+    "Looking for professional toilet repair in Mountlake Terrace, WA? Get dependable solutions for faulty flush valves, leaking flappers, and continuous running toilets. Contact Private I Plumbing today!",
 };

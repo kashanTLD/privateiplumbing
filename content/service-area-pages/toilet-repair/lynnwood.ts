@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Lynnwood WA",
+    "Private I Plumbing Offers Expert Toilet Troubleshooting in Lynnwood, WA",
   metaDescription:
-    "Private I Plumbing repairs and replaces leaking toilet pipes in Lynnwood, WA. We check the toilet connection and look for a shared drainage problem before recommending repair or replacement.",
+    "Stop wasting water from a malfunctioning toilet. Find the cause of weak flushing, continuous running, or valve failure with professional toilet repair in Lynnwood, WA. Schedule your plumbing service today!",
 };

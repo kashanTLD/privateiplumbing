@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Issaquah WA",
+    "Professional Plumbing & Toilet Repair Solutions for Issaquah, WA Homes",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Issaquah, WA. We examine moisture on the shutoff valve and explain whether the connector, valve, or adjoining pipe needs attention.",
+    "From faulty fill valves to leaking toilet seals, get the problem investigated in Issaquah, WA. Private I Plumbing provides clear repair recommendations to restore reliable toilet performance. Request an appointment!",
 };

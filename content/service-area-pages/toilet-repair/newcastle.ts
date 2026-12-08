@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Newcastle WA",
+    "Newcastle, WA Homeowners Choose Private I Plumbing for Toilet Repairs",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Newcastle, WA, when water appears around a blocked or overflowing fixture. We find whether water came over the rim or from a connection.",
+    "A faulty flush valve or leaking flapper can waste water every day. Arrange professional toilet repair in Newcastle, WA, and get clear recommendations for the failed components. Request service now!",
 };

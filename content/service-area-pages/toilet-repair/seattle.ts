@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Seattle WA",
+    "Hire Expert Toilet Repair Services in Seattle, WA | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Seattle, WA, including floor-mounted toilets that drain through the wall. We check the supply and explain access to the rear connection.",
+    "Looking for trusted toilet repair in Seattle, WA? Get professional plumbing solutions for leaking toilets, faulty fill valves, and persistent flushing issues from Private I Plumbing. Book your service today!",
 };

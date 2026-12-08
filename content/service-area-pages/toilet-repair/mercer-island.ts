@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Mercer Island WA",
+    "Looking for Expert Toilet Repair Services in Mercer Island, WA? | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Mercer Island, WA. We check guest bathrooms at rest and after a flush, then explain where the leak begins.",
+    "Are you looking for reliable toilet repair in Mercer Island, WA? Hire Private I Plumbing for expert diagnosis of leaking toilets, running water, and flushing issues. Call now!",
 };

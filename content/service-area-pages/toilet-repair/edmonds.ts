@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Edmonds WA",
+    "Are You Looking for Reliable Toilet Repair in Edmonds, WA? | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Edmonds, WA. We check fixture stability, the drain connection, and the water supply after flooring changes.",
+    "Need professional toilet repair in Edmonds, WA? Get dependable plumbing services for leaking toilets, faulty valves, and weak flushes from Private I Plumbing. Schedule your service today!",
 };

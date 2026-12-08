@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Arlington WA",
+    "Private I Plumbing | Expert Toilet Repair & Leak Solutions in Arlington, WA",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Arlington, WA. We trace the leak to its source and explain your repair or replacement options.",
+    "Get to the root of running toilets, leaking flappers, and weak flushes in Arlington, WA. Private I Plumbing identifies failed components and recommends practical repairs. Request professional service today!",
 };

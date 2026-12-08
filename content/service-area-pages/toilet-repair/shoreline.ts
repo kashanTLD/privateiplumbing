@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Shoreline WA",
+    "Professional Toilet Repair & Plumbing Support Across Shoreline, WA",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Shoreline, WA. We inspect porcelain marks and nearby connections, then explain whether the supply, tank, or fixture needs service.",
+    "Get your toilet functioning correctly with professional repair in Shoreline, WA. From internal valve problems to persistent bowl leaks, Private I Plumbing helps identify the issue and recommend the right fix. Contact us today!",
 };

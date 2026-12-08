@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Snohomish WA",
+    "Private I Plumbing | Residential Toilet Repair & Plumbing in Snohomish, WA",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Snohomish, WA. If a toilet fills slowly or drips after water service resumes, we check the fill valve, supply connection, and shared plumbing.",
+    "Is your toilet wasting water or experiencing recurring flush problems? Get professional toilet repair in Snohomish, WA, with detailed component investigation and practical solutions. Reach Private I Plumbing to request service!",
 };

@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Everett WA",
+    "Need Toilet Repair in Everett, WA? Choose Private I Plumbing Experts",
   metaDescription:
-    "Private I Plumbing provides leaking toilet pipe repair and replacement in Everett, WA, including ceiling stains beneath upstairs bathrooms. We explain which connection needs work and what access it requires.",
+    "A toilet that keeps running or fails to flush needs proper attention. Get professional plumbing solutions in Everett, WA, with component-level diagnosis and targeted repairs. Contact us to book your service!",
 };

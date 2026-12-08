@@ -178,7 +178,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Woodinville WA",
+    "Are You Looking for Affordable Toilet Repair in Woodinville, WA? | Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Woodinville, WA. In basement bathrooms on a sewage ejector, we check the fixture connections and explain whether drainage needs a separate inspection.",
+    "Need affordable and reliable toilet repair in Woodinville, WA? Private I Plumbing helps identify running toilets, leaking flappers, and faulty flush systems. Contact our plumbing experts today!",
 };

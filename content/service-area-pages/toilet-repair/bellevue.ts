@@ -177,7 +177,7 @@ export const page: ServiceAreaPageContent = {
   nearbyTitle: "Toilet repair nearby",
   backLabel: "← All toilet repair areas",
   metaTitle:
-    "Certified & Professional #1 Toilet Pipes Leak Repair or Replacement Services Contractor Bellevue WA",
+    "Reliable Toilet Repair in Bellevue, WA | Professional Plumbing by Private I Plumbing",
   metaDescription:
-    "Private I Plumbing provides toilet pipe leak repair and replacement in Bellevue, WA. We trace moisture between the toilet and vanity and explain the repair or replacement.",
+    "Restore proper flushing and stop unnecessary water waste with expert toilet repair in Bellevue, WA. Get clear findings and dependable repair recommendations from Private I Plumbing. Schedule your service today!",
 };
