@@ -10,7 +10,7 @@ export const site = {
   serviceArea: "Seattle & the Pacific Northwest",
   requestLabel: "Request Service",
   /** Canonical site origin. Override with NEXT_PUBLIC_SITE_URL in production. */
-  url: "https://privateiplumbing.com",
+  url: "https://www.privateiplumbing.com",
   locale: "en_US",
   description:
     "Private I Plumbing provides professional plumbing repairs, drain cleaning, water heater services, leak detection, fixture installation, and emergency plumbing solutions. Call today for fast, dependable service.",

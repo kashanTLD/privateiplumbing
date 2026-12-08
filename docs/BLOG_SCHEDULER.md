@@ -27,7 +27,7 @@ flowchart TD
 
 ## Path A — Admin scheduler (Blob)
 
-**URL:** `https://privateiplumbing.com/admin/blog/login`
+**URL:** `https://www.privateiplumbing.com/admin/blog/login`
 
 Automated scheduling without a database. Content and schedules live in **Vercel Blob**. **Vercel Cron** runs **once per day** on Hobby. No GitHub commit is required to publish when Blob is healthy.
 
